@@ -40,7 +40,7 @@ const countrySOM = Country(
   languagesOfficial: ['so', 'ar'],
   languagesSpoken: ['so', 'ar'],
   nationalDestinationCodeLengths: [2],
-  nationalNumberLengths: [7, 8],
+  nationalNumberLengths: [9],
   nationalPrefix: 'None',
   nationality: 'Somali',
   number: '706',

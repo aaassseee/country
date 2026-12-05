@@ -2404,8 +2404,8 @@ const countrySubdivisionPHLCOM = CountrySubdivision(
   alpha2: 'PH',
   alpha3: 'PHL',
   code: 'COM',
-  name: 'Compostela Valley',
-  unofficialNames: ['Compostela Valley'],
+  name: 'Davao de Oro',
+  unofficialNames: ['Compostela Valley', 'Davao de Oro'],
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 7.512514999999999, longitude: 126.1762615),
@@ -3821,6 +3821,60 @@ const countrySubdivisionPHLMDR = CountrySubdivision(
     'no': 'Oriental Mindoro',
     'jv': 'Oriental Mindoro',
     'ka': 'აღმოსავლეთი მინდორო'
+  },
+  type: 'province',
+);
+const countrySubdivisionPHLMGN = CountrySubdivision(
+  alpha2: 'PH',
+  alpha3: 'PHL',
+  code: 'MGN',
+  name: 'Maguindanao del Norte',
+  unofficialNames: [],
+  geo: CountrySubdivisionGeoData(
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 7.13, longitude: 124.27),
+      maxCoordinate: null,
+      minCoordinate: null),
+  translations: {
+    'ceb': 'Maguindánao del Norte',
+    'en': 'Maguindanao del Norte',
+    'es': 'Maguindánao del Norte',
+    'id': 'Maguindanao Utara',
+    'ja': '北マギンダナオ州',
+    'lv': 'Ziemeļmagindanao',
+    'mk': 'Северен Магинданао',
+    'ms': 'Maguindanao Utara',
+    'pt': 'Maguindanao do Norte',
+    'th': 'จังหวัดมากินดาเนาเดลนอร์เต',
+    'vi': 'Maguindanao del Norte',
+    'zh': '北马京达瑙省'
+  },
+  type: 'province',
+);
+const countrySubdivisionPHLMGS = CountrySubdivision(
+  alpha2: 'PH',
+  alpha3: 'PHL',
+  code: 'MGS',
+  name: 'Maguindanao del Sur',
+  unofficialNames: [],
+  geo: CountrySubdivisionGeoData(
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 6.92, longitude: 124.57),
+      maxCoordinate: null,
+      minCoordinate: null),
+  translations: {
+    'ceb': 'Maguindánao del Sur',
+    'en': 'Maguindanao del Sur',
+    'es': 'Maguindánao del Sur',
+    'id': 'Maguindanao Selatan',
+    'ja': '南マギンダナオ州',
+    'lv': 'Dienvidmagindanao',
+    'mk': 'Јужен Магинданао',
+    'ms': 'Maguindanao Selatan',
+    'pt': 'Maguindanao do Sul',
+    'th': 'จังหวัดมากินดาเนาเดลซูร์',
+    'vi': 'Maguindanao del Sur',
+    'zh': '南马京达瑙省'
   },
   type: 'province',
 );

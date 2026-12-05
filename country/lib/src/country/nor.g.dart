@@ -65,7 +65,7 @@ const countryNOR = Country(
       '{{recipient}}\n{{street}}\n{{postalcode}} {{city}}\n{{country}}',
   vatRates: VatRates(
     standard: 25,
-    reduced: [],
+    reduced: [12, 15],
     superReduced: null,
     parking: null,
   ),

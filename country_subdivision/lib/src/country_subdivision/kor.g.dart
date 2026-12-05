@@ -700,8 +700,13 @@ const countrySubdivisionKOR42 = CountrySubdivision(
   alpha2: 'KR',
   alpha3: 'KOR',
   code: '42',
-  name: 'Gang\'weondo [Kang-won-do]',
-  unofficialNames: ['Kangwon'],
+  name: 'Gangwon-teukbyeoljachido',
+  unofficialNames: [
+    'Kangwon',
+    'Gangwon-do',
+    'Gang\'weondo [Kang-won-do]',
+    '강원도'
+  ],
   geo: null,
   translations: {
     'en': 'Gangwon',
@@ -727,7 +732,7 @@ const countrySubdivisionKOR42 = CountrySubdivision(
     'it': 'Gangwon',
     'ja': '江原道 (南)',
     'kn': 'ಗ್ಯಾಂಗ್ವಾನ್ ಪ್ರಾಂತ್ಯ',
-    'ko': '강원도',
+    'ko': '강원특별자치도',
     'lt': 'Kangvono provincija',
     'mn': 'Өмнө Солонгосын Канвонь аймаг',
     'mr': 'गंगवान प्रांत',
@@ -763,7 +768,7 @@ const countrySubdivisionKOR42 = CountrySubdivision(
     'no': 'Gangwon',
     'az': 'Kanvondo'
   },
-  type: 'province',
+  type: 'special_self-governing_province',
 );
 const countrySubdivisionKOR43 = CountrySubdivision(
   alpha2: 'KR',
@@ -909,7 +914,7 @@ const countrySubdivisionKOR45 = CountrySubdivision(
   alpha3: 'KOR',
   code: '45',
   name: 'Jeonrabugdo[Chollabuk-do]',
-  unofficialNames: ['Chollapuk', 'North Cholla'],
+  unofficialNames: ['Chollapuk', 'North Cholla', '전라북도'],
   geo: null,
   translations: {
     'en': 'North Jeolla',
@@ -936,7 +941,7 @@ const countrySubdivisionKOR45 = CountrySubdivision(
     'it': 'Nord Jeolla',
     'ja': '全羅北道',
     'kn': 'ಉತ್ತರ ಜೆಯೋಲಾ ಪ್ರಾಂತ್ಯ',
-    'ko': '전라북도',
+    'ko': '전북특별자치도',
     'lt': 'Šiaurės Džolos provincija',
     'mn': 'Умард Чолла',
     'mr': 'उत्तर जेओला प्रांत',
@@ -1269,7 +1274,7 @@ const countrySubdivisionKOR50 = CountrySubdivision(
   alpha2: 'KR',
   alpha3: 'KOR',
   code: '50',
-  name: '세종특별자치시',
+  name: 'Sejong',
   unofficialNames: [],
   geo: null,
   translations: {
