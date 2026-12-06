@@ -58,6 +58,7 @@ const countrySubdivisionSYC01 = CountrySubdivision(
     'no': 'Anse aux Pins'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC02 = CountrySubdivision(
   alpha2: 'SC',
@@ -118,6 +119,7 @@ const countrySubdivisionSYC02 = CountrySubdivision(
     'fa': 'آنسه بوئیلو'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC03 = CountrySubdivision(
   alpha2: 'SC',
@@ -177,6 +179,7 @@ const countrySubdivisionSYC03 = CountrySubdivision(
     'no': 'Anse Etoile'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC04 = CountrySubdivision(
   alpha2: 'SC',
@@ -235,6 +238,7 @@ const countrySubdivisionSYC04 = CountrySubdivision(
     'no': 'Au Cap'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC05 = CountrySubdivision(
   alpha2: 'SC',
@@ -294,6 +298,7 @@ const countrySubdivisionSYC05 = CountrySubdivision(
     'fa': 'آنس رویال'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC06 = CountrySubdivision(
   alpha2: 'SC',
@@ -353,6 +358,7 @@ const countrySubdivisionSYC06 = CountrySubdivision(
     'fa': 'بای لازار'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC07 = CountrySubdivision(
   alpha2: 'SC',
@@ -413,6 +419,7 @@ const countrySubdivisionSYC07 = CountrySubdivision(
     'fa': 'بای سنت آن'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC08 = CountrySubdivision(
   alpha2: 'SC',
@@ -471,6 +478,7 @@ const countrySubdivisionSYC08 = CountrySubdivision(
     'no': 'Beau Vallon'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC09 = CountrySubdivision(
   alpha2: 'SC',
@@ -530,6 +538,7 @@ const countrySubdivisionSYC09 = CountrySubdivision(
     'fa': 'بل ایر (سیشل)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC10 = CountrySubdivision(
   alpha2: 'SC',
@@ -589,6 +598,7 @@ const countrySubdivisionSYC10 = CountrySubdivision(
     'fa': 'بل اومبر (سیشل)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC11 = CountrySubdivision(
   alpha2: 'SC',
@@ -647,6 +657,7 @@ const countrySubdivisionSYC11 = CountrySubdivision(
     'no': 'Cascade'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC12 = CountrySubdivision(
   alpha2: 'SC',
@@ -706,6 +717,7 @@ const countrySubdivisionSYC12 = CountrySubdivision(
     'no': 'Glacis'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC13 = CountrySubdivision(
   alpha2: 'SC',
@@ -744,6 +756,7 @@ const countrySubdivisionSYC13 = CountrySubdivision(
     'ur': 'گراں آنس ماہے'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC14 = CountrySubdivision(
   alpha2: 'SC',
@@ -801,6 +814,7 @@ const countrySubdivisionSYC14 = CountrySubdivision(
     'no': 'Grand Anse Praslin'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC15 = CountrySubdivision(
   alpha2: 'SC',
@@ -864,6 +878,7 @@ const countrySubdivisionSYC15 = CountrySubdivision(
     'vi': 'Quần đảo La Digue và Inner'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC16 = CountrySubdivision(
   alpha2: 'SC',
@@ -922,6 +937,7 @@ const countrySubdivisionSYC16 = CountrySubdivision(
     'no': 'English River'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC17 = CountrySubdivision(
   alpha2: 'SC',
@@ -981,6 +997,7 @@ const countrySubdivisionSYC17 = CountrySubdivision(
     'fa': 'مونت بوکستون'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC18 = CountrySubdivision(
   alpha2: 'SC',
@@ -1040,6 +1057,7 @@ const countrySubdivisionSYC18 = CountrySubdivision(
     'fa': 'مونت فلوری'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC19 = CountrySubdivision(
   alpha2: 'SC',
@@ -1098,6 +1116,7 @@ const countrySubdivisionSYC19 = CountrySubdivision(
     'no': 'Plaisance'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC20 = CountrySubdivision(
   alpha2: 'SC',
@@ -1156,6 +1175,7 @@ const countrySubdivisionSYC20 = CountrySubdivision(
     'no': 'Pointe La Rue'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC21 = CountrySubdivision(
   alpha2: 'SC',
@@ -1215,6 +1235,7 @@ const countrySubdivisionSYC21 = CountrySubdivision(
     'fa': 'بندر گلود'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC22 = CountrySubdivision(
   alpha2: 'SC',
@@ -1277,6 +1298,7 @@ const countrySubdivisionSYC22 = CountrySubdivision(
     'yue_Hans': '圣路易斯 (塞舌尔)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC23 = CountrySubdivision(
   alpha2: 'SC',
@@ -1337,6 +1359,7 @@ const countrySubdivisionSYC23 = CountrySubdivision(
     'ml': 'ടകമക ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC24 = CountrySubdivision(
   alpha2: 'SC',
@@ -1390,6 +1413,7 @@ const countrySubdivisionSYC24 = CountrySubdivision(
     'he': 'לה ממל'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC25 = CountrySubdivision(
   alpha2: 'SC',
@@ -1443,6 +1467,7 @@ const countrySubdivisionSYC25 = CountrySubdivision(
     'fa': 'روشه کایمن'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC26 = CountrySubdivision(
   alpha2: 'SC',
@@ -1458,6 +1483,7 @@ const countrySubdivisionSYC26 = CountrySubdivision(
     'ja': '第一パーシヴィアランス島'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSYC27 = CountrySubdivision(
   alpha2: 'SC',
@@ -1473,4 +1499,5 @@ const countrySubdivisionSYC27 = CountrySubdivision(
     'ja': '第二パーシヴィアランス島'
   },
   type: 'district',
+  comments: null,
 );

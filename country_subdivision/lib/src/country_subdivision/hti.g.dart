@@ -58,6 +58,7 @@ const countrySubdivisionHTIAR = CountrySubdivision(
     'az': 'Artibonit'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHTICE = CountrySubdivision(
   alpha2: 'HT',
@@ -118,6 +119,7 @@ const countrySubdivisionHTICE = CountrySubdivision(
     'az': 'Haitinin Mərkəzi departamenti'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHTIGA = CountrySubdivision(
   alpha2: 'HT',
@@ -178,6 +180,7 @@ const countrySubdivisionHTIGA = CountrySubdivision(
     'az': 'Qrand-Ans'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHTIND = CountrySubdivision(
   alpha2: 'HT',
@@ -238,6 +241,7 @@ const countrySubdivisionHTIND = CountrySubdivision(
     'hy': 'Նորդ'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHTINE = CountrySubdivision(
   alpha2: 'HT',
@@ -297,6 +301,7 @@ const countrySubdivisionHTINE = CountrySubdivision(
     'az': 'Haitinin Şimal-Şərq departamenti'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHTINI = CountrySubdivision(
   alpha2: 'HT',
@@ -351,6 +356,7 @@ const countrySubdivisionHTINI = CountrySubdivision(
     'he': 'ניפס'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHTINO = CountrySubdivision(
   alpha2: 'HT',
@@ -410,6 +416,7 @@ const countrySubdivisionHTINO = CountrySubdivision(
     'az': 'Haitinin Şimal-Qərb departamenti'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHTIOU = CountrySubdivision(
   alpha2: 'HT',
@@ -471,6 +478,7 @@ const countrySubdivisionHTIOU = CountrySubdivision(
     'hy': 'Քուեսթ'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHTISD = CountrySubdivision(
   alpha2: 'HT',
@@ -531,6 +539,7 @@ const countrySubdivisionHTISD = CountrySubdivision(
     'be': 'Паўднёвы дэпартамент'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHTISE = CountrySubdivision(
   alpha2: 'HT',
@@ -590,4 +599,5 @@ const countrySubdivisionHTISE = CountrySubdivision(
     'az': 'Haitinin Cənub-Şərq departamenti'
   },
   type: 'department',
+  comments: null,
 );

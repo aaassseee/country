@@ -44,6 +44,7 @@ const countrySubdivisionLKA1 = CountrySubdivision(
     'tr': 'Batı Eyaleti'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionLKA11 = CountrySubdivision(
   alpha2: 'LK',
@@ -95,6 +96,7 @@ const countrySubdivisionLKA11 = CountrySubdivision(
     'pl': 'Kolombo (dystrykt)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLKA12 = CountrySubdivision(
   alpha2: 'LK',
@@ -153,6 +155,7 @@ const countrySubdivisionLKA12 = CountrySubdivision(
     'ml': 'ഗമ്പഹ ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLKA13 = CountrySubdivision(
   alpha2: 'LK',
@@ -211,6 +214,7 @@ const countrySubdivisionLKA13 = CountrySubdivision(
     'ml': 'കലുതാര ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLKA2 = CountrySubdivision(
   alpha2: 'LK',
@@ -254,6 +258,7 @@ const countrySubdivisionLKA2 = CountrySubdivision(
     'bn': 'মধ্যাঞ্চল প্রদেশ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionLKA21 = CountrySubdivision(
   alpha2: 'LK',
@@ -298,6 +303,7 @@ const countrySubdivisionLKA21 = CountrySubdivision(
     'ml': 'കൗണ്ടി ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLKA22 = CountrySubdivision(
   alpha2: 'LK',
@@ -358,6 +364,7 @@ const countrySubdivisionLKA22 = CountrySubdivision(
     'sl': 'Okrožje Matale'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLKA23 = CountrySubdivision(
   alpha2: 'LK',
@@ -417,6 +424,7 @@ const countrySubdivisionLKA23 = CountrySubdivision(
     'ml': 'നുവാര ഏലിയ ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLKA3 = CountrySubdivision(
   alpha2: 'LK',
@@ -458,6 +466,7 @@ const countrySubdivisionLKA3 = CountrySubdivision(
     'bn': 'দক্ষিণাঞ্চল প্রদেশ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionLKA31 = CountrySubdivision(
   alpha2: 'LK',
@@ -517,6 +526,7 @@ const countrySubdivisionLKA31 = CountrySubdivision(
     'ml': 'ഗാലി ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLKA32 = CountrySubdivision(
   alpha2: 'LK',
@@ -575,6 +585,7 @@ const countrySubdivisionLKA32 = CountrySubdivision(
     'ml': 'മാത്താര ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLKA33 = CountrySubdivision(
   alpha2: 'LK',
@@ -634,6 +645,7 @@ const countrySubdivisionLKA33 = CountrySubdivision(
     'ml': 'ഹംമ്പൻതോട്ട ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLKA4 = CountrySubdivision(
   alpha2: 'LK',
@@ -678,6 +690,7 @@ const countrySubdivisionLKA4 = CountrySubdivision(
     'he': 'מחוז הצפון'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionLKA41 = CountrySubdivision(
   alpha2: 'LK',
@@ -724,6 +737,7 @@ const countrySubdivisionLKA41 = CountrySubdivision(
     'ml': 'ജാഫ്ന ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLKA42 = CountrySubdivision(
   alpha2: 'LK',
@@ -782,6 +796,7 @@ const countrySubdivisionLKA42 = CountrySubdivision(
     'ml': 'കില്ലിനോച്ചി ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLKA43 = CountrySubdivision(
   alpha2: 'LK',
@@ -840,6 +855,7 @@ const countrySubdivisionLKA43 = CountrySubdivision(
     'ml': 'മന്നാർ ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLKA44 = CountrySubdivision(
   alpha2: 'LK',
@@ -884,6 +900,7 @@ const countrySubdivisionLKA44 = CountrySubdivision(
     'ml': 'വാവുനിയ ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLKA45 = CountrySubdivision(
   alpha2: 'LK',
@@ -943,6 +960,7 @@ const countrySubdivisionLKA45 = CountrySubdivision(
     'ml': 'മുല്ലൈടിവ് ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLKA5 = CountrySubdivision(
   alpha2: 'LK',
@@ -986,6 +1004,7 @@ const countrySubdivisionLKA5 = CountrySubdivision(
     'ro': 'Provincia de Est'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionLKA51 = CountrySubdivision(
   alpha2: 'LK',
@@ -1032,6 +1051,7 @@ const countrySubdivisionLKA51 = CountrySubdivision(
     'ca': 'Batticaloa'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLKA52 = CountrySubdivision(
   alpha2: 'LK',
@@ -1091,6 +1111,7 @@ const countrySubdivisionLKA52 = CountrySubdivision(
     'ml': 'അമ്പാറ ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLKA53 = CountrySubdivision(
   alpha2: 'LK',
@@ -1136,6 +1157,7 @@ const countrySubdivisionLKA53 = CountrySubdivision(
     'ml': 'ട്രിങ്കോമാലി ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLKA6 = CountrySubdivision(
   alpha2: 'LK',
@@ -1176,6 +1198,7 @@ const countrySubdivisionLKA6 = CountrySubdivision(
     'bn': 'উত্তর পশ্চিমাঞ্চল প্রদেশ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionLKA61 = CountrySubdivision(
   alpha2: 'LK',
@@ -1234,6 +1257,7 @@ const countrySubdivisionLKA61 = CountrySubdivision(
     'ml': 'കുറുനേഗല ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLKA62 = CountrySubdivision(
   alpha2: 'LK',
@@ -1292,6 +1316,7 @@ const countrySubdivisionLKA62 = CountrySubdivision(
     'ml': 'പുത്തലം ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLKA7 = CountrySubdivision(
   alpha2: 'LK',
@@ -1333,6 +1358,7 @@ const countrySubdivisionLKA7 = CountrySubdivision(
     'id': 'Provinsi Tengah Utara, Sri Lanka'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionLKA71 = CountrySubdivision(
   alpha2: 'LK',
@@ -1376,6 +1402,7 @@ const countrySubdivisionLKA71 = CountrySubdivision(
     'ca': 'Anuradhapura'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLKA72 = CountrySubdivision(
   alpha2: 'LK',
@@ -1436,6 +1463,7 @@ const countrySubdivisionLKA72 = CountrySubdivision(
     'ml': 'പോളൊന്നാരുവ ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLKA8 = CountrySubdivision(
   alpha2: 'LK',
@@ -1479,6 +1507,7 @@ const countrySubdivisionLKA8 = CountrySubdivision(
     'he': 'מחוז אובה'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionLKA81 = CountrySubdivision(
   alpha2: 'LK',
@@ -1538,6 +1567,7 @@ const countrySubdivisionLKA81 = CountrySubdivision(
     'ml': 'ബഡുല്ല ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLKA82 = CountrySubdivision(
   alpha2: 'LK',
@@ -1582,6 +1612,7 @@ const countrySubdivisionLKA82 = CountrySubdivision(
     'pl': 'Monaragala (dystrykt)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLKA9 = CountrySubdivision(
   alpha2: 'LK',
@@ -1625,6 +1656,7 @@ const countrySubdivisionLKA9 = CountrySubdivision(
     'he': 'מחוז סבראגמובה'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionLKA91 = CountrySubdivision(
   alpha2: 'LK',
@@ -1684,6 +1716,7 @@ const countrySubdivisionLKA91 = CountrySubdivision(
     'ml': 'രത്നപുര ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLKA92 = CountrySubdivision(
   alpha2: 'LK',
@@ -1742,4 +1775,5 @@ const countrySubdivisionLKA92 = CountrySubdivision(
     'ml': 'കെഗല്ലെ ജില്ല'
   },
   type: 'district',
+  comments: null,
 );

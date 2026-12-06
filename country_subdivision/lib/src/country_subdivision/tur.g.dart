@@ -83,6 +83,7 @@ const countrySubdivisionTUR01 = CountrySubdivision(
     'no': 'Adana'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR02 = CountrySubdivision(
   alpha2: 'TR',
@@ -161,6 +162,7 @@ const countrySubdivisionTUR02 = CountrySubdivision(
     'ta': 'அத்யமான் மாகாணம்'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR03 = CountrySubdivision(
   alpha2: 'TR',
@@ -242,6 +244,7 @@ const countrySubdivisionTUR03 = CountrySubdivision(
     'hr': 'Afyonkarahisar'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR04 = CountrySubdivision(
   alpha2: 'TR',
@@ -323,6 +326,7 @@ const countrySubdivisionTUR04 = CountrySubdivision(
     'hr': 'Ağrı (pokrajina)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR05 = CountrySubdivision(
   alpha2: 'TR',
@@ -404,6 +408,7 @@ const countrySubdivisionTUR05 = CountrySubdivision(
     'hr': 'Amasya (pokrajina)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR06 = CountrySubdivision(
   alpha2: 'TR',
@@ -478,6 +483,7 @@ const countrySubdivisionTUR06 = CountrySubdivision(
     'ta': 'அங்காரா மாகாணம்'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR07 = CountrySubdivision(
   alpha2: 'TR',
@@ -562,6 +568,7 @@ const countrySubdivisionTUR07 = CountrySubdivision(
     'ml': 'അന്റാലിയ പ്രവിശ്യ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR08 = CountrySubdivision(
   alpha2: 'TR',
@@ -645,6 +652,7 @@ const countrySubdivisionTUR08 = CountrySubdivision(
     'hr': 'Artvin (pokrajina)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR09 = CountrySubdivision(
   alpha2: 'TR',
@@ -730,6 +738,7 @@ const countrySubdivisionTUR09 = CountrySubdivision(
     'no': 'Aydın'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR10 = CountrySubdivision(
   alpha2: 'TR',
@@ -812,6 +821,7 @@ const countrySubdivisionTUR10 = CountrySubdivision(
     'no': 'Balıkesir'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR11 = CountrySubdivision(
   alpha2: 'TR',
@@ -895,6 +905,7 @@ const countrySubdivisionTUR11 = CountrySubdivision(
     'sd': 'بليسڪ صوبو'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR12 = CountrySubdivision(
   alpha2: 'TR',
@@ -976,6 +987,7 @@ const countrySubdivisionTUR12 = CountrySubdivision(
     'hr': 'Bingöl (pokrajina)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR13 = CountrySubdivision(
   alpha2: 'TR',
@@ -1055,6 +1067,7 @@ const countrySubdivisionTUR13 = CountrySubdivision(
     'cy': 'Talaith Bitlis'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR14 = CountrySubdivision(
   alpha2: 'TR',
@@ -1135,6 +1148,7 @@ const countrySubdivisionTUR14 = CountrySubdivision(
     'no': 'Bolu'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR15 = CountrySubdivision(
   alpha2: 'TR',
@@ -1215,6 +1229,7 @@ const countrySubdivisionTUR15 = CountrySubdivision(
     'cy': 'Talaith Burdur'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR16 = CountrySubdivision(
   alpha2: 'TR',
@@ -1297,6 +1312,7 @@ const countrySubdivisionTUR16 = CountrySubdivision(
     'he': 'מחוז בורסה'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR17 = CountrySubdivision(
   alpha2: 'TR',
@@ -1378,6 +1394,7 @@ const countrySubdivisionTUR17 = CountrySubdivision(
     'no': 'Çanakkale'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR18 = CountrySubdivision(
   alpha2: 'TR',
@@ -1456,6 +1473,7 @@ const countrySubdivisionTUR18 = CountrySubdivision(
     'hy': 'Չանքըրըի մարզ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR19 = CountrySubdivision(
   alpha2: 'TR',
@@ -1527,6 +1545,7 @@ const countrySubdivisionTUR19 = CountrySubdivision(
     'ta': 'கோரம் மாகாணம்'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR20 = CountrySubdivision(
   alpha2: 'TR',
@@ -1606,6 +1625,7 @@ const countrySubdivisionTUR20 = CountrySubdivision(
     'cy': 'Talaith Denizli'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR21 = CountrySubdivision(
   alpha2: 'TR',
@@ -1686,6 +1706,7 @@ const countrySubdivisionTUR21 = CountrySubdivision(
     'no': 'Diyarbakır'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR22 = CountrySubdivision(
   alpha2: 'TR',
@@ -1768,6 +1789,7 @@ const countrySubdivisionTUR22 = CountrySubdivision(
     'gl': 'Provincia de Edirne'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR23 = CountrySubdivision(
   alpha2: 'TR',
@@ -1847,6 +1869,7 @@ const countrySubdivisionTUR23 = CountrySubdivision(
     'cy': 'Talaith Elazığ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR24 = CountrySubdivision(
   alpha2: 'TR',
@@ -1925,6 +1948,7 @@ const countrySubdivisionTUR24 = CountrySubdivision(
     'hr': 'Erzincan (pokrajina)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR25 = CountrySubdivision(
   alpha2: 'TR',
@@ -2006,6 +2030,7 @@ const countrySubdivisionTUR25 = CountrySubdivision(
     'no': 'Erzurum'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR26 = CountrySubdivision(
   alpha2: 'TR',
@@ -2083,6 +2108,7 @@ const countrySubdivisionTUR26 = CountrySubdivision(
     'cy': 'Talaith Eskişehir'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR27 = CountrySubdivision(
   alpha2: 'TR',
@@ -2161,6 +2187,7 @@ const countrySubdivisionTUR27 = CountrySubdivision(
     'he': 'גזיאנטפ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR28 = CountrySubdivision(
   alpha2: 'TR',
@@ -2239,6 +2266,7 @@ const countrySubdivisionTUR28 = CountrySubdivision(
     'no': 'Giresun'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR29 = CountrySubdivision(
   alpha2: 'TR',
@@ -2308,6 +2336,7 @@ const countrySubdivisionTUR29 = CountrySubdivision(
     'ta': 'கோமஹேன் மாகாணம்'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR30 = CountrySubdivision(
   alpha2: 'TR',
@@ -2386,6 +2415,7 @@ const countrySubdivisionTUR30 = CountrySubdivision(
     'no': 'Hakkâri'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR31 = CountrySubdivision(
   alpha2: 'TR',
@@ -2467,6 +2497,7 @@ const countrySubdivisionTUR31 = CountrySubdivision(
     'no': 'Hatay'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR32 = CountrySubdivision(
   alpha2: 'TR',
@@ -2545,6 +2576,7 @@ const countrySubdivisionTUR32 = CountrySubdivision(
     'cy': 'Talaith Isparta'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR33 = CountrySubdivision(
   alpha2: 'TR',
@@ -2623,6 +2655,7 @@ const countrySubdivisionTUR33 = CountrySubdivision(
     'uz': 'Mersin'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR34 = CountrySubdivision(
   alpha2: 'TR',
@@ -2700,6 +2733,7 @@ const countrySubdivisionTUR34 = CountrySubdivision(
     'ky': 'Ыстанбул (ил)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR35 = CountrySubdivision(
   alpha2: 'TR',
@@ -2782,6 +2816,7 @@ const countrySubdivisionTUR35 = CountrySubdivision(
     'ky': 'Измир (ил)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR36 = CountrySubdivision(
   alpha2: 'TR',
@@ -2854,6 +2889,7 @@ const countrySubdivisionTUR36 = CountrySubdivision(
     'ta': 'கார்ஸ் மாகாணம்'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR37 = CountrySubdivision(
   alpha2: 'TR',
@@ -2932,6 +2968,7 @@ const countrySubdivisionTUR37 = CountrySubdivision(
     'no': 'Kastamonu'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR38 = CountrySubdivision(
   alpha2: 'TR',
@@ -3010,6 +3047,7 @@ const countrySubdivisionTUR38 = CountrySubdivision(
     'cy': 'Talaith Kayseri'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR39 = CountrySubdivision(
   alpha2: 'TR',
@@ -3089,6 +3127,7 @@ const countrySubdivisionTUR39 = CountrySubdivision(
     'uz': 'Kırklareli'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR40 = CountrySubdivision(
   alpha2: 'TR',
@@ -3166,6 +3205,7 @@ const countrySubdivisionTUR40 = CountrySubdivision(
     'uz': 'Kırşehir (viloyat)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR41 = CountrySubdivision(
   alpha2: 'TR',
@@ -3246,6 +3286,7 @@ const countrySubdivisionTUR41 = CountrySubdivision(
     'he': 'קוג׳לי'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR42 = CountrySubdivision(
   alpha2: 'TR',
@@ -3325,6 +3366,7 @@ const countrySubdivisionTUR42 = CountrySubdivision(
     'cy': 'Talaith Konya'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR43 = CountrySubdivision(
   alpha2: 'TR',
@@ -3402,6 +3444,7 @@ const countrySubdivisionTUR43 = CountrySubdivision(
     'cy': 'Talaith Kütahya'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR44 = CountrySubdivision(
   alpha2: 'TR',
@@ -3478,6 +3521,7 @@ const countrySubdivisionTUR44 = CountrySubdivision(
     'uz': 'Malatya (viloyat)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR45 = CountrySubdivision(
   alpha2: 'TR',
@@ -3556,6 +3600,7 @@ const countrySubdivisionTUR45 = CountrySubdivision(
     'uz': 'Manisa'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR46 = CountrySubdivision(
   alpha2: 'TR',
@@ -3633,6 +3678,7 @@ const countrySubdivisionTUR46 = CountrySubdivision(
     'no': 'Kahramanmaraş'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR47 = CountrySubdivision(
   alpha2: 'TR',
@@ -3711,6 +3757,7 @@ const countrySubdivisionTUR47 = CountrySubdivision(
     'uz': 'Mardin (viloyat)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR48 = CountrySubdivision(
   alpha2: 'TR',
@@ -3791,6 +3838,7 @@ const countrySubdivisionTUR48 = CountrySubdivision(
     'cy': 'Talaith Muğla'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR49 = CountrySubdivision(
   alpha2: 'TR',
@@ -3871,6 +3919,7 @@ const countrySubdivisionTUR49 = CountrySubdivision(
     'cy': 'Talaith Muş'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR50 = CountrySubdivision(
   alpha2: 'TR',
@@ -3949,6 +3998,7 @@ const countrySubdivisionTUR50 = CountrySubdivision(
     'cy': 'Talaith Nevşehir'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR51 = CountrySubdivision(
   alpha2: 'TR',
@@ -4025,6 +4075,7 @@ const countrySubdivisionTUR51 = CountrySubdivision(
     'cy': 'Talaith Niğde'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR52 = CountrySubdivision(
   alpha2: 'TR',
@@ -4103,6 +4154,7 @@ const countrySubdivisionTUR52 = CountrySubdivision(
     'no': 'Ordu'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR53 = CountrySubdivision(
   alpha2: 'TR',
@@ -4180,6 +4232,7 @@ const countrySubdivisionTUR53 = CountrySubdivision(
     'no': 'Rize'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR54 = CountrySubdivision(
   alpha2: 'TR',
@@ -4259,6 +4312,7 @@ const countrySubdivisionTUR54 = CountrySubdivision(
     'cy': 'Talaith Sakarya'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR55 = CountrySubdivision(
   alpha2: 'TR',
@@ -4331,6 +4385,7 @@ const countrySubdivisionTUR55 = CountrySubdivision(
     'th': 'จังหวัดซัมซุน'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR56 = CountrySubdivision(
   alpha2: 'TR',
@@ -4408,6 +4463,7 @@ const countrySubdivisionTUR56 = CountrySubdivision(
     'cy': 'Talaith Siirt'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR57 = CountrySubdivision(
   alpha2: 'TR',
@@ -4483,6 +4539,7 @@ const countrySubdivisionTUR57 = CountrySubdivision(
     'no': 'Sinop'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR58 = CountrySubdivision(
   alpha2: 'TR',
@@ -4561,6 +4618,7 @@ const countrySubdivisionTUR58 = CountrySubdivision(
     'no': 'Sivas'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR59 = CountrySubdivision(
   alpha2: 'TR',
@@ -4640,6 +4698,7 @@ const countrySubdivisionTUR59 = CountrySubdivision(
     'cy': 'Talaith Tekirdağ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR60 = CountrySubdivision(
   alpha2: 'TR',
@@ -4719,6 +4778,7 @@ const countrySubdivisionTUR60 = CountrySubdivision(
     'no': 'Tokat'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR61 = CountrySubdivision(
   alpha2: 'TR',
@@ -4800,6 +4860,7 @@ const countrySubdivisionTUR61 = CountrySubdivision(
     'no': 'Trabzon'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR62 = CountrySubdivision(
   alpha2: 'TR',
@@ -4879,6 +4940,7 @@ const countrySubdivisionTUR62 = CountrySubdivision(
     'he': 'טונצלי'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR63 = CountrySubdivision(
   alpha2: 'TR',
@@ -4958,6 +5020,7 @@ const countrySubdivisionTUR63 = CountrySubdivision(
     'he': 'נפת שנלאורפה'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR64 = CountrySubdivision(
   alpha2: 'TR',
@@ -5036,6 +5099,7 @@ const countrySubdivisionTUR64 = CountrySubdivision(
     'cy': 'Talaith Uşak'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR65 = CountrySubdivision(
   alpha2: 'TR',
@@ -5116,6 +5180,7 @@ const countrySubdivisionTUR65 = CountrySubdivision(
     'no': 'Van'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR66 = CountrySubdivision(
   alpha2: 'TR',
@@ -5195,6 +5260,7 @@ const countrySubdivisionTUR66 = CountrySubdivision(
     'cy': 'Talaith Yozgat'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR67 = CountrySubdivision(
   alpha2: 'TR',
@@ -5274,6 +5340,7 @@ const countrySubdivisionTUR67 = CountrySubdivision(
     'hy': 'Զոնգուլդաքի մարզ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR68 = CountrySubdivision(
   alpha2: 'TR',
@@ -5358,6 +5425,7 @@ const countrySubdivisionTUR68 = CountrySubdivision(
     'yo_BJ': 'Çetin'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR69 = CountrySubdivision(
   alpha2: 'TR',
@@ -5437,6 +5505,7 @@ const countrySubdivisionTUR69 = CountrySubdivision(
     'no': 'Bayburt'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR70 = CountrySubdivision(
   alpha2: 'TR',
@@ -5515,6 +5584,7 @@ const countrySubdivisionTUR70 = CountrySubdivision(
     'cy': 'Talaith Karaman'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR71 = CountrySubdivision(
   alpha2: 'TR',
@@ -5593,6 +5663,7 @@ const countrySubdivisionTUR71 = CountrySubdivision(
     'cy': 'Talaith Kırıkkale'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR72 = CountrySubdivision(
   alpha2: 'TR',
@@ -5674,6 +5745,7 @@ const countrySubdivisionTUR72 = CountrySubdivision(
     'cy': 'Talaith Batman'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR73 = CountrySubdivision(
   alpha2: 'TR',
@@ -5752,6 +5824,7 @@ const countrySubdivisionTUR73 = CountrySubdivision(
     'cy': 'Talaith Şırnak'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR74 = CountrySubdivision(
   alpha2: 'TR',
@@ -5831,6 +5904,7 @@ const countrySubdivisionTUR74 = CountrySubdivision(
     'cy': 'Talaith Bartın'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR75 = CountrySubdivision(
   alpha2: 'TR',
@@ -5914,6 +5988,7 @@ const countrySubdivisionTUR75 = CountrySubdivision(
     'hr': 'Ardahan (pokrajina)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR76 = CountrySubdivision(
   alpha2: 'TR',
@@ -5987,6 +6062,7 @@ const countrySubdivisionTUR76 = CountrySubdivision(
     'ta': 'ஐடார் மாகாணம்'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR77 = CountrySubdivision(
   alpha2: 'TR',
@@ -6069,6 +6145,7 @@ const countrySubdivisionTUR77 = CountrySubdivision(
     'ha_NE': 'Lardin Yalova'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR78 = CountrySubdivision(
   alpha2: 'TR',
@@ -6146,6 +6223,7 @@ const countrySubdivisionTUR78 = CountrySubdivision(
     'no': 'Karabük'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR79 = CountrySubdivision(
   alpha2: 'TR',
@@ -6224,6 +6302,7 @@ const countrySubdivisionTUR79 = CountrySubdivision(
     'uz': 'Kilis (viloyat)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR80 = CountrySubdivision(
   alpha2: 'TR',
@@ -6302,6 +6381,7 @@ const countrySubdivisionTUR80 = CountrySubdivision(
     'no': 'Osmaniye'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTUR81 = CountrySubdivision(
   alpha2: 'TR',
@@ -6380,4 +6460,5 @@ const countrySubdivisionTUR81 = CountrySubdivision(
     'no': 'Düzce'
   },
   type: 'province',
+  comments: null,
 );

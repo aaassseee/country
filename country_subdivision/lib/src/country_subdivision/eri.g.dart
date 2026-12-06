@@ -64,6 +64,7 @@ const countrySubdivisionERIAN = CountrySubdivision(
     'zu': 'Anseba Region'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionERIDK = CountrySubdivision(
   alpha2: 'ER',
@@ -128,6 +129,7 @@ const countrySubdivisionERIDK = CountrySubdivision(
     'no': 'Debubawi Keyih Bahri'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionERIDU = CountrySubdivision(
   alpha2: 'ER',
@@ -193,6 +195,7 @@ const countrySubdivisionERIDU = CountrySubdivision(
     'he': 'מחוז הדרום'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionERIGB = CountrySubdivision(
   alpha2: 'ER',
@@ -256,6 +259,7 @@ const countrySubdivisionERIGB = CountrySubdivision(
     'no': 'Gash-Barka'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionERIMA = CountrySubdivision(
   alpha2: 'ER',
@@ -320,6 +324,7 @@ const countrySubdivisionERIMA = CountrySubdivision(
     'no': 'Maekel'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionERISK = CountrySubdivision(
   alpha2: 'ER',
@@ -383,4 +388,5 @@ const countrySubdivisionERISK = CountrySubdivision(
     'no': 'Semenawi Keyih Bahri'
   },
   type: 'region',
+  comments: null,
 );

@@ -90,6 +90,7 @@ const countrySubdivisionSHNAC = CountrySubdivision(
     'sw': 'Ascension'
   },
   type: 'geographical_entity',
+  comments: null,
 );
 const countrySubdivisionSHNHL = CountrySubdivision(
   alpha2: 'SH',
@@ -178,6 +179,7 @@ const countrySubdivisionSHNHL = CountrySubdivision(
     'ps': 'سنت هلن'
   },
   type: 'geographical_entity',
+  comments: null,
 );
 const countrySubdivisionSHNTA = CountrySubdivision(
   alpha2: 'SH',
@@ -198,4 +200,5 @@ const countrySubdivisionSHNTA = CountrySubdivision(
     'ja': 'トリスタンダクーニャ'
   },
   type: 'geographical_entity',
+  comments: null,
 );

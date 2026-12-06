@@ -65,6 +65,7 @@ const countrySubdivisionGHAAA = CountrySubdivision(
     'sw': 'Mkoa wa Greater Accra'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGHAAF = CountrySubdivision(
   alpha2: 'GH',
@@ -91,6 +92,7 @@ const countrySubdivisionGHAAF = CountrySubdivision(
     'sw': 'Mkoa wa Ahafo'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGHAAH = CountrySubdivision(
   alpha2: 'GH',
@@ -160,6 +162,7 @@ const countrySubdivisionGHAAH = CountrySubdivision(
     'sw': 'Mkoa wa Ashanti'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGHABE = CountrySubdivision(
   alpha2: 'GH',
@@ -187,6 +190,7 @@ const countrySubdivisionGHABE = CountrySubdivision(
     'sw': 'Mkoa wa Bono Mashariki'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGHABO = CountrySubdivision(
   alpha2: 'GH',
@@ -216,6 +220,7 @@ const countrySubdivisionGHABO = CountrySubdivision(
     'sw': 'Mkoa wa Bono'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGHACP = CountrySubdivision(
   alpha2: 'GH',
@@ -281,6 +286,7 @@ const countrySubdivisionGHACP = CountrySubdivision(
     'sw': 'Mkoa wa Kati, Ghana'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGHAEP = CountrySubdivision(
   alpha2: 'GH',
@@ -344,6 +350,7 @@ const countrySubdivisionGHAEP = CountrySubdivision(
     'sw': 'Mkoa wa Mashariki, Ghana'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGHANE = CountrySubdivision(
   alpha2: 'GH',
@@ -369,6 +376,7 @@ const countrySubdivisionGHANE = CountrySubdivision(
     'ru': 'Северо-Восточная область'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGHANP = CountrySubdivision(
   alpha2: 'GH',
@@ -433,6 +441,7 @@ const countrySubdivisionGHANP = CountrySubdivision(
     'sw': 'Mkoa wa Kaskazini, Ghana'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGHAOT = CountrySubdivision(
   alpha2: 'GH',
@@ -453,6 +462,7 @@ const countrySubdivisionGHAOT = CountrySubdivision(
     'sw': 'Mkoa wa Oti'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGHASV = CountrySubdivision(
   alpha2: 'GH',
@@ -482,6 +492,7 @@ const countrySubdivisionGHASV = CountrySubdivision(
     'sw': 'Mkoa wa Savannah'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGHATV = CountrySubdivision(
   alpha2: 'GH',
@@ -546,6 +557,7 @@ const countrySubdivisionGHATV = CountrySubdivision(
     'sw': 'Mkoa wa Volta'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGHAUE = CountrySubdivision(
   alpha2: 'GH',
@@ -610,6 +622,7 @@ const countrySubdivisionGHAUE = CountrySubdivision(
     'sw': 'Mkoa wa Mashariki ya Juu'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGHAUW = CountrySubdivision(
   alpha2: 'GH',
@@ -673,6 +686,7 @@ const countrySubdivisionGHAUW = CountrySubdivision(
     'sw': 'Mkoa wa Magharibi ya Juu'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGHAWN = CountrySubdivision(
   alpha2: 'GH',
@@ -699,6 +713,7 @@ const countrySubdivisionGHAWN = CountrySubdivision(
     'sw': 'Mkoa wa Kaskazini Magharibi'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGHAWP = CountrySubdivision(
   alpha2: 'GH',
@@ -763,4 +778,5 @@ const countrySubdivisionGHAWP = CountrySubdivision(
     'sw': 'Mkoa wa Magharibi, Ghana'
   },
   type: 'region',
+  comments: null,
 );

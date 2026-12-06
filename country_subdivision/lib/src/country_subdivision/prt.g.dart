@@ -54,6 +54,7 @@ const countrySubdivisionPRT01 = CountrySubdivision(
     'tr': 'Aveiro (ilçe)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionPRT02 = CountrySubdivision(
   alpha2: 'PT',
@@ -121,6 +122,7 @@ const countrySubdivisionPRT02 = CountrySubdivision(
     'hy': 'Բեժա'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionPRT03 = CountrySubdivision(
   alpha2: 'PT',
@@ -188,6 +190,7 @@ const countrySubdivisionPRT03 = CountrySubdivision(
     'fa': 'منطقه براگا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionPRT04 = CountrySubdivision(
   alpha2: 'PT',
@@ -239,6 +242,7 @@ const countrySubdivisionPRT04 = CountrySubdivision(
     'tr': 'Bragança (ilçe)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionPRT05 = CountrySubdivision(
   alpha2: 'PT',
@@ -304,6 +308,7 @@ const countrySubdivisionPRT05 = CountrySubdivision(
     'fa': 'منطقه کاستلو برانکو'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionPRT06 = CountrySubdivision(
   alpha2: 'PT',
@@ -369,6 +374,7 @@ const countrySubdivisionPRT06 = CountrySubdivision(
     'fa': 'منطقه کویمبرا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionPRT07 = CountrySubdivision(
   alpha2: 'PT',
@@ -434,6 +440,7 @@ const countrySubdivisionPRT07 = CountrySubdivision(
     'fa': 'ناحیه اوورا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionPRT08 = CountrySubdivision(
   alpha2: 'PT',
@@ -501,6 +508,7 @@ const countrySubdivisionPRT08 = CountrySubdivision(
     'he': 'פארו (מחוז)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionPRT09 = CountrySubdivision(
   alpha2: 'PT',
@@ -555,6 +563,7 @@ const countrySubdivisionPRT09 = CountrySubdivision(
     'tr': 'Guarda (ilçe)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionPRT10 = CountrySubdivision(
   alpha2: 'PT',
@@ -621,6 +630,7 @@ const countrySubdivisionPRT10 = CountrySubdivision(
     'ps': 'لیریا ولایت'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionPRT11 = CountrySubdivision(
   alpha2: 'PT',
@@ -677,6 +687,7 @@ const countrySubdivisionPRT11 = CountrySubdivision(
     'tr': 'Lizbon (ilçe)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionPRT12 = CountrySubdivision(
   alpha2: 'PT',
@@ -730,6 +741,7 @@ const countrySubdivisionPRT12 = CountrySubdivision(
     'tr': 'Portalegre (ilçe)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionPRT13 = CountrySubdivision(
   alpha2: 'PT',
@@ -784,6 +796,7 @@ const countrySubdivisionPRT13 = CountrySubdivision(
     'tr': 'Porto (ilçe)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionPRT14 = CountrySubdivision(
   alpha2: 'PT',
@@ -850,6 +863,7 @@ const countrySubdivisionPRT14 = CountrySubdivision(
     'he': 'סנטרם'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionPRT15 = CountrySubdivision(
   alpha2: 'PT',
@@ -915,6 +929,7 @@ const countrySubdivisionPRT15 = CountrySubdivision(
     'az': 'Setubal'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionPRT16 = CountrySubdivision(
   alpha2: 'PT',
@@ -980,6 +995,7 @@ const countrySubdivisionPRT16 = CountrySubdivision(
     'fa': 'منطقه ویانا دو کاستلو'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionPRT17 = CountrySubdivision(
   alpha2: 'PT',
@@ -1031,6 +1047,7 @@ const countrySubdivisionPRT17 = CountrySubdivision(
     'tr': 'Vila Real (ilçe)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionPRT18 = CountrySubdivision(
   alpha2: 'PT',
@@ -1096,6 +1113,7 @@ const countrySubdivisionPRT18 = CountrySubdivision(
     'fa': 'منطقه ویسئو'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionPRT20 = CountrySubdivision(
   alpha2: 'PT',
@@ -1188,6 +1206,7 @@ const countrySubdivisionPRT20 = CountrySubdivision(
     'no': 'Asorene'
   },
   type: 'autonomous_region',
+  comments: null,
 );
 const countrySubdivisionPRT30 = CountrySubdivision(
   alpha2: 'PT',
@@ -1274,4 +1293,5 @@ const countrySubdivisionPRT30 = CountrySubdivision(
     'yo_BJ': 'Madeira'
   },
   type: 'autonomous_region',
+  comments: null,
 );

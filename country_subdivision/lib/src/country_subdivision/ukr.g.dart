@@ -82,6 +82,7 @@ const countrySubdivisionUKR05 = CountrySubdivision(
     'yue_Hans': '文尼察州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUKR07 = CountrySubdivision(
   alpha2: 'UA',
@@ -165,6 +166,7 @@ const countrySubdivisionUKR07 = CountrySubdivision(
     'yue_Hans': '沃伦州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUKR09 = CountrySubdivision(
   alpha2: 'UA',
@@ -256,6 +258,7 @@ const countrySubdivisionUKR09 = CountrySubdivision(
     'yue_Hans': '卢甘斯克州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUKR12 = CountrySubdivision(
   alpha2: 'UA',
@@ -343,6 +346,7 @@ const countrySubdivisionUKR12 = CountrySubdivision(
     'yue_Hans': '第聂伯罗彼得罗夫斯克州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUKR14 = CountrySubdivision(
   alpha2: 'UA',
@@ -426,6 +430,7 @@ const countrySubdivisionUKR14 = CountrySubdivision(
     'sl': 'Donecka oblast'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUKR18 = CountrySubdivision(
   alpha2: 'UA',
@@ -509,6 +514,7 @@ const countrySubdivisionUKR18 = CountrySubdivision(
     'yue_Hans': '日托米尔州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUKR21 = CountrySubdivision(
   alpha2: 'UA',
@@ -591,6 +597,7 @@ const countrySubdivisionUKR21 = CountrySubdivision(
     'yue_Hans': '外喀尔巴阡州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUKR23 = CountrySubdivision(
   alpha2: 'UA',
@@ -674,6 +681,7 @@ const countrySubdivisionUKR23 = CountrySubdivision(
     'yue_Hans': '扎波罗热州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUKR26 = CountrySubdivision(
   alpha2: 'UA',
@@ -754,6 +762,7 @@ const countrySubdivisionUKR26 = CountrySubdivision(
     'yue_Hans': '伊万诺-弗兰科夫斯克州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUKR30 = CountrySubdivision(
   alpha2: 'UA',
@@ -858,6 +867,7 @@ const countrySubdivisionUKR30 = CountrySubdivision(
     'sd': 'ڪيف'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionUKR32 = CountrySubdivision(
   alpha2: 'UA',
@@ -940,6 +950,7 @@ const countrySubdivisionUKR32 = CountrySubdivision(
     'yue_Hans': '基辅州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUKR35 = CountrySubdivision(
   alpha2: 'UA',
@@ -1021,6 +1032,7 @@ const countrySubdivisionUKR35 = CountrySubdivision(
     'yue_Hans': '基洛沃格勒州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUKR40 = CountrySubdivision(
   alpha2: 'UA',
@@ -1112,6 +1124,7 @@ const countrySubdivisionUKR40 = CountrySubdivision(
     'sd': 'سيواستوپول'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionUKR43 = CountrySubdivision(
   alpha2: 'UA',
@@ -1196,6 +1209,7 @@ const countrySubdivisionUKR43 = CountrySubdivision(
     'no': 'Den autonome republikken Krim'
   },
   type: 'republic',
+  comments: null,
 );
 const countrySubdivisionUKR46 = CountrySubdivision(
   alpha2: 'UA',
@@ -1277,6 +1291,7 @@ const countrySubdivisionUKR46 = CountrySubdivision(
     'yue_Hans': '利维夫州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUKR48 = CountrySubdivision(
   alpha2: 'UA',
@@ -1359,6 +1374,7 @@ const countrySubdivisionUKR48 = CountrySubdivision(
     'yue_Hans': '尼古拉耶夫州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUKR51 = CountrySubdivision(
   alpha2: 'UA',
@@ -1442,6 +1458,7 @@ const countrySubdivisionUKR51 = CountrySubdivision(
     'yue_Hans': '奥迪沙州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUKR53 = CountrySubdivision(
   alpha2: 'UA',
@@ -1525,6 +1542,7 @@ const countrySubdivisionUKR53 = CountrySubdivision(
     'yue_Hans': '波尔塔瓦州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUKR56 = CountrySubdivision(
   alpha2: 'UA',
@@ -1606,6 +1624,7 @@ const countrySubdivisionUKR56 = CountrySubdivision(
     'yue_Hans': '罗夫诺州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUKR59 = CountrySubdivision(
   alpha2: 'UA',
@@ -1689,6 +1708,7 @@ const countrySubdivisionUKR59 = CountrySubdivision(
     'yue_Hans': '苏梅州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUKR61 = CountrySubdivision(
   alpha2: 'UA',
@@ -1772,6 +1792,7 @@ const countrySubdivisionUKR61 = CountrySubdivision(
     'yue_Hans': '捷尔诺波尔州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUKR63 = CountrySubdivision(
   alpha2: 'UA',
@@ -1853,6 +1874,7 @@ const countrySubdivisionUKR63 = CountrySubdivision(
     'yue_Hans': '哈尔科夫州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUKR65 = CountrySubdivision(
   alpha2: 'UA',
@@ -1935,6 +1957,7 @@ const countrySubdivisionUKR65 = CountrySubdivision(
     'yue_Hans': '赫尔松州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUKR68 = CountrySubdivision(
   alpha2: 'UA',
@@ -2017,6 +2040,7 @@ const countrySubdivisionUKR68 = CountrySubdivision(
     'yue_Hans': '赫梅利尼茨基州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUKR71 = CountrySubdivision(
   alpha2: 'UA',
@@ -2101,6 +2125,7 @@ const countrySubdivisionUKR71 = CountrySubdivision(
     'yue_Hans': '切尔卡瑟州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUKR74 = CountrySubdivision(
   alpha2: 'UA',
@@ -2182,6 +2207,7 @@ const countrySubdivisionUKR74 = CountrySubdivision(
     'yue_Hans': '切尔尼戈夫州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUKR77 = CountrySubdivision(
   alpha2: 'UA',
@@ -2271,4 +2297,5 @@ const countrySubdivisionUKR77 = CountrySubdivision(
     'yue_Hans': '切尔诺夫策州'
   },
   type: 'region',
+  comments: null,
 );

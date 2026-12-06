@@ -95,6 +95,7 @@ const countrySubdivisionSRB00 = CountrySubdivision(
     'yo_BJ': 'Belgrade'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionSRB01 = CountrySubdivision(
   alpha2: 'RS',
@@ -165,6 +166,7 @@ const countrySubdivisionSRB01 = CountrySubdivision(
     'fa': 'ناحیه باچکای شمالی'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB02 = CountrySubdivision(
   alpha2: 'RS',
@@ -234,6 +236,7 @@ const countrySubdivisionSRB02 = CountrySubdivision(
     'fa': 'ناحیه بانات مرکزی'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB03 = CountrySubdivision(
   alpha2: 'RS',
@@ -304,6 +307,7 @@ const countrySubdivisionSRB03 = CountrySubdivision(
     'fa': 'ناحیه بانات شمالی'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB04 = CountrySubdivision(
   alpha2: 'RS',
@@ -375,6 +379,7 @@ const countrySubdivisionSRB04 = CountrySubdivision(
     'fa': 'ناحیه بانات جنوبی'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB05 = CountrySubdivision(
   alpha2: 'RS',
@@ -443,6 +448,7 @@ const countrySubdivisionSRB05 = CountrySubdivision(
     'fa': 'ناحیه باچکای غربی'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB06 = CountrySubdivision(
   alpha2: 'RS',
@@ -514,6 +520,7 @@ const countrySubdivisionSRB06 = CountrySubdivision(
     'hy': 'Հարավային Բաչկայի շրջան'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB07 = CountrySubdivision(
   alpha2: 'RS',
@@ -585,6 +592,7 @@ const countrySubdivisionSRB07 = CountrySubdivision(
     'mn': 'Срем аймаг'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB08 = CountrySubdivision(
   alpha2: 'RS',
@@ -655,6 +663,7 @@ const countrySubdivisionSRB08 = CountrySubdivision(
     'mn': 'Мачва аймаг'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB09 = CountrySubdivision(
   alpha2: 'RS',
@@ -724,6 +733,7 @@ const countrySubdivisionSRB09 = CountrySubdivision(
     'mk': 'Колубарски Округ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB10 = CountrySubdivision(
   alpha2: 'RS',
@@ -791,6 +801,7 @@ const countrySubdivisionSRB10 = CountrySubdivision(
     'fa': 'ناحیه پودوناولیه'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB11 = CountrySubdivision(
   alpha2: 'RS',
@@ -861,6 +872,7 @@ const countrySubdivisionSRB11 = CountrySubdivision(
     'mk': 'Браничевски Округ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB12 = CountrySubdivision(
   alpha2: 'RS',
@@ -930,6 +942,7 @@ const countrySubdivisionSRB12 = CountrySubdivision(
     'mk': 'Шумадиски Округ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB13 = CountrySubdivision(
   alpha2: 'RS',
@@ -998,6 +1011,7 @@ const countrySubdivisionSRB13 = CountrySubdivision(
     'mk': 'Поморавски Округ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB14 = CountrySubdivision(
   alpha2: 'RS',
@@ -1068,6 +1082,7 @@ const countrySubdivisionSRB14 = CountrySubdivision(
     'mn': 'Бор аймаг'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB15 = CountrySubdivision(
   alpha2: 'RS',
@@ -1138,6 +1153,7 @@ const countrySubdivisionSRB15 = CountrySubdivision(
     'mk': 'Заечарски Округ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB16 = CountrySubdivision(
   alpha2: 'RS',
@@ -1207,6 +1223,7 @@ const countrySubdivisionSRB16 = CountrySubdivision(
     'mk': 'Златиборски Округ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB17 = CountrySubdivision(
   alpha2: 'RS',
@@ -1277,6 +1294,7 @@ const countrySubdivisionSRB17 = CountrySubdivision(
     'mk': 'Моравички Округ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB18 = CountrySubdivision(
   alpha2: 'RS',
@@ -1348,6 +1366,7 @@ const countrySubdivisionSRB18 = CountrySubdivision(
     'mk': 'Рашки Округ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB19 = CountrySubdivision(
   alpha2: 'RS',
@@ -1418,6 +1437,7 @@ const countrySubdivisionSRB19 = CountrySubdivision(
     'mk': 'Расински Округ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB20 = CountrySubdivision(
   alpha2: 'RS',
@@ -1487,6 +1507,7 @@ const countrySubdivisionSRB20 = CountrySubdivision(
     'mk': 'Нишавски Округ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB21 = CountrySubdivision(
   alpha2: 'RS',
@@ -1555,6 +1576,7 @@ const countrySubdivisionSRB21 = CountrySubdivision(
     'mk': 'Топлички Округ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB22 = CountrySubdivision(
   alpha2: 'RS',
@@ -1622,6 +1644,7 @@ const countrySubdivisionSRB22 = CountrySubdivision(
     'mk': 'Пиротски Округ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB23 = CountrySubdivision(
   alpha2: 'RS',
@@ -1691,6 +1714,7 @@ const countrySubdivisionSRB23 = CountrySubdivision(
     'bs': 'Jablanički upravni okrug'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB24 = CountrySubdivision(
   alpha2: 'RS',
@@ -1758,6 +1782,7 @@ const countrySubdivisionSRB24 = CountrySubdivision(
     'fa': 'ناحیه پچینیا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB25 = CountrySubdivision(
   alpha2: 'RS',
@@ -1800,6 +1825,7 @@ const countrySubdivisionSRB25 = CountrySubdivision(
     'id': 'Distrik Kosovo'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB26 = CountrySubdivision(
   alpha2: 'RS',
@@ -1833,6 +1859,7 @@ const countrySubdivisionSRB26 = CountrySubdivision(
     'fa': 'ناحیه پج'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB27 = CountrySubdivision(
   alpha2: 'RS',
@@ -1866,6 +1893,7 @@ const countrySubdivisionSRB27 = CountrySubdivision(
     'fa': 'ناحیه پرازیرن صربستان'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB28 = CountrySubdivision(
   alpha2: 'RS',
@@ -1897,6 +1925,7 @@ const countrySubdivisionSRB28 = CountrySubdivision(
     'fa': 'ناحیه کوسووسکا میترویتسا صربستان'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRB29 = CountrySubdivision(
   alpha2: 'RS',
@@ -1928,6 +1957,7 @@ const countrySubdivisionSRB29 = CountrySubdivision(
     'id': 'Distrik Kosovo-Pomoravlje'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSRBKM = CountrySubdivision(
   alpha2: 'RS',
@@ -1977,6 +2007,7 @@ const countrySubdivisionSRBKM = CountrySubdivision(
     'uz': 'Kosovo va metoxiya'
   },
   type: 'autonomous_province',
+  comments: null,
 );
 const countrySubdivisionSRBVO = CountrySubdivision(
   alpha2: 'RS',
@@ -2054,4 +2085,5 @@ const countrySubdivisionSRBVO = CountrySubdivision(
     'yue_Hans': '禾获甸拿'
   },
   type: 'autonomous_province',
+  comments: null,
 );

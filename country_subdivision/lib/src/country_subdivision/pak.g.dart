@@ -82,6 +82,7 @@ const countrySubdivisionPAKBA = CountrySubdivision(
     'sq': 'Baloçistan, Pakistan'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPAKGB = CountrySubdivision(
   alpha2: 'PK',
@@ -151,6 +152,7 @@ const countrySubdivisionPAKGB = CountrySubdivision(
     'sl': 'Gilgit-Baltistan'
   },
   type: 'pakistan_administered_area',
+  comments: null,
 );
 const countrySubdivisionPAKIS = CountrySubdivision(
   alpha2: 'PK',
@@ -205,6 +207,7 @@ const countrySubdivisionPAKIS = CountrySubdivision(
     'sv': 'Huvudstadsregionen Islamabad'
   },
   type: 'federal_capital_territory',
+  comments: null,
 );
 const countrySubdivisionPAKJK = CountrySubdivision(
   alpha2: 'PK',
@@ -280,6 +283,7 @@ const countrySubdivisionPAKJK = CountrySubdivision(
     'sl': 'Azad Kašmir'
   },
   type: 'pakistan_administered_area',
+  comments: null,
 );
 const countrySubdivisionPAKKP = CountrySubdivision(
   alpha2: 'PK',
@@ -349,6 +353,7 @@ const countrySubdivisionPAKKP = CountrySubdivision(
     'ro': 'Khyber Pakhtunkhwa'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPAKPB = CountrySubdivision(
   alpha2: 'PK',
@@ -434,6 +439,7 @@ const countrySubdivisionPAKPB = CountrySubdivision(
     'uz': 'Panjob (viloyat)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPAKSD = CountrySubdivision(
   alpha2: 'PK',
@@ -522,4 +528,5 @@ const countrySubdivisionPAKSD = CountrySubdivision(
     'az': 'Sind əyaləti'
   },
   type: 'province',
+  comments: null,
 );

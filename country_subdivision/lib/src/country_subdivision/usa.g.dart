@@ -102,6 +102,7 @@ const countrySubdivisionUSAAK = CountrySubdivision(
     'yo_BJ': 'Alaska'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAAL = CountrySubdivision(
   alpha2: 'US',
@@ -204,6 +205,7 @@ const countrySubdivisionUSAAL = CountrySubdivision(
     'ps': 'آلاباما'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAAR = CountrySubdivision(
   alpha2: 'US',
@@ -305,6 +307,7 @@ const countrySubdivisionUSAAR = CountrySubdivision(
     'yo_BJ': 'Arkansas'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAAS = CountrySubdivision(
   alpha2: 'US',
@@ -323,6 +326,7 @@ const countrySubdivisionUSAAS = CountrySubdivision(
     'ja': 'アメリカ領サモア'
   },
   type: 'outlying_area',
+  comments: 'see also separate entry under AS',
 );
 const countrySubdivisionUSAAZ = CountrySubdivision(
   alpha2: 'US',
@@ -426,6 +430,7 @@ const countrySubdivisionUSAAZ = CountrySubdivision(
     'ky': 'Аризона'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSACA = CountrySubdivision(
   alpha2: 'US',
@@ -532,6 +537,7 @@ const countrySubdivisionUSACA = CountrySubdivision(
     'no': 'California'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSACO = CountrySubdivision(
   alpha2: 'US',
@@ -634,6 +640,7 @@ const countrySubdivisionUSACO = CountrySubdivision(
     'yo_BJ': 'Colorado'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSACT = CountrySubdivision(
   alpha2: 'US',
@@ -736,6 +743,7 @@ const countrySubdivisionUSACT = CountrySubdivision(
     'sd': 'ڪونيڪٽيڪٽ'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSADC = CountrySubdivision(
   alpha2: 'US',
@@ -821,6 +829,7 @@ const countrySubdivisionUSADC = CountrySubdivision(
     'ja': 'コロンビア特別区'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUSADE = CountrySubdivision(
   alpha2: 'US',
@@ -921,6 +930,7 @@ const countrySubdivisionUSADE = CountrySubdivision(
     'so': 'Delaware'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAFL = CountrySubdivision(
   alpha2: 'US',
@@ -1024,6 +1034,7 @@ const countrySubdivisionUSAFL = CountrySubdivision(
     'ky': 'Флорида'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAGA = CountrySubdivision(
   alpha2: 'US',
@@ -1124,6 +1135,7 @@ const countrySubdivisionUSAGA = CountrySubdivision(
     'ha_NE': 'Georgia (Tarayyar Amurka)'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAGU = CountrySubdivision(
   alpha2: 'US',
@@ -1138,6 +1150,7 @@ const countrySubdivisionUSAGU = CountrySubdivision(
       minCoordinate: null),
   translations: {'en': 'Guam', 'ccp': '𑄉𑄪𑄠𑄟𑄴', 'ja': 'グアム'},
   type: 'outlying_area',
+  comments: 'see also separate entry under GU',
 );
 const countrySubdivisionUSAHI = CountrySubdivision(
   alpha2: 'US',
@@ -1242,6 +1255,7 @@ const countrySubdivisionUSAHI = CountrySubdivision(
     'ps': 'هاوایی'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAIA = CountrySubdivision(
   alpha2: 'US',
@@ -1343,6 +1357,7 @@ const countrySubdivisionUSAIA = CountrySubdivision(
     'ps': 'آیووا'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAID = CountrySubdivision(
   alpha2: 'US',
@@ -1443,6 +1458,7 @@ const countrySubdivisionUSAID = CountrySubdivision(
     'ha_NE': 'Idaho'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAIL = CountrySubdivision(
   alpha2: 'US',
@@ -1544,6 +1560,7 @@ const countrySubdivisionUSAIL = CountrySubdivision(
     'ha_NE': 'Illinois'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAIN = CountrySubdivision(
   alpha2: 'US',
@@ -1644,6 +1661,7 @@ const countrySubdivisionUSAIN = CountrySubdivision(
     'yo_BJ': 'Indiana'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAKS = CountrySubdivision(
   alpha2: 'US',
@@ -1744,6 +1762,7 @@ const countrySubdivisionUSAKS = CountrySubdivision(
     'ps': 'کانزاس'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAKY = CountrySubdivision(
   alpha2: 'US',
@@ -1844,6 +1863,7 @@ const countrySubdivisionUSAKY = CountrySubdivision(
     'ps': 'کنتاکي'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSALA = CountrySubdivision(
   alpha2: 'US',
@@ -1944,6 +1964,7 @@ const countrySubdivisionUSALA = CountrySubdivision(
     'ps': 'لویزیانا'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAMA = CountrySubdivision(
   alpha2: 'US',
@@ -2048,6 +2069,7 @@ const countrySubdivisionUSAMA = CountrySubdivision(
     'ps': 'ماساچوست'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAMD = CountrySubdivision(
   alpha2: 'US',
@@ -2149,6 +2171,7 @@ const countrySubdivisionUSAMD = CountrySubdivision(
     'ps': 'مریلنډ'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAME = CountrySubdivision(
   alpha2: 'US',
@@ -2250,6 +2273,7 @@ const countrySubdivisionUSAME = CountrySubdivision(
     'so': 'Maine'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAMI = CountrySubdivision(
   alpha2: 'US',
@@ -2352,6 +2376,7 @@ const countrySubdivisionUSAMI = CountrySubdivision(
     'so': 'Mishiigan'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAMN = CountrySubdivision(
   alpha2: 'US',
@@ -2453,6 +2478,7 @@ const countrySubdivisionUSAMN = CountrySubdivision(
     'ps': 'مینه سوتا'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAMO = CountrySubdivision(
   alpha2: 'US',
@@ -2553,6 +2579,7 @@ const countrySubdivisionUSAMO = CountrySubdivision(
     'ps': 'میسوري آیالات'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAMP = CountrySubdivision(
   alpha2: 'US',
@@ -2572,6 +2599,7 @@ const countrySubdivisionUSAMP = CountrySubdivision(
     'ja': '北マリアナ諸島'
   },
   type: 'outlying_area',
+  comments: 'see also separate entry under MP',
 );
 const countrySubdivisionUSAMS = CountrySubdivision(
   alpha2: 'US',
@@ -2673,6 +2701,7 @@ const countrySubdivisionUSAMS = CountrySubdivision(
     'so': 'Mississippi'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAMT = CountrySubdivision(
   alpha2: 'US',
@@ -2773,6 +2802,7 @@ const countrySubdivisionUSAMT = CountrySubdivision(
     'ps': 'مونتانا'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSANC = CountrySubdivision(
   alpha2: 'US',
@@ -2872,6 +2902,7 @@ const countrySubdivisionUSANC = CountrySubdivision(
     'ps': 'شمالي کارولینا'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAND = CountrySubdivision(
   alpha2: 'US',
@@ -2973,6 +3004,7 @@ const countrySubdivisionUSAND = CountrySubdivision(
     'so': 'Waqooyi Dakota'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSANE = CountrySubdivision(
   alpha2: 'US',
@@ -3074,6 +3106,7 @@ const countrySubdivisionUSANE = CountrySubdivision(
     'so': 'Nebraska'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSANH = CountrySubdivision(
   alpha2: 'US',
@@ -3175,6 +3208,7 @@ const countrySubdivisionUSANH = CountrySubdivision(
     'ps': 'نیو همپشایر'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSANJ = CountrySubdivision(
   alpha2: 'US',
@@ -3277,6 +3311,7 @@ const countrySubdivisionUSANJ = CountrySubdivision(
     'ps': 'نیو جرسي'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSANM = CountrySubdivision(
   alpha2: 'US',
@@ -3380,6 +3415,7 @@ const countrySubdivisionUSANM = CountrySubdivision(
     'so': 'Meksiko Cusub'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSANV = CountrySubdivision(
   alpha2: 'US',
@@ -3481,6 +3517,7 @@ const countrySubdivisionUSANV = CountrySubdivision(
     'ps': 'نوادا'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSANY = CountrySubdivision(
   alpha2: 'US',
@@ -3587,6 +3624,7 @@ const countrySubdivisionUSANY = CountrySubdivision(
     'no': 'New York'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAOH = CountrySubdivision(
   alpha2: 'US',
@@ -3688,6 +3726,7 @@ const countrySubdivisionUSAOH = CountrySubdivision(
     'so': 'Ohio'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAOK = CountrySubdivision(
   alpha2: 'US',
@@ -3790,6 +3829,7 @@ const countrySubdivisionUSAOK = CountrySubdivision(
     'so': 'Oklahoma'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAOR = CountrySubdivision(
   alpha2: 'US',
@@ -3891,6 +3931,7 @@ const countrySubdivisionUSAOR = CountrySubdivision(
     'so': 'Oregon'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAPA = CountrySubdivision(
   alpha2: 'US',
@@ -3994,6 +4035,7 @@ const countrySubdivisionUSAPA = CountrySubdivision(
     'ps': 'پنسلوانیا'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAPR = CountrySubdivision(
   alpha2: 'US',
@@ -4012,6 +4054,7 @@ const countrySubdivisionUSAPR = CountrySubdivision(
     'ja': 'プエルトリコ'
   },
   type: 'outlying_area',
+  comments: 'see also separate entry under PR',
 );
 const countrySubdivisionUSARI = CountrySubdivision(
   alpha2: 'US',
@@ -4113,6 +4156,7 @@ const countrySubdivisionUSARI = CountrySubdivision(
     'so': 'Gasiirada Rhode'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSASC = CountrySubdivision(
   alpha2: 'US',
@@ -4213,6 +4257,7 @@ const countrySubdivisionUSASC = CountrySubdivision(
     'so': 'Koonfur Karolina'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSASD = CountrySubdivision(
   alpha2: 'US',
@@ -4314,6 +4359,7 @@ const countrySubdivisionUSASD = CountrySubdivision(
     'so': 'Koonfur Dakota'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSATN = CountrySubdivision(
   alpha2: 'US',
@@ -4416,6 +4462,7 @@ const countrySubdivisionUSATN = CountrySubdivision(
     'so': 'Tennessee'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSATX = CountrySubdivision(
   alpha2: 'US',
@@ -4521,6 +4568,7 @@ const countrySubdivisionUSATX = CountrySubdivision(
     'sd': 'ٽيڪساس'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAUM = CountrySubdivision(
   alpha2: 'US',
@@ -4541,6 +4589,7 @@ const countrySubdivisionUSAUM = CountrySubdivision(
     'ja': '合衆国領有小離島'
   },
   type: 'outlying_area',
+  comments: 'see also separate entry under UM',
 );
 const countrySubdivisionUSAUT = CountrySubdivision(
   alpha2: 'US',
@@ -4643,6 +4692,7 @@ const countrySubdivisionUSAUT = CountrySubdivision(
     'so': 'Utah'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAVA = CountrySubdivision(
   alpha2: 'US',
@@ -4745,6 +4795,7 @@ const countrySubdivisionUSAVA = CountrySubdivision(
     'ps': 'ویرجینیا'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAVI = CountrySubdivision(
   alpha2: 'US',
@@ -4763,6 +4814,7 @@ const countrySubdivisionUSAVI = CountrySubdivision(
     'ja': 'アメリカ領ヴァージン諸島'
   },
   type: 'outlying_area',
+  comments: 'see also separate entry under VI',
 );
 const countrySubdivisionUSAVT = CountrySubdivision(
   alpha2: 'US',
@@ -4863,6 +4915,7 @@ const countrySubdivisionUSAVT = CountrySubdivision(
     'yo_BJ': 'Fermont'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAWA = CountrySubdivision(
   alpha2: 'US',
@@ -4966,6 +5019,7 @@ const countrySubdivisionUSAWA = CountrySubdivision(
     'ha_NE': 'Washington (jiha)'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAWI = CountrySubdivision(
   alpha2: 'US',
@@ -5068,6 +5122,7 @@ const countrySubdivisionUSAWI = CountrySubdivision(
     'ps': 'ویسکانسین'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAWV = CountrySubdivision(
   alpha2: 'US',
@@ -5168,6 +5223,7 @@ const countrySubdivisionUSAWV = CountrySubdivision(
     'ps': 'لویدیځه ویرجینیا'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionUSAWY = CountrySubdivision(
   alpha2: 'US',
@@ -5271,4 +5327,5 @@ const countrySubdivisionUSAWY = CountrySubdivision(
     'so': 'Wyoming'
   },
   type: 'state',
+  comments: null,
 );

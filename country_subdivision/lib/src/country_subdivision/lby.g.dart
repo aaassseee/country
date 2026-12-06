@@ -88,6 +88,7 @@ const countrySubdivisionLBYBA = CountrySubdivision(
     'zu': 'Benghazi'
   },
   type: 'popularate',
+  comments: null,
 );
 const countrySubdivisionLBYBU = CountrySubdivision(
   alpha2: 'LY',
@@ -152,6 +153,7 @@ const countrySubdivisionLBYBU = CountrySubdivision(
     'no': 'Al Butnan'
   },
   type: 'popularate',
+  comments: null,
 );
 const countrySubdivisionLBYDR = CountrySubdivision(
   alpha2: 'LY',
@@ -199,6 +201,7 @@ const countrySubdivisionLBYDR = CountrySubdivision(
     'no': 'Darnah'
   },
   type: 'popularate',
+  comments: null,
 );
 const countrySubdivisionLBYGT = CountrySubdivision(
   alpha2: 'LY',
@@ -260,6 +263,7 @@ const countrySubdivisionLBYGT = CountrySubdivision(
     'ca': 'Districte de Ghat'
   },
   type: 'popularate',
+  comments: null,
 );
 const countrySubdivisionLBYJA = CountrySubdivision(
   alpha2: 'LY',
@@ -322,6 +326,7 @@ const countrySubdivisionLBYJA = CountrySubdivision(
     'fa': 'الجبل الاخضر'
   },
   type: 'popularate',
+  comments: null,
 );
 const countrySubdivisionLBYJG = CountrySubdivision(
   alpha2: 'LY',
@@ -357,6 +362,7 @@ const countrySubdivisionLBYJG = CountrySubdivision(
     'pt': 'Jabal Algarbi'
   },
   type: 'popularate',
+  comments: null,
 );
 const countrySubdivisionLBYJI = CountrySubdivision(
   alpha2: 'LY',
@@ -419,6 +425,7 @@ const countrySubdivisionLBYJI = CountrySubdivision(
     'fa': 'الجفاره'
   },
   type: 'popularate',
+  comments: null,
 );
 const countrySubdivisionLBYJU = CountrySubdivision(
   alpha2: 'LY',
@@ -482,6 +489,7 @@ const countrySubdivisionLBYJU = CountrySubdivision(
     'no': 'Al Jufrah'
   },
   type: 'popularate',
+  comments: null,
 );
 const countrySubdivisionLBYKF = CountrySubdivision(
   alpha2: 'LY',
@@ -547,6 +555,7 @@ const countrySubdivisionLBYKF = CountrySubdivision(
     'ps': 'کفره'
   },
   type: 'popularate',
+  comments: null,
 );
 const countrySubdivisionLBYMB = CountrySubdivision(
   alpha2: 'LY',
@@ -609,6 +618,7 @@ const countrySubdivisionLBYMB = CountrySubdivision(
     'no': 'Al Murgub'
   },
   type: 'popularate',
+  comments: null,
 );
 const countrySubdivisionLBYMI = CountrySubdivision(
   alpha2: 'LY',
@@ -671,6 +681,7 @@ const countrySubdivisionLBYMI = CountrySubdivision(
     'no': 'Misrata distrikt'
   },
   type: 'popularate',
+  comments: null,
 );
 const countrySubdivisionLBYMJ = CountrySubdivision(
   alpha2: 'LY',
@@ -732,6 +743,7 @@ const countrySubdivisionLBYMJ = CountrySubdivision(
     'no': 'Al Marj'
   },
   type: 'popularate',
+  comments: null,
 );
 const countrySubdivisionLBYMQ = CountrySubdivision(
   alpha2: 'LY',
@@ -795,6 +807,7 @@ const countrySubdivisionLBYMQ = CountrySubdivision(
     'no': 'Murzuq distrikt'
   },
   type: 'popularate',
+  comments: null,
 );
 const countrySubdivisionLBYNL = CountrySubdivision(
   alpha2: 'LY',
@@ -841,6 +854,7 @@ const countrySubdivisionLBYNL = CountrySubdivision(
     'no': 'Nalut'
   },
   type: 'popularate',
+  comments: null,
 );
 const countrySubdivisionLBYNQ = CountrySubdivision(
   alpha2: 'LY',
@@ -904,6 +918,7 @@ const countrySubdivisionLBYNQ = CountrySubdivision(
     'no': 'An Nuqat al Khams'
   },
   type: 'popularate',
+  comments: null,
 );
 const countrySubdivisionLBYSB = CountrySubdivision(
   alpha2: 'LY',
@@ -965,6 +980,7 @@ const countrySubdivisionLBYSB = CountrySubdivision(
     'no': 'Sabha'
   },
   type: 'popularate',
+  comments: null,
 );
 const countrySubdivisionLBYSR = CountrySubdivision(
   alpha2: 'LY',
@@ -1013,6 +1029,7 @@ const countrySubdivisionLBYSR = CountrySubdivision(
     'eu': 'Surt'
   },
   type: 'popularate',
+  comments: null,
 );
 const countrySubdivisionLBYTB = CountrySubdivision(
   alpha2: 'LY',
@@ -1057,6 +1074,7 @@ const countrySubdivisionLBYTB = CountrySubdivision(
     'fa': 'ناحیه طرابلس (لیبی)'
   },
   type: 'popularate',
+  comments: null,
 );
 const countrySubdivisionLBYWA = CountrySubdivision(
   alpha2: 'LY',
@@ -1105,6 +1123,7 @@ const countrySubdivisionLBYWA = CountrySubdivision(
     'he': 'מחוז אל-ואחאת'
   },
   type: 'popularate',
+  comments: null,
 );
 const countrySubdivisionLBYWD = CountrySubdivision(
   alpha2: 'LY',
@@ -1166,6 +1185,7 @@ const countrySubdivisionLBYWD = CountrySubdivision(
     'no': 'Wadi Al Hayaa'
   },
   type: 'popularate',
+  comments: null,
 );
 const countrySubdivisionLBYWS = CountrySubdivision(
   alpha2: 'LY',
@@ -1222,6 +1242,7 @@ const countrySubdivisionLBYWS = CountrySubdivision(
     'fa': 'استان وادیالشاطئ'
   },
   type: 'popularate',
+  comments: null,
 );
 const countrySubdivisionLBYZA = CountrySubdivision(
   alpha2: 'LY',
@@ -1283,4 +1304,5 @@ const countrySubdivisionLBYZA = CountrySubdivision(
     'no': 'Az Zawiyah'
   },
   type: 'popularate',
+  comments: null,
 );

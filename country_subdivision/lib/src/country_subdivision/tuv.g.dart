@@ -81,6 +81,7 @@ const countrySubdivisionTUVFUN = CountrySubdivision(
     'sw': 'Funafuti'
   },
   type: 'town_council',
+  comments: null,
 );
 const countrySubdivisionTUVNIT = CountrySubdivision(
   alpha2: 'TV',
@@ -132,6 +133,7 @@ const countrySubdivisionTUVNIT = CountrySubdivision(
     'tr': 'Niutao'
   },
   type: 'island_council',
+  comments: null,
 );
 const countrySubdivisionTUVNKF = CountrySubdivision(
   alpha2: 'TV',
@@ -179,6 +181,7 @@ const countrySubdivisionTUVNKF = CountrySubdivision(
     'tr': 'Nukufetau'
   },
   type: 'island_council',
+  comments: null,
 );
 const countrySubdivisionTUVNKL = CountrySubdivision(
   alpha2: 'TV',
@@ -228,6 +231,7 @@ const countrySubdivisionTUVNKL = CountrySubdivision(
     'id': 'Nukulaelae'
   },
   type: 'island_council',
+  comments: null,
 );
 const countrySubdivisionTUVNMA = CountrySubdivision(
   alpha2: 'TV',
@@ -283,6 +287,7 @@ const countrySubdivisionTUVNMA = CountrySubdivision(
     'th': 'นานูเมอา'
   },
   type: 'island_council',
+  comments: null,
 );
 const countrySubdivisionTUVNMG = CountrySubdivision(
   alpha2: 'TV',
@@ -333,6 +338,7 @@ const countrySubdivisionTUVNMG = CountrySubdivision(
     'tr': 'Nanumanga'
   },
   type: 'island_council',
+  comments: null,
 );
 const countrySubdivisionTUVNUI = CountrySubdivision(
   alpha2: 'TV',
@@ -382,6 +388,7 @@ const countrySubdivisionTUVNUI = CountrySubdivision(
     'tr': 'Nui'
   },
   type: 'island_council',
+  comments: null,
 );
 const countrySubdivisionTUVVAI = CountrySubdivision(
   alpha2: 'TV',
@@ -433,4 +440,5 @@ const countrySubdivisionTUVVAI = CountrySubdivision(
     'tr': 'Vaitupu'
   },
   type: 'island_council',
+  comments: null,
 );

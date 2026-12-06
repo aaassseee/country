@@ -38,6 +38,7 @@ const countrySubdivisionNPL1 = CountrySubdivision(
     'hy': 'Կենտրոնական շրջան'
   },
   type: 'development_region',
+  comments: null,
 );
 const countrySubdivisionNPL2 = CountrySubdivision(
   alpha2: 'NP',
@@ -74,6 +75,7 @@ const countrySubdivisionNPL2 = CountrySubdivision(
     'hy': 'Միջին արևմտյան տարածաշրջան'
   },
   type: 'development_region',
+  comments: null,
 );
 const countrySubdivisionNPL3 = CountrySubdivision(
   alpha2: 'NP',
@@ -113,6 +115,7 @@ const countrySubdivisionNPL3 = CountrySubdivision(
     'ca': 'Regió Occidental'
   },
   type: 'development_region',
+  comments: null,
 );
 const countrySubdivisionNPL4 = CountrySubdivision(
   alpha2: 'NP',
@@ -150,6 +153,7 @@ const countrySubdivisionNPL4 = CountrySubdivision(
     'ca': 'Regió de Desenvolupament Est'
   },
   type: 'development_region',
+  comments: null,
 );
 const countrySubdivisionNPL5 = CountrySubdivision(
   alpha2: 'NP',
@@ -185,6 +189,7 @@ const countrySubdivisionNPL5 = CountrySubdivision(
     'ceb': 'Sudur Pashchimanchal'
   },
   type: 'development_region',
+  comments: null,
 );
 const countrySubdivisionNPLBA = CountrySubdivision(
   alpha2: 'NP',
@@ -245,6 +250,7 @@ const countrySubdivisionNPLBA = CountrySubdivision(
     'no': 'Bagmati Sone'
   },
   type: 'zone',
+  comments: null,
 );
 const countrySubdivisionNPLBH = CountrySubdivision(
   alpha2: 'NP',
@@ -305,6 +311,7 @@ const countrySubdivisionNPLBH = CountrySubdivision(
     'fa': 'منطقه بری'
   },
   type: 'zone',
+  comments: null,
 );
 const countrySubdivisionNPLDH = CountrySubdivision(
   alpha2: 'NP',
@@ -366,6 +373,7 @@ const countrySubdivisionNPLDH = CountrySubdivision(
     'hy': 'Դհաուլագիրի'
   },
   type: 'zone',
+  comments: null,
 );
 const countrySubdivisionNPLGA = CountrySubdivision(
   alpha2: 'NP',
@@ -427,6 +435,7 @@ const countrySubdivisionNPLGA = CountrySubdivision(
     'no': 'Gandaki sone'
   },
   type: 'zone',
+  comments: null,
 );
 const countrySubdivisionNPLJA = CountrySubdivision(
   alpha2: 'NP',
@@ -487,6 +496,7 @@ const countrySubdivisionNPLJA = CountrySubdivision(
     'no': 'Janakpur sone'
   },
   type: 'zone',
+  comments: null,
 );
 const countrySubdivisionNPLKA = CountrySubdivision(
   alpha2: 'NP',
@@ -546,6 +556,7 @@ const countrySubdivisionNPLKA = CountrySubdivision(
     'no': 'Karnali sone'
   },
   type: 'zone',
+  comments: null,
 );
 const countrySubdivisionNPLKO = CountrySubdivision(
   alpha2: 'NP',
@@ -590,6 +601,7 @@ const countrySubdivisionNPLKO = CountrySubdivision(
     'uk': 'Косі'
   },
   type: 'zone',
+  comments: null,
 );
 const countrySubdivisionNPLLU = CountrySubdivision(
   alpha2: 'NP',
@@ -634,6 +646,7 @@ const countrySubdivisionNPLLU = CountrySubdivision(
     'mk': 'Лумбини'
   },
   type: 'zone',
+  comments: null,
 );
 const countrySubdivisionNPLMA = CountrySubdivision(
   alpha2: 'NP',
@@ -693,6 +706,7 @@ const countrySubdivisionNPLMA = CountrySubdivision(
     'no': 'Mahakali Sone'
   },
   type: 'zone',
+  comments: null,
 );
 const countrySubdivisionNPLME = CountrySubdivision(
   alpha2: 'NP',
@@ -752,6 +766,7 @@ const countrySubdivisionNPLME = CountrySubdivision(
     'no': 'Mechi'
   },
   type: 'zone',
+  comments: null,
 );
 const countrySubdivisionNPLNA = CountrySubdivision(
   alpha2: 'NP',
@@ -811,6 +826,7 @@ const countrySubdivisionNPLNA = CountrySubdivision(
     'no': 'Narayani Sone'
   },
   type: 'zone',
+  comments: null,
 );
 const countrySubdivisionNPLP1 = CountrySubdivision(
   alpha2: 'NP',
@@ -827,6 +843,7 @@ const countrySubdivisionNPLP1 = CountrySubdivision(
           latitude: 26.3473741, longitude: 86.5015001)),
   translations: {'en': 'Koshi Province', 'ne': 'कोशी प्रदेश'},
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionNPLP2 = CountrySubdivision(
   alpha2: 'NP',
@@ -843,6 +860,7 @@ const countrySubdivisionNPLP2 = CountrySubdivision(
           latitude: 26.33333, longitude: 84.646302)),
   translations: {'en': 'Madhesh Province', 'ne': 'मधेश प्रदेश'},
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionNPLP3 = CountrySubdivision(
   alpha2: 'NP',
@@ -859,6 +877,7 @@ const countrySubdivisionNPLP3 = CountrySubdivision(
           latitude: 27.316666, longitude: 84.45634)),
   translations: {'en': 'Bagmati Province', 'ne': 'बागमती प्रदेश'},
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionNPLP4 = CountrySubdivision(
   alpha2: 'NP',
@@ -875,6 +894,7 @@ const countrySubdivisionNPLP4 = CountrySubdivision(
           latitude: 27.328852, longitude: 83.05629)),
   translations: {'en': 'Gandaki Province', 'ne': 'गण्डकी प्रदेश'},
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionNPLP5 = CountrySubdivision(
   alpha2: 'NP',
@@ -891,6 +911,7 @@ const countrySubdivisionNPLP5 = CountrySubdivision(
           latitude: 26.733333, longitude: 81.65873)),
   translations: {'en': 'Lumbini Province', 'ne': 'लुम्बिनी प्रदेश'},
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionNPLP6 = CountrySubdivision(
   alpha2: 'NP',
@@ -907,6 +928,7 @@ const countrySubdivisionNPLP6 = CountrySubdivision(
           latitude: 27.856192, longitude: 80.98909)),
   translations: {'en': 'Karnali Province', 'ne': 'कर्णाली प्रदेश'},
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionNPLP7 = CountrySubdivision(
   alpha2: 'NP',
@@ -923,6 +945,7 @@ const countrySubdivisionNPLP7 = CountrySubdivision(
           latitude: 28.2037, longitude: 80.0584698)),
   translations: {'en': 'Sudurpashchim Province', 'ne': 'सुदूरपश्चिम प्रदेश'},
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionNPLRA = CountrySubdivision(
   alpha2: 'NP',
@@ -983,6 +1006,7 @@ const countrySubdivisionNPLRA = CountrySubdivision(
     'hy': 'Ռապտի'
   },
   type: 'zone',
+  comments: null,
 );
 const countrySubdivisionNPLSA = CountrySubdivision(
   alpha2: 'NP',
@@ -1044,6 +1068,7 @@ const countrySubdivisionNPLSA = CountrySubdivision(
     'sr_Latn': 'zona Sagarmata'
   },
   type: 'zone',
+  comments: null,
 );
 const countrySubdivisionNPLSE = CountrySubdivision(
   alpha2: 'NP',
@@ -1103,4 +1128,5 @@ const countrySubdivisionNPLSE = CountrySubdivision(
     'no': 'Seti'
   },
   type: 'zone',
+  comments: null,
 );

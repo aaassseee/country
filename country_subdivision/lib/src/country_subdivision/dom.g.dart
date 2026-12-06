@@ -37,6 +37,7 @@ const countrySubdivisionDOM01 = CountrySubdivision(
     'th': 'ดิสตริโตนาซิโอนัล'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionDOM02 = CountrySubdivision(
   alpha2: 'DO',
@@ -99,6 +100,7 @@ const countrySubdivisionDOM02 = CountrySubdivision(
     'eu': 'Azua probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM03 = CountrySubdivision(
   alpha2: 'DO',
@@ -159,6 +161,7 @@ const countrySubdivisionDOM03 = CountrySubdivision(
     'eu': 'Bahoruco probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM04 = CountrySubdivision(
   alpha2: 'DO',
@@ -219,6 +222,7 @@ const countrySubdivisionDOM04 = CountrySubdivision(
     'eu': 'Barahona probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM05 = CountrySubdivision(
   alpha2: 'DO',
@@ -261,6 +265,7 @@ const countrySubdivisionDOM05 = CountrySubdivision(
     'th': 'จังหวัดดาฮาบอน'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM06 = CountrySubdivision(
   alpha2: 'DO',
@@ -321,6 +326,7 @@ const countrySubdivisionDOM06 = CountrySubdivision(
     'eu': 'Duarte probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM07 = CountrySubdivision(
   alpha2: 'DO',
@@ -381,6 +387,7 @@ const countrySubdivisionDOM07 = CountrySubdivision(
     'cy': 'Talaith Elías Piña'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM08 = CountrySubdivision(
   alpha2: 'DO',
@@ -441,6 +448,7 @@ const countrySubdivisionDOM08 = CountrySubdivision(
     'eu': 'El Seibo probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM09 = CountrySubdivision(
   alpha2: 'DO',
@@ -501,6 +509,7 @@ const countrySubdivisionDOM09 = CountrySubdivision(
     'eu': 'Espaillat probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM10 = CountrySubdivision(
   alpha2: 'DO',
@@ -560,6 +569,7 @@ const countrySubdivisionDOM10 = CountrySubdivision(
     'eu': 'Independencia probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM11 = CountrySubdivision(
   alpha2: 'DO',
@@ -621,6 +631,7 @@ const countrySubdivisionDOM11 = CountrySubdivision(
     'hy': 'Լա Ալտագրասիա'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM12 = CountrySubdivision(
   alpha2: 'DO',
@@ -681,6 +692,7 @@ const countrySubdivisionDOM12 = CountrySubdivision(
     'eu': 'La Romana probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM13 = CountrySubdivision(
   alpha2: 'DO',
@@ -742,6 +754,7 @@ const countrySubdivisionDOM13 = CountrySubdivision(
     'eu': 'La Vega probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM14 = CountrySubdivision(
   alpha2: 'DO',
@@ -802,6 +815,7 @@ const countrySubdivisionDOM14 = CountrySubdivision(
     'eu': 'María Trinidad Sánchez probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM15 = CountrySubdivision(
   alpha2: 'DO',
@@ -862,6 +876,7 @@ const countrySubdivisionDOM15 = CountrySubdivision(
     'eu': 'Monte Cristi probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM16 = CountrySubdivision(
   alpha2: 'DO',
@@ -922,6 +937,7 @@ const countrySubdivisionDOM16 = CountrySubdivision(
     'eu': 'Pedernales probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM17 = CountrySubdivision(
   alpha2: 'DO',
@@ -982,6 +998,7 @@ const countrySubdivisionDOM17 = CountrySubdivision(
     'eu': 'Peravia probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM18 = CountrySubdivision(
   alpha2: 'DO',
@@ -1042,6 +1059,7 @@ const countrySubdivisionDOM18 = CountrySubdivision(
     'eu': 'Puerto Plata probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM19 = CountrySubdivision(
   alpha2: 'DO',
@@ -1102,6 +1120,7 @@ const countrySubdivisionDOM19 = CountrySubdivision(
     'eu': 'Hermanas Mirabal probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM20 = CountrySubdivision(
   alpha2: 'DO',
@@ -1162,6 +1181,7 @@ const countrySubdivisionDOM20 = CountrySubdivision(
     'eu': 'Samaná probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM21 = CountrySubdivision(
   alpha2: 'DO',
@@ -1222,6 +1242,7 @@ const countrySubdivisionDOM21 = CountrySubdivision(
     'eu': 'San Cristóbal probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM22 = CountrySubdivision(
   alpha2: 'DO',
@@ -1283,6 +1304,7 @@ const countrySubdivisionDOM22 = CountrySubdivision(
     'eu': 'San Juan probintzia (Dominikar Errepublika)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM23 = CountrySubdivision(
   alpha2: 'DO',
@@ -1342,6 +1364,7 @@ const countrySubdivisionDOM23 = CountrySubdivision(
     'eu': 'San Pedro de Macorís probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM24 = CountrySubdivision(
   alpha2: 'DO',
@@ -1402,6 +1425,7 @@ const countrySubdivisionDOM24 = CountrySubdivision(
     'eu': 'Sánchez Ramírez probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM25 = CountrySubdivision(
   alpha2: 'DO',
@@ -1463,6 +1487,7 @@ const countrySubdivisionDOM25 = CountrySubdivision(
     'cy': 'Talaith Santiago'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM26 = CountrySubdivision(
   alpha2: 'DO',
@@ -1523,6 +1548,7 @@ const countrySubdivisionDOM26 = CountrySubdivision(
     'eu': 'Santiago Rodríguez probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM27 = CountrySubdivision(
   alpha2: 'DO',
@@ -1583,6 +1609,7 @@ const countrySubdivisionDOM27 = CountrySubdivision(
     'eu': 'Valverde probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM28 = CountrySubdivision(
   alpha2: 'DO',
@@ -1643,6 +1670,7 @@ const countrySubdivisionDOM28 = CountrySubdivision(
     'eu': 'Monseñor Nouel probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM29 = CountrySubdivision(
   alpha2: 'DO',
@@ -1703,6 +1731,7 @@ const countrySubdivisionDOM29 = CountrySubdivision(
     'eu': 'Monte Plata probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM30 = CountrySubdivision(
   alpha2: 'DO',
@@ -1764,6 +1793,7 @@ const countrySubdivisionDOM30 = CountrySubdivision(
     'eu': 'Hato Mayor probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM31 = CountrySubdivision(
   alpha2: 'DO',
@@ -1824,6 +1854,7 @@ const countrySubdivisionDOM31 = CountrySubdivision(
     'eu': 'San José de Ocoa probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM32 = CountrySubdivision(
   alpha2: 'DO',
@@ -1878,6 +1909,7 @@ const countrySubdivisionDOM32 = CountrySubdivision(
     'eu': 'Santo Domingo probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDOM33 = CountrySubdivision(
   alpha2: 'DO',
@@ -1892,6 +1924,7 @@ const countrySubdivisionDOM33 = CountrySubdivision(
     'ja': '北東シバオ地域'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionDOM34 = CountrySubdivision(
   alpha2: 'DO',
@@ -1906,6 +1939,7 @@ const countrySubdivisionDOM34 = CountrySubdivision(
     'ja': '北西シバオ地域'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionDOM35 = CountrySubdivision(
   alpha2: 'DO',
@@ -1920,6 +1954,7 @@ const countrySubdivisionDOM35 = CountrySubdivision(
     'ja': '北シバオ地域'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionDOM36 = CountrySubdivision(
   alpha2: 'DO',
@@ -1930,6 +1965,7 @@ const countrySubdivisionDOM36 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Cibao Sur', 'ccp': '𑄥𑄨𑄝𑄃𑄮 𑄥𑄢𑄴', 'ja': '南シバオ地域'},
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionDOM37 = CountrySubdivision(
   alpha2: 'DO',
@@ -1940,6 +1976,7 @@ const countrySubdivisionDOM37 = CountrySubdivision(
   geo: null,
   translations: {'en': 'El Valle', 'ccp': '𑄃𑄬𑄣𑄴 𑄞𑄣𑄬', 'ja': 'エル・バジェ地域'},
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionDOM38 = CountrySubdivision(
   alpha2: 'DO',
@@ -1954,6 +1991,7 @@ const countrySubdivisionDOM38 = CountrySubdivision(
     'ja': 'エンリキージョ地域'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionDOM39 = CountrySubdivision(
   alpha2: 'DO',
@@ -1964,6 +2002,7 @@ const countrySubdivisionDOM39 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Higüamo', 'ccp': '𑄦𑄭𑄉𑄪𑄠𑄟𑄮', 'ja': 'イグアモ地域'},
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionDOM40 = CountrySubdivision(
   alpha2: 'DO',
@@ -1974,6 +2013,7 @@ const countrySubdivisionDOM40 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Ozama', 'ccp': '𑄃𑄧𑄎𑄟', 'ja': 'オサマ地域'},
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionDOM41 = CountrySubdivision(
   alpha2: 'DO',
@@ -1988,6 +2028,7 @@ const countrySubdivisionDOM41 = CountrySubdivision(
     'ja': 'バルデシア地域'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionDOM42 = CountrySubdivision(
   alpha2: 'DO',
@@ -1998,4 +2039,5 @@ const countrySubdivisionDOM42 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Yuma', 'ccp': '𑄃𑄨𑄠𑄟', 'ja': 'ユマ地域'},
   type: 'region',
+  comments: null,
 );

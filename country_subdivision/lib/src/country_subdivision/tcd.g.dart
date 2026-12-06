@@ -62,6 +62,7 @@ const countrySubdivisionTCDBA = CountrySubdivision(
     'fa': 'استان بطحه'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTCDBG = CountrySubdivision(
   alpha2: 'TD',
@@ -118,6 +119,7 @@ const countrySubdivisionTCDBG = CountrySubdivision(
     'fa': 'بخش بحر غزل'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTCDBO = CountrySubdivision(
   alpha2: 'TD',
@@ -175,6 +177,7 @@ const countrySubdivisionTCDBO = CountrySubdivision(
     'he': 'בורקו'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTCDCB = CountrySubdivision(
   alpha2: 'TD',
@@ -238,6 +241,7 @@ const countrySubdivisionTCDCB = CountrySubdivision(
     'no': 'Chari-Baguirmi'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTCDEE = CountrySubdivision(
   alpha2: 'TD',
@@ -264,6 +268,7 @@ const countrySubdivisionTCDEE = CountrySubdivision(
     'hi': 'एन्नेदी पूर्व (प्रदेश)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTCDEO = CountrySubdivision(
   alpha2: 'TD',
@@ -290,6 +295,7 @@ const countrySubdivisionTCDEO = CountrySubdivision(
     'hi': 'एन्नेदी पश्चिम (प्रदेश)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTCDGR = CountrySubdivision(
   alpha2: 'TD',
@@ -352,6 +358,7 @@ const countrySubdivisionTCDGR = CountrySubdivision(
     'ca': 'Regió de Guéra'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTCDHL = CountrySubdivision(
   alpha2: 'TD',
@@ -415,6 +422,7 @@ const countrySubdivisionTCDHL = CountrySubdivision(
     'fa': 'بخش حجر لمیس'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTCDKA = CountrySubdivision(
   alpha2: 'TD',
@@ -477,6 +485,7 @@ const countrySubdivisionTCDKA = CountrySubdivision(
     'be': 'Канем (рэгіён)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTCDLC = CountrySubdivision(
   alpha2: 'TD',
@@ -539,6 +548,7 @@ const countrySubdivisionTCDLC = CountrySubdivision(
     'fa': 'بخش بحیره'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTCDLO = CountrySubdivision(
   alpha2: 'TD',
@@ -600,6 +610,7 @@ const countrySubdivisionTCDLO = CountrySubdivision(
     'he': 'לוגון מערב'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTCDLR = CountrySubdivision(
   alpha2: 'TD',
@@ -660,6 +671,7 @@ const countrySubdivisionTCDLR = CountrySubdivision(
     'ca': 'Regió de Logone Oriental'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTCDMA = CountrySubdivision(
   alpha2: 'TD',
@@ -722,6 +734,7 @@ const countrySubdivisionTCDMA = CountrySubdivision(
     'fa': 'ناحیه ماندول'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTCDMC = CountrySubdivision(
   alpha2: 'TD',
@@ -786,6 +799,7 @@ const countrySubdivisionTCDMC = CountrySubdivision(
     'ha_NE': 'Moyen-Chari (yanki)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTCDME = CountrySubdivision(
   alpha2: 'TD',
@@ -847,6 +861,7 @@ const countrySubdivisionTCDME = CountrySubdivision(
     'fa': 'مایو کیبی شرقی'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTCDMO = CountrySubdivision(
   alpha2: 'TD',
@@ -909,6 +924,7 @@ const countrySubdivisionTCDMO = CountrySubdivision(
     'fa': 'ناحیه مایو-کبی اوست'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTCDND = CountrySubdivision(
   alpha2: 'TD',
@@ -1008,6 +1024,7 @@ const countrySubdivisionTCDND = CountrySubdivision(
     'ps': 'انجامنا'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTCDOD = CountrySubdivision(
   alpha2: 'TD',
@@ -1071,6 +1088,7 @@ const countrySubdivisionTCDOD = CountrySubdivision(
     'ha_NE': 'Yankin Ouaddai'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTCDSA = CountrySubdivision(
   alpha2: 'TD',
@@ -1134,6 +1152,7 @@ const countrySubdivisionTCDSA = CountrySubdivision(
     'fa': 'استان سلامات'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTCDSI = CountrySubdivision(
   alpha2: 'TD',
@@ -1189,6 +1208,7 @@ const countrySubdivisionTCDSI = CountrySubdivision(
     'he': 'סילה'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTCDTA = CountrySubdivision(
   alpha2: 'TD',
@@ -1249,6 +1269,7 @@ const countrySubdivisionTCDTA = CountrySubdivision(
     'ca': 'Regió de Tandjilé'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTCDTI = CountrySubdivision(
   alpha2: 'TD',
@@ -1305,6 +1326,7 @@ const countrySubdivisionTCDTI = CountrySubdivision(
     'gl': 'Rexión de Tibesti'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTCDWF = CountrySubdivision(
   alpha2: 'TD',
@@ -1367,4 +1389,5 @@ const countrySubdivisionTCDWF = CountrySubdivision(
     'fa': 'بخش وادی فیرا'
   },
   type: 'province',
+  comments: null,
 );

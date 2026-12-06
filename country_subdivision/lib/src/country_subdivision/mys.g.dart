@@ -74,6 +74,7 @@ const countrySubdivisionMYS01 = CountrySubdivision(
     'uz': 'Johor'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMYS02 = CountrySubdivision(
   alpha2: 'MY',
@@ -142,6 +143,7 @@ const countrySubdivisionMYS02 = CountrySubdivision(
     'cs': 'Kedah'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMYS03 = CountrySubdivision(
   alpha2: 'MY',
@@ -211,6 +213,7 @@ const countrySubdivisionMYS03 = CountrySubdivision(
     'no': 'Kelantan'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMYS04 = CountrySubdivision(
   alpha2: 'MY',
@@ -284,6 +287,7 @@ const countrySubdivisionMYS04 = CountrySubdivision(
     'no': 'Malakka'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMYS05 = CountrySubdivision(
   alpha2: 'MY',
@@ -352,6 +356,7 @@ const countrySubdivisionMYS05 = CountrySubdivision(
     'ml': 'നെഗേരി സെമ്പിലാൻ'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMYS06 = CountrySubdivision(
   alpha2: 'MY',
@@ -422,6 +427,7 @@ const countrySubdivisionMYS06 = CountrySubdivision(
     'sr_Latn': 'Pahang'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMYS07 = CountrySubdivision(
   alpha2: 'MY',
@@ -494,6 +500,7 @@ const countrySubdivisionMYS07 = CountrySubdivision(
     'sr_Latn': 'Penang'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMYS08 = CountrySubdivision(
   alpha2: 'MY',
@@ -564,6 +571,7 @@ const countrySubdivisionMYS08 = CountrySubdivision(
     'cs': 'Perak'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMYS09 = CountrySubdivision(
   alpha2: 'MY',
@@ -631,6 +639,7 @@ const countrySubdivisionMYS09 = CountrySubdivision(
     'no': 'Perlis'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMYS10 = CountrySubdivision(
   alpha2: 'MY',
@@ -701,6 +710,7 @@ const countrySubdivisionMYS10 = CountrySubdivision(
     'jv': 'Selangor'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMYS11 = CountrySubdivision(
   alpha2: 'MY',
@@ -771,6 +781,7 @@ const countrySubdivisionMYS11 = CountrySubdivision(
     'ga': 'Terengganu'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMYS12 = CountrySubdivision(
   alpha2: 'MY',
@@ -849,6 +860,7 @@ const countrySubdivisionMYS12 = CountrySubdivision(
     'sr_Latn': 'Sabah'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMYS13 = CountrySubdivision(
   alpha2: 'MY',
@@ -927,6 +939,7 @@ const countrySubdivisionMYS13 = CountrySubdivision(
     'gl': 'Sarawak'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMYS14 = CountrySubdivision(
   alpha2: 'MY',
@@ -1033,6 +1046,7 @@ const countrySubdivisionMYS14 = CountrySubdivision(
     'yo_BJ': 'Kuala Lumpur'
   },
   type: 'federal_territory',
+  comments: null,
 );
 const countrySubdivisionMYS15 = CountrySubdivision(
   alpha2: 'MY',
@@ -1101,6 +1115,7 @@ const countrySubdivisionMYS15 = CountrySubdivision(
     'no': 'Labuan'
   },
   type: 'federal_territory',
+  comments: null,
 );
 const countrySubdivisionMYS16 = CountrySubdivision(
   alpha2: 'MY',
@@ -1188,4 +1203,5 @@ const countrySubdivisionMYS16 = CountrySubdivision(
     'sr_Latn': 'Putradžaja'
   },
   type: 'federal_territory',
+  comments: null,
 );

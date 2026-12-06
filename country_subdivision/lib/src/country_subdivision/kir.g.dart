@@ -70,6 +70,7 @@ const countrySubdivisionKIRG = CountrySubdivision(
     'sk': 'Gilbertove ostrovy'
   },
   type: 'group_of_islands',
+  comments: null,
 );
 const countrySubdivisionKIRL = CountrySubdivision(
   alpha2: 'KI',
@@ -121,6 +122,7 @@ const countrySubdivisionKIRL = CountrySubdivision(
     'no': 'Linjeøyene'
   },
   type: 'group_of_islands',
+  comments: null,
 );
 const countrySubdivisionKIRP = CountrySubdivision(
   alpha2: 'KI',
@@ -195,4 +197,5 @@ const countrySubdivisionKIRP = CountrySubdivision(
     'hu': 'Phoenix-szigetek'
   },
   type: 'group_of_islands',
+  comments: null,
 );

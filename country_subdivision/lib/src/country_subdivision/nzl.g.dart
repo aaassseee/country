@@ -69,6 +69,7 @@ const countrySubdivisionNZLAUK = CountrySubdivision(
     'ro': 'Auckland'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNZLBOP = CountrySubdivision(
   alpha2: 'NZ',
@@ -135,6 +136,7 @@ const countrySubdivisionNZLBOP = CountrySubdivision(
     'ga': 'Réigiún Bhá na Flúirse'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNZLCAN = CountrySubdivision(
   alpha2: 'NZ',
@@ -203,6 +205,7 @@ const countrySubdivisionNZLCAN = CountrySubdivision(
     'hy': 'Քանթերբերիի շրջան'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNZLCIT = CountrySubdivision(
   alpha2: 'NZ',
@@ -279,6 +282,7 @@ const countrySubdivisionNZLCIT = CountrySubdivision(
     'yue_Hans': '漆咸群岛'
   },
   type: 'special_island_authority',
+  comments: null,
 );
 const countrySubdivisionNZLGIS = CountrySubdivision(
   alpha2: 'NZ',
@@ -340,6 +344,7 @@ const countrySubdivisionNZLGIS = CountrySubdivision(
     'no': 'Gisborne'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNZLHKB = CountrySubdivision(
   alpha2: 'NZ',
@@ -404,6 +409,7 @@ const countrySubdivisionNZLHKB = CountrySubdivision(
     'cy': 'Te Matau-a-Māui'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNZLMBH = CountrySubdivision(
   alpha2: 'NZ',
@@ -464,6 +470,7 @@ const countrySubdivisionNZLMBH = CountrySubdivision(
     'eu': 'Marlborough eskualdea'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNZLMWT = CountrySubdivision(
   alpha2: 'NZ',
@@ -526,6 +533,7 @@ const countrySubdivisionNZLMWT = CountrySubdivision(
     'no': 'Manawatu-Wanganui'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNZLNSN = CountrySubdivision(
   alpha2: 'NZ',
@@ -558,6 +566,7 @@ const countrySubdivisionNZLNSN = CountrySubdivision(
     'mk': 'Нелсон'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNZLNTL = CountrySubdivision(
   alpha2: 'NZ',
@@ -626,6 +635,7 @@ const countrySubdivisionNZLNTL = CountrySubdivision(
     'gl': 'Rexión de Northland'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNZLOTA = CountrySubdivision(
   alpha2: 'NZ',
@@ -693,6 +703,7 @@ const countrySubdivisionNZLOTA = CountrySubdivision(
     'hy': 'Օտագոյի շրջան'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNZLSTL = CountrySubdivision(
   alpha2: 'NZ',
@@ -757,6 +768,7 @@ const countrySubdivisionNZLSTL = CountrySubdivision(
     'hy': 'Սաութլենդ'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNZLTAS = CountrySubdivision(
   alpha2: 'NZ',
@@ -818,6 +830,7 @@ const countrySubdivisionNZLTAS = CountrySubdivision(
     'he': 'מחוז טזמן'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNZLTKI = CountrySubdivision(
   alpha2: 'NZ',
@@ -880,6 +893,7 @@ const countrySubdivisionNZLTKI = CountrySubdivision(
     'no': 'Taranaki'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNZLWGN = CountrySubdivision(
   alpha2: 'NZ',
@@ -947,6 +961,7 @@ const countrySubdivisionNZLWGN = CountrySubdivision(
     'sr_Latn': 'Velington (regija)'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNZLWKO = CountrySubdivision(
   alpha2: 'NZ',
@@ -1015,6 +1030,7 @@ const countrySubdivisionNZLWKO = CountrySubdivision(
     'ro': 'Waikato'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNZLWTC = CountrySubdivision(
   alpha2: 'NZ',
@@ -1078,4 +1094,5 @@ const countrySubdivisionNZLWTC = CountrySubdivision(
     'hu': 'West Coast régió'
   },
   type: 'region',
+  comments: null,
 );

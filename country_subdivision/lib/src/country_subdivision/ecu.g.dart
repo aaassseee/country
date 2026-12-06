@@ -67,6 +67,7 @@ const countrySubdivisionECUA = CountrySubdivision(
     'ps': 'ازوای ولایت'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionECUB = CountrySubdivision(
   alpha2: 'EC',
@@ -132,6 +133,7 @@ const countrySubdivisionECUB = CountrySubdivision(
     'eu': 'Bolívar probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionECUC = CountrySubdivision(
   alpha2: 'EC',
@@ -198,6 +200,7 @@ const countrySubdivisionECUC = CountrySubdivision(
     'eu': 'Carchi probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionECUD = CountrySubdivision(
   alpha2: 'EC',
@@ -262,6 +265,7 @@ const countrySubdivisionECUD = CountrySubdivision(
     'eu': 'Orellana probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionECUE = CountrySubdivision(
   alpha2: 'EC',
@@ -326,6 +330,7 @@ const countrySubdivisionECUE = CountrySubdivision(
     'eu': 'Esmeraldas probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionECUF = CountrySubdivision(
   alpha2: 'EC',
@@ -390,6 +395,7 @@ const countrySubdivisionECUF = CountrySubdivision(
     'hy': 'Կանյար'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionECUG = CountrySubdivision(
   alpha2: 'EC',
@@ -458,6 +464,7 @@ const countrySubdivisionECUG = CountrySubdivision(
     'hy': 'Գուայաս'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionECUH = CountrySubdivision(
   alpha2: 'EC',
@@ -523,6 +530,7 @@ const countrySubdivisionECUH = CountrySubdivision(
     'he': 'מחוז צ׳ימבורסו'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionECUI = CountrySubdivision(
   alpha2: 'EC',
@@ -589,6 +597,7 @@ const countrySubdivisionECUI = CountrySubdivision(
     'sd': 'امبابورا صوبو'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionECUL = CountrySubdivision(
   alpha2: 'EC',
@@ -655,6 +664,7 @@ const countrySubdivisionECUL = CountrySubdivision(
     'hy': 'Լոխա'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionECUM = CountrySubdivision(
   alpha2: 'EC',
@@ -721,6 +731,7 @@ const countrySubdivisionECUM = CountrySubdivision(
     'eu': 'Manabí probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionECUN = CountrySubdivision(
   alpha2: 'EC',
@@ -788,6 +799,7 @@ const countrySubdivisionECUN = CountrySubdivision(
     'hy': 'Նապո'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionECUO = CountrySubdivision(
   alpha2: 'EC',
@@ -853,6 +865,7 @@ const countrySubdivisionECUO = CountrySubdivision(
     'he': 'מחוז אל אורו'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionECUP = CountrySubdivision(
   alpha2: 'EC',
@@ -918,6 +931,7 @@ const countrySubdivisionECUP = CountrySubdivision(
     'eu': 'Pichincha probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionECUR = CountrySubdivision(
   alpha2: 'EC',
@@ -982,6 +996,7 @@ const countrySubdivisionECUR = CountrySubdivision(
     'eu': 'Los Ríos probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionECUS = CountrySubdivision(
   alpha2: 'EC',
@@ -1046,6 +1061,7 @@ const countrySubdivisionECUS = CountrySubdivision(
     'he': 'מחוז מורונה-סנטיאגו'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionECUSD = CountrySubdivision(
   alpha2: 'EC',
@@ -1109,6 +1125,7 @@ const countrySubdivisionECUSD = CountrySubdivision(
     'fa': 'استان سانتو دومینگو د لوس تساچیلاس'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionECUSE = CountrySubdivision(
   alpha2: 'EC',
@@ -1172,6 +1189,7 @@ const countrySubdivisionECUSE = CountrySubdivision(
     'eu': 'Santa Elena probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionECUT = CountrySubdivision(
   alpha2: 'EC',
@@ -1237,6 +1255,7 @@ const countrySubdivisionECUT = CountrySubdivision(
     'jv': 'Tungurahua'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionECUU = CountrySubdivision(
   alpha2: 'EC',
@@ -1302,6 +1321,7 @@ const countrySubdivisionECUU = CountrySubdivision(
     'hy': 'Սուկումբիոս'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionECUW = CountrySubdivision(
   alpha2: 'EC',
@@ -1365,6 +1385,7 @@ const countrySubdivisionECUW = CountrySubdivision(
     'he': 'מחוז גלאפגוס'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionECUX = CountrySubdivision(
   alpha2: 'EC',
@@ -1429,6 +1450,7 @@ const countrySubdivisionECUX = CountrySubdivision(
     'eu': 'Cotopaxi probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionECUY = CountrySubdivision(
   alpha2: 'EC',
@@ -1493,6 +1515,7 @@ const countrySubdivisionECUY = CountrySubdivision(
     'eu': 'Pastaza probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionECUZ = CountrySubdivision(
   alpha2: 'EC',
@@ -1556,4 +1579,5 @@ const countrySubdivisionECUZ = CountrySubdivision(
     'hy': 'Սամորա Չինչիպե'
   },
   type: 'province',
+  comments: null,
 );

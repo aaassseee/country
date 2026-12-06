@@ -35,6 +35,7 @@ const countrySubdivisionLTU01 = CountrySubdivision(
     'ko': '아크메네구'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU02 = CountrySubdivision(
   alpha2: 'LT',
@@ -61,6 +62,7 @@ const countrySubdivisionLTU02 = CountrySubdivision(
     'th': 'เทศบาลนครอาลีตุส'
   },
   type: 'city_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU03 = CountrySubdivision(
   alpha2: 'LT',
@@ -102,6 +104,7 @@ const countrySubdivisionLTU03 = CountrySubdivision(
     'th': 'เทศบาลเขตอาลีตุส'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU04 = CountrySubdivision(
   alpha2: 'LT',
@@ -141,6 +144,7 @@ const countrySubdivisionLTU04 = CountrySubdivision(
     'ko': '아닉슈차이구'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU05 = CountrySubdivision(
   alpha2: 'LT',
@@ -176,6 +180,7 @@ const countrySubdivisionLTU05 = CountrySubdivision(
     'uk': 'Бірштонаське самоврядування'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLTU06 = CountrySubdivision(
   alpha2: 'LT',
@@ -216,6 +221,7 @@ const countrySubdivisionLTU06 = CountrySubdivision(
     'ko': '비르자이구'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU07 = CountrySubdivision(
   alpha2: 'LT',
@@ -250,6 +256,7 @@ const countrySubdivisionLTU07 = CountrySubdivision(
     'uk': 'Друскінінкайське самоврядування'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLTU08 = CountrySubdivision(
   alpha2: 'LT',
@@ -287,6 +294,7 @@ const countrySubdivisionLTU08 = CountrySubdivision(
     'ko': '엘렉트레나이시'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLTU09 = CountrySubdivision(
   alpha2: 'LT',
@@ -324,6 +332,7 @@ const countrySubdivisionLTU09 = CountrySubdivision(
     'ko': '이그날리나구'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU10 = CountrySubdivision(
   alpha2: 'LT',
@@ -362,6 +371,7 @@ const countrySubdivisionLTU10 = CountrySubdivision(
     'th': 'เทศบาลเขตยอนาวา'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU11 = CountrySubdivision(
   alpha2: 'LT',
@@ -396,6 +406,7 @@ const countrySubdivisionLTU11 = CountrySubdivision(
     'ko': '요니슈키스구'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU12 = CountrySubdivision(
   alpha2: 'LT',
@@ -432,6 +443,7 @@ const countrySubdivisionLTU12 = CountrySubdivision(
     'uk': 'Юрбаркський район'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU13 = CountrySubdivision(
   alpha2: 'LT',
@@ -469,6 +481,7 @@ const countrySubdivisionLTU13 = CountrySubdivision(
     'th': 'เทศบาลเขตเก็ยแชดอรีส'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU14 = CountrySubdivision(
   alpha2: 'LT',
@@ -504,6 +517,7 @@ const countrySubdivisionLTU14 = CountrySubdivision(
     'uk': 'Калварійське самоврядування'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLTU15 = CountrySubdivision(
   alpha2: 'LT',
@@ -535,6 +549,7 @@ const countrySubdivisionLTU15 = CountrySubdivision(
     'th': 'เทศบาลนครเกานัส'
   },
   type: 'city_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU16 = CountrySubdivision(
   alpha2: 'LT',
@@ -574,6 +589,7 @@ const countrySubdivisionLTU16 = CountrySubdivision(
     'th': 'เทศบาลเขตเกานัส'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU17 = CountrySubdivision(
   alpha2: 'LT',
@@ -609,6 +625,7 @@ const countrySubdivisionLTU17 = CountrySubdivision(
     'uk': 'Казлу-Рудське самоврядування'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLTU18 = CountrySubdivision(
   alpha2: 'LT',
@@ -646,6 +663,7 @@ const countrySubdivisionLTU18 = CountrySubdivision(
     'th': 'เทศบาลเขตเกอดายเนย์'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU19 = CountrySubdivision(
   alpha2: 'LT',
@@ -680,6 +698,7 @@ const countrySubdivisionLTU19 = CountrySubdivision(
     'ko': '켈메구'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU20 = CountrySubdivision(
   alpha2: 'LT',
@@ -700,6 +719,7 @@ const countrySubdivisionLTU20 = CountrySubdivision(
     'sv': 'Klaipėda (länshuvudort)'
   },
   type: 'city_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU21 = CountrySubdivision(
   alpha2: 'LT',
@@ -738,6 +758,7 @@ const countrySubdivisionLTU21 = CountrySubdivision(
     'ko': '클라이페다구'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU22 = CountrySubdivision(
   alpha2: 'LT',
@@ -775,6 +796,7 @@ const countrySubdivisionLTU22 = CountrySubdivision(
     'ko': '크레팅가구'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU23 = CountrySubdivision(
   alpha2: 'LT',
@@ -812,6 +834,7 @@ const countrySubdivisionLTU23 = CountrySubdivision(
     'ko': '쿠피슈키스구'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU24 = CountrySubdivision(
   alpha2: 'LT',
@@ -851,6 +874,7 @@ const countrySubdivisionLTU24 = CountrySubdivision(
     'th': 'เทศบาลเขตลัซดิเยย์'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU25 = CountrySubdivision(
   alpha2: 'LT',
@@ -884,6 +908,7 @@ const countrySubdivisionLTU25 = CountrySubdivision(
     'uk': 'Маріямпольське самоврядування'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU26 = CountrySubdivision(
   alpha2: 'LT',
@@ -919,6 +944,7 @@ const countrySubdivisionLTU26 = CountrySubdivision(
     'ko': '마제이캬이구'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU27 = CountrySubdivision(
   alpha2: 'LT',
@@ -956,6 +982,7 @@ const countrySubdivisionLTU27 = CountrySubdivision(
     'ko': '몰레타이구'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU28 = CountrySubdivision(
   alpha2: 'LT',
@@ -989,6 +1016,7 @@ const countrySubdivisionLTU28 = CountrySubdivision(
     'ru': 'Нерингское самоуправление'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLTU29 = CountrySubdivision(
   alpha2: 'LT',
@@ -1023,6 +1051,7 @@ const countrySubdivisionLTU29 = CountrySubdivision(
     'uk': 'Пагегяйське самоврядування'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLTU30 = CountrySubdivision(
   alpha2: 'LT',
@@ -1060,6 +1089,7 @@ const countrySubdivisionLTU30 = CountrySubdivision(
     'th': 'เทศบาลเขตปากรัวยิส'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU31 = CountrySubdivision(
   alpha2: 'LT',
@@ -1082,6 +1112,7 @@ const countrySubdivisionLTU31 = CountrySubdivision(
     'ru': 'Палангское городское самоуправление'
   },
   type: 'city_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU32 = CountrySubdivision(
   alpha2: 'LT',
@@ -1107,6 +1138,7 @@ const countrySubdivisionLTU32 = CountrySubdivision(
     'sv': 'Panevėžys City'
   },
   type: 'city_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU33 = CountrySubdivision(
   alpha2: 'LT',
@@ -1144,6 +1176,7 @@ const countrySubdivisionLTU33 = CountrySubdivision(
     'ko': '파네베지스구'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU34 = CountrySubdivision(
   alpha2: 'LT',
@@ -1181,6 +1214,7 @@ const countrySubdivisionLTU34 = CountrySubdivision(
     'ko': '파스발리스구'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU35 = CountrySubdivision(
   alpha2: 'LT',
@@ -1218,6 +1252,7 @@ const countrySubdivisionLTU35 = CountrySubdivision(
     'sv': 'Plungė'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU36 = CountrySubdivision(
   alpha2: 'LT',
@@ -1254,6 +1289,7 @@ const countrySubdivisionLTU36 = CountrySubdivision(
     'th': 'เทศบาลเขตเปรียเน็ย'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU37 = CountrySubdivision(
   alpha2: 'LT',
@@ -1292,6 +1328,7 @@ const countrySubdivisionLTU37 = CountrySubdivision(
     'sv': 'Radviliškis (kommun i Litauen)'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU38 = CountrySubdivision(
   alpha2: 'LT',
@@ -1329,6 +1366,7 @@ const countrySubdivisionLTU38 = CountrySubdivision(
     'th': 'เทศบาลเขตราแซย์เนย์'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU39 = CountrySubdivision(
   alpha2: 'LT',
@@ -1365,6 +1403,7 @@ const countrySubdivisionLTU39 = CountrySubdivision(
     'uk': 'Ретавське самоврядування'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLTU40 = CountrySubdivision(
   alpha2: 'LT',
@@ -1401,6 +1440,7 @@ const countrySubdivisionLTU40 = CountrySubdivision(
     'ko': '로키슈키스구'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU41 = CountrySubdivision(
   alpha2: 'LT',
@@ -1435,6 +1475,7 @@ const countrySubdivisionLTU41 = CountrySubdivision(
     'uk': 'Шакяйський район'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU42 = CountrySubdivision(
   alpha2: 'LT',
@@ -1473,6 +1514,7 @@ const countrySubdivisionLTU42 = CountrySubdivision(
     'ko': '샬치닝카이구'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU43 = CountrySubdivision(
   alpha2: 'LT',
@@ -1496,6 +1538,7 @@ const countrySubdivisionLTU43 = CountrySubdivision(
     'sv': 'Šiauliai (kommun)'
   },
   type: 'city_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU44 = CountrySubdivision(
   alpha2: 'LT',
@@ -1532,6 +1575,7 @@ const countrySubdivisionLTU44 = CountrySubdivision(
     'uk': 'Шяуляйський район'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU45 = CountrySubdivision(
   alpha2: 'LT',
@@ -1567,6 +1611,7 @@ const countrySubdivisionLTU45 = CountrySubdivision(
     'uk': 'Шилальський район'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU46 = CountrySubdivision(
   alpha2: 'LT',
@@ -1604,6 +1649,7 @@ const countrySubdivisionLTU46 = CountrySubdivision(
     'uk': 'Шилутський район'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU47 = CountrySubdivision(
   alpha2: 'LT',
@@ -1642,6 +1688,7 @@ const countrySubdivisionLTU47 = CountrySubdivision(
     'ko': '시르빈토스구'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU48 = CountrySubdivision(
   alpha2: 'LT',
@@ -1677,6 +1724,7 @@ const countrySubdivisionLTU48 = CountrySubdivision(
     'uk': 'Скуодаський район'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU49 = CountrySubdivision(
   alpha2: 'LT',
@@ -1715,6 +1763,7 @@ const countrySubdivisionLTU49 = CountrySubdivision(
     'ko': '슈벤초니스구'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU50 = CountrySubdivision(
   alpha2: 'LT',
@@ -1750,6 +1799,7 @@ const countrySubdivisionLTU50 = CountrySubdivision(
     'uk': 'Тауразький район'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU51 = CountrySubdivision(
   alpha2: 'LT',
@@ -1786,6 +1836,7 @@ const countrySubdivisionLTU51 = CountrySubdivision(
     'uk': 'Тельшяйський район'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU52 = CountrySubdivision(
   alpha2: 'LT',
@@ -1821,6 +1872,7 @@ const countrySubdivisionLTU52 = CountrySubdivision(
     'ko': '트라카이구'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU53 = CountrySubdivision(
   alpha2: 'LT',
@@ -1858,6 +1910,7 @@ const countrySubdivisionLTU53 = CountrySubdivision(
     'ko': '우크메르게구'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU54 = CountrySubdivision(
   alpha2: 'LT',
@@ -1892,6 +1945,7 @@ const countrySubdivisionLTU54 = CountrySubdivision(
     'uk': 'Утенський район'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU55 = CountrySubdivision(
   alpha2: 'LT',
@@ -1929,6 +1983,7 @@ const countrySubdivisionLTU55 = CountrySubdivision(
     'th': 'เทศบาลเขตวาเรนา'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU56 = CountrySubdivision(
   alpha2: 'LT',
@@ -1964,6 +2019,7 @@ const countrySubdivisionLTU56 = CountrySubdivision(
     'ro': 'Vilkaviškis'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU57 = CountrySubdivision(
   alpha2: 'LT',
@@ -1996,6 +2052,7 @@ const countrySubdivisionLTU57 = CountrySubdivision(
     'uk': 'Вільнюське міське самоврядування'
   },
   type: 'city_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU58 = CountrySubdivision(
   alpha2: 'LT',
@@ -2035,6 +2092,7 @@ const countrySubdivisionLTU58 = CountrySubdivision(
     'ko': '빌뉴스구'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTU59 = CountrySubdivision(
   alpha2: 'LT',
@@ -2067,6 +2125,7 @@ const countrySubdivisionLTU59 = CountrySubdivision(
     'ko': '비사기나스시'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLTU60 = CountrySubdivision(
   alpha2: 'LT',
@@ -2104,6 +2163,7 @@ const countrySubdivisionLTU60 = CountrySubdivision(
     'ko': '자라사이구'
   },
   type: 'district_municipality',
+  comments: null,
 );
 const countrySubdivisionLTUAL = CountrySubdivision(
   alpha2: 'LT',
@@ -2181,6 +2241,7 @@ const countrySubdivisionLTUAL = CountrySubdivision(
     'yue_Hans': '阿里特斯县'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionLTUKL = CountrySubdivision(
   alpha2: 'LT',
@@ -2248,6 +2309,7 @@ const countrySubdivisionLTUKL = CountrySubdivision(
     'yue_Hans': '卡赖佩达县'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionLTUKU = CountrySubdivision(
   alpha2: 'LT',
@@ -2324,6 +2386,7 @@ const countrySubdivisionLTUKU = CountrySubdivision(
     'yue_Hans': '考那斯县'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionLTUMR = CountrySubdivision(
   alpha2: 'LT',
@@ -2400,6 +2463,7 @@ const countrySubdivisionLTUMR = CountrySubdivision(
     'yue_Hans': '马丽汉普县'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionLTUPN = CountrySubdivision(
   alpha2: 'LT',
@@ -2477,6 +2541,7 @@ const countrySubdivisionLTUPN = CountrySubdivision(
     'yue_Hans': '宾拿法斯县'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionLTUSA = CountrySubdivision(
   alpha2: 'LT',
@@ -2553,6 +2618,7 @@ const countrySubdivisionLTUSA = CountrySubdivision(
     'yue_Hans': '斯奥利艾县'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionLTUTA = CountrySubdivision(
   alpha2: 'LT',
@@ -2630,6 +2696,7 @@ const countrySubdivisionLTUTA = CountrySubdivision(
     'yue_Hans': '陶拉格县'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionLTUTE = CountrySubdivision(
   alpha2: 'LT',
@@ -2706,6 +2773,7 @@ const countrySubdivisionLTUTE = CountrySubdivision(
     'yue_Hans': '透斯艾县'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionLTUUT = CountrySubdivision(
   alpha2: 'LT',
@@ -2783,6 +2851,7 @@ const countrySubdivisionLTUUT = CountrySubdivision(
     'yue_Hans': '乌天拿县'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionLTUVL = CountrySubdivision(
   alpha2: 'LT',
@@ -2861,4 +2930,5 @@ const countrySubdivisionLTUVL = CountrySubdivision(
     'yue_Hans': '非奥尼日斯县'
   },
   type: 'county',
+  comments: null,
 );

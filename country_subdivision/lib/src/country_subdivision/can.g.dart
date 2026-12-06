@@ -94,6 +94,7 @@ const countrySubdivisionCANAB = CountrySubdivision(
     'ps': 'آلبرتا'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCANBC = CountrySubdivision(
   alpha2: 'CA',
@@ -187,6 +188,7 @@ const countrySubdivisionCANBC = CountrySubdivision(
     'ps': 'برتانوي کولمبيا'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCANMB = CountrySubdivision(
   alpha2: 'CA',
@@ -279,6 +281,7 @@ const countrySubdivisionCANMB = CountrySubdivision(
     'so': 'Manitoba'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCANNB = CountrySubdivision(
   alpha2: 'CA',
@@ -369,6 +372,7 @@ const countrySubdivisionCANNB = CountrySubdivision(
     'ml': 'ന്യൂ ബ്രൺസ്വിക്ക്'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCANNL = CountrySubdivision(
   alpha2: 'CA',
@@ -462,6 +466,7 @@ const countrySubdivisionCANNL = CountrySubdivision(
     'ml': 'ന്യൂഫൗണ്ടൻലാൻഡ് ആന്റ് ലാബ്രഡോർ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCANNS = CountrySubdivision(
   alpha2: 'CA',
@@ -553,6 +558,7 @@ const countrySubdivisionCANNS = CountrySubdivision(
     'kk': 'Жаңа Шотландия'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCANNT = CountrySubdivision(
   alpha2: 'CA',
@@ -643,6 +649,7 @@ const countrySubdivisionCANNT = CountrySubdivision(
     'ml': 'നോർത്ത്വെസ്റ്റ് ടെറിറ്ററീസ്'
   },
   type: 'territory',
+  comments: null,
 );
 const countrySubdivisionCANNU = CountrySubdivision(
   alpha2: 'CA',
@@ -734,6 +741,7 @@ const countrySubdivisionCANNU = CountrySubdivision(
     'ky': 'Нунавуут'
   },
   type: 'territory',
+  comments: null,
 );
 const countrySubdivisionCANON = CountrySubdivision(
   alpha2: 'CA',
@@ -828,6 +836,7 @@ const countrySubdivisionCANON = CountrySubdivision(
     'ps': 'آنټاریو'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCANPE = CountrySubdivision(
   alpha2: 'CA',
@@ -919,6 +928,7 @@ const countrySubdivisionCANPE = CountrySubdivision(
     'so': 'Prince Edward Island'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCANQC = CountrySubdivision(
   alpha2: 'CA',
@@ -1017,6 +1027,7 @@ const countrySubdivisionCANQC = CountrySubdivision(
     'ky': 'Квебек (Аймак)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCANSK = CountrySubdivision(
   alpha2: 'CA',
@@ -1109,6 +1120,7 @@ const countrySubdivisionCANSK = CountrySubdivision(
     'so': 'Saskatchewan'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCANYT = CountrySubdivision(
   alpha2: 'CA',
@@ -1200,4 +1212,5 @@ const countrySubdivisionCANYT = CountrySubdivision(
     'ml': 'യൂക്കോൺ'
   },
   type: 'territory',
+  comments: null,
 );

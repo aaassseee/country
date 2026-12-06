@@ -71,6 +71,7 @@ const countrySubdivisionTKMA = CountrySubdivision(
     'he': 'מחוז אהאל'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTKMB = CountrySubdivision(
   alpha2: 'TM',
@@ -146,6 +147,7 @@ const countrySubdivisionTKMB = CountrySubdivision(
     'he': 'מחוז בלקן'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTKMD = CountrySubdivision(
   alpha2: 'TM',
@@ -218,6 +220,7 @@ const countrySubdivisionTKMD = CountrySubdivision(
     'th': 'จังหวัดดาโชกุซ'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTKML = CountrySubdivision(
   alpha2: 'TM',
@@ -279,6 +282,7 @@ const countrySubdivisionTKML = CountrySubdivision(
     'th': 'จังหวัดเลบัป'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTKMM = CountrySubdivision(
   alpha2: 'TM',
@@ -351,6 +355,7 @@ const countrySubdivisionTKMM = CountrySubdivision(
     'he': 'מחוז מרי'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTKMS = CountrySubdivision(
   alpha2: 'TM',
@@ -442,4 +447,5 @@ const countrySubdivisionTKMS = CountrySubdivision(
     'my': 'အက်ရှ်ဂါဘတ်မြို့'
   },
   type: 'capital_city',
+  comments: null,
 );

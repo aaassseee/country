@@ -73,6 +73,7 @@ const countrySubdivisionARMAG = CountrySubdivision(
     'ml': 'അരഗത്സോട്ൻ പ്രവിശ്യ'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionARMAR = CountrySubdivision(
   alpha2: 'AM',
@@ -152,6 +153,7 @@ const countrySubdivisionARMAR = CountrySubdivision(
     'yue_Hans': '亚拉拉特省'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionARMAV = CountrySubdivision(
   alpha2: 'AM',
@@ -232,6 +234,7 @@ const countrySubdivisionARMAV = CountrySubdivision(
     'yue_Hans': '亚马维省'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionARMER = CountrySubdivision(
   alpha2: 'AM',
@@ -330,6 +333,7 @@ const countrySubdivisionARMER = CountrySubdivision(
     'sd': 'يريوان'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionARMGR = CountrySubdivision(
   alpha2: 'AM',
@@ -404,6 +408,7 @@ const countrySubdivisionARMGR = CountrySubdivision(
     'yue_Hans': '格加古力省'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionARMKT = CountrySubdivision(
   alpha2: 'AM',
@@ -484,6 +489,7 @@ const countrySubdivisionARMKT = CountrySubdivision(
     'yue_Hans': '戈泰克省'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionARMLO = CountrySubdivision(
   alpha2: 'AM',
@@ -563,6 +569,7 @@ const countrySubdivisionARMLO = CountrySubdivision(
     'yue_Hans': '罗里省'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionARMSH = CountrySubdivision(
   alpha2: 'AM',
@@ -642,6 +649,7 @@ const countrySubdivisionARMSH = CountrySubdivision(
     'yue_Hans': '斯拉克省'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionARMSU = CountrySubdivision(
   alpha2: 'AM',
@@ -722,6 +730,7 @@ const countrySubdivisionARMSU = CountrySubdivision(
     'yue_Hans': '萧力省'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionARMTV = CountrySubdivision(
   alpha2: 'AM',
@@ -801,6 +810,7 @@ const countrySubdivisionARMTV = CountrySubdivision(
     'yue_Hans': '塔武殊省'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionARMVD = CountrySubdivision(
   alpha2: 'AM',
@@ -881,4 +891,5 @@ const countrySubdivisionARMVD = CountrySubdivision(
     'yue_Hans': '华约茨佐省'
   },
   type: 'region',
+  comments: null,
 );

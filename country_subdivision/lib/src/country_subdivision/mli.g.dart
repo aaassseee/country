@@ -64,6 +64,7 @@ const countrySubdivisionMLI1 = CountrySubdivision(
     'sw': 'Mkoa wa Kayes'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMLI10 = CountrySubdivision(
   alpha2: 'ML',
@@ -92,6 +93,7 @@ const countrySubdivisionMLI10 = CountrySubdivision(
     'th': 'แคว้นตาอูเดนี'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMLI2 = CountrySubdivision(
   alpha2: 'ML',
@@ -156,6 +158,7 @@ const countrySubdivisionMLI2 = CountrySubdivision(
     'sw': 'Mkoa wa Koulikoro'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMLI3 = CountrySubdivision(
   alpha2: 'ML',
@@ -221,6 +224,7 @@ const countrySubdivisionMLI3 = CountrySubdivision(
     'sw': 'Mkoa wa Sikasso'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMLI4 = CountrySubdivision(
   alpha2: 'ML',
@@ -283,6 +287,7 @@ const countrySubdivisionMLI4 = CountrySubdivision(
     'sw': 'Mkoa wa Segou'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMLI5 = CountrySubdivision(
   alpha2: 'ML',
@@ -348,6 +353,7 @@ const countrySubdivisionMLI5 = CountrySubdivision(
     'sw': 'Mkoa wa Mopti'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMLI6 = CountrySubdivision(
   alpha2: 'ML',
@@ -413,6 +419,7 @@ const countrySubdivisionMLI6 = CountrySubdivision(
     'sw': 'Mkoa wa Timbuktu'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMLI7 = CountrySubdivision(
   alpha2: 'ML',
@@ -478,6 +485,7 @@ const countrySubdivisionMLI7 = CountrySubdivision(
     'sw': 'Mkoa wa Gao'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMLI8 = CountrySubdivision(
   alpha2: 'ML',
@@ -544,6 +552,7 @@ const countrySubdivisionMLI8 = CountrySubdivision(
     'sw': 'Mkoa wa Kidal'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMLI9 = CountrySubdivision(
   alpha2: 'ML',
@@ -564,6 +573,7 @@ const countrySubdivisionMLI9 = CountrySubdivision(
     'th': 'แคว้นเมนากา'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMLIBKO = CountrySubdivision(
   alpha2: 'ML',
@@ -662,4 +672,5 @@ const countrySubdivisionMLIBKO = CountrySubdivision(
     'ps': 'باماکو'
   },
   type: 'district',
+  comments: null,
 );

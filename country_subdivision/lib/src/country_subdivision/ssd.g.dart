@@ -59,6 +59,7 @@ const countrySubdivisionSSDBN = CountrySubdivision(
     'zu': 'Northern Bahr el Ghazal'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSSDBW = CountrySubdivision(
   alpha2: 'SS',
@@ -118,6 +119,7 @@ const countrySubdivisionSSDBW = CountrySubdivision(
     'no': 'Western Bahr el Ghazal'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSSDEC = CountrySubdivision(
   alpha2: 'SS',
@@ -180,6 +182,7 @@ const countrySubdivisionSSDEC = CountrySubdivision(
     'no': 'Central Equatoria'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSSDEE = CountrySubdivision(
   alpha2: 'SS',
@@ -239,6 +242,7 @@ const countrySubdivisionSSDEE = CountrySubdivision(
     'no': 'Øst-Ekvatoria'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSSDEW = CountrySubdivision(
   alpha2: 'SS',
@@ -297,6 +301,7 @@ const countrySubdivisionSSDEW = CountrySubdivision(
     'no': 'Western Equatoria'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSSDJG = CountrySubdivision(
   alpha2: 'SS',
@@ -358,6 +363,7 @@ const countrySubdivisionSSDJG = CountrySubdivision(
     'hy': 'Ջոնգլեյ'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSSDLK = CountrySubdivision(
   alpha2: 'SS',
@@ -418,6 +424,7 @@ const countrySubdivisionSSDLK = CountrySubdivision(
     'no': 'Lakes'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSSDNU = CountrySubdivision(
   alpha2: 'SS',
@@ -480,6 +487,7 @@ const countrySubdivisionSSDNU = CountrySubdivision(
     'hr': 'Gornji Nil'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSSDUY = CountrySubdivision(
   alpha2: 'SS',
@@ -539,6 +547,7 @@ const countrySubdivisionSSDUY = CountrySubdivision(
     'no': 'Unity'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSSDWR = CountrySubdivision(
   alpha2: 'SS',
@@ -599,4 +608,5 @@ const countrySubdivisionSSDWR = CountrySubdivision(
     'no': 'Warrap'
   },
   type: 'state',
+  comments: null,
 );

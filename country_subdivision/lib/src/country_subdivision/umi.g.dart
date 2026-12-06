@@ -81,6 +81,7 @@ const countrySubdivisionUMI67 = CountrySubdivision(
     'bg': 'Атол Джонстън'
   },
   type: 'group_of_islands',
+  comments: null,
 );
 const countrySubdivisionUMI71 = CountrySubdivision(
   alpha2: 'UM',
@@ -170,6 +171,7 @@ const countrySubdivisionUMI71 = CountrySubdivision(
     'no': 'Midwayøyene'
   },
   type: 'group_of_islands',
+  comments: null,
 );
 const countrySubdivisionUMI76 = CountrySubdivision(
   alpha2: 'UM',
@@ -257,6 +259,7 @@ const countrySubdivisionUMI76 = CountrySubdivision(
     'no': 'Navassaøya'
   },
   type: 'group_of_islands',
+  comments: null,
 );
 const countrySubdivisionUMI79 = CountrySubdivision(
   alpha2: 'UM',
@@ -344,6 +347,7 @@ const countrySubdivisionUMI79 = CountrySubdivision(
     'sw': 'Kisiwa cha Wake'
   },
   type: 'group_of_islands',
+  comments: null,
 );
 const countrySubdivisionUMI81 = CountrySubdivision(
   alpha2: 'UM',
@@ -429,6 +433,7 @@ const countrySubdivisionUMI81 = CountrySubdivision(
     'bg': 'Бейкър (остров)'
   },
   type: 'group_of_islands',
+  comments: null,
 );
 const countrySubdivisionUMI84 = CountrySubdivision(
   alpha2: 'UM',
@@ -514,6 +519,7 @@ const countrySubdivisionUMI84 = CountrySubdivision(
     'bg': 'Хауланд (остров)'
   },
   type: 'group_of_islands',
+  comments: null,
 );
 const countrySubdivisionUMI86 = CountrySubdivision(
   alpha2: 'UM',
@@ -599,6 +605,7 @@ const countrySubdivisionUMI86 = CountrySubdivision(
     'no': 'Jarvisøya'
   },
   type: 'group_of_islands',
+  comments: null,
 );
 const countrySubdivisionUMI89 = CountrySubdivision(
   alpha2: 'UM',
@@ -682,6 +689,7 @@ const countrySubdivisionUMI89 = CountrySubdivision(
     'no': 'Kingman Reef'
   },
   type: 'group_of_islands',
+  comments: null,
 );
 const countrySubdivisionUMI95 = CountrySubdivision(
   alpha2: 'UM',
@@ -761,4 +769,5 @@ const countrySubdivisionUMI95 = CountrySubdivision(
     'no': 'Palmyra Atoll'
   },
   type: 'group_of_islands',
+  comments: null,
 );

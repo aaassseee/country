@@ -57,6 +57,7 @@ const countrySubdivisionKWTAH = CountrySubdivision(
     'he': 'אל-אחמדי'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionKWTFA = CountrySubdivision(
   alpha2: 'KW',
@@ -115,6 +116,7 @@ const countrySubdivisionKWTFA = CountrySubdivision(
     'no': 'Al Farwaniyah'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionKWTHA = CountrySubdivision(
   alpha2: 'KW',
@@ -173,6 +175,7 @@ const countrySubdivisionKWTHA = CountrySubdivision(
     'no': 'Hawalli'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionKWTJA = CountrySubdivision(
   alpha2: 'KW',
@@ -215,6 +218,7 @@ const countrySubdivisionKWTJA = CountrySubdivision(
     'ta': 'அல் ஜஹ்ரா ஆளுநரகம்'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionKWTKU = CountrySubdivision(
   alpha2: 'KW',
@@ -262,6 +266,7 @@ const countrySubdivisionKWTKU = CountrySubdivision(
     'ta': 'தலைநகர ஆளுநரகம்'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionKWTMU = CountrySubdivision(
   alpha2: 'KW',
@@ -320,4 +325,5 @@ const countrySubdivisionKWTMU = CountrySubdivision(
     'no': 'Mubarak Al-Kabeer'
   },
   type: 'governorate',
+  comments: null,
 );

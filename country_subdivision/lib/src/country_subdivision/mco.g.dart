@@ -30,6 +30,7 @@ const countrySubdivisionMCOCL = CountrySubdivision(
     'ja': 'ラ・コル'
   },
   type: 'quarter',
+  comments: null,
 );
 const countrySubdivisionMCOCO = CountrySubdivision(
   alpha2: 'MC',
@@ -73,6 +74,7 @@ const countrySubdivisionMCOCO = CountrySubdivision(
     'th': 'ลากงดามีน'
   },
   type: 'quarter',
+  comments: null,
 );
 const countrySubdivisionMCOFO = CountrySubdivision(
   alpha2: 'MC',
@@ -117,6 +119,7 @@ const countrySubdivisionMCOFO = CountrySubdivision(
     'th': 'ฟงวีแยย์'
   },
   type: 'quarter',
+  comments: null,
 );
 const countrySubdivisionMCOGA = CountrySubdivision(
   alpha2: 'MC',
@@ -127,6 +130,7 @@ const countrySubdivisionMCOGA = CountrySubdivision(
   geo: null,
   translations: {'en': 'La Gare', 'ccp': '𑄣 𑄉𑄢𑄬', 'ru': 'Ла Га'},
   type: 'quarter',
+  comments: null,
 );
 const countrySubdivisionMCOJE = CountrySubdivision(
   alpha2: 'MC',
@@ -151,6 +155,7 @@ const countrySubdivisionMCOJE = CountrySubdivision(
     'th': 'ฌาร์แด็งแอกซอติก'
   },
   type: 'quarter',
+  comments: null,
 );
 const countrySubdivisionMCOLA = CountrySubdivision(
   alpha2: 'MC',
@@ -183,6 +188,7 @@ const countrySubdivisionMCOLA = CountrySubdivision(
     'th': 'ลาร์วอโต'
   },
   type: 'quarter',
+  comments: null,
 );
 const countrySubdivisionMCOMA = CountrySubdivision(
   alpha2: 'MC',
@@ -198,6 +204,7 @@ const countrySubdivisionMCOMA = CountrySubdivision(
     'ru': 'Мальбуке'
   },
   type: 'quarter',
+  comments: null,
 );
 const countrySubdivisionMCOMC = CountrySubdivision(
   alpha2: 'MC',
@@ -274,6 +281,7 @@ const countrySubdivisionMCOMC = CountrySubdivision(
     'th': 'มงเต-การ์โล'
   },
   type: 'quarter',
+  comments: null,
 );
 const countrySubdivisionMCOMG = CountrySubdivision(
   alpha2: 'MC',
@@ -306,6 +314,7 @@ const countrySubdivisionMCOMG = CountrySubdivision(
     'th': 'เลมอเนอแกตี'
   },
   type: 'quarter',
+  comments: null,
 );
 const countrySubdivisionMCOMO = CountrySubdivision(
   alpha2: 'MC',
@@ -355,6 +364,7 @@ const countrySubdivisionMCOMO = CountrySubdivision(
     'th': 'มอนาโก-วีล'
   },
   type: 'quarter',
+  comments: null,
 );
 const countrySubdivisionMCOMU = CountrySubdivision(
   alpha2: 'MC',
@@ -371,6 +381,7 @@ const countrySubdivisionMCOMU = CountrySubdivision(
     'ru': 'Молин'
   },
   type: 'quarter',
+  comments: null,
 );
 const countrySubdivisionMCOPH = CountrySubdivision(
   alpha2: 'MC',
@@ -394,6 +405,7 @@ const countrySubdivisionMCOPH = CountrySubdivision(
     'ru': 'Порт Геркулес'
   },
   type: 'quarter',
+  comments: null,
 );
 const countrySubdivisionMCOSD = CountrySubdivision(
   alpha2: 'MC',
@@ -415,6 +427,7 @@ const countrySubdivisionMCOSD = CountrySubdivision(
     'ru': 'Санте-Девоте'
   },
   type: 'quarter',
+  comments: null,
 );
 const countrySubdivisionMCOSO = CountrySubdivision(
   alpha2: 'MC',
@@ -429,6 +442,7 @@ const countrySubdivisionMCOSO = CountrySubdivision(
     'fr': 'La Source'
   },
   type: 'quarter',
+  comments: null,
 );
 const countrySubdivisionMCOSP = CountrySubdivision(
   alpha2: 'MC',
@@ -444,6 +458,7 @@ const countrySubdivisionMCOSP = CountrySubdivision(
     'ru': 'Спилаге'
   },
   type: 'quarter',
+  comments: null,
 );
 const countrySubdivisionMCOSR = CountrySubdivision(
   alpha2: 'MC',
@@ -472,6 +487,7 @@ const countrySubdivisionMCOSR = CountrySubdivision(
     'az': 'Sen-Roman'
   },
   type: 'quarter',
+  comments: null,
 );
 const countrySubdivisionMCOVR = CountrySubdivision(
   alpha2: 'MC',
@@ -488,4 +504,5 @@ const countrySubdivisionMCOVR = CountrySubdivision(
     'ru': 'Валлон де ла Роус'
   },
   type: 'quarter',
+  comments: null,
 );

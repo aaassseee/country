@@ -86,6 +86,7 @@ const countrySubdivisionBRAAC = CountrySubdivision(
     'hy': 'Ակրի'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionBRAAL = CountrySubdivision(
   alpha2: 'BR',
@@ -174,6 +175,7 @@ const countrySubdivisionBRAAL = CountrySubdivision(
     'yo_BJ': 'Alagoas'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionBRAAM = CountrySubdivision(
   alpha2: 'BR',
@@ -260,6 +262,7 @@ const countrySubdivisionBRAAM = CountrySubdivision(
     'yo_BJ': 'Amazonas'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionBRAAP = CountrySubdivision(
   alpha2: 'BR',
@@ -345,6 +348,7 @@ const countrySubdivisionBRAAP = CountrySubdivision(
     'uz': 'Amapá'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionBRABA = CountrySubdivision(
   alpha2: 'BR',
@@ -435,6 +439,7 @@ const countrySubdivisionBRABA = CountrySubdivision(
     'ps': 'باهيا'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionBRACE = CountrySubdivision(
   alpha2: 'BR',
@@ -521,6 +526,7 @@ const countrySubdivisionBRACE = CountrySubdivision(
     'hy': 'Սեարա'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionBRADF = CountrySubdivision(
   alpha2: 'BR',
@@ -604,6 +610,7 @@ const countrySubdivisionBRADF = CountrySubdivision(
     'sw': 'Distrito Federal (Brazil)'
   },
   type: 'federal_district',
+  comments: null,
 );
 const countrySubdivisionBRAES = CountrySubdivision(
   alpha2: 'BR',
@@ -688,6 +695,7 @@ const countrySubdivisionBRAES = CountrySubdivision(
     'yo_BJ': 'Espírito Santo'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionBRAGO = CountrySubdivision(
   alpha2: 'BR',
@@ -772,6 +780,7 @@ const countrySubdivisionBRAGO = CountrySubdivision(
     'yo_BJ': 'Goiás'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionBRAMA = CountrySubdivision(
   alpha2: 'BR',
@@ -857,6 +866,7 @@ const countrySubdivisionBRAMA = CountrySubdivision(
     'yo_BJ': 'Maranhão'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionBRAMG = CountrySubdivision(
   alpha2: 'BR',
@@ -944,6 +954,7 @@ const countrySubdivisionBRAMG = CountrySubdivision(
     'yo_BJ': 'Minas Gerais'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionBRAMS = CountrySubdivision(
   alpha2: 'BR',
@@ -1029,6 +1040,7 @@ const countrySubdivisionBRAMS = CountrySubdivision(
     'yo_BJ': 'Mato Grosso do Sul'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionBRAMT = CountrySubdivision(
   alpha2: 'BR',
@@ -1114,6 +1126,7 @@ const countrySubdivisionBRAMT = CountrySubdivision(
     'yo_BJ': 'Mato Grosso'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionBRAPA = CountrySubdivision(
   alpha2: 'BR',
@@ -1201,6 +1214,7 @@ const countrySubdivisionBRAPA = CountrySubdivision(
     'ml': 'പാര (ബ്രസീൽ)'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionBRAPB = CountrySubdivision(
   alpha2: 'BR',
@@ -1287,6 +1301,7 @@ const countrySubdivisionBRAPB = CountrySubdivision(
     'yo_BJ': 'Paraíba'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionBRAPE = CountrySubdivision(
   alpha2: 'BR',
@@ -1375,6 +1390,7 @@ const countrySubdivisionBRAPE = CountrySubdivision(
     'yo_BJ': 'Pernambuco'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionBRAPI = CountrySubdivision(
   alpha2: 'BR',
@@ -1461,6 +1477,7 @@ const countrySubdivisionBRAPI = CountrySubdivision(
     'yo_BJ': 'Piauí'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionBRAPR = CountrySubdivision(
   alpha2: 'BR',
@@ -1547,6 +1564,7 @@ const countrySubdivisionBRAPR = CountrySubdivision(
     'ml': 'പരാന'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionBRARJ = CountrySubdivision(
   alpha2: 'BR',
@@ -1626,6 +1644,7 @@ const countrySubdivisionBRARJ = CountrySubdivision(
     'no': 'Rio de Janeiro'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionBRARN = CountrySubdivision(
   alpha2: 'BR',
@@ -1713,6 +1732,7 @@ const countrySubdivisionBRARN = CountrySubdivision(
     'kk': 'Риу-Гранди-ду-Норти'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionBRARO = CountrySubdivision(
   alpha2: 'BR',
@@ -1797,6 +1817,7 @@ const countrySubdivisionBRARO = CountrySubdivision(
     'yo_BJ': 'Rondônia'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionBRARR = CountrySubdivision(
   alpha2: 'BR',
@@ -1884,6 +1905,7 @@ const countrySubdivisionBRARR = CountrySubdivision(
     'hy': 'Ռորայմա'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionBRARS = CountrySubdivision(
   alpha2: 'BR',
@@ -1976,6 +1998,7 @@ const countrySubdivisionBRARS = CountrySubdivision(
     'yo_BJ': 'Rio Grande do Sul'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionBRASC = CountrySubdivision(
   alpha2: 'BR',
@@ -2062,6 +2085,7 @@ const countrySubdivisionBRASC = CountrySubdivision(
     'yo_BJ': 'Santa Catarina'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionBRASE = CountrySubdivision(
   alpha2: 'BR',
@@ -2148,6 +2172,7 @@ const countrySubdivisionBRASE = CountrySubdivision(
     'yo_BJ': 'Sergipe'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionBRASP = CountrySubdivision(
   alpha2: 'BR',
@@ -2238,6 +2263,7 @@ const countrySubdivisionBRASP = CountrySubdivision(
     'my': 'ဆောပိုလိုမြို့'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionBRATO = CountrySubdivision(
   alpha2: 'BR',
@@ -2323,4 +2349,5 @@ const countrySubdivisionBRATO = CountrySubdivision(
     'hy': 'Տոկանտինս'
   },
   type: 'state',
+  comments: null,
 );

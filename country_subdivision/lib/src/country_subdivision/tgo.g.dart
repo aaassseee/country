@@ -60,6 +60,7 @@ const countrySubdivisionTGOC = CountrySubdivision(
     'sw': 'Mkoa wa Kati, Togo'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTGOK = CountrySubdivision(
   alpha2: 'TG',
@@ -122,6 +123,7 @@ const countrySubdivisionTGOK = CountrySubdivision(
     'sw': 'Mkoa wa Kara, Togo'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTGOM = CountrySubdivision(
   alpha2: 'TG',
@@ -185,6 +187,7 @@ const countrySubdivisionTGOM = CountrySubdivision(
     'sw': 'Mkoa wa Maritime, Togo'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTGOP = CountrySubdivision(
   alpha2: 'TG',
@@ -245,6 +248,7 @@ const countrySubdivisionTGOP = CountrySubdivision(
     'sw': 'Mkoa wa Plateaux, Togo'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTGOS = CountrySubdivision(
   alpha2: 'TG',
@@ -306,4 +310,5 @@ const countrySubdivisionTGOS = CountrySubdivision(
     'sw': 'Mkoa wa Savanes, Togo'
   },
   type: 'region',
+  comments: null,
 );

@@ -75,6 +75,7 @@ const countrySubdivisionROUAB = CountrySubdivision(
     'az': 'Alba (judets)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUAG = CountrySubdivision(
   alpha2: 'RO',
@@ -152,6 +153,7 @@ const countrySubdivisionROUAG = CountrySubdivision(
     'hy': 'Արջեշ'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUAR = CountrySubdivision(
   alpha2: 'RO',
@@ -229,6 +231,7 @@ const countrySubdivisionROUAR = CountrySubdivision(
     'cy': 'Sir Arad'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUB = CountrySubdivision(
   alpha2: 'RO',
@@ -336,6 +339,7 @@ const countrySubdivisionROUB = CountrySubdivision(
     'ha_NE': 'Bukarest'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionROUBC = CountrySubdivision(
   alpha2: 'RO',
@@ -407,6 +411,7 @@ const countrySubdivisionROUBC = CountrySubdivision(
     'th': 'เทศมณฑลบาเกิว'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUBH = CountrySubdivision(
   alpha2: 'RO',
@@ -484,6 +489,7 @@ const countrySubdivisionROUBH = CountrySubdivision(
     'cy': 'Sir Bihor'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUBN = CountrySubdivision(
   alpha2: 'RO',
@@ -561,6 +567,7 @@ const countrySubdivisionROUBN = CountrySubdivision(
     'cy': 'Sir Bistrița-Năsăud'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUBR = CountrySubdivision(
   alpha2: 'RO',
@@ -636,6 +643,7 @@ const countrySubdivisionROUBR = CountrySubdivision(
     'eu': 'Brăila konderria'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUBT = CountrySubdivision(
   alpha2: 'RO',
@@ -715,6 +723,7 @@ const countrySubdivisionROUBT = CountrySubdivision(
     'eu': 'Botoşani konderria'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUBV = CountrySubdivision(
   alpha2: 'RO',
@@ -792,6 +801,7 @@ const countrySubdivisionROUBV = CountrySubdivision(
     'he': 'בראשוב'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUBZ = CountrySubdivision(
   alpha2: 'RO',
@@ -868,6 +878,7 @@ const countrySubdivisionROUBZ = CountrySubdivision(
     'ga': 'Contae Buzău'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUCJ = CountrySubdivision(
   alpha2: 'RO',
@@ -945,6 +956,7 @@ const countrySubdivisionROUCJ = CountrySubdivision(
     'hy': 'Կլուժ'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUCL = CountrySubdivision(
   alpha2: 'RO',
@@ -1020,6 +1032,7 @@ const countrySubdivisionROUCL = CountrySubdivision(
     'eu': 'Călăraşi konderria'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUCS = CountrySubdivision(
   alpha2: 'RO',
@@ -1095,6 +1108,7 @@ const countrySubdivisionROUCS = CountrySubdivision(
     'eu': 'Caraş-Severin konderria'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUCT = CountrySubdivision(
   alpha2: 'RO',
@@ -1171,6 +1185,7 @@ const countrySubdivisionROUCT = CountrySubdivision(
     'he': 'מחוז קונסטנצה'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUCV = CountrySubdivision(
   alpha2: 'RO',
@@ -1245,6 +1260,7 @@ const countrySubdivisionROUCV = CountrySubdivision(
     'he': 'קובאסנה (מחוז)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUDB = CountrySubdivision(
   alpha2: 'RO',
@@ -1320,6 +1336,7 @@ const countrySubdivisionROUDB = CountrySubdivision(
     'eu': 'Dâmboviţa konderria'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUDJ = CountrySubdivision(
   alpha2: 'RO',
@@ -1395,6 +1412,7 @@ const countrySubdivisionROUDJ = CountrySubdivision(
     'eu': 'Dolj konderria'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUGJ = CountrySubdivision(
   alpha2: 'RO',
@@ -1470,6 +1488,7 @@ const countrySubdivisionROUGJ = CountrySubdivision(
     'eu': 'Gorj konderria'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUGL = CountrySubdivision(
   alpha2: 'RO',
@@ -1545,6 +1564,7 @@ const countrySubdivisionROUGL = CountrySubdivision(
     'eu': 'Galaţi konderria'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUGR = CountrySubdivision(
   alpha2: 'RO',
@@ -1620,6 +1640,7 @@ const countrySubdivisionROUGR = CountrySubdivision(
     'mk': 'Џурџу'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUHD = CountrySubdivision(
   alpha2: 'RO',
@@ -1695,6 +1716,7 @@ const countrySubdivisionROUHD = CountrySubdivision(
     'hy': 'Հունեդոարա'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUHR = CountrySubdivision(
   alpha2: 'RO',
@@ -1769,6 +1791,7 @@ const countrySubdivisionROUHR = CountrySubdivision(
     'eu': 'Harghita konderria'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUIF = CountrySubdivision(
   alpha2: 'RO',
@@ -1843,6 +1866,7 @@ const countrySubdivisionROUIF = CountrySubdivision(
     'he': 'מחוז אילפוב'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUIL = CountrySubdivision(
   alpha2: 'RO',
@@ -1916,6 +1940,7 @@ const countrySubdivisionROUIL = CountrySubdivision(
     'eu': 'Ialomiţa konderria'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUIS = CountrySubdivision(
   alpha2: 'RO',
@@ -1993,6 +2018,7 @@ const countrySubdivisionROUIS = CountrySubdivision(
     'hy': 'Յասի շրջան'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUMH = CountrySubdivision(
   alpha2: 'RO',
@@ -2067,6 +2093,7 @@ const countrySubdivisionROUMH = CountrySubdivision(
     'eu': 'Mehedinţi konderria'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUMM = CountrySubdivision(
   alpha2: 'RO',
@@ -2136,6 +2163,7 @@ const countrySubdivisionROUMM = CountrySubdivision(
     'th': 'เทศมณฑลมารามูเรช'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUMS = CountrySubdivision(
   alpha2: 'RO',
@@ -2210,6 +2238,7 @@ const countrySubdivisionROUMS = CountrySubdivision(
     'hy': 'Մուրեշ'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUNT = CountrySubdivision(
   alpha2: 'RO',
@@ -2287,6 +2316,7 @@ const countrySubdivisionROUNT = CountrySubdivision(
     'mk': 'Њамц'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUOT = CountrySubdivision(
   alpha2: 'RO',
@@ -2360,6 +2390,7 @@ const countrySubdivisionROUOT = CountrySubdivision(
     'eu': 'Olt konderria'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUPH = CountrySubdivision(
   alpha2: 'RO',
@@ -2433,6 +2464,7 @@ const countrySubdivisionROUPH = CountrySubdivision(
     'eu': 'Prahova konderria'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUSB = CountrySubdivision(
   alpha2: 'RO',
@@ -2510,6 +2542,7 @@ const countrySubdivisionROUSB = CountrySubdivision(
     'hy': 'Սիբիու'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUSJ = CountrySubdivision(
   alpha2: 'RO',
@@ -2584,6 +2617,7 @@ const countrySubdivisionROUSJ = CountrySubdivision(
     'eu': 'Sălaj konderria'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUSM = CountrySubdivision(
   alpha2: 'RO',
@@ -2659,6 +2693,7 @@ const countrySubdivisionROUSM = CountrySubdivision(
     'eu': 'Satu Mare konderria'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUSV = CountrySubdivision(
   alpha2: 'RO',
@@ -2737,6 +2772,7 @@ const countrySubdivisionROUSV = CountrySubdivision(
     'sl': 'Okrožje Suceava'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUTL = CountrySubdivision(
   alpha2: 'RO',
@@ -2814,6 +2850,7 @@ const countrySubdivisionROUTL = CountrySubdivision(
     'sl': 'okrožje Tulcea'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUTM = CountrySubdivision(
   alpha2: 'RO',
@@ -2891,6 +2928,7 @@ const countrySubdivisionROUTM = CountrySubdivision(
     'hy': 'Տիմիշ'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUTR = CountrySubdivision(
   alpha2: 'RO',
@@ -2965,6 +3003,7 @@ const countrySubdivisionROUTR = CountrySubdivision(
     'eu': 'Teleorman konderria'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUVL = CountrySubdivision(
   alpha2: 'RO',
@@ -3041,6 +3080,7 @@ const countrySubdivisionROUVL = CountrySubdivision(
     'hy': 'Վիլչա'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUVN = CountrySubdivision(
   alpha2: 'RO',
@@ -3116,6 +3156,7 @@ const countrySubdivisionROUVN = CountrySubdivision(
     'he': 'מחוז ורנצ׳אה'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionROUVS = CountrySubdivision(
   alpha2: 'RO',
@@ -3192,4 +3233,5 @@ const countrySubdivisionROUVS = CountrySubdivision(
     'eu': 'Vaslui konderria'
   },
   type: 'department',
+  comments: null,
 );

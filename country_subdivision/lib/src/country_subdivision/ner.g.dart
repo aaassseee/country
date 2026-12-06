@@ -61,6 +61,7 @@ const countrySubdivisionNER1 = CountrySubdivision(
     'fa': 'منطقه آگادز'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNER2 = CountrySubdivision(
   alpha2: 'NE',
@@ -123,6 +124,7 @@ const countrySubdivisionNER2 = CountrySubdivision(
     'fa': 'ناحیه دیفا'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNER3 = CountrySubdivision(
   alpha2: 'NE',
@@ -185,6 +187,7 @@ const countrySubdivisionNER3 = CountrySubdivision(
     'fa': 'ناحیه دوسو'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNER4 = CountrySubdivision(
   alpha2: 'NE',
@@ -247,6 +250,7 @@ const countrySubdivisionNER4 = CountrySubdivision(
     'fa': 'ناحیه مارادی'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNER5 = CountrySubdivision(
   alpha2: 'NE',
@@ -309,6 +313,7 @@ const countrySubdivisionNER5 = CountrySubdivision(
     'fa': 'ناحیه تاهوآ'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNER6 = CountrySubdivision(
   alpha2: 'NE',
@@ -371,6 +376,7 @@ const countrySubdivisionNER6 = CountrySubdivision(
     'fa': 'ناحیه تیلابری'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNER7 = CountrySubdivision(
   alpha2: 'NE',
@@ -432,6 +438,7 @@ const countrySubdivisionNER7 = CountrySubdivision(
     'ca': 'Zinder'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNER8 = CountrySubdivision(
   alpha2: 'NE',
@@ -530,4 +537,5 @@ const countrySubdivisionNER8 = CountrySubdivision(
     'ps': 'نیامی'
   },
   type: 'urban_community',
+  comments: null,
 );

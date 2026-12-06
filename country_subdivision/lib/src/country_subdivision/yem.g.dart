@@ -65,6 +65,7 @@ const countrySubdivisionYEMAB = CountrySubdivision(
     'no': 'Abyan'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionYEMAD = CountrySubdivision(
   alpha2: 'YE',
@@ -114,6 +115,7 @@ const countrySubdivisionYEMAD = CountrySubdivision(
     'th': 'เขตผู้ว่าการเอเดน'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionYEMAM = CountrySubdivision(
   alpha2: 'YE',
@@ -175,6 +177,7 @@ const countrySubdivisionYEMAM = CountrySubdivision(
     'az': 'Amran mühafazası'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionYEMBA = CountrySubdivision(
   alpha2: 'YE',
@@ -239,6 +242,7 @@ const countrySubdivisionYEMBA = CountrySubdivision(
     'no': 'Al Bayda’'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionYEMDA = CountrySubdivision(
   alpha2: 'YE',
@@ -304,6 +308,7 @@ const countrySubdivisionYEMDA = CountrySubdivision(
     'kk': 'Әз-Зали'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionYEMDH = CountrySubdivision(
   alpha2: 'YE',
@@ -369,6 +374,7 @@ const countrySubdivisionYEMDH = CountrySubdivision(
     'no': 'Dhamar'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionYEMHD = CountrySubdivision(
   alpha2: 'YE',
@@ -435,6 +441,7 @@ const countrySubdivisionYEMHD = CountrySubdivision(
     'cs': 'Guvernorát Hadramaut'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionYEMHJ = CountrySubdivision(
   alpha2: 'YE',
@@ -501,6 +508,7 @@ const countrySubdivisionYEMHJ = CountrySubdivision(
     'no': 'Hajjah'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionYEMHU = CountrySubdivision(
   alpha2: 'YE',
@@ -573,6 +581,7 @@ const countrySubdivisionYEMHU = CountrySubdivision(
     'no': 'Al Huaydah'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionYEMIB = CountrySubdivision(
   alpha2: 'YE',
@@ -639,6 +648,7 @@ const countrySubdivisionYEMIB = CountrySubdivision(
     'no': 'Ibb'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionYEMJA = CountrySubdivision(
   alpha2: 'YE',
@@ -706,6 +716,7 @@ const countrySubdivisionYEMJA = CountrySubdivision(
     'no': 'Al Jawf'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionYEMLA = CountrySubdivision(
   alpha2: 'YE',
@@ -756,6 +767,7 @@ const countrySubdivisionYEMLA = CountrySubdivision(
     'th': 'เขตผู้ว่าการละฮิจญ์'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionYEMMA = CountrySubdivision(
   alpha2: 'YE',
@@ -820,6 +832,7 @@ const countrySubdivisionYEMMA = CountrySubdivision(
     'no': 'Ma’rib'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionYEMMR = CountrySubdivision(
   alpha2: 'YE',
@@ -887,6 +900,7 @@ const countrySubdivisionYEMMR = CountrySubdivision(
     'ml': 'അൽ മഹ്രഹ് സംസ്ഥാനം'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionYEMMW = CountrySubdivision(
   alpha2: 'YE',
@@ -952,6 +966,7 @@ const countrySubdivisionYEMMW = CountrySubdivision(
     'no': 'Al Mahwit'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionYEMRA = CountrySubdivision(
   alpha2: 'YE',
@@ -1010,6 +1025,7 @@ const countrySubdivisionYEMRA = CountrySubdivision(
     'no': 'Raymah'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionYEMSA = CountrySubdivision(
   alpha2: 'YE',
@@ -1100,6 +1116,7 @@ const countrySubdivisionYEMSA = CountrySubdivision(
     'yo_BJ': 'Sana’a'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionYEMSD = CountrySubdivision(
   alpha2: 'YE',
@@ -1165,6 +1182,7 @@ const countrySubdivisionYEMSD = CountrySubdivision(
     'no': 'Sa’dah'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionYEMSH = CountrySubdivision(
   alpha2: 'YE',
@@ -1233,6 +1251,7 @@ const countrySubdivisionYEMSH = CountrySubdivision(
     'az': 'Şəbva mühafəzəsi'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionYEMSN = CountrySubdivision(
   alpha2: 'YE',
@@ -1286,6 +1305,7 @@ const countrySubdivisionYEMSN = CountrySubdivision(
     'th': 'เขตผู้ว่าการซานา'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionYEMSU = CountrySubdivision(
   alpha2: 'YE',
@@ -1313,6 +1333,7 @@ const countrySubdivisionYEMSU = CountrySubdivision(
     'uk': 'Сокотра (мухафаза)'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionYEMTA = CountrySubdivision(
   alpha2: 'YE',
@@ -1381,4 +1402,5 @@ const countrySubdivisionYEMTA = CountrySubdivision(
     'kk': 'Тағиз'
   },
   type: 'governorate',
+  comments: null,
 );

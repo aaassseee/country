@@ -80,6 +80,7 @@ const countrySubdivisionEGYALX = CountrySubdivision(
     'zu': 'Alexandria Governorate'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYASN = CountrySubdivision(
   alpha2: 'EG',
@@ -143,6 +144,7 @@ const countrySubdivisionEGYASN = CountrySubdivision(
     'yue_Hans': '阿斯旺省'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYAST = CountrySubdivision(
   alpha2: 'EG',
@@ -215,6 +217,7 @@ const countrySubdivisionEGYAST = CountrySubdivision(
     'yue_Hans': '艾斯尤特省'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYBA = CountrySubdivision(
   alpha2: 'EG',
@@ -286,6 +289,7 @@ const countrySubdivisionEGYBA = CountrySubdivision(
     'mk': 'Црвено Море (област)'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYBH = CountrySubdivision(
   alpha2: 'EG',
@@ -358,6 +362,7 @@ const countrySubdivisionEGYBH = CountrySubdivision(
     'az': 'əl-Büheyrə mühafəzəsi'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYBNS = CountrySubdivision(
   alpha2: 'EG',
@@ -428,6 +433,7 @@ const countrySubdivisionEGYBNS = CountrySubdivision(
     'mk': 'Бени Суејф (област)'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYC = CountrySubdivision(
   alpha2: 'EG',
@@ -507,6 +513,7 @@ const countrySubdivisionEGYC = CountrySubdivision(
     'ga': 'Gobharnóireacht Chaireo'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYDK = CountrySubdivision(
   alpha2: 'EG',
@@ -574,6 +581,7 @@ const countrySubdivisionEGYDK = CountrySubdivision(
     'az': 'əd-Dəqəhliyyə mühafəzəsi'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYDT = CountrySubdivision(
   alpha2: 'EG',
@@ -641,6 +649,7 @@ const countrySubdivisionEGYDT = CountrySubdivision(
     'he': 'דמיאט'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYFYM = CountrySubdivision(
   alpha2: 'EG',
@@ -698,6 +707,7 @@ const countrySubdivisionEGYFYM = CountrySubdivision(
     'th': 'เขตผู้ว่าการอัลฟัยยูม'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYGH = CountrySubdivision(
   alpha2: 'EG',
@@ -768,6 +778,7 @@ const countrySubdivisionEGYGH = CountrySubdivision(
     'hu': 'Gharbijja'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYGZ = CountrySubdivision(
   alpha2: 'EG',
@@ -848,6 +859,7 @@ const countrySubdivisionEGYGZ = CountrySubdivision(
     'az': 'əl-Cizə mühafəzəsi'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYIS = CountrySubdivision(
   alpha2: 'EG',
@@ -922,6 +934,7 @@ const countrySubdivisionEGYIS = CountrySubdivision(
     'mk': 'Исмаилија (област)'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYJS = CountrySubdivision(
   alpha2: 'EG',
@@ -993,6 +1006,7 @@ const countrySubdivisionEGYJS = CountrySubdivision(
     'az': 'Cənubi Sina mühafəzəsi'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYKB = CountrySubdivision(
   alpha2: 'EG',
@@ -1060,6 +1074,7 @@ const countrySubdivisionEGYKB = CountrySubdivision(
     'hy': 'Քալյուբիա'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYKFS = CountrySubdivision(
   alpha2: 'EG',
@@ -1127,6 +1142,7 @@ const countrySubdivisionEGYKFS = CountrySubdivision(
     'az': 'Kəfr əş-Şeyx mühafəzəsi'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYKN = CountrySubdivision(
   alpha2: 'EG',
@@ -1195,6 +1211,7 @@ const countrySubdivisionEGYKN = CountrySubdivision(
     'az': 'Qina mühafəzəsi'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYLX = CountrySubdivision(
   alpha2: 'EG',
@@ -1255,6 +1272,7 @@ const countrySubdivisionEGYLX = CountrySubdivision(
     'th': 'เขตผู้ว่าการลักซอร์'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYMN = CountrySubdivision(
   alpha2: 'EG',
@@ -1324,6 +1342,7 @@ const countrySubdivisionEGYMN = CountrySubdivision(
     'az': 'əl-Minya mühafəzəsi'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYMNF = CountrySubdivision(
   alpha2: 'EG',
@@ -1392,6 +1411,7 @@ const countrySubdivisionEGYMNF = CountrySubdivision(
     'az': 'əl-Minufiyyə mühafəzəsi'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYMT = CountrySubdivision(
   alpha2: 'EG',
@@ -1461,6 +1481,7 @@ const countrySubdivisionEGYMT = CountrySubdivision(
     'az': 'Mətruh mühafəzəsi'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYPTS = CountrySubdivision(
   alpha2: 'EG',
@@ -1528,6 +1549,7 @@ const countrySubdivisionEGYPTS = CountrySubdivision(
     'uz': 'Port Said Gubernatorligi'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYSHG = CountrySubdivision(
   alpha2: 'EG',
@@ -1596,6 +1618,7 @@ const countrySubdivisionEGYSHG = CountrySubdivision(
     'az': 'Sövhac mühafəzəsi'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYSHR = CountrySubdivision(
   alpha2: 'EG',
@@ -1663,6 +1686,7 @@ const countrySubdivisionEGYSHR = CountrySubdivision(
     'az': 'əş-Şərqiyyə mühafəzəsi'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYSIN = CountrySubdivision(
   alpha2: 'EG',
@@ -1737,6 +1761,7 @@ const countrySubdivisionEGYSIN = CountrySubdivision(
     'az': 'Şimali Sina mühafəzəsi'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYSUZ = CountrySubdivision(
   alpha2: 'EG',
@@ -1806,6 +1831,7 @@ const countrySubdivisionEGYSUZ = CountrySubdivision(
     'mk': 'Суец (област)'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionEGYWAD = CountrySubdivision(
   alpha2: 'EG',
@@ -1875,4 +1901,5 @@ const countrySubdivisionEGYWAD = CountrySubdivision(
     'az': 'Yeni Vadi mühafəzəsi'
   },
   type: 'governorate',
+  comments: null,
 );

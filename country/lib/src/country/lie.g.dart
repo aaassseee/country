@@ -60,6 +60,7 @@ const countryLIE = Country(
   eeaMember: true,
   euMember: false,
   esmMember: true,
+  euvatMember: false,
   altCurrency: null,
   g7Member: false,
   g20Member: false,

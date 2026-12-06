@@ -66,6 +66,7 @@ const countrySubdivisionPHL00 = CountrySubdivision(
     'ka': 'ეროვნული დედაქალაქის რეგიონი'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPHL01 = CountrySubdivision(
   alpha2: 'PH',
@@ -117,6 +118,7 @@ const countrySubdivisionPHL01 = CountrySubdivision(
     'my': 'အီလိုကော့'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPHL02 = CountrySubdivision(
   alpha2: 'PH',
@@ -168,6 +170,7 @@ const countrySubdivisionPHL02 = CountrySubdivision(
     'pt': 'Vale de Cagayan'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPHL03 = CountrySubdivision(
   alpha2: 'PH',
@@ -218,6 +221,7 @@ const countrySubdivisionPHL03 = CountrySubdivision(
     'pt': 'Luzon Central'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPHL05 = CountrySubdivision(
   alpha2: 'PH',
@@ -267,6 +271,7 @@ const countrySubdivisionPHL05 = CountrySubdivision(
     'pt': 'Região de Bicol'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPHL06 = CountrySubdivision(
   alpha2: 'PH',
@@ -318,6 +323,7 @@ const countrySubdivisionPHL06 = CountrySubdivision(
     'pt': 'Visayas Ocidentais'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPHL07 = CountrySubdivision(
   alpha2: 'PH',
@@ -366,6 +372,7 @@ const countrySubdivisionPHL07 = CountrySubdivision(
     'ms': 'Bisayak Tengah'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPHL08 = CountrySubdivision(
   alpha2: 'PH',
@@ -416,6 +423,7 @@ const countrySubdivisionPHL08 = CountrySubdivision(
     'tr': 'Doğu Visayas'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPHL09 = CountrySubdivision(
   alpha2: 'PH',
@@ -466,6 +474,7 @@ const countrySubdivisionPHL09 = CountrySubdivision(
     'ms': 'Semenanjung Zamboanga'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPHL10 = CountrySubdivision(
   alpha2: 'PH',
@@ -513,6 +522,7 @@ const countrySubdivisionPHL10 = CountrySubdivision(
     'pt': 'Mindanao Setentrional'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPHL11 = CountrySubdivision(
   alpha2: 'PH',
@@ -559,6 +569,7 @@ const countrySubdivisionPHL11 = CountrySubdivision(
     'pt': 'Região de Dávao'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPHL12 = CountrySubdivision(
   alpha2: 'PH',
@@ -601,6 +612,7 @@ const countrySubdivisionPHL12 = CountrySubdivision(
     'pt': 'Soccsksargen'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPHL13 = CountrySubdivision(
   alpha2: 'PH',
@@ -646,6 +658,7 @@ const countrySubdivisionPHL13 = CountrySubdivision(
     'pt': 'Caraga'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPHL14 = CountrySubdivision(
   alpha2: 'PH',
@@ -700,6 +713,7 @@ const countrySubdivisionPHL14 = CountrySubdivision(
     'ka': 'ავტონომიური რეგიონი მუსლიმურ მინდანაოში'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPHL15 = CountrySubdivision(
   alpha2: 'PH',
@@ -746,6 +760,7 @@ const countrySubdivisionPHL15 = CountrySubdivision(
     'ms': 'Daerah Pentadbiran Cordillera'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPHL40 = CountrySubdivision(
   alpha2: 'PH',
@@ -797,6 +812,7 @@ const countrySubdivisionPHL40 = CountrySubdivision(
     'pt': 'Calabarzon'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPHL41 = CountrySubdivision(
   alpha2: 'PH',
@@ -845,6 +861,7 @@ const countrySubdivisionPHL41 = CountrySubdivision(
     'pt': 'Mimaropa'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPHLABR = CountrySubdivision(
   alpha2: 'PH',
@@ -906,6 +923,7 @@ const countrySubdivisionPHLABR = CountrySubdivision(
     'ka': 'აბრა (პროვინცია)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLAGN = CountrySubdivision(
   alpha2: 'PH',
@@ -966,6 +984,7 @@ const countrySubdivisionPHLAGN = CountrySubdivision(
     'ka': 'ჩრდილოეთი აგუსანი'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLAGS = CountrySubdivision(
   alpha2: 'PH',
@@ -1025,6 +1044,7 @@ const countrySubdivisionPHLAGS = CountrySubdivision(
     'ka': 'სამხრეთი აგუსანი'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLAKL = CountrySubdivision(
   alpha2: 'PH',
@@ -1087,6 +1107,7 @@ const countrySubdivisionPHLAKL = CountrySubdivision(
     'ka': 'აკლანი'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLALB = CountrySubdivision(
   alpha2: 'PH',
@@ -1149,6 +1170,7 @@ const countrySubdivisionPHLALB = CountrySubdivision(
     'ka': 'ალბაი (ფილიპინები)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLANT = CountrySubdivision(
   alpha2: 'PH',
@@ -1209,6 +1231,7 @@ const countrySubdivisionPHLANT = CountrySubdivision(
     'ka': 'ანტიკე'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLAPA = CountrySubdivision(
   alpha2: 'PH',
@@ -1269,6 +1292,7 @@ const countrySubdivisionPHLAPA = CountrySubdivision(
     'ka': 'აპაიაო'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLAUR = CountrySubdivision(
   alpha2: 'PH',
@@ -1331,6 +1355,7 @@ const countrySubdivisionPHLAUR = CountrySubdivision(
     'ka': 'აურორა (პროვინცია)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLBAN = CountrySubdivision(
   alpha2: 'PH',
@@ -1394,6 +1419,7 @@ const countrySubdivisionPHLBAN = CountrySubdivision(
     'sr_Latn': 'Batan'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLBAS = CountrySubdivision(
   alpha2: 'PH',
@@ -1456,6 +1482,7 @@ const countrySubdivisionPHLBAS = CountrySubdivision(
     'ka': 'ბასილანი'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLBEN = CountrySubdivision(
   alpha2: 'PH',
@@ -1517,6 +1544,7 @@ const countrySubdivisionPHLBEN = CountrySubdivision(
     'ka': 'ბენგეტი'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLBIL = CountrySubdivision(
   alpha2: 'PH',
@@ -1580,6 +1608,7 @@ const countrySubdivisionPHLBIL = CountrySubdivision(
     'ka': 'ბილირანი'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLBOH = CountrySubdivision(
   alpha2: 'PH',
@@ -1652,6 +1681,7 @@ const countrySubdivisionPHLBOH = CountrySubdivision(
     'ka': 'ბოჰოლი (პროვინცია)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLBTG = CountrySubdivision(
   alpha2: 'PH',
@@ -1713,6 +1743,7 @@ const countrySubdivisionPHLBTG = CountrySubdivision(
     'ka': 'ბატანგასი (პროვინცია)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLBTN = CountrySubdivision(
   alpha2: 'PH',
@@ -1777,6 +1808,7 @@ const countrySubdivisionPHLBTN = CountrySubdivision(
     'ka': 'ბატანესი'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLBUK = CountrySubdivision(
   alpha2: 'PH',
@@ -1838,6 +1870,7 @@ const countrySubdivisionPHLBUK = CountrySubdivision(
     'ka': 'ბუკიდნონი (პროვინცია)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLBUL = CountrySubdivision(
   alpha2: 'PH',
@@ -1899,6 +1932,7 @@ const countrySubdivisionPHLBUL = CountrySubdivision(
     'ka': 'ბულაკანი'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLCAG = CountrySubdivision(
   alpha2: 'PH',
@@ -1960,6 +1994,7 @@ const countrySubdivisionPHLCAG = CountrySubdivision(
     'ka': 'კაგაიანი'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLCAM = CountrySubdivision(
   alpha2: 'PH',
@@ -2022,6 +2057,7 @@ const countrySubdivisionPHLCAM = CountrySubdivision(
     'ka': 'კამიგინი'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLCAN = CountrySubdivision(
   alpha2: 'PH',
@@ -2082,6 +2118,7 @@ const countrySubdivisionPHLCAN = CountrySubdivision(
     'ka': 'ჩრდილოეთი კამარინესი'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLCAP = CountrySubdivision(
   alpha2: 'PH',
@@ -2142,6 +2179,7 @@ const countrySubdivisionPHLCAP = CountrySubdivision(
     'ka': 'კაპისი (პროვინცია)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLCAS = CountrySubdivision(
   alpha2: 'PH',
@@ -2204,6 +2242,7 @@ const countrySubdivisionPHLCAS = CountrySubdivision(
     'ka': 'სამხრეთი კამარინესი'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLCAT = CountrySubdivision(
   alpha2: 'PH',
@@ -2268,6 +2307,7 @@ const countrySubdivisionPHLCAT = CountrySubdivision(
     'ka': 'კატანდუანესი'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLCAV = CountrySubdivision(
   alpha2: 'PH',
@@ -2329,6 +2369,7 @@ const countrySubdivisionPHLCAV = CountrySubdivision(
     'ka': 'კავიტე'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLCEB = CountrySubdivision(
   alpha2: 'PH',
@@ -2399,6 +2440,7 @@ const countrySubdivisionPHLCEB = CountrySubdivision(
     'ka': 'სებუ (პროვინცია)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLCOM = CountrySubdivision(
   alpha2: 'PH',
@@ -2458,6 +2500,7 @@ const countrySubdivisionPHLCOM = CountrySubdivision(
     'ka': 'დავაო-დე-ორო'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLDAO = CountrySubdivision(
   alpha2: 'PH',
@@ -2517,6 +2560,7 @@ const countrySubdivisionPHLDAO = CountrySubdivision(
     'ka': 'აღმოსავლეთი დავაო'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLDAS = CountrySubdivision(
   alpha2: 'PH',
@@ -2576,6 +2620,7 @@ const countrySubdivisionPHLDAS = CountrySubdivision(
     'ka': 'სამხრეთი დავაო'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLDAV = CountrySubdivision(
   alpha2: 'PH',
@@ -2635,6 +2680,7 @@ const countrySubdivisionPHLDAV = CountrySubdivision(
     'ka': 'ჩრდილოეთი დავაო'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLDIN = CountrySubdivision(
   alpha2: 'PH',
@@ -2682,6 +2728,7 @@ const countrySubdivisionPHLDIN = CountrySubdivision(
     'pt': 'Ilhas de Dinagat'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLDVO = CountrySubdivision(
   alpha2: 'PH',
@@ -2723,6 +2770,7 @@ const countrySubdivisionPHLDVO = CountrySubdivision(
     'pt': 'Davao Ocidental'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLEAS = CountrySubdivision(
   alpha2: 'PH',
@@ -2782,6 +2830,7 @@ const countrySubdivisionPHLEAS = CountrySubdivision(
     'jv': 'Eastern Samar'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLGUI = CountrySubdivision(
   alpha2: 'PH',
@@ -2843,6 +2892,7 @@ const countrySubdivisionPHLGUI = CountrySubdivision(
     'ka': 'გიმარასი'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLIFU = CountrySubdivision(
   alpha2: 'PH',
@@ -2906,6 +2956,7 @@ const countrySubdivisionPHLIFU = CountrySubdivision(
     'ro': 'Ifugao (provincie)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLILI = CountrySubdivision(
   alpha2: 'PH',
@@ -2967,6 +3018,7 @@ const countrySubdivisionPHLILI = CountrySubdivision(
     'ka': 'ილოილო (პროვინცია)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLILN = CountrySubdivision(
   alpha2: 'PH',
@@ -3028,6 +3080,7 @@ const countrySubdivisionPHLILN = CountrySubdivision(
     'ka': 'ჩრდილოეთი ილოკოსი'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLILS = CountrySubdivision(
   alpha2: 'PH',
@@ -3089,6 +3142,7 @@ const countrySubdivisionPHLILS = CountrySubdivision(
     'ka': 'სამხრეთი ილოკოსი'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLISA = CountrySubdivision(
   alpha2: 'PH',
@@ -3149,6 +3203,7 @@ const countrySubdivisionPHLISA = CountrySubdivision(
     'ka': 'ისაბელა (პროვინცია)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLKAL = CountrySubdivision(
   alpha2: 'PH',
@@ -3210,6 +3265,7 @@ const countrySubdivisionPHLKAL = CountrySubdivision(
     'ka': 'კალინგა (პროვინცია)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLLAG = CountrySubdivision(
   alpha2: 'PH',
@@ -3272,6 +3328,7 @@ const countrySubdivisionPHLLAG = CountrySubdivision(
     'jv': 'Laguna'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLLAN = CountrySubdivision(
   alpha2: 'PH',
@@ -3331,6 +3388,7 @@ const countrySubdivisionPHLLAN = CountrySubdivision(
     'ka': 'ჩრდილოეთი ლანაო'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLLAS = CountrySubdivision(
   alpha2: 'PH',
@@ -3390,6 +3448,7 @@ const countrySubdivisionPHLLAS = CountrySubdivision(
     'ka': 'სამხრეთი ლანაო'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLLEY = CountrySubdivision(
   alpha2: 'PH',
@@ -3450,6 +3509,7 @@ const countrySubdivisionPHLLEY = CountrySubdivision(
     'ka': 'ლეიტე (პროვინცია)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLLUN = CountrySubdivision(
   alpha2: 'PH',
@@ -3511,6 +3571,7 @@ const countrySubdivisionPHLLUN = CountrySubdivision(
     'ka': 'ლა-უნიონი (ფილიპინები)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLMAD = CountrySubdivision(
   alpha2: 'PH',
@@ -3577,6 +3638,7 @@ const countrySubdivisionPHLMAD = CountrySubdivision(
     'sk': 'Marinduque'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLMAG = CountrySubdivision(
   alpha2: 'PH',
@@ -3638,6 +3700,7 @@ const countrySubdivisionPHLMAG = CountrySubdivision(
     'ka': 'მაგინდანაო'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLMAS = CountrySubdivision(
   alpha2: 'PH',
@@ -3703,6 +3766,7 @@ const countrySubdivisionPHLMAS = CountrySubdivision(
     'ka': 'მასბატეს პროვინცია'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLMDC = CountrySubdivision(
   alpha2: 'PH',
@@ -3763,6 +3827,7 @@ const countrySubdivisionPHLMDC = CountrySubdivision(
     'ka': 'დასავლეთი მინდორო'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLMDR = CountrySubdivision(
   alpha2: 'PH',
@@ -3823,6 +3888,7 @@ const countrySubdivisionPHLMDR = CountrySubdivision(
     'ka': 'აღმოსავლეთი მინდორო'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLMGN = CountrySubdivision(
   alpha2: 'PH',
@@ -3850,6 +3916,7 @@ const countrySubdivisionPHLMGN = CountrySubdivision(
     'zh': '北马京达瑙省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLMGS = CountrySubdivision(
   alpha2: 'PH',
@@ -3877,6 +3944,7 @@ const countrySubdivisionPHLMGS = CountrySubdivision(
     'zh': '南马京达瑙省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLMOU = CountrySubdivision(
   alpha2: 'PH',
@@ -3937,6 +4005,7 @@ const countrySubdivisionPHLMOU = CountrySubdivision(
     'jv': 'Mountain Province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLMSC = CountrySubdivision(
   alpha2: 'PH',
@@ -3996,6 +4065,7 @@ const countrySubdivisionPHLMSC = CountrySubdivision(
     'jv': 'Misamis Occidental'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLMSR = CountrySubdivision(
   alpha2: 'PH',
@@ -4056,6 +4126,7 @@ const countrySubdivisionPHLMSR = CountrySubdivision(
     'ka': 'აღმოსავლეთი მისამისი'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLNCO = CountrySubdivision(
   alpha2: 'PH',
@@ -4116,6 +4187,7 @@ const countrySubdivisionPHLNCO = CountrySubdivision(
     'ka': 'კოტაბატო (პროვინცია)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLNEC = CountrySubdivision(
   alpha2: 'PH',
@@ -4176,6 +4248,7 @@ const countrySubdivisionPHLNEC = CountrySubdivision(
     'ka': 'დასავლეთი ნეგროსი'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLNER = CountrySubdivision(
   alpha2: 'PH',
@@ -4237,6 +4310,7 @@ const countrySubdivisionPHLNER = CountrySubdivision(
     'ka': 'აღმოსავლეთი ნეგროსი'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLNSA = CountrySubdivision(
   alpha2: 'PH',
@@ -4297,6 +4371,7 @@ const countrySubdivisionPHLNSA = CountrySubdivision(
     'ka': 'ჩრდილოეთი სამარი'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLNUE = CountrySubdivision(
   alpha2: 'PH',
@@ -4358,6 +4433,7 @@ const countrySubdivisionPHLNUE = CountrySubdivision(
     'ka': 'ნუევა-ესიხა'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLNUV = CountrySubdivision(
   alpha2: 'PH',
@@ -4419,6 +4495,7 @@ const countrySubdivisionPHLNUV = CountrySubdivision(
     'ka': 'ნუევა-ვისკაია'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLPAM = CountrySubdivision(
   alpha2: 'PH',
@@ -4480,6 +4557,7 @@ const countrySubdivisionPHLPAM = CountrySubdivision(
     'ka': 'პამპანგა'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLPAN = CountrySubdivision(
   alpha2: 'PH',
@@ -4543,6 +4621,7 @@ const countrySubdivisionPHLPAN = CountrySubdivision(
     'my': 'ပန်ဂါဆီနန်'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLPLW = CountrySubdivision(
   alpha2: 'PH',
@@ -4616,6 +4695,7 @@ const countrySubdivisionPHLPLW = CountrySubdivision(
     'ka': 'პალავანი (პროვინცია)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLQUE = CountrySubdivision(
   alpha2: 'PH',
@@ -4677,6 +4757,7 @@ const countrySubdivisionPHLQUE = CountrySubdivision(
     'ka': 'კესონი (პროვინცია)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLQUI = CountrySubdivision(
   alpha2: 'PH',
@@ -4737,6 +4818,7 @@ const countrySubdivisionPHLQUI = CountrySubdivision(
     'ka': 'კირინო'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLRIZ = CountrySubdivision(
   alpha2: 'PH',
@@ -4799,6 +4881,7 @@ const countrySubdivisionPHLRIZ = CountrySubdivision(
     'ka': 'რისალი'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLROM = CountrySubdivision(
   alpha2: 'PH',
@@ -4860,6 +4943,7 @@ const countrySubdivisionPHLROM = CountrySubdivision(
     'ka': 'რომბლონი'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLSAR = CountrySubdivision(
   alpha2: 'PH',
@@ -4920,6 +5004,7 @@ const countrySubdivisionPHLSAR = CountrySubdivision(
     'jv': 'Sarangani'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLSCO = CountrySubdivision(
   alpha2: 'PH',
@@ -4979,6 +5064,7 @@ const countrySubdivisionPHLSCO = CountrySubdivision(
     'ka': 'სამხრეთი კოტაბატო'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLSIG = CountrySubdivision(
   alpha2: 'PH',
@@ -5040,6 +5126,7 @@ const countrySubdivisionPHLSIG = CountrySubdivision(
     'jv': 'Siquijor'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLSLE = CountrySubdivision(
   alpha2: 'PH',
@@ -5102,6 +5189,7 @@ const countrySubdivisionPHLSLE = CountrySubdivision(
     'ka': 'სამხრეთი ლეიტე'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLSLU = CountrySubdivision(
   alpha2: 'PH',
@@ -5163,6 +5251,7 @@ const countrySubdivisionPHLSLU = CountrySubdivision(
     'ka': 'სულუ (პროვინცია)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLSOR = CountrySubdivision(
   alpha2: 'PH',
@@ -5225,6 +5314,7 @@ const countrySubdivisionPHLSOR = CountrySubdivision(
     'ka': 'სორსოგონი (პროვინცია)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLSUK = CountrySubdivision(
   alpha2: 'PH',
@@ -5284,6 +5374,7 @@ const countrySubdivisionPHLSUK = CountrySubdivision(
     'jv': 'Sultan Kudarat'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLSUN = CountrySubdivision(
   alpha2: 'PH',
@@ -5343,6 +5434,7 @@ const countrySubdivisionPHLSUN = CountrySubdivision(
     'ka': 'ჩრდილოეთი სურიგაო'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLSUR = CountrySubdivision(
   alpha2: 'PH',
@@ -5402,6 +5494,7 @@ const countrySubdivisionPHLSUR = CountrySubdivision(
     'ka': 'სამხრეთი სურიგაო'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLTAR = CountrySubdivision(
   alpha2: 'PH',
@@ -5464,6 +5557,7 @@ const countrySubdivisionPHLTAR = CountrySubdivision(
     'ka': 'ტარლაკი (პროვინცია)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLTAW = CountrySubdivision(
   alpha2: 'PH',
@@ -5526,6 +5620,7 @@ const countrySubdivisionPHLTAW = CountrySubdivision(
     'ka': 'ტავი-ტავი'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLWSA = CountrySubdivision(
   alpha2: 'PH',
@@ -5588,6 +5683,7 @@ const countrySubdivisionPHLWSA = CountrySubdivision(
     'ka': 'სამარი (პროვინცია)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLZAN = CountrySubdivision(
   alpha2: 'PH',
@@ -5648,6 +5744,7 @@ const countrySubdivisionPHLZAN = CountrySubdivision(
     'ka': 'ჩრდილოეთი ზამბოანგა'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLZAS = CountrySubdivision(
   alpha2: 'PH',
@@ -5707,6 +5804,7 @@ const countrySubdivisionPHLZAS = CountrySubdivision(
     'ka': 'სამხრეთი ზამბოანგა'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLZMB = CountrySubdivision(
   alpha2: 'PH',
@@ -5769,6 +5867,7 @@ const countrySubdivisionPHLZMB = CountrySubdivision(
     'ka': 'სამბალესი'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPHLZSI = CountrySubdivision(
   alpha2: 'PH',
@@ -5829,4 +5928,5 @@ const countrySubdivisionPHLZSI = CountrySubdivision(
     'ka': 'ზამბოანგა-სიბუგაი'
   },
   type: 'province',
+  comments: null,
 );

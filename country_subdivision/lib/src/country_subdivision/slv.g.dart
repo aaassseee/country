@@ -63,6 +63,7 @@ const countrySubdivisionSLVAH = CountrySubdivision(
     'gl': 'Departamento de Ahuachapán'
   },
   type: 'departments',
+  comments: null,
 );
 const countrySubdivisionSLVCA = CountrySubdivision(
   alpha2: 'SV',
@@ -126,6 +127,7 @@ const countrySubdivisionSLVCA = CountrySubdivision(
     'gl': 'Cabañas'
   },
   type: 'departments',
+  comments: null,
 );
 const countrySubdivisionSLVCH = CountrySubdivision(
   alpha2: 'SV',
@@ -171,6 +173,7 @@ const countrySubdivisionSLVCH = CountrySubdivision(
     'uk': 'Чалатенанго'
   },
   type: 'departments',
+  comments: null,
 );
 const countrySubdivisionSLVCU = CountrySubdivision(
   alpha2: 'SV',
@@ -234,6 +237,7 @@ const countrySubdivisionSLVCU = CountrySubdivision(
     'gl': 'Departamento de Cuscatlán'
   },
   type: 'departments',
+  comments: null,
 );
 const countrySubdivisionSLVLI = CountrySubdivision(
   alpha2: 'SV',
@@ -299,6 +303,7 @@ const countrySubdivisionSLVLI = CountrySubdivision(
     'fa': 'ناحیه لا لیبرتاد (السالوادور)'
   },
   type: 'departments',
+  comments: null,
 );
 const countrySubdivisionSLVMO = CountrySubdivision(
   alpha2: 'SV',
@@ -363,6 +368,7 @@ const countrySubdivisionSLVMO = CountrySubdivision(
     'he': 'מחוז מורסאן'
   },
   type: 'departments',
+  comments: null,
 );
 const countrySubdivisionSLVPA = CountrySubdivision(
   alpha2: 'SV',
@@ -427,6 +433,7 @@ const countrySubdivisionSLVPA = CountrySubdivision(
     'gl': 'Departamento de La Paz, O Salvador'
   },
   type: 'departments',
+  comments: null,
 );
 const countrySubdivisionSLVSA = CountrySubdivision(
   alpha2: 'SV',
@@ -490,6 +497,7 @@ const countrySubdivisionSLVSA = CountrySubdivision(
     'hy': 'Սանտա Անա'
   },
   type: 'departments',
+  comments: null,
 );
 const countrySubdivisionSLVSM = CountrySubdivision(
   alpha2: 'SV',
@@ -553,6 +561,7 @@ const countrySubdivisionSLVSM = CountrySubdivision(
     'fa': 'ناحیه سان میگوئل (السالوادور)'
   },
   type: 'departments',
+  comments: null,
 );
 const countrySubdivisionSLVSO = CountrySubdivision(
   alpha2: 'SV',
@@ -616,6 +625,7 @@ const countrySubdivisionSLVSO = CountrySubdivision(
     'fa': 'بخش سونسوناتی'
   },
   type: 'departments',
+  comments: null,
 );
 const countrySubdivisionSLVSS = CountrySubdivision(
   alpha2: 'SV',
@@ -682,6 +692,7 @@ const countrySubdivisionSLVSS = CountrySubdivision(
     'fa': 'بخش سن سالوادور'
   },
   type: 'departments',
+  comments: null,
 );
 const countrySubdivisionSLVSV = CountrySubdivision(
   alpha2: 'SV',
@@ -745,6 +756,7 @@ const countrySubdivisionSLVSV = CountrySubdivision(
     'gl': 'Departamento de San Vicente'
   },
   type: 'departments',
+  comments: null,
 );
 const countrySubdivisionSLVUN = CountrySubdivision(
   alpha2: 'SV',
@@ -789,6 +801,7 @@ const countrySubdivisionSLVUN = CountrySubdivision(
     'fa': 'ناحیه لا یونیون'
   },
   type: 'departments',
+  comments: null,
 );
 const countrySubdivisionSLVUS = CountrySubdivision(
   alpha2: 'SV',
@@ -850,4 +863,5 @@ const countrySubdivisionSLVUS = CountrySubdivision(
     'no': 'Usulutan department'
   },
   type: 'departments',
+  comments: null,
 );

@@ -78,6 +78,7 @@ const countrySubdivisionBGR01 = CountrySubdivision(
     'cy': 'Talaith Blagoevgrad'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR02 = CountrySubdivision(
   alpha2: 'BG',
@@ -157,6 +158,7 @@ const countrySubdivisionBGR02 = CountrySubdivision(
     'cy': 'Talaith Burgas'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR03 = CountrySubdivision(
   alpha2: 'BG',
@@ -225,6 +227,7 @@ const countrySubdivisionBGR03 = CountrySubdivision(
     'cy': 'Talaith Varna'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR04 = CountrySubdivision(
   alpha2: 'BG',
@@ -303,6 +306,7 @@ const countrySubdivisionBGR04 = CountrySubdivision(
     'cy': 'Talaith Veliko Tarnovo'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR05 = CountrySubdivision(
   alpha2: 'BG',
@@ -382,6 +386,7 @@ const countrySubdivisionBGR05 = CountrySubdivision(
     'cy': 'Talaith Vidin'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR06 = CountrySubdivision(
   alpha2: 'BG',
@@ -462,6 +467,7 @@ const countrySubdivisionBGR06 = CountrySubdivision(
     'cy': 'Talaith Vratsa'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR07 = CountrySubdivision(
   alpha2: 'BG',
@@ -540,6 +546,7 @@ const countrySubdivisionBGR07 = CountrySubdivision(
     'cy': 'Talaith Gabrovo'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR08 = CountrySubdivision(
   alpha2: 'BG',
@@ -618,6 +625,7 @@ const countrySubdivisionBGR08 = CountrySubdivision(
     'cy': 'Talaith Dobrich'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR09 = CountrySubdivision(
   alpha2: 'BG',
@@ -696,6 +704,7 @@ const countrySubdivisionBGR09 = CountrySubdivision(
     'no': 'Kardzhali provins'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR10 = CountrySubdivision(
   alpha2: 'BG',
@@ -774,6 +783,7 @@ const countrySubdivisionBGR10 = CountrySubdivision(
     'mn': 'Кюстендил аймаг'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR11 = CountrySubdivision(
   alpha2: 'BG',
@@ -852,6 +862,7 @@ const countrySubdivisionBGR11 = CountrySubdivision(
     'cy': 'Talaith Lovech'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR12 = CountrySubdivision(
   alpha2: 'BG',
@@ -920,6 +931,7 @@ const countrySubdivisionBGR12 = CountrySubdivision(
     'lv': 'Montanas apgabals'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR13 = CountrySubdivision(
   alpha2: 'BG',
@@ -998,6 +1010,7 @@ const countrySubdivisionBGR13 = CountrySubdivision(
     'cy': 'Talaith Pazardzhik'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR14 = CountrySubdivision(
   alpha2: 'BG',
@@ -1076,6 +1089,7 @@ const countrySubdivisionBGR14 = CountrySubdivision(
     'cy': 'Talaith Pernik'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR15 = CountrySubdivision(
   alpha2: 'BG',
@@ -1154,6 +1168,7 @@ const countrySubdivisionBGR15 = CountrySubdivision(
     'cy': 'Talaith Pleven'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR16 = CountrySubdivision(
   alpha2: 'BG',
@@ -1232,6 +1247,7 @@ const countrySubdivisionBGR16 = CountrySubdivision(
     'cy': 'Talaith Plovdiv'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR17 = CountrySubdivision(
   alpha2: 'BG',
@@ -1310,6 +1326,7 @@ const countrySubdivisionBGR17 = CountrySubdivision(
     'cy': 'Talaith Razgrad'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR18 = CountrySubdivision(
   alpha2: 'BG',
@@ -1388,6 +1405,7 @@ const countrySubdivisionBGR18 = CountrySubdivision(
     'cy': 'Talaith Ruse'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR19 = CountrySubdivision(
   alpha2: 'BG',
@@ -1466,6 +1484,7 @@ const countrySubdivisionBGR19 = CountrySubdivision(
     'cy': 'Talaith Silistra'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR20 = CountrySubdivision(
   alpha2: 'BG',
@@ -1544,6 +1563,7 @@ const countrySubdivisionBGR20 = CountrySubdivision(
     'cy': 'Talaith Sliven'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR21 = CountrySubdivision(
   alpha2: 'BG',
@@ -1622,6 +1642,7 @@ const countrySubdivisionBGR21 = CountrySubdivision(
     'cy': 'Talaith Smolyan'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR22 = CountrySubdivision(
   alpha2: 'BG',
@@ -1673,6 +1694,7 @@ const countrySubdivisionBGR22 = CountrySubdivision(
     'ur': 'صوفیہ شہر صوبہ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR23 = CountrySubdivision(
   alpha2: 'BG',
@@ -1769,6 +1791,7 @@ const countrySubdivisionBGR23 = CountrySubdivision(
     'yo_BJ': 'Sofia'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR24 = CountrySubdivision(
   alpha2: 'BG',
@@ -1846,6 +1869,7 @@ const countrySubdivisionBGR24 = CountrySubdivision(
     'cy': 'Talaith Stara Zagora'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR25 = CountrySubdivision(
   alpha2: 'BG',
@@ -1924,6 +1948,7 @@ const countrySubdivisionBGR25 = CountrySubdivision(
     'cy': 'Talaith Targovishte'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR26 = CountrySubdivision(
   alpha2: 'BG',
@@ -2002,6 +2027,7 @@ const countrySubdivisionBGR26 = CountrySubdivision(
     'cy': 'Talaith Haskovo'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR27 = CountrySubdivision(
   alpha2: 'BG',
@@ -2080,6 +2106,7 @@ const countrySubdivisionBGR27 = CountrySubdivision(
     'cy': 'Talaith Shumen'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGR28 = CountrySubdivision(
   alpha2: 'BG',
@@ -2159,4 +2186,5 @@ const countrySubdivisionBGR28 = CountrySubdivision(
     'cy': 'Talaith Yambol'
   },
   type: 'district',
+  comments: null,
 );

@@ -61,6 +61,7 @@ const countrySubdivisionGUYBA = CountrySubdivision(
     'ro': 'Barima-Waini'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGUYCU = CountrySubdivision(
   alpha2: 'GY',
@@ -121,6 +122,7 @@ const countrySubdivisionGUYCU = CountrySubdivision(
     'ro': 'Cuyuni-Mazaruni'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGUYDE = CountrySubdivision(
   alpha2: 'GY',
@@ -182,6 +184,7 @@ const countrySubdivisionGUYDE = CountrySubdivision(
     'ro': 'Demerara-Mahaica'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGUYEB = CountrySubdivision(
   alpha2: 'GY',
@@ -242,6 +245,7 @@ const countrySubdivisionGUYEB = CountrySubdivision(
     'ro': 'East Berbice-Corentyne'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGUYES = CountrySubdivision(
   alpha2: 'GY',
@@ -303,6 +307,7 @@ const countrySubdivisionGUYES = CountrySubdivision(
     'ro': 'Essequibo Islands-West Demerara'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGUYMA = CountrySubdivision(
   alpha2: 'GY',
@@ -346,6 +351,7 @@ const countrySubdivisionGUYMA = CountrySubdivision(
     'ro': 'Mahaica-Berbice'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGUYPM = CountrySubdivision(
   alpha2: 'GY',
@@ -406,6 +412,7 @@ const countrySubdivisionGUYPM = CountrySubdivision(
     'ro': 'Pomeroon-Supenaam'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGUYPT = CountrySubdivision(
   alpha2: 'GY',
@@ -466,6 +473,7 @@ const countrySubdivisionGUYPT = CountrySubdivision(
     'ro': 'Potaro-Siparuni'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGUYUD = CountrySubdivision(
   alpha2: 'GY',
@@ -526,6 +534,7 @@ const countrySubdivisionGUYUD = CountrySubdivision(
     'ro': 'Upper Demerara-Berbice'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGUYUT = CountrySubdivision(
   alpha2: 'GY',
@@ -586,4 +595,5 @@ const countrySubdivisionGUYUT = CountrySubdivision(
     'ro': 'Upper Takutu-Upper Essequibo'
   },
   type: 'region',
+  comments: null,
 );

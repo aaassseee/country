@@ -88,6 +88,7 @@ const countrySubdivisionRUSAD = CountrySubdivision(
     'no': 'Adygia'
   },
   type: 'republic',
+  comments: null,
 );
 const countrySubdivisionRUSAL = CountrySubdivision(
   alpha2: 'RU',
@@ -175,6 +176,7 @@ const countrySubdivisionRUSAL = CountrySubdivision(
     'tk': 'Altaý Respublikasy'
   },
   type: 'republic',
+  comments: null,
 );
 const countrySubdivisionRUSALT = CountrySubdivision(
   alpha2: 'RU',
@@ -261,6 +263,7 @@ const countrySubdivisionRUSALT = CountrySubdivision(
     'is': 'Altaífylki'
   },
   type: 'administrative_territory',
+  comments: null,
 );
 const countrySubdivisionRUSAMU = CountrySubdivision(
   alpha2: 'RU',
@@ -348,6 +351,7 @@ const countrySubdivisionRUSAMU = CountrySubdivision(
     'sd': 'آمور اوبلاسٽ'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSARK = CountrySubdivision(
   alpha2: 'RU',
@@ -435,6 +439,7 @@ const countrySubdivisionRUSARK = CountrySubdivision(
     'sd': 'آرکينگيلسڪ آبلاسٽ'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSAST = CountrySubdivision(
   alpha2: 'RU',
@@ -522,6 +527,7 @@ const countrySubdivisionRUSAST = CountrySubdivision(
     'sd': 'آستراخان اوبلاسٽ'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSBA = CountrySubdivision(
   alpha2: 'RU',
@@ -614,6 +620,7 @@ const countrySubdivisionRUSBA = CountrySubdivision(
     'no': 'Basjkortostan'
   },
   type: 'republic',
+  comments: null,
 );
 const countrySubdivisionRUSBEL = CountrySubdivision(
   alpha2: 'RU',
@@ -701,6 +708,7 @@ const countrySubdivisionRUSBEL = CountrySubdivision(
     'sd': 'بلگورود اوبلاست'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSBRY = CountrySubdivision(
   alpha2: 'RU',
@@ -788,6 +796,7 @@ const countrySubdivisionRUSBRY = CountrySubdivision(
     'sd': 'برائنسڪ آبلاسٽ'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSBU = CountrySubdivision(
   alpha2: 'RU',
@@ -874,6 +883,7 @@ const countrySubdivisionRUSBU = CountrySubdivision(
     'cy': 'Gweriniaeth Buryatia'
   },
   type: 'republic',
+  comments: null,
 );
 const countrySubdivisionRUSCE = CountrySubdivision(
   alpha2: 'RU',
@@ -974,6 +984,7 @@ const countrySubdivisionRUSCE = CountrySubdivision(
     'ps': 'چيچنيا'
   },
   type: 'republic',
+  comments: null,
 );
 const countrySubdivisionRUSCHE = CountrySubdivision(
   alpha2: 'RU',
@@ -1060,6 +1071,7 @@ const countrySubdivisionRUSCHE = CountrySubdivision(
     'sd': 'چيليابنسڪ آبلاسٽ'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSCHU = CountrySubdivision(
   alpha2: 'RU',
@@ -1150,6 +1162,7 @@ const countrySubdivisionRUSCHU = CountrySubdivision(
     'mn': 'Чукоткийн өөртөө засах тойрог'
   },
   type: 'autonomous_district',
+  comments: null,
 );
 const countrySubdivisionRUSCU = CountrySubdivision(
   alpha2: 'RU',
@@ -1242,6 +1255,7 @@ const countrySubdivisionRUSCU = CountrySubdivision(
     'ky': 'Чувашстан'
   },
   type: 'republic',
+  comments: null,
 );
 const countrySubdivisionRUSDA = CountrySubdivision(
   alpha2: 'RU',
@@ -1333,6 +1347,7 @@ const countrySubdivisionRUSDA = CountrySubdivision(
     'sd': 'داغستان'
   },
   type: 'republic',
+  comments: null,
 );
 const countrySubdivisionRUSIN = CountrySubdivision(
   alpha2: 'RU',
@@ -1418,6 +1433,7 @@ const countrySubdivisionRUSIN = CountrySubdivision(
     'th': 'สาธารณรัฐอิงกูเชเตีย'
   },
   type: 'republic',
+  comments: null,
 );
 const countrySubdivisionRUSIRK = CountrySubdivision(
   alpha2: 'RU',
@@ -1503,6 +1519,7 @@ const countrySubdivisionRUSIRK = CountrySubdivision(
     'is': 'Irkútskfylki'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSIVA = CountrySubdivision(
   alpha2: 'RU',
@@ -1587,6 +1604,7 @@ const countrySubdivisionRUSIVA = CountrySubdivision(
     'is': 'Ívanovófylki'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSKAM = CountrySubdivision(
   alpha2: 'RU',
@@ -1673,6 +1691,7 @@ const countrySubdivisionRUSKAM = CountrySubdivision(
     'hy': 'Կամչատկայի երկրամաս'
   },
   type: 'administrative_territory',
+  comments: null,
 );
 const countrySubdivisionRUSKB = CountrySubdivision(
   alpha2: 'RU',
@@ -1765,6 +1784,7 @@ const countrySubdivisionRUSKB = CountrySubdivision(
     'sq': 'Kabardino-Balkaria'
   },
   type: 'republic',
+  comments: null,
 );
 const countrySubdivisionRUSKC = CountrySubdivision(
   alpha2: 'RU',
@@ -1856,6 +1876,7 @@ const countrySubdivisionRUSKC = CountrySubdivision(
     'sq': 'Karaçaj-Çerkesia'
   },
   type: 'republic',
+  comments: null,
 );
 const countrySubdivisionRUSKDA = CountrySubdivision(
   alpha2: 'RU',
@@ -1942,6 +1963,7 @@ const countrySubdivisionRUSKDA = CountrySubdivision(
     'no': 'Krasnodar'
   },
   type: 'administrative_territory',
+  comments: null,
 );
 const countrySubdivisionRUSKEM = CountrySubdivision(
   alpha2: 'RU',
@@ -2026,6 +2048,7 @@ const countrySubdivisionRUSKEM = CountrySubdivision(
     'is': 'Kemeróvofylki'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSKGD = CountrySubdivision(
   alpha2: 'RU',
@@ -2115,6 +2138,7 @@ const countrySubdivisionRUSKGD = CountrySubdivision(
     'is': 'Kaliníngradfylki'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSKGN = CountrySubdivision(
   alpha2: 'RU',
@@ -2200,6 +2224,7 @@ const countrySubdivisionRUSKGN = CountrySubdivision(
     'is': 'Kúrganfylki'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSKHA = CountrySubdivision(
   alpha2: 'RU',
@@ -2286,6 +2311,7 @@ const countrySubdivisionRUSKHA = CountrySubdivision(
     'is': 'Kabarovskfylki'
   },
   type: 'administrative_territory',
+  comments: null,
 );
 const countrySubdivisionRUSKHM = CountrySubdivision(
   alpha2: 'RU',
@@ -2369,6 +2395,7 @@ const countrySubdivisionRUSKHM = CountrySubdivision(
     'mn': 'Ханты-Мансийн өөртөө засах тойрог'
   },
   type: 'autonomous_district',
+  comments: null,
 );
 const countrySubdivisionRUSKIR = CountrySubdivision(
   alpha2: 'RU',
@@ -2453,6 +2480,7 @@ const countrySubdivisionRUSKIR = CountrySubdivision(
     'is': 'Kírovfylki'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSKK = CountrySubdivision(
   alpha2: 'RU',
@@ -2539,6 +2567,7 @@ const countrySubdivisionRUSKK = CountrySubdivision(
     'sq': 'Hakasia'
   },
   type: 'republic',
+  comments: null,
 );
 const countrySubdivisionRUSKL = CountrySubdivision(
   alpha2: 'RU',
@@ -2632,6 +2661,7 @@ const countrySubdivisionRUSKL = CountrySubdivision(
     'sq': 'Kalmikia'
   },
   type: 'republic',
+  comments: null,
 );
 const countrySubdivisionRUSKLU = CountrySubdivision(
   alpha2: 'RU',
@@ -2716,6 +2746,7 @@ const countrySubdivisionRUSKLU = CountrySubdivision(
     'mn': 'Калуга муж'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSKO = CountrySubdivision(
   alpha2: 'RU',
@@ -2803,6 +2834,7 @@ const countrySubdivisionRUSKO = CountrySubdivision(
     'sq': 'Komiu'
   },
   type: 'republic',
+  comments: null,
 );
 const countrySubdivisionRUSKOS = CountrySubdivision(
   alpha2: 'RU',
@@ -2888,6 +2920,7 @@ const countrySubdivisionRUSKOS = CountrySubdivision(
     'mn': 'Кострома муж'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSKR = CountrySubdivision(
   alpha2: 'RU',
@@ -2975,6 +3008,7 @@ const countrySubdivisionRUSKR = CountrySubdivision(
     'no': 'Karelia'
   },
   type: 'republic',
+  comments: null,
 );
 const countrySubdivisionRUSKRS = CountrySubdivision(
   alpha2: 'RU',
@@ -3059,6 +3093,7 @@ const countrySubdivisionRUSKRS = CountrySubdivision(
     'mn': 'Курск муж'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSKYA = CountrySubdivision(
   alpha2: 'RU',
@@ -3145,6 +3180,7 @@ const countrySubdivisionRUSKYA = CountrySubdivision(
     'is': 'Krasnojarskfylki'
   },
   type: 'administrative_territory',
+  comments: null,
 );
 const countrySubdivisionRUSLEN = CountrySubdivision(
   alpha2: 'RU',
@@ -3231,6 +3267,7 @@ const countrySubdivisionRUSLEN = CountrySubdivision(
     'no': 'Leningrad'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSLIP = CountrySubdivision(
   alpha2: 'RU',
@@ -3318,6 +3355,7 @@ const countrySubdivisionRUSLIP = CountrySubdivision(
     'mn': 'Липецк муж'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSMAG = CountrySubdivision(
   alpha2: 'RU',
@@ -3402,6 +3440,7 @@ const countrySubdivisionRUSMAG = CountrySubdivision(
     'no': 'Magadan'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSME = CountrySubdivision(
   alpha2: 'RU',
@@ -3489,6 +3528,7 @@ const countrySubdivisionRUSME = CountrySubdivision(
     'sq': 'Mari El'
   },
   type: 'republic',
+  comments: null,
 );
 const countrySubdivisionRUSMO = CountrySubdivision(
   alpha2: 'RU',
@@ -3574,6 +3614,7 @@ const countrySubdivisionRUSMO = CountrySubdivision(
     'no': 'Mordovia'
   },
   type: 'republic',
+  comments: null,
 );
 const countrySubdivisionRUSMOS = CountrySubdivision(
   alpha2: 'RU',
@@ -3659,6 +3700,7 @@ const countrySubdivisionRUSMOS = CountrySubdivision(
     'is': 'Moskvufylki'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSMOW = CountrySubdivision(
   alpha2: 'RU',
@@ -3764,6 +3806,7 @@ const countrySubdivisionRUSMOW = CountrySubdivision(
     'lo': 'ມອດໂກ'
   },
   type: 'autonomous_city',
+  comments: null,
 );
 const countrySubdivisionRUSMUR = CountrySubdivision(
   alpha2: 'RU',
@@ -3849,6 +3892,7 @@ const countrySubdivisionRUSMUR = CountrySubdivision(
     'is': 'Múrmanskfylki'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSNEN = CountrySubdivision(
   alpha2: 'RU',
@@ -3932,6 +3976,7 @@ const countrySubdivisionRUSNEN = CountrySubdivision(
     'mn': 'Ненецийн өөртөө засах тойрог'
   },
   type: 'autonomous_district',
+  comments: null,
 );
 const countrySubdivisionRUSNGR = CountrySubdivision(
   alpha2: 'RU',
@@ -4016,6 +4061,7 @@ const countrySubdivisionRUSNGR = CountrySubdivision(
     'mn': 'Новгород муж'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSNIZ = CountrySubdivision(
   alpha2: 'RU',
@@ -4107,6 +4153,7 @@ const countrySubdivisionRUSNIZ = CountrySubdivision(
     'is': 'Nisjníj-Novgorodfylki'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSNVS = CountrySubdivision(
   alpha2: 'RU',
@@ -4192,6 +4239,7 @@ const countrySubdivisionRUSNVS = CountrySubdivision(
     'mn': 'Новосибирск муж'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSOMS = CountrySubdivision(
   alpha2: 'RU',
@@ -4278,6 +4326,7 @@ const countrySubdivisionRUSOMS = CountrySubdivision(
     'mn': 'Омск муж'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSORE = CountrySubdivision(
   alpha2: 'RU',
@@ -4364,6 +4413,7 @@ const countrySubdivisionRUSORE = CountrySubdivision(
     'is': 'Orenbúrgfylki'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSORL = CountrySubdivision(
   alpha2: 'RU',
@@ -4448,6 +4498,7 @@ const countrySubdivisionRUSORL = CountrySubdivision(
     'is': 'Orjolfylki'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSPER = CountrySubdivision(
   alpha2: 'RU',
@@ -4531,6 +4582,7 @@ const countrySubdivisionRUSPER = CountrySubdivision(
     'mn': 'Пермийн хязгаар'
   },
   type: 'administrative_territory',
+  comments: null,
 );
 const countrySubdivisionRUSPNZ = CountrySubdivision(
   alpha2: 'RU',
@@ -4615,6 +4667,7 @@ const countrySubdivisionRUSPNZ = CountrySubdivision(
     'mn': 'Пенза муж'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSPRI = CountrySubdivision(
   alpha2: 'RU',
@@ -4701,6 +4754,7 @@ const countrySubdivisionRUSPRI = CountrySubdivision(
     'mn': 'Приморийн хязгаар'
   },
   type: 'administrative_territory',
+  comments: null,
 );
 const countrySubdivisionRUSPSK = CountrySubdivision(
   alpha2: 'RU',
@@ -4786,6 +4840,7 @@ const countrySubdivisionRUSPSK = CountrySubdivision(
     'mn': 'Псков муж'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSROS = CountrySubdivision(
   alpha2: 'RU',
@@ -4872,6 +4927,7 @@ const countrySubdivisionRUSROS = CountrySubdivision(
     'is': 'Rostovfylki'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSRYA = CountrySubdivision(
   alpha2: 'RU',
@@ -4956,6 +5012,7 @@ const countrySubdivisionRUSRYA = CountrySubdivision(
     'is': 'Rjasanfylki'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSSA = CountrySubdivision(
   alpha2: 'RU',
@@ -5046,6 +5103,7 @@ const countrySubdivisionRUSSA = CountrySubdivision(
     'no': 'Sakha'
   },
   type: 'republic',
+  comments: null,
 );
 const countrySubdivisionRUSSAK = CountrySubdivision(
   alpha2: 'RU',
@@ -5133,6 +5191,7 @@ const countrySubdivisionRUSSAK = CountrySubdivision(
     'jv': 'Oblast Sakhalin'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSSAM = CountrySubdivision(
   alpha2: 'RU',
@@ -5217,6 +5276,7 @@ const countrySubdivisionRUSSAM = CountrySubdivision(
     'mn': 'Самара муж'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSSAR = CountrySubdivision(
   alpha2: 'RU',
@@ -5301,6 +5361,7 @@ const countrySubdivisionRUSSAR = CountrySubdivision(
     'mn': 'Саратов муж'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSSE = CountrySubdivision(
   alpha2: 'RU',
@@ -5391,6 +5452,7 @@ const countrySubdivisionRUSSE = CountrySubdivision(
     'ky': 'Түндүк Осетия'
   },
   type: 'republic',
+  comments: null,
 );
 const countrySubdivisionRUSSMO = CountrySubdivision(
   alpha2: 'RU',
@@ -5476,6 +5538,7 @@ const countrySubdivisionRUSSMO = CountrySubdivision(
     'mn': 'Смоленск муж'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSSPE = CountrySubdivision(
   alpha2: 'RU',
@@ -5583,6 +5646,7 @@ const countrySubdivisionRUSSPE = CountrySubdivision(
     'sd': 'سينٽ پيٽرسبرگ'
   },
   type: 'autonomous_city',
+  comments: null,
 );
 const countrySubdivisionRUSSTA = CountrySubdivision(
   alpha2: 'RU',
@@ -5667,6 +5731,7 @@ const countrySubdivisionRUSSTA = CountrySubdivision(
     'is': 'Stavrópolfylki'
   },
   type: 'administrative_territory',
+  comments: null,
 );
 const countrySubdivisionRUSSVE = CountrySubdivision(
   alpha2: 'RU',
@@ -5752,6 +5817,7 @@ const countrySubdivisionRUSSVE = CountrySubdivision(
     'mn': 'Свердловск муж'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSTA = CountrySubdivision(
   alpha2: 'RU',
@@ -5843,6 +5909,7 @@ const countrySubdivisionRUSTA = CountrySubdivision(
     'my': 'တာ့တာစတန်'
   },
   type: 'republic',
+  comments: null,
 );
 const countrySubdivisionRUSTAM = CountrySubdivision(
   alpha2: 'RU',
@@ -5927,6 +5994,7 @@ const countrySubdivisionRUSTAM = CountrySubdivision(
     'mn': 'Тамбов муж'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSTOM = CountrySubdivision(
   alpha2: 'RU',
@@ -6011,6 +6079,7 @@ const countrySubdivisionRUSTOM = CountrySubdivision(
     'mn': 'Томск муж'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSTUL = CountrySubdivision(
   alpha2: 'RU',
@@ -6095,6 +6164,7 @@ const countrySubdivisionRUSTUL = CountrySubdivision(
     'is': 'Túlafylki'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSTVE = CountrySubdivision(
   alpha2: 'RU',
@@ -6179,6 +6249,7 @@ const countrySubdivisionRUSTVE = CountrySubdivision(
     'is': 'Tverfylki'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSTY = CountrySubdivision(
   alpha2: 'RU',
@@ -6269,6 +6340,7 @@ const countrySubdivisionRUSTY = CountrySubdivision(
     'tk': 'Tuwa Respublikasy'
   },
   type: 'republic',
+  comments: null,
 );
 const countrySubdivisionRUSTYU = CountrySubdivision(
   alpha2: 'RU',
@@ -6354,6 +6426,7 @@ const countrySubdivisionRUSTYU = CountrySubdivision(
     'mn': 'Тюмень муж'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSUD = CountrySubdivision(
   alpha2: 'RU',
@@ -6442,6 +6515,7 @@ const countrySubdivisionRUSUD = CountrySubdivision(
     'sq': 'Udmurtia'
   },
   type: 'republic',
+  comments: null,
 );
 const countrySubdivisionRUSULY = CountrySubdivision(
   alpha2: 'RU',
@@ -6526,6 +6600,7 @@ const countrySubdivisionRUSULY = CountrySubdivision(
     'is': 'Úljanovskfylki'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSVGG = CountrySubdivision(
   alpha2: 'RU',
@@ -6612,6 +6687,7 @@ const countrySubdivisionRUSVGG = CountrySubdivision(
     'mn': 'Волгоград муж'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSVLA = CountrySubdivision(
   alpha2: 'RU',
@@ -6697,6 +6773,7 @@ const countrySubdivisionRUSVLA = CountrySubdivision(
     'is': 'Vladimírfylki'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSVLG = CountrySubdivision(
   alpha2: 'RU',
@@ -6782,6 +6859,7 @@ const countrySubdivisionRUSVLG = CountrySubdivision(
     'mn': 'Вологда муж'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSVOR = CountrySubdivision(
   alpha2: 'RU',
@@ -6867,6 +6945,7 @@ const countrySubdivisionRUSVOR = CountrySubdivision(
     'is': 'Voronesjfylki'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSYAN = CountrySubdivision(
   alpha2: 'RU',
@@ -6954,6 +7033,7 @@ const countrySubdivisionRUSYAN = CountrySubdivision(
     'mn': 'Ямало-Ненецийн өөртөө засах тойрог'
   },
   type: 'autonomous_district',
+  comments: null,
 );
 const countrySubdivisionRUSYAR = CountrySubdivision(
   alpha2: 'RU',
@@ -7038,6 +7118,7 @@ const countrySubdivisionRUSYAR = CountrySubdivision(
     'mn': 'Ярославль муж'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionRUSYEV = CountrySubdivision(
   alpha2: 'RU',
@@ -7131,6 +7212,7 @@ const countrySubdivisionRUSYEV = CountrySubdivision(
     'mn': 'Еврейн өөртөө засах муж'
   },
   type: 'autonomous_district',
+  comments: null,
 );
 const countrySubdivisionRUSZAB = CountrySubdivision(
   alpha2: 'RU',
@@ -7218,4 +7300,5 @@ const countrySubdivisionRUSZAB = CountrySubdivision(
     'is': 'Tsabajkalfylki'
   },
   type: 'administrative_territory',
+  comments: null,
 );

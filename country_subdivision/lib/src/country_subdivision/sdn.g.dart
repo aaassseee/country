@@ -52,6 +52,7 @@ const countrySubdivisionSDNDC = CountrySubdivision(
     'zu': 'Central Darfur'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSDNDE = CountrySubdivision(
   alpha2: 'SD',
@@ -105,6 +106,7 @@ const countrySubdivisionSDNDE = CountrySubdivision(
     'no': 'Vest Darfur'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSDNDN = CountrySubdivision(
   alpha2: 'SD',
@@ -169,6 +171,7 @@ const countrySubdivisionSDNDN = CountrySubdivision(
     'no': 'Nord-Darfur'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSDNDS = CountrySubdivision(
   alpha2: 'SD',
@@ -233,6 +236,7 @@ const countrySubdivisionSDNDS = CountrySubdivision(
     'no': 'Sør Darfur'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSDNDW = CountrySubdivision(
   alpha2: 'SD',
@@ -297,6 +301,7 @@ const countrySubdivisionSDNDW = CountrySubdivision(
     'he': 'מערב סודאן'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSDNGD = CountrySubdivision(
   alpha2: 'SD',
@@ -360,6 +365,7 @@ const countrySubdivisionSDNGD = CountrySubdivision(
     'no': 'Al-Qadarif'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSDNGK = CountrySubdivision(
   alpha2: 'SD',
@@ -394,6 +400,7 @@ const countrySubdivisionSDNGK = CountrySubdivision(
     'ceb': 'West Kordofan State'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSDNGZ = CountrySubdivision(
   alpha2: 'SD',
@@ -456,6 +463,7 @@ const countrySubdivisionSDNGZ = CountrySubdivision(
     'no': 'Al Jazirah'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSDNKA = CountrySubdivision(
   alpha2: 'SD',
@@ -517,6 +525,7 @@ const countrySubdivisionSDNKA = CountrySubdivision(
     'no': 'Kassala'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSDNKH = CountrySubdivision(
   alpha2: 'SD',
@@ -583,6 +592,7 @@ const countrySubdivisionSDNKH = CountrySubdivision(
     'hy': 'Խարթում'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSDNKN = CountrySubdivision(
   alpha2: 'SD',
@@ -638,6 +648,7 @@ const countrySubdivisionSDNKN = CountrySubdivision(
     'no': 'Nord Kurdufan'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSDNKS = CountrySubdivision(
   alpha2: 'SD',
@@ -704,6 +715,7 @@ const countrySubdivisionSDNKS = CountrySubdivision(
     'no': 'Sør Kordofan'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSDNNB = CountrySubdivision(
   alpha2: 'SD',
@@ -768,6 +780,7 @@ const countrySubdivisionSDNNB = CountrySubdivision(
     'cs': 'Modrý Nil'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSDNNO = CountrySubdivision(
   alpha2: 'SD',
@@ -831,6 +844,7 @@ const countrySubdivisionSDNNO = CountrySubdivision(
     'he': 'א-שימאליה'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSDNNR = CountrySubdivision(
   alpha2: 'SD',
@@ -894,6 +908,7 @@ const countrySubdivisionSDNNR = CountrySubdivision(
     'fa': 'رود نیل (ایالت)'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSDNNW = CountrySubdivision(
   alpha2: 'SD',
@@ -954,6 +969,7 @@ const countrySubdivisionSDNNW = CountrySubdivision(
     'no': 'Hvite nil'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSDNRS = CountrySubdivision(
   alpha2: 'SD',
@@ -1017,6 +1033,7 @@ const countrySubdivisionSDNRS = CountrySubdivision(
     'no': 'Rød sjøen'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionSDNSI = CountrySubdivision(
   alpha2: 'SD',
@@ -1079,4 +1096,5 @@ const countrySubdivisionSDNSI = CountrySubdivision(
     'sw': 'Sennar (Jimbo)'
   },
   type: 'state',
+  comments: null,
 );

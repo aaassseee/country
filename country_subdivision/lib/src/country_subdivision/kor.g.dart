@@ -104,6 +104,7 @@ const countrySubdivisionKOR11 = CountrySubdivision(
     'lo': 'ໂຊລ'
   },
   type: 'special_city',
+  comments: null,
 );
 const countrySubdivisionKOR26 = CountrySubdivision(
   alpha2: 'KR',
@@ -199,6 +200,7 @@ const countrySubdivisionKOR26 = CountrySubdivision(
     'km': 'ប៊ូសាន'
   },
   type: 'metropolitan_city',
+  comments: null,
 );
 const countrySubdivisionKOR27 = CountrySubdivision(
   alpha2: 'KR',
@@ -284,6 +286,7 @@ const countrySubdivisionKOR27 = CountrySubdivision(
     'km': 'ដែហ្គូ'
   },
   type: 'metropolitan_city',
+  comments: null,
 );
 const countrySubdivisionKOR28 = CountrySubdivision(
   alpha2: 'KR',
@@ -372,6 +375,7 @@ const countrySubdivisionKOR28 = CountrySubdivision(
     'km': 'អ៊ីនឆុន'
   },
   type: 'metropolitan_city',
+  comments: null,
 );
 const countrySubdivisionKOR29 = CountrySubdivision(
   alpha2: 'KR',
@@ -457,6 +461,7 @@ const countrySubdivisionKOR29 = CountrySubdivision(
     'uz': 'Kvanju'
   },
   type: 'metropolitan_city',
+  comments: null,
 );
 const countrySubdivisionKOR30 = CountrySubdivision(
   alpha2: 'KR',
@@ -542,6 +547,7 @@ const countrySubdivisionKOR30 = CountrySubdivision(
     'km': 'ដែចន់'
   },
   type: 'metropolitan_city',
+  comments: null,
 );
 const countrySubdivisionKOR31 = CountrySubdivision(
   alpha2: 'KR',
@@ -621,6 +627,7 @@ const countrySubdivisionKOR31 = CountrySubdivision(
     'km': 'អ៊ុលសាន'
   },
   type: 'metropolitan_city',
+  comments: null,
 );
 const countrySubdivisionKOR41 = CountrySubdivision(
   alpha2: 'KR',
@@ -695,6 +702,7 @@ const countrySubdivisionKOR41 = CountrySubdivision(
     'az': 'Köngido vilayəti'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKOR42 = CountrySubdivision(
   alpha2: 'KR',
@@ -769,6 +777,7 @@ const countrySubdivisionKOR42 = CountrySubdivision(
     'az': 'Kanvondo'
   },
   type: 'special_self-governing_province',
+  comments: null,
 );
 const countrySubdivisionKOR43 = CountrySubdivision(
   alpha2: 'KR',
@@ -836,6 +845,7 @@ const countrySubdivisionKOR43 = CountrySubdivision(
     'ro': 'Chungcheong de Nord'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKOR44 = CountrySubdivision(
   alpha2: 'KR',
@@ -908,6 +918,7 @@ const countrySubdivisionKOR44 = CountrySubdivision(
     'ro': 'Chungcheong de Sud'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKOR45 = CountrySubdivision(
   alpha2: 'KR',
@@ -975,6 +986,7 @@ const countrySubdivisionKOR45 = CountrySubdivision(
     'ro': 'Jeolla de Nord'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKOR46 = CountrySubdivision(
   alpha2: 'KR',
@@ -1042,6 +1054,7 @@ const countrySubdivisionKOR46 = CountrySubdivision(
     'ro': 'Jeolla de Sud'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKOR47 = CountrySubdivision(
   alpha2: 'KR',
@@ -1115,6 +1128,7 @@ const countrySubdivisionKOR47 = CountrySubdivision(
     'az': 'Könsan-Pukto'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKOR48 = CountrySubdivision(
   alpha2: 'KR',
@@ -1188,6 +1202,7 @@ const countrySubdivisionKOR48 = CountrySubdivision(
     'ro': 'Gyeongsang de Sud'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKOR49 = CountrySubdivision(
   alpha2: 'KR',
@@ -1269,6 +1284,7 @@ const countrySubdivisionKOR49 = CountrySubdivision(
     'ky': 'Жежу (Корея)'
   },
   type: 'special_self-governing_province',
+  comments: null,
 );
 const countrySubdivisionKOR50 = CountrySubdivision(
   alpha2: 'KR',
@@ -1332,4 +1348,5 @@ const countrySubdivisionKOR50 = CountrySubdivision(
     'ro': 'Sejong-si'
   },
   type: 'special_self-governing_city',
+  comments: null,
 );

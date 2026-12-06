@@ -65,6 +65,7 @@ const countrySubdivisionLAOAT = CountrySubdivision(
     'ka': 'ატაპეუს პროვინცია'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionLAOBK = CountrySubdivision(
   alpha2: 'LA',
@@ -127,6 +128,7 @@ const countrySubdivisionLAOBK = CountrySubdivision(
     'ka': 'ბოკეოს პროვინცია'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionLAOBL = CountrySubdivision(
   alpha2: 'LA',
@@ -189,6 +191,7 @@ const countrySubdivisionLAOBL = CountrySubdivision(
     'he': 'מחוז בוליקמסאי'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionLAOCH = CountrySubdivision(
   alpha2: 'LA',
@@ -253,6 +256,7 @@ const countrySubdivisionLAOCH = CountrySubdivision(
     'he': 'מחוז צ׳אמפסאק'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionLAOHO = CountrySubdivision(
   alpha2: 'LA',
@@ -318,6 +322,7 @@ const countrySubdivisionLAOHO = CountrySubdivision(
     'so': 'Houaphanh Province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionLAOKH = CountrySubdivision(
   alpha2: 'LA',
@@ -381,6 +386,7 @@ const countrySubdivisionLAOKH = CountrySubdivision(
     'cy': 'Talaith Khammouane'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionLAOLM = CountrySubdivision(
   alpha2: 'LA',
@@ -449,6 +455,7 @@ const countrySubdivisionLAOLM = CountrySubdivision(
     'my': 'လွမ်နမ်ထာပြည်နယ်'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionLAOLP = CountrySubdivision(
   alpha2: 'LA',
@@ -520,6 +527,7 @@ const countrySubdivisionLAOLP = CountrySubdivision(
     'yue_Hans': '龙帕邦省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionLAOOU = CountrySubdivision(
   alpha2: 'LA',
@@ -583,6 +591,7 @@ const countrySubdivisionLAOOU = CountrySubdivision(
     'he': 'מחוז אודומשי'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionLAOPH = CountrySubdivision(
   alpha2: 'LA',
@@ -645,6 +654,7 @@ const countrySubdivisionLAOPH = CountrySubdivision(
     'no': 'Phongsali'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionLAOSL = CountrySubdivision(
   alpha2: 'LA',
@@ -707,6 +717,7 @@ const countrySubdivisionLAOSL = CountrySubdivision(
     'he': 'מחוז סלבן'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionLAOSV = CountrySubdivision(
   alpha2: 'LA',
@@ -772,6 +783,7 @@ const countrySubdivisionLAOSV = CountrySubdivision(
     'km': 'ខេត្តសួគ៌ខេត្ត'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionLAOVI = CountrySubdivision(
   alpha2: 'LA',
@@ -825,6 +837,7 @@ const countrySubdivisionLAOVI = CountrySubdivision(
     'tr': 'Vientiane Bölgesi'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionLAOVT = CountrySubdivision(
   alpha2: 'LA',
@@ -872,6 +885,7 @@ const countrySubdivisionLAOVT = CountrySubdivision(
     'tr': 'Vientiane Özel Yönetim Bölgesi'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionLAOXA = CountrySubdivision(
   alpha2: 'LA',
@@ -936,6 +950,7 @@ const countrySubdivisionLAOXA = CountrySubdivision(
     'he': 'מחוז סאינבולי'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionLAOXE = CountrySubdivision(
   alpha2: 'LA',
@@ -999,6 +1014,7 @@ const countrySubdivisionLAOXE = CountrySubdivision(
     'km': 'ខេត្តស្រែគង្គ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionLAOXI = CountrySubdivision(
   alpha2: 'LA',
@@ -1067,6 +1083,7 @@ const countrySubdivisionLAOXI = CountrySubdivision(
     'he': 'סיינקהואנג'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionLAOXS = CountrySubdivision(
   alpha2: 'LA',
@@ -1096,4 +1113,5 @@ const countrySubdivisionLAOXS = CountrySubdivision(
     'km': 'ខេត្តជ័យសម្បូរណ៍'
   },
   type: 'province',
+  comments: null,
 );

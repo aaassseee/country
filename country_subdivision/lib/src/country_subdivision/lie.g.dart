@@ -55,6 +55,7 @@ const countrySubdivisionLIE01 = CountrySubdivision(
     'ur': 'بالزرس'
   },
   type: 'commune',
+  comments: null,
 );
 const countrySubdivisionLIE02 = CountrySubdivision(
   alpha2: 'LI',
@@ -109,6 +110,7 @@ const countrySubdivisionLIE02 = CountrySubdivision(
     'et': 'Eschen'
   },
   type: 'commune',
+  comments: null,
 );
 const countrySubdivisionLIE03 = CountrySubdivision(
   alpha2: 'LI',
@@ -163,6 +165,7 @@ const countrySubdivisionLIE03 = CountrySubdivision(
     'hu': 'Gamprin'
   },
   type: 'commune',
+  comments: null,
 );
 const countrySubdivisionLIE04 = CountrySubdivision(
   alpha2: 'LI',
@@ -215,6 +218,7 @@ const countrySubdivisionLIE04 = CountrySubdivision(
     'tr': 'Mauren'
   },
   type: 'commune',
+  comments: null,
 );
 const countrySubdivisionLIE05 = CountrySubdivision(
   alpha2: 'LI',
@@ -267,6 +271,7 @@ const countrySubdivisionLIE05 = CountrySubdivision(
     'tr': 'Planken'
   },
   type: 'commune',
+  comments: null,
 );
 const countrySubdivisionLIE06 = CountrySubdivision(
   alpha2: 'LI',
@@ -319,6 +324,7 @@ const countrySubdivisionLIE06 = CountrySubdivision(
     'tr': 'Ruggell'
   },
   type: 'commune',
+  comments: null,
 );
 const countrySubdivisionLIE07 = CountrySubdivision(
   alpha2: 'LI',
@@ -380,6 +386,7 @@ const countrySubdivisionLIE07 = CountrySubdivision(
     'ps': 'شان'
   },
   type: 'commune',
+  comments: null,
 );
 const countrySubdivisionLIE08 = CountrySubdivision(
   alpha2: 'LI',
@@ -436,6 +443,7 @@ const countrySubdivisionLIE08 = CountrySubdivision(
     'tr': 'Schellenberg'
   },
   type: 'commune',
+  comments: null,
 );
 const countrySubdivisionLIE09 = CountrySubdivision(
   alpha2: 'LI',
@@ -490,6 +498,7 @@ const countrySubdivisionLIE09 = CountrySubdivision(
     'tr': 'Triesen'
   },
   type: 'commune',
+  comments: null,
 );
 const countrySubdivisionLIE10 = CountrySubdivision(
   alpha2: 'LI',
@@ -544,6 +553,7 @@ const countrySubdivisionLIE10 = CountrySubdivision(
     'tr': 'Triesenberg'
   },
   type: 'commune',
+  comments: null,
 );
 const countrySubdivisionLIE11 = CountrySubdivision(
   alpha2: 'LI',
@@ -637,4 +647,5 @@ const countrySubdivisionLIE11 = CountrySubdivision(
     'ps': 'وادوڅ'
   },
   type: 'commune',
+  comments: null,
 );

@@ -104,6 +104,7 @@ const countrySubdivisionCZE10 = CountrySubdivision(
     'yue_Hans': '布拉格'
   },
   type: 'capital_city',
+  comments: null,
 );
 const countrySubdivisionCZE20 = CountrySubdivision(
   alpha2: 'CZ',
@@ -180,6 +181,7 @@ const countrySubdivisionCZE20 = CountrySubdivision(
     'sl': 'Osrednječeški okraj'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCZE201 = CountrySubdivision(
   alpha2: 'CZ',
@@ -228,6 +230,7 @@ const countrySubdivisionCZE201 = CountrySubdivision(
     'ko': '베네쇼프구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE202 = CountrySubdivision(
   alpha2: 'CZ',
@@ -276,6 +279,7 @@ const countrySubdivisionCZE202 = CountrySubdivision(
     'ko': '베로운구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE203 = CountrySubdivision(
   alpha2: 'CZ',
@@ -323,6 +327,7 @@ const countrySubdivisionCZE203 = CountrySubdivision(
     'ko': '클라드노구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE204 = CountrySubdivision(
   alpha2: 'CZ',
@@ -370,6 +375,7 @@ const countrySubdivisionCZE204 = CountrySubdivision(
     'ko': '콜린구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE205 = CountrySubdivision(
   alpha2: 'CZ',
@@ -418,6 +424,7 @@ const countrySubdivisionCZE205 = CountrySubdivision(
     'ko': '쿠트나호라구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE206 = CountrySubdivision(
   alpha2: 'CZ',
@@ -464,6 +471,7 @@ const countrySubdivisionCZE206 = CountrySubdivision(
     'ko': '멜니크구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE207 = CountrySubdivision(
   alpha2: 'CZ',
@@ -511,6 +519,7 @@ const countrySubdivisionCZE207 = CountrySubdivision(
     'ko': '믈라다볼레슬라프구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE208 = CountrySubdivision(
   alpha2: 'CZ',
@@ -557,6 +566,7 @@ const countrySubdivisionCZE208 = CountrySubdivision(
     'tr': 'Nymburk ilçesi'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE209 = CountrySubdivision(
   alpha2: 'CZ',
@@ -602,6 +612,7 @@ const countrySubdivisionCZE209 = CountrySubdivision(
     'ko': '동프라하구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE20A = CountrySubdivision(
   alpha2: 'CZ',
@@ -646,6 +657,7 @@ const countrySubdivisionCZE20A = CountrySubdivision(
     'ro': 'Praga-Vest'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE20B = CountrySubdivision(
   alpha2: 'CZ',
@@ -694,6 +706,7 @@ const countrySubdivisionCZE20B = CountrySubdivision(
     'ko': '프르지브람구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE20C = CountrySubdivision(
   alpha2: 'CZ',
@@ -739,6 +752,7 @@ const countrySubdivisionCZE20C = CountrySubdivision(
     'ko': '라코브니크구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE31 = CountrySubdivision(
   alpha2: 'CZ',
@@ -815,6 +829,7 @@ const countrySubdivisionCZE31 = CountrySubdivision(
     'sl': 'Južnočeški okraj'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCZE311 = CountrySubdivision(
   alpha2: 'CZ',
@@ -865,6 +880,7 @@ const countrySubdivisionCZE311 = CountrySubdivision(
     'ko': '체스케부데요비체구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE312 = CountrySubdivision(
   alpha2: 'CZ',
@@ -914,6 +930,7 @@ const countrySubdivisionCZE312 = CountrySubdivision(
     'ko': '체스키크룸로프구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE313 = CountrySubdivision(
   alpha2: 'CZ',
@@ -962,6 +979,7 @@ const countrySubdivisionCZE313 = CountrySubdivision(
     'ko': '인드르지후프흐라데츠구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE314 = CountrySubdivision(
   alpha2: 'CZ',
@@ -1011,6 +1029,7 @@ const countrySubdivisionCZE314 = CountrySubdivision(
     'ko': '피세크구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE315 = CountrySubdivision(
   alpha2: 'CZ',
@@ -1059,6 +1078,7 @@ const countrySubdivisionCZE315 = CountrySubdivision(
     'ko': '프라하티체구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE316 = CountrySubdivision(
   alpha2: 'CZ',
@@ -1107,6 +1127,7 @@ const countrySubdivisionCZE316 = CountrySubdivision(
     'ko': '스트라코니체구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE317 = CountrySubdivision(
   alpha2: 'CZ',
@@ -1157,6 +1178,7 @@ const countrySubdivisionCZE317 = CountrySubdivision(
     'ro': 'Tábor'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE32 = CountrySubdivision(
   alpha2: 'CZ',
@@ -1231,6 +1253,7 @@ const countrySubdivisionCZE32 = CountrySubdivision(
     'sl': 'Plzenski okraj'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCZE321 = CountrySubdivision(
   alpha2: 'CZ',
@@ -1277,6 +1300,7 @@ const countrySubdivisionCZE321 = CountrySubdivision(
     'ko': '도마줄리체구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE322 = CountrySubdivision(
   alpha2: 'CZ',
@@ -1323,6 +1347,7 @@ const countrySubdivisionCZE322 = CountrySubdivision(
     'ko': '클라토비구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE323 = CountrySubdivision(
   alpha2: 'CZ',
@@ -1365,6 +1390,7 @@ const countrySubdivisionCZE323 = CountrySubdivision(
     'ko': '플젠 도시구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE324 = CountrySubdivision(
   alpha2: 'CZ',
@@ -1409,6 +1435,7 @@ const countrySubdivisionCZE324 = CountrySubdivision(
     'ro': 'Plzeň-Sud'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE325 = CountrySubdivision(
   alpha2: 'CZ',
@@ -1453,6 +1480,7 @@ const countrySubdivisionCZE325 = CountrySubdivision(
     'ro': 'Plzeň-Nord'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE326 = CountrySubdivision(
   alpha2: 'CZ',
@@ -1498,6 +1526,7 @@ const countrySubdivisionCZE326 = CountrySubdivision(
     'ko': '로키차니구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE327 = CountrySubdivision(
   alpha2: 'CZ',
@@ -1544,6 +1573,7 @@ const countrySubdivisionCZE327 = CountrySubdivision(
     'ro': 'Tachov'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE41 = CountrySubdivision(
   alpha2: 'CZ',
@@ -1619,6 +1649,7 @@ const countrySubdivisionCZE41 = CountrySubdivision(
     'sl': 'Karlovarski okraj'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCZE411 = CountrySubdivision(
   alpha2: 'CZ',
@@ -1667,6 +1698,7 @@ const countrySubdivisionCZE411 = CountrySubdivision(
     'ko': '헤프구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE412 = CountrySubdivision(
   alpha2: 'CZ',
@@ -1713,6 +1745,7 @@ const countrySubdivisionCZE412 = CountrySubdivision(
     'ko': '카를로비바리구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE413 = CountrySubdivision(
   alpha2: 'CZ',
@@ -1759,6 +1792,7 @@ const countrySubdivisionCZE413 = CountrySubdivision(
     'ro': 'Sokolov'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE42 = CountrySubdivision(
   alpha2: 'CZ',
@@ -1835,6 +1869,7 @@ const countrySubdivisionCZE42 = CountrySubdivision(
     'sl': 'Usteški okraj'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCZE421 = CountrySubdivision(
   alpha2: 'CZ',
@@ -1881,6 +1916,7 @@ const countrySubdivisionCZE421 = CountrySubdivision(
     'ko': '데친구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE422 = CountrySubdivision(
   alpha2: 'CZ',
@@ -1927,6 +1963,7 @@ const countrySubdivisionCZE422 = CountrySubdivision(
     'ko': '호무토프구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE423 = CountrySubdivision(
   alpha2: 'CZ',
@@ -1974,6 +2011,7 @@ const countrySubdivisionCZE423 = CountrySubdivision(
     'ko': '리토메르지체구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE424 = CountrySubdivision(
   alpha2: 'CZ',
@@ -2020,6 +2058,7 @@ const countrySubdivisionCZE424 = CountrySubdivision(
     'ko': '로우니구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE425 = CountrySubdivision(
   alpha2: 'CZ',
@@ -2065,6 +2104,7 @@ const countrySubdivisionCZE425 = CountrySubdivision(
     'tr': 'Most ilçesi'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE426 = CountrySubdivision(
   alpha2: 'CZ',
@@ -2111,6 +2151,7 @@ const countrySubdivisionCZE426 = CountrySubdivision(
     'ro': 'Teplice'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE427 = CountrySubdivision(
   alpha2: 'CZ',
@@ -2156,6 +2197,7 @@ const countrySubdivisionCZE427 = CountrySubdivision(
     'tr': 'Ústí nad Labem ilçesi'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE51 = CountrySubdivision(
   alpha2: 'CZ',
@@ -2230,6 +2272,7 @@ const countrySubdivisionCZE51 = CountrySubdivision(
     'sl': 'Libereški okraj'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCZE511 = CountrySubdivision(
   alpha2: 'CZ',
@@ -2275,6 +2318,7 @@ const countrySubdivisionCZE511 = CountrySubdivision(
     'pt': 'Česká Lípa (distrito)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE512 = CountrySubdivision(
   alpha2: 'CZ',
@@ -2321,6 +2365,7 @@ const countrySubdivisionCZE512 = CountrySubdivision(
     'ro': 'Jablonec nad Nisou'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE513 = CountrySubdivision(
   alpha2: 'CZ',
@@ -2366,6 +2411,7 @@ const countrySubdivisionCZE513 = CountrySubdivision(
     'ko': '리베레츠구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE514 = CountrySubdivision(
   alpha2: 'CZ',
@@ -2414,6 +2460,7 @@ const countrySubdivisionCZE514 = CountrySubdivision(
     'ro': 'Semily'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE52 = CountrySubdivision(
   alpha2: 'CZ',
@@ -2489,6 +2536,7 @@ const countrySubdivisionCZE52 = CountrySubdivision(
     'sl': 'Kralovehraški okraj'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCZE521 = CountrySubdivision(
   alpha2: 'CZ',
@@ -2536,6 +2584,7 @@ const countrySubdivisionCZE521 = CountrySubdivision(
     'ro': 'Hradec Králové'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE522 = CountrySubdivision(
   alpha2: 'CZ',
@@ -2581,6 +2630,7 @@ const countrySubdivisionCZE522 = CountrySubdivision(
     'ko': '이친구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE523 = CountrySubdivision(
   alpha2: 'CZ',
@@ -2628,6 +2678,7 @@ const countrySubdivisionCZE523 = CountrySubdivision(
     'ko': '나호트구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE524 = CountrySubdivision(
   alpha2: 'CZ',
@@ -2675,6 +2726,7 @@ const countrySubdivisionCZE524 = CountrySubdivision(
     'ro': 'Rychnov nad Kněžnou'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE525 = CountrySubdivision(
   alpha2: 'CZ',
@@ -2724,6 +2776,7 @@ const countrySubdivisionCZE525 = CountrySubdivision(
     'ko': '트루트노프구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE53 = CountrySubdivision(
   alpha2: 'CZ',
@@ -2799,6 +2852,7 @@ const countrySubdivisionCZE53 = CountrySubdivision(
     'sl': 'Pardubiški okraj'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCZE531 = CountrySubdivision(
   alpha2: 'CZ',
@@ -2846,6 +2900,7 @@ const countrySubdivisionCZE531 = CountrySubdivision(
     'ko': '흐루딤구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE532 = CountrySubdivision(
   alpha2: 'CZ',
@@ -2893,6 +2948,7 @@ const countrySubdivisionCZE532 = CountrySubdivision(
     'ko': '파르두비체구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE533 = CountrySubdivision(
   alpha2: 'CZ',
@@ -2942,6 +2998,7 @@ const countrySubdivisionCZE533 = CountrySubdivision(
     'ro': 'Svitavy'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE534 = CountrySubdivision(
   alpha2: 'CZ',
@@ -2992,6 +3049,7 @@ const countrySubdivisionCZE534 = CountrySubdivision(
     'ro': 'Ústí nad Orlicí'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE63 = CountrySubdivision(
   alpha2: 'CZ',
@@ -3067,6 +3125,7 @@ const countrySubdivisionCZE63 = CountrySubdivision(
     'sl': 'Visočinski okraj'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCZE631 = CountrySubdivision(
   alpha2: 'CZ',
@@ -3117,6 +3176,7 @@ const countrySubdivisionCZE631 = CountrySubdivision(
     'pt': 'Havlíčkův Brod (distrito)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE632 = CountrySubdivision(
   alpha2: 'CZ',
@@ -3169,6 +3229,7 @@ const countrySubdivisionCZE632 = CountrySubdivision(
     'mk': 'Јихлава'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE633 = CountrySubdivision(
   alpha2: 'CZ',
@@ -3219,6 +3280,7 @@ const countrySubdivisionCZE633 = CountrySubdivision(
     'ko': '펠흐르지모프구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE634 = CountrySubdivision(
   alpha2: 'CZ',
@@ -3270,6 +3332,7 @@ const countrySubdivisionCZE634 = CountrySubdivision(
     'ko': '트르제비치구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE635 = CountrySubdivision(
   alpha2: 'CZ',
@@ -3321,6 +3384,7 @@ const countrySubdivisionCZE635 = CountrySubdivision(
     'ro': 'Žďár nad Sázavou'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE64 = CountrySubdivision(
   alpha2: 'CZ',
@@ -3397,6 +3461,7 @@ const countrySubdivisionCZE64 = CountrySubdivision(
     'sl': 'Južnomoravski okraj'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCZE641 = CountrySubdivision(
   alpha2: 'CZ',
@@ -3445,6 +3510,7 @@ const countrySubdivisionCZE641 = CountrySubdivision(
     'ko': '블란스코구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE642 = CountrySubdivision(
   alpha2: 'CZ',
@@ -3488,6 +3554,7 @@ const countrySubdivisionCZE642 = CountrySubdivision(
     'ro': 'Brno-Oraș'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE643 = CountrySubdivision(
   alpha2: 'CZ',
@@ -3536,6 +3603,7 @@ const countrySubdivisionCZE643 = CountrySubdivision(
     'ro': 'Brno-Rural'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE644 = CountrySubdivision(
   alpha2: 'CZ',
@@ -3584,6 +3652,7 @@ const countrySubdivisionCZE644 = CountrySubdivision(
     'ko': '브르제츨라프구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE645 = CountrySubdivision(
   alpha2: 'CZ',
@@ -3631,6 +3700,7 @@ const countrySubdivisionCZE645 = CountrySubdivision(
     'ko': '호도닌구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE646 = CountrySubdivision(
   alpha2: 'CZ',
@@ -3677,6 +3747,7 @@ const countrySubdivisionCZE646 = CountrySubdivision(
     'ro': 'Vyškov'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE647 = CountrySubdivision(
   alpha2: 'CZ',
@@ -3723,6 +3794,7 @@ const countrySubdivisionCZE647 = CountrySubdivision(
     'ro': 'Znojmo'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE71 = CountrySubdivision(
   alpha2: 'CZ',
@@ -3797,6 +3869,7 @@ const countrySubdivisionCZE71 = CountrySubdivision(
     'sl': 'Olomuški okraj'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCZE711 = CountrySubdivision(
   alpha2: 'CZ',
@@ -3843,6 +3916,7 @@ const countrySubdivisionCZE711 = CountrySubdivision(
     'ko': '예세니크구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE712 = CountrySubdivision(
   alpha2: 'CZ',
@@ -3891,6 +3965,7 @@ const countrySubdivisionCZE712 = CountrySubdivision(
     'ko': '올로모우츠구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE713 = CountrySubdivision(
   alpha2: 'CZ',
@@ -3939,6 +4014,7 @@ const countrySubdivisionCZE713 = CountrySubdivision(
     'ko': '프로스테요프구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE714 = CountrySubdivision(
   alpha2: 'CZ',
@@ -3986,6 +4062,7 @@ const countrySubdivisionCZE714 = CountrySubdivision(
     'ro': 'Přerov'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE715 = CountrySubdivision(
   alpha2: 'CZ',
@@ -4032,6 +4109,7 @@ const countrySubdivisionCZE715 = CountrySubdivision(
     'ro': 'Šumperk'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE72 = CountrySubdivision(
   alpha2: 'CZ',
@@ -4107,6 +4185,7 @@ const countrySubdivisionCZE72 = CountrySubdivision(
     'sl': 'Zlinski okraj'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCZE721 = CountrySubdivision(
   alpha2: 'CZ',
@@ -4154,6 +4233,7 @@ const countrySubdivisionCZE721 = CountrySubdivision(
     'ko': '크로메르지시구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE722 = CountrySubdivision(
   alpha2: 'CZ',
@@ -4201,6 +4281,7 @@ const countrySubdivisionCZE722 = CountrySubdivision(
     'ro': 'Uherské Hradiště'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE723 = CountrySubdivision(
   alpha2: 'CZ',
@@ -4248,6 +4329,7 @@ const countrySubdivisionCZE723 = CountrySubdivision(
     'ro': 'Vsetín'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE724 = CountrySubdivision(
   alpha2: 'CZ',
@@ -4295,6 +4377,7 @@ const countrySubdivisionCZE724 = CountrySubdivision(
     'ko': '즐린구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE80 = CountrySubdivision(
   alpha2: 'CZ',
@@ -4370,6 +4453,7 @@ const countrySubdivisionCZE80 = CountrySubdivision(
     'sl': 'Moravsko-šlezijski okraj'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCZE801 = CountrySubdivision(
   alpha2: 'CZ',
@@ -4416,6 +4500,7 @@ const countrySubdivisionCZE801 = CountrySubdivision(
     'tr': 'Bruntál ilçesi'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE802 = CountrySubdivision(
   alpha2: 'CZ',
@@ -4464,6 +4549,7 @@ const countrySubdivisionCZE802 = CountrySubdivision(
     'ko': '프리데크미스테크구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE803 = CountrySubdivision(
   alpha2: 'CZ',
@@ -4511,6 +4597,7 @@ const countrySubdivisionCZE803 = CountrySubdivision(
     'pt': 'Karviná (distrito)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE804 = CountrySubdivision(
   alpha2: 'CZ',
@@ -4559,6 +4646,7 @@ const countrySubdivisionCZE804 = CountrySubdivision(
     'pt': 'Nový Jičín (distrito)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE805 = CountrySubdivision(
   alpha2: 'CZ',
@@ -4606,6 +4694,7 @@ const countrySubdivisionCZE805 = CountrySubdivision(
     'ko': '오파바구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCZE806 = CountrySubdivision(
   alpha2: 'CZ',
@@ -4650,4 +4739,5 @@ const countrySubdivisionCZE806 = CountrySubdivision(
     'ro': 'Ostrava-Oraș'
   },
   type: 'district',
+  comments: null,
 );

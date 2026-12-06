@@ -65,6 +65,7 @@ const countrySubdivisionFSMKSA = CountrySubdivision(
     'eu': 'Kosrae (estatua)'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionFSMPNI = CountrySubdivision(
   alpha2: 'FM',
@@ -123,6 +124,7 @@ const countrySubdivisionFSMPNI = CountrySubdivision(
     'hr': 'Pohnpei'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionFSMTRK = CountrySubdivision(
   alpha2: 'FM',
@@ -194,6 +196,7 @@ const countrySubdivisionFSMTRK = CountrySubdivision(
     'hr': 'Chuuk'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionFSMYAP = CountrySubdivision(
   alpha2: 'FM',
@@ -234,4 +237,5 @@ const countrySubdivisionFSMYAP = CountrySubdivision(
     'tr': 'Yap'
   },
   type: 'state',
+  comments: null,
 );

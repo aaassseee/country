@@ -66,6 +66,7 @@ const countrySubdivisionBDIBB = CountrySubdivision(
     'zu': 'Bubanza Province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBDIBJ = CountrySubdivision(
   alpha2: 'BI',
@@ -82,6 +83,7 @@ const countrySubdivisionBDIBJ = CountrySubdivision(
           latitude: -3.4532631, longitude: 29.3013954)),
   translations: {'en': 'Bujumbura', 'ja': 'ブジュンブラ'},
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBDIBL = CountrySubdivision(
   alpha2: 'BI',
@@ -139,6 +141,7 @@ const countrySubdivisionBDIBL = CountrySubdivision(
     'fa': 'استان بوجومبورا'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBDIBM = CountrySubdivision(
   alpha2: 'BI',
@@ -195,6 +198,7 @@ const countrySubdivisionBDIBM = CountrySubdivision(
     'cy': 'Talaith Bujumbura Mairie'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBDIBR = CountrySubdivision(
   alpha2: 'BI',
@@ -259,6 +263,7 @@ const countrySubdivisionBDIBR = CountrySubdivision(
     'et': 'Bururi provints'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBDICA = CountrySubdivision(
   alpha2: 'BI',
@@ -322,6 +327,7 @@ const countrySubdivisionBDICA = CountrySubdivision(
     'et': 'Cankuzo provints'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBDICI = CountrySubdivision(
   alpha2: 'BI',
@@ -386,6 +392,7 @@ const countrySubdivisionBDICI = CountrySubdivision(
     'fa': 'استان سیبیتوکه'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBDIGI = CountrySubdivision(
   alpha2: 'BI',
@@ -452,6 +459,7 @@ const countrySubdivisionBDIGI = CountrySubdivision(
     'hy': 'Գիտեգա'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBDIKI = CountrySubdivision(
   alpha2: 'BI',
@@ -516,6 +524,7 @@ const countrySubdivisionBDIKI = CountrySubdivision(
     'cy': 'Talaith Kirundo'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBDIKR = CountrySubdivision(
   alpha2: 'BI',
@@ -581,6 +590,7 @@ const countrySubdivisionBDIKR = CountrySubdivision(
     'et': 'Karuzi provints'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBDIKY = CountrySubdivision(
   alpha2: 'BI',
@@ -645,6 +655,7 @@ const countrySubdivisionBDIKY = CountrySubdivision(
     'et': 'Kayanza provints'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBDIMA = CountrySubdivision(
   alpha2: 'BI',
@@ -708,6 +719,7 @@ const countrySubdivisionBDIMA = CountrySubdivision(
     'et': 'Makamba provints'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBDIMU = CountrySubdivision(
   alpha2: 'BI',
@@ -773,6 +785,7 @@ const countrySubdivisionBDIMU = CountrySubdivision(
     'et': 'Muramvya provints'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBDIMW = CountrySubdivision(
   alpha2: 'BI',
@@ -836,6 +849,7 @@ const countrySubdivisionBDIMW = CountrySubdivision(
     'fa': 'استان موارو'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBDIMY = CountrySubdivision(
   alpha2: 'BI',
@@ -897,6 +911,7 @@ const countrySubdivisionBDIMY = CountrySubdivision(
     'cy': 'Talaith Muyinga'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBDING = CountrySubdivision(
   alpha2: 'BI',
@@ -962,6 +977,7 @@ const countrySubdivisionBDING = CountrySubdivision(
     'et': 'Ngozi provints'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBDIRM = CountrySubdivision(
   alpha2: 'BI',
@@ -993,6 +1009,7 @@ const countrySubdivisionBDIRM = CountrySubdivision(
     'vi': 'Rumonge (tỉnh)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBDIRT = CountrySubdivision(
   alpha2: 'BI',
@@ -1057,6 +1074,7 @@ const countrySubdivisionBDIRT = CountrySubdivision(
     'et': 'Rutana provints'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBDIRY = CountrySubdivision(
   alpha2: 'BI',
@@ -1121,4 +1139,5 @@ const countrySubdivisionBDIRY = CountrySubdivision(
     'fa': 'استان روییگی'
   },
   type: 'province',
+  comments: null,
 );

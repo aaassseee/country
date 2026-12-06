@@ -73,6 +73,7 @@ const countryDEU = Country(
   eeaMember: true,
   euMember: true,
   esmMember: false,
+  euvatMember: true,
   altCurrency: null,
   g7Member: true,
   g20Member: true,

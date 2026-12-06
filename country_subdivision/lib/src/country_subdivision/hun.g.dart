@@ -65,6 +65,7 @@ const countrySubdivisionHUNBA = CountrySubdivision(
     'th': 'เทศมณฑลบอรอญอ'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHUNBC = CountrySubdivision(
   alpha2: 'HU',
@@ -141,6 +142,7 @@ const countrySubdivisionHUNBC = CountrySubdivision(
     'no': 'Békéscsaba'
   },
   type: 'city_with_county_rights',
+  comments: null,
 );
 const countrySubdivisionHUNBE = CountrySubdivision(
   alpha2: 'HU',
@@ -217,6 +219,7 @@ const countrySubdivisionHUNBE = CountrySubdivision(
     'cy': 'Sir Békés'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHUNBK = CountrySubdivision(
   alpha2: 'HU',
@@ -295,6 +298,7 @@ const countrySubdivisionHUNBK = CountrySubdivision(
     'mn': 'Бач-Кишкун'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHUNBU = CountrySubdivision(
   alpha2: 'HU',
@@ -397,6 +401,7 @@ const countrySubdivisionHUNBU = CountrySubdivision(
     'ha_NE': 'Budapest'
   },
   type: 'capital_city',
+  comments: null,
 );
 const countrySubdivisionHUNBZ = CountrySubdivision(
   alpha2: 'HU',
@@ -474,6 +479,7 @@ const countrySubdivisionHUNBZ = CountrySubdivision(
     'hy': 'Բորշոդ-Աբաույ-Զեմպլեն'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHUNCS = CountrySubdivision(
   alpha2: 'HU',
@@ -550,6 +556,7 @@ const countrySubdivisionHUNCS = CountrySubdivision(
     'hy': 'Չոնգրադ'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHUNDE = CountrySubdivision(
   alpha2: 'HU',
@@ -638,6 +645,7 @@ const countrySubdivisionHUNDE = CountrySubdivision(
     'ps': 'دبرسن'
   },
   type: 'city_with_county_rights',
+  comments: null,
 );
 const countrySubdivisionHUNDU = CountrySubdivision(
   alpha2: 'HU',
@@ -700,6 +708,7 @@ const countrySubdivisionHUNDU = CountrySubdivision(
     'el': 'Ντούναουϊβαρος'
   },
   type: 'city_with_county_rights',
+  comments: null,
 );
 const countrySubdivisionHUNEG = CountrySubdivision(
   alpha2: 'HU',
@@ -768,6 +777,7 @@ const countrySubdivisionHUNEG = CountrySubdivision(
     'kk': 'Эгер'
   },
   type: 'city_with_county_rights',
+  comments: null,
 );
 const countrySubdivisionHUNER = CountrySubdivision(
   alpha2: 'HU',
@@ -828,6 +838,7 @@ const countrySubdivisionHUNER = CountrySubdivision(
     'kk': 'Эрд'
   },
   type: 'city_with_county_rights',
+  comments: null,
 );
 const countrySubdivisionHUNFE = CountrySubdivision(
   alpha2: 'HU',
@@ -907,6 +918,7 @@ const countrySubdivisionHUNFE = CountrySubdivision(
     'ga': 'Contae Fejér'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHUNGS = CountrySubdivision(
   alpha2: 'HU',
@@ -985,6 +997,7 @@ const countrySubdivisionHUNGS = CountrySubdivision(
     'hy': 'Դյոր-Մոշոն-Շոպրոն'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHUNGY = CountrySubdivision(
   alpha2: 'HU',
@@ -1071,6 +1084,7 @@ const countrySubdivisionHUNGY = CountrySubdivision(
     'yue_Hans': '焦尔'
   },
   type: 'city_with_county_rights',
+  comments: null,
 );
 const countrySubdivisionHUNHB = CountrySubdivision(
   alpha2: 'HU',
@@ -1147,6 +1161,7 @@ const countrySubdivisionHUNHB = CountrySubdivision(
     'cy': 'Sir Hajdú-Bihar'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHUNHE = CountrySubdivision(
   alpha2: 'HU',
@@ -1224,6 +1239,7 @@ const countrySubdivisionHUNHE = CountrySubdivision(
     'cy': 'Sir Heves'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHUNHV = CountrySubdivision(
   alpha2: 'HU',
@@ -1289,6 +1305,7 @@ const countrySubdivisionHUNHV = CountrySubdivision(
     'fi': 'Hódmezővásárhely'
   },
   type: 'city_with_county_rights',
+  comments: null,
 );
 const countrySubdivisionHUNJN = CountrySubdivision(
   alpha2: 'HU',
@@ -1367,6 +1384,7 @@ const countrySubdivisionHUNJN = CountrySubdivision(
     'hy': 'Յաս-Նադկուն-Սոլնոկ'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHUNKE = CountrySubdivision(
   alpha2: 'HU',
@@ -1445,6 +1463,7 @@ const countrySubdivisionHUNKE = CountrySubdivision(
     'hy': 'Կոմարոմ-Էստերգոմ'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHUNKM = CountrySubdivision(
   alpha2: 'HU',
@@ -1525,6 +1544,7 @@ const countrySubdivisionHUNKM = CountrySubdivision(
     'ps': 'کچکمیت'
   },
   type: 'city_with_county_rights',
+  comments: null,
 );
 const countrySubdivisionHUNKV = CountrySubdivision(
   alpha2: 'HU',
@@ -1605,6 +1625,7 @@ const countrySubdivisionHUNKV = CountrySubdivision(
     'uz': 'Kaposhvar'
   },
   type: 'city_with_county_rights',
+  comments: null,
 );
 const countrySubdivisionHUNMI = CountrySubdivision(
   alpha2: 'HU',
@@ -1690,6 +1711,7 @@ const countrySubdivisionHUNMI = CountrySubdivision(
     'yue_Hans': '米什科尔茨'
   },
   type: 'city_with_county_rights',
+  comments: null,
 );
 const countrySubdivisionHUNNK = CountrySubdivision(
   alpha2: 'HU',
@@ -1754,6 +1776,7 @@ const countrySubdivisionHUNNK = CountrySubdivision(
     'mk': 'Велика Канижа'
   },
   type: 'city_with_county_rights',
+  comments: null,
 );
 const countrySubdivisionHUNNO = CountrySubdivision(
   alpha2: 'HU',
@@ -1830,6 +1853,7 @@ const countrySubdivisionHUNNO = CountrySubdivision(
     'cy': 'Sir Nógrád'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHUNNY = CountrySubdivision(
   alpha2: 'HU',
@@ -1910,6 +1934,7 @@ const countrySubdivisionHUNNY = CountrySubdivision(
     'ps': 'نیرګهزا'
   },
   type: 'city_with_county_rights',
+  comments: null,
 );
 const countrySubdivisionHUNPE = CountrySubdivision(
   alpha2: 'HU',
@@ -1976,6 +2001,7 @@ const countrySubdivisionHUNPE = CountrySubdivision(
     'cy': 'Sir Pest'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHUNPS = CountrySubdivision(
   alpha2: 'HU',
@@ -2061,6 +2087,7 @@ const countrySubdivisionHUNPS = CountrySubdivision(
     'yue_Hans': '佩奇'
   },
   type: 'city_with_county_rights',
+  comments: null,
 );
 const countrySubdivisionHUNSD = CountrySubdivision(
   alpha2: 'HU',
@@ -2146,6 +2173,7 @@ const countrySubdivisionHUNSD = CountrySubdivision(
     'yue_Hans': '塞格德'
   },
   type: 'city_with_county_rights',
+  comments: null,
 );
 const countrySubdivisionHUNSF = CountrySubdivision(
   alpha2: 'HU',
@@ -2226,6 +2254,7 @@ const countrySubdivisionHUNSF = CountrySubdivision(
     'ps': 'سیکشفهروار'
   },
   type: 'city_with_county_rights',
+  comments: null,
 );
 const countrySubdivisionHUNSH = CountrySubdivision(
   alpha2: 'HU',
@@ -2305,6 +2334,7 @@ const countrySubdivisionHUNSH = CountrySubdivision(
     'ps': 'سمباتهي'
   },
   type: 'city_with_county_rights',
+  comments: null,
 );
 const countrySubdivisionHUNSK = CountrySubdivision(
   alpha2: 'HU',
@@ -2384,6 +2414,7 @@ const countrySubdivisionHUNSK = CountrySubdivision(
     'yue_Hans': '苏诺'
   },
   type: 'city_with_county_rights',
+  comments: null,
 );
 const countrySubdivisionHUNSN = CountrySubdivision(
   alpha2: 'HU',
@@ -2453,6 +2484,7 @@ const countrySubdivisionHUNSN = CountrySubdivision(
     'cy': 'Sopron'
   },
   type: 'city_with_county_rights',
+  comments: null,
 );
 const countrySubdivisionHUNSO = CountrySubdivision(
   alpha2: 'HU',
@@ -2530,6 +2562,7 @@ const countrySubdivisionHUNSO = CountrySubdivision(
     'cy': 'Sir Somogy'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHUNSS = CountrySubdivision(
   alpha2: 'HU',
@@ -2606,6 +2639,7 @@ const countrySubdivisionHUNSS = CountrySubdivision(
     'no': 'Szekszárd'
   },
   type: 'city_with_county_rights',
+  comments: null,
 );
 const countrySubdivisionHUNST = CountrySubdivision(
   alpha2: 'HU',
@@ -2681,6 +2715,7 @@ const countrySubdivisionHUNST = CountrySubdivision(
     'no': 'Salgótarján'
   },
   type: 'city_with_county_rights',
+  comments: null,
 );
 const countrySubdivisionHUNSZ = CountrySubdivision(
   alpha2: 'HU',
@@ -2758,6 +2793,7 @@ const countrySubdivisionHUNSZ = CountrySubdivision(
     'cy': 'Sir Szabolcs-Szatmár-Bereg'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHUNTB = CountrySubdivision(
   alpha2: 'HU',
@@ -2836,6 +2872,7 @@ const countrySubdivisionHUNTB = CountrySubdivision(
     'kk': 'Татабанья'
   },
   type: 'city_with_county_rights',
+  comments: null,
 );
 const countrySubdivisionHUNTO = CountrySubdivision(
   alpha2: 'HU',
@@ -2912,6 +2949,7 @@ const countrySubdivisionHUNTO = CountrySubdivision(
     'cy': 'Sir Tolna'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHUNVA = CountrySubdivision(
   alpha2: 'HU',
@@ -2990,6 +3028,7 @@ const countrySubdivisionHUNVA = CountrySubdivision(
     'cy': 'Sir Vas'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHUNVE = CountrySubdivision(
   alpha2: 'HU',
@@ -3067,6 +3106,7 @@ const countrySubdivisionHUNVE = CountrySubdivision(
     'hy': 'Վեսպրեմ²'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHUNVM = CountrySubdivision(
   alpha2: 'HU',
@@ -3144,6 +3184,7 @@ const countrySubdivisionHUNVM = CountrySubdivision(
     'no': 'Veszprém²'
   },
   type: 'city_with_county_rights',
+  comments: null,
 );
 const countrySubdivisionHUNZA = CountrySubdivision(
   alpha2: 'HU',
@@ -3221,6 +3262,7 @@ const countrySubdivisionHUNZA = CountrySubdivision(
     'cy': 'Sir Zala'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHUNZE = CountrySubdivision(
   alpha2: 'HU',
@@ -3298,4 +3340,5 @@ const countrySubdivisionHUNZE = CountrySubdivision(
     'no': 'Zalaegerszeg'
   },
   type: 'city_with_county_rights',
+  comments: null,
 );

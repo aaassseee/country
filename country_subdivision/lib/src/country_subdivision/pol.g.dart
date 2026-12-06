@@ -79,6 +79,7 @@ const countrySubdivisionPOL02 = CountrySubdivision(
     'yue_Hans': '下西里西亚省'
   },
   type: 'voivodeship',
+  comments: null,
 );
 const countrySubdivisionPOL04 = CountrySubdivision(
   alpha2: 'PL',
@@ -159,6 +160,7 @@ const countrySubdivisionPOL04 = CountrySubdivision(
     'yue_Hans': '库亚维-波美拉尼亚省'
   },
   type: 'voivodeship',
+  comments: null,
 );
 const countrySubdivisionPOL06 = CountrySubdivision(
   alpha2: 'PL',
@@ -240,6 +242,7 @@ const countrySubdivisionPOL06 = CountrySubdivision(
     'yue_Hans': '卢布林省'
   },
   type: 'voivodeship',
+  comments: null,
 );
 const countrySubdivisionPOL08 = CountrySubdivision(
   alpha2: 'PL',
@@ -320,6 +323,7 @@ const countrySubdivisionPOL08 = CountrySubdivision(
     'yue_Hans': '卢布斯卡省'
   },
   type: 'voivodeship',
+  comments: null,
 );
 const countrySubdivisionPOL10 = CountrySubdivision(
   alpha2: 'PL',
@@ -400,6 +404,7 @@ const countrySubdivisionPOL10 = CountrySubdivision(
     'yue_Hans': '胡芝省'
   },
   type: 'voivodeship',
+  comments: null,
 );
 const countrySubdivisionPOL12 = CountrySubdivision(
   alpha2: 'PL',
@@ -481,6 +486,7 @@ const countrySubdivisionPOL12 = CountrySubdivision(
     'yue_Hans': '细波兰省'
   },
   type: 'voivodeship',
+  comments: null,
 );
 const countrySubdivisionPOL14 = CountrySubdivision(
   alpha2: 'PL',
@@ -562,6 +568,7 @@ const countrySubdivisionPOL14 = CountrySubdivision(
     'yue_Hans': '马索维亚省'
   },
   type: 'voivodeship',
+  comments: null,
 );
 const countrySubdivisionPOL16 = CountrySubdivision(
   alpha2: 'PL',
@@ -642,6 +649,7 @@ const countrySubdivisionPOL16 = CountrySubdivision(
     'yue_Hans': '奥波莱省'
   },
   type: 'voivodeship',
+  comments: null,
 );
 const countrySubdivisionPOL18 = CountrySubdivision(
   alpha2: 'PL',
@@ -723,6 +731,7 @@ const countrySubdivisionPOL18 = CountrySubdivision(
     'yue_Hans': '喀尔巴阡山省'
   },
   type: 'voivodeship',
+  comments: null,
 );
 const countrySubdivisionPOL20 = CountrySubdivision(
   alpha2: 'PL',
@@ -805,6 +814,7 @@ const countrySubdivisionPOL20 = CountrySubdivision(
     'yue_Hans': '波德拉谢省'
   },
   type: 'voivodeship',
+  comments: null,
 );
 const countrySubdivisionPOL22 = CountrySubdivision(
   alpha2: 'PL',
@@ -884,6 +894,7 @@ const countrySubdivisionPOL22 = CountrySubdivision(
     'yue_Hans': '波美拉尼亚省'
   },
   type: 'voivodeship',
+  comments: null,
 );
 const countrySubdivisionPOL24 = CountrySubdivision(
   alpha2: 'PL',
@@ -967,6 +978,7 @@ const countrySubdivisionPOL24 = CountrySubdivision(
     'yue_Hans': '西里西亚省'
   },
   type: 'voivodeship',
+  comments: null,
 );
 const countrySubdivisionPOL26 = CountrySubdivision(
   alpha2: 'PL',
@@ -1045,6 +1057,7 @@ const countrySubdivisionPOL26 = CountrySubdivision(
     'yue_Hans': '圣十字省'
   },
   type: 'voivodeship',
+  comments: null,
 );
 const countrySubdivisionPOL28 = CountrySubdivision(
   alpha2: 'PL',
@@ -1123,6 +1136,7 @@ const countrySubdivisionPOL28 = CountrySubdivision(
     'yue_Hans': '华尔米亚-马祖里省'
   },
   type: 'voivodeship',
+  comments: null,
 );
 const countrySubdivisionPOL30 = CountrySubdivision(
   alpha2: 'PL',
@@ -1205,6 +1219,7 @@ const countrySubdivisionPOL30 = CountrySubdivision(
     'yue_Hans': '大波兰省'
   },
   type: 'voivodeship',
+  comments: null,
 );
 const countrySubdivisionPOL32 = CountrySubdivision(
   alpha2: 'PL',
@@ -1288,4 +1303,5 @@ const countrySubdivisionPOL32 = CountrySubdivision(
     'yue_Hans': '西波美拉尼亚省'
   },
   type: 'voivodeship',
+  comments: null,
 );

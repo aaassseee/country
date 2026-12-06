@@ -62,6 +62,7 @@ const countrySubdivisionSLBCE = CountrySubdivision(
     'cs': 'Centrální provincie'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionSLBCH = CountrySubdivision(
   alpha2: 'SB',
@@ -123,6 +124,7 @@ const countrySubdivisionSLBCH = CountrySubdivision(
     'cy': 'Talaith Choiseul'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionSLBCT = CountrySubdivision(
   alpha2: 'SB',
@@ -214,6 +216,7 @@ const countrySubdivisionSLBCT = CountrySubdivision(
     'ps': 'هونیارا'
   },
   type: 'capital_territory',
+  comments: null,
 );
 const countrySubdivisionSLBGU = CountrySubdivision(
   alpha2: 'SB',
@@ -274,6 +277,7 @@ const countrySubdivisionSLBGU = CountrySubdivision(
     'ca': 'província de Guadalcanal'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionSLBIS = CountrySubdivision(
   alpha2: 'SB',
@@ -335,6 +339,7 @@ const countrySubdivisionSLBIS = CountrySubdivision(
     'cy': 'Talaith Isabel'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionSLBMK = CountrySubdivision(
   alpha2: 'SB',
@@ -375,6 +380,7 @@ const countrySubdivisionSLBMK = CountrySubdivision(
     'uk': 'Макіра-Улава'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionSLBML = CountrySubdivision(
   alpha2: 'SB',
@@ -436,6 +442,7 @@ const countrySubdivisionSLBML = CountrySubdivision(
     'cy': 'Talaith Malaita'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionSLBRB = CountrySubdivision(
   alpha2: 'SB',
@@ -497,6 +504,7 @@ const countrySubdivisionSLBRB = CountrySubdivision(
     'eu': 'Rennell eta Bellonako probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionSLBTE = CountrySubdivision(
   alpha2: 'SB',
@@ -558,6 +566,7 @@ const countrySubdivisionSLBTE = CountrySubdivision(
     'he': 'מחוז טמוטו'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionSLBWE = CountrySubdivision(
   alpha2: 'SB',
@@ -619,4 +628,5 @@ const countrySubdivisionSLBWE = CountrySubdivision(
     'no': 'Vest provinsen'
   },
   type: 'province',
+  comments: null,
 );

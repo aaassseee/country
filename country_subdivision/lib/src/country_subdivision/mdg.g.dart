@@ -51,6 +51,7 @@ const countrySubdivisionMDGA = CountrySubdivision(
     'zu': 'Toamasina Province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMDGD = CountrySubdivision(
   alpha2: 'MG',
@@ -103,6 +104,7 @@ const countrySubdivisionMDGD = CountrySubdivision(
     'ro': 'Provincia Antsiranana'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMDGF = CountrySubdivision(
   alpha2: 'MG',
@@ -152,6 +154,7 @@ const countrySubdivisionMDGF = CountrySubdivision(
     'ro': 'Provincia Fianarantsoa'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMDGM = CountrySubdivision(
   alpha2: 'MG',
@@ -203,6 +206,7 @@ const countrySubdivisionMDGM = CountrySubdivision(
     'ro': 'Provincia Mahajanga'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMDGT = CountrySubdivision(
   alpha2: 'MG',
@@ -258,6 +262,7 @@ const countrySubdivisionMDGT = CountrySubdivision(
     'ro': 'Provincia Antananarivo'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMDGU = CountrySubdivision(
   alpha2: 'MG',
@@ -309,4 +314,5 @@ const countrySubdivisionMDGU = CountrySubdivision(
     'ro': 'Provincia Toliara'
   },
   type: 'province',
+  comments: null,
 );

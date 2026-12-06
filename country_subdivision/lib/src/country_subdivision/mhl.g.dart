@@ -41,6 +41,7 @@ const countrySubdivisionMHLALK = CountrySubdivision(
     'ur': 'آئلوک جزیرہ مرجانی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMHLALL = CountrySubdivision(
   alpha2: 'MH',
@@ -85,6 +86,7 @@ const countrySubdivisionMHLALL = CountrySubdivision(
     'ur': 'آئلینگ لاپ لاپ جزیرہ مرجانی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMHLARN = CountrySubdivision(
   alpha2: 'MH',
@@ -124,6 +126,7 @@ const countrySubdivisionMHLARN = CountrySubdivision(
     'ur': 'آرنو جزیرہ مرجانی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMHLAUR = CountrySubdivision(
   alpha2: 'MH',
@@ -165,6 +168,7 @@ const countrySubdivisionMHLAUR = CountrySubdivision(
     'ur': 'آور جزیرہ مرجانی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMHLEBO = CountrySubdivision(
   alpha2: 'MH',
@@ -208,6 +212,7 @@ const countrySubdivisionMHLEBO = CountrySubdivision(
     'ur': 'ایبون جزیرہ مرجانی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMHLENI = CountrySubdivision(
   alpha2: 'MH',
@@ -261,6 +266,7 @@ const countrySubdivisionMHLENI = CountrySubdivision(
     'ur': 'اینیویٹک جزیرہ مرجانی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMHLJAB = CountrySubdivision(
   alpha2: 'MH',
@@ -299,6 +305,7 @@ const countrySubdivisionMHLJAB = CountrySubdivision(
     'ur': 'جزیرہ جابات'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMHLJAL = CountrySubdivision(
   alpha2: 'MH',
@@ -345,6 +352,7 @@ const countrySubdivisionMHLJAL = CountrySubdivision(
     'ur': 'جالویت جزیرہ مرجانی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMHLKIL = CountrySubdivision(
   alpha2: 'MH',
@@ -386,6 +394,7 @@ const countrySubdivisionMHLKIL = CountrySubdivision(
     'ur': 'جزیرہ کیکی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMHLKWA = CountrySubdivision(
   alpha2: 'MH',
@@ -442,6 +451,7 @@ const countrySubdivisionMHLKWA = CountrySubdivision(
     'ur': 'کواجالئین جزیرہ مرجانی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMHLL = CountrySubdivision(
   alpha2: 'MH',
@@ -497,6 +507,7 @@ const countrySubdivisionMHLL = CountrySubdivision(
     'no': 'Ralik-kjeden'
   },
   type: 'chain_of_islands',
+  comments: null,
 );
 const countrySubdivisionMHLLAE = CountrySubdivision(
   alpha2: 'MH',
@@ -538,6 +549,7 @@ const countrySubdivisionMHLLAE = CountrySubdivision(
     'ur': 'لاے جزیرہ مرجانی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMHLLIB = CountrySubdivision(
   alpha2: 'MH',
@@ -577,6 +589,7 @@ const countrySubdivisionMHLLIB = CountrySubdivision(
     'ur': 'جزیرہ لب'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMHLLIK = CountrySubdivision(
   alpha2: 'MH',
@@ -616,6 +629,7 @@ const countrySubdivisionMHLLIK = CountrySubdivision(
     'ur': 'لیکئپ جزیرہ مرجانی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMHLMAJ = CountrySubdivision(
   alpha2: 'MH',
@@ -705,6 +719,7 @@ const countrySubdivisionMHLMAJ = CountrySubdivision(
     'ps': 'ماجورو'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMHLMAL = CountrySubdivision(
   alpha2: 'MH',
@@ -749,6 +764,7 @@ const countrySubdivisionMHLMAL = CountrySubdivision(
     'ur': 'مالوئلاپ جزیرہ مرجانی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMHLMEJ = CountrySubdivision(
   alpha2: 'MH',
@@ -788,6 +804,7 @@ const countrySubdivisionMHLMEJ = CountrySubdivision(
     'ur': 'جزیرہ میجیت'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMHLMIL = CountrySubdivision(
   alpha2: 'MH',
@@ -829,6 +846,7 @@ const countrySubdivisionMHLMIL = CountrySubdivision(
     'ur': 'میلی جزیرہ مرجانی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMHLNMK = CountrySubdivision(
   alpha2: 'MH',
@@ -870,6 +888,7 @@ const countrySubdivisionMHLNMK = CountrySubdivision(
     'ur': 'نامدریک جزیرہ مرجانی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMHLNMU = CountrySubdivision(
   alpha2: 'MH',
@@ -912,6 +931,7 @@ const countrySubdivisionMHLNMU = CountrySubdivision(
     'ur': 'نامو جزیرہ مرجانی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMHLRON = CountrySubdivision(
   alpha2: 'MH',
@@ -959,6 +979,7 @@ const countrySubdivisionMHLRON = CountrySubdivision(
     'ur': 'رونگیلاپ جزیرہ مرجانی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMHLT = CountrySubdivision(
   alpha2: 'MH',
@@ -1015,6 +1036,7 @@ const countrySubdivisionMHLT = CountrySubdivision(
     'no': 'Ratak Chain'
   },
   type: 'chain_of_islands',
+  comments: null,
 );
 const countrySubdivisionMHLUJA = CountrySubdivision(
   alpha2: 'MH',
@@ -1055,6 +1077,7 @@ const countrySubdivisionMHLUJA = CountrySubdivision(
     'ur': 'اوجئے جزیرہ مرجانی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMHLUJL = CountrySubdivision(
   alpha2: 'MH',
@@ -1069,6 +1092,7 @@ const countrySubdivisionMHLUJL = CountrySubdivision(
       minCoordinate: null),
   translations: {'en': 'Ujelang'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMHLUTI = CountrySubdivision(
   alpha2: 'MH',
@@ -1112,6 +1136,7 @@ const countrySubdivisionMHLUTI = CountrySubdivision(
     'ur': 'اوتیریک جزیرہ مرجانی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMHLWTH = CountrySubdivision(
   alpha2: 'MH',
@@ -1151,6 +1176,7 @@ const countrySubdivisionMHLWTH = CountrySubdivision(
     'ur': 'ووتھو جزیرہ مرجانی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMHLWTJ = CountrySubdivision(
   alpha2: 'MH',
@@ -1189,4 +1215,5 @@ const countrySubdivisionMHLWTJ = CountrySubdivision(
     'ur': 'واتجے جزیرہ مرجانی'
   },
   type: 'municipality',
+  comments: null,
 );

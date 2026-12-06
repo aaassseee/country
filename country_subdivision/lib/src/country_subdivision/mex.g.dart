@@ -80,6 +80,7 @@ const countrySubdivisionMEXAGU = CountrySubdivision(
     'no': 'Aguascalientes'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXBCN = CountrySubdivision(
   alpha2: 'MX',
@@ -166,6 +167,7 @@ const countrySubdivisionMEXBCN = CountrySubdivision(
     'no': 'Baja California'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXBCS = CountrySubdivision(
   alpha2: 'MX',
@@ -248,6 +250,7 @@ const countrySubdivisionMEXBCS = CountrySubdivision(
     'bs': 'Južna Donja Kalifornija'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXCAM = CountrySubdivision(
   alpha2: 'MX',
@@ -327,6 +330,7 @@ const countrySubdivisionMEXCAM = CountrySubdivision(
     'no': 'Campeche'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXCHH = CountrySubdivision(
   alpha2: 'MX',
@@ -411,6 +415,7 @@ const countrySubdivisionMEXCHH = CountrySubdivision(
     'no': 'Chihuahua'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXCHP = CountrySubdivision(
   alpha2: 'MX',
@@ -491,6 +496,7 @@ const countrySubdivisionMEXCHP = CountrySubdivision(
     'mk': 'Чијапас'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXCMX = CountrySubdivision(
   alpha2: 'MX',
@@ -591,6 +597,7 @@ const countrySubdivisionMEXCMX = CountrySubdivision(
     'ig': 'Mézíkọ city'
   },
   type: 'capital',
+  comments: null,
 );
 const countrySubdivisionMEXCOA = CountrySubdivision(
   alpha2: 'MX',
@@ -671,6 +678,7 @@ const countrySubdivisionMEXCOA = CountrySubdivision(
     'mk': 'Коавила'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXCOL = CountrySubdivision(
   alpha2: 'MX',
@@ -750,6 +758,7 @@ const countrySubdivisionMEXCOL = CountrySubdivision(
     'no': 'Colima'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXDUR = CountrySubdivision(
   alpha2: 'MX',
@@ -830,6 +839,7 @@ const countrySubdivisionMEXDUR = CountrySubdivision(
     'no': 'Durango'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXGRO = CountrySubdivision(
   alpha2: 'MX',
@@ -910,6 +920,7 @@ const countrySubdivisionMEXGRO = CountrySubdivision(
     'az': 'Qerrero'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXGUA = CountrySubdivision(
   alpha2: 'MX',
@@ -991,6 +1002,7 @@ const countrySubdivisionMEXGUA = CountrySubdivision(
     'az': 'Quanaxuato ştatı'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXHID = CountrySubdivision(
   alpha2: 'MX',
@@ -1071,6 +1083,7 @@ const countrySubdivisionMEXHID = CountrySubdivision(
     'no': 'Hidalgo'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXJAL = CountrySubdivision(
   alpha2: 'MX',
@@ -1153,6 +1166,7 @@ const countrySubdivisionMEXJAL = CountrySubdivision(
     'bs': 'Jalisco'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXMEX = CountrySubdivision(
   alpha2: 'MX',
@@ -1233,6 +1247,7 @@ const countrySubdivisionMEXMEX = CountrySubdivision(
     'mk': 'Мексико²'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXMIC = CountrySubdivision(
   alpha2: 'MX',
@@ -1312,6 +1327,7 @@ const countrySubdivisionMEXMIC = CountrySubdivision(
     'az': 'Miçoakan'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXMOR = CountrySubdivision(
   alpha2: 'MX',
@@ -1389,6 +1405,7 @@ const countrySubdivisionMEXMOR = CountrySubdivision(
     'mk': 'Морелос'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXNAY = CountrySubdivision(
   alpha2: 'MX',
@@ -1469,6 +1486,7 @@ const countrySubdivisionMEXNAY = CountrySubdivision(
     'no': 'Nayarit'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXNLE = CountrySubdivision(
   alpha2: 'MX',
@@ -1549,6 +1567,7 @@ const countrySubdivisionMEXNLE = CountrySubdivision(
     'mk': 'Нов Леон'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXOAX = CountrySubdivision(
   alpha2: 'MX',
@@ -1637,6 +1656,7 @@ const countrySubdivisionMEXOAX = CountrySubdivision(
     'mk': 'Оахака'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXPUE = CountrySubdivision(
   alpha2: 'MX',
@@ -1718,6 +1738,7 @@ const countrySubdivisionMEXPUE = CountrySubdivision(
     'mk': 'Пуебла'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXQUE = CountrySubdivision(
   alpha2: 'MX',
@@ -1797,6 +1818,7 @@ const countrySubdivisionMEXQUE = CountrySubdivision(
     'no': 'Querétaro'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXROO = CountrySubdivision(
   alpha2: 'MX',
@@ -1877,6 +1899,7 @@ const countrySubdivisionMEXROO = CountrySubdivision(
     'am': 'ኩንታና ሮ'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXSIN = CountrySubdivision(
   alpha2: 'MX',
@@ -1960,6 +1983,7 @@ const countrySubdivisionMEXSIN = CountrySubdivision(
     'az': 'Sinaloa'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXSLP = CountrySubdivision(
   alpha2: 'MX',
@@ -2038,6 +2062,7 @@ const countrySubdivisionMEXSLP = CountrySubdivision(
     'no': 'San Luis Potosí'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXSON = CountrySubdivision(
   alpha2: 'MX',
@@ -2120,6 +2145,7 @@ const countrySubdivisionMEXSON = CountrySubdivision(
     'no': 'Sonora'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXTAB = CountrySubdivision(
   alpha2: 'MX',
@@ -2201,6 +2227,7 @@ const countrySubdivisionMEXTAB = CountrySubdivision(
     'mk': 'Табаско'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXTAM = CountrySubdivision(
   alpha2: 'MX',
@@ -2281,6 +2308,7 @@ const countrySubdivisionMEXTAM = CountrySubdivision(
     'mk': 'Тамаулипас'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXTLA = CountrySubdivision(
   alpha2: 'MX',
@@ -2361,6 +2389,7 @@ const countrySubdivisionMEXTLA = CountrySubdivision(
     'mk': 'Тласкала'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXVER = CountrySubdivision(
   alpha2: 'MX',
@@ -2443,6 +2472,7 @@ const countrySubdivisionMEXVER = CountrySubdivision(
     'no': 'Veracruz'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXYUC = CountrySubdivision(
   alpha2: 'MX',
@@ -2525,6 +2555,7 @@ const countrySubdivisionMEXYUC = CountrySubdivision(
     'ps': 'یوکاتان'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMEXZAC = CountrySubdivision(
   alpha2: 'MX',
@@ -2607,4 +2638,5 @@ const countrySubdivisionMEXZAC = CountrySubdivision(
     'sd': 'زاڪاٽيڪاس'
   },
   type: 'state',
+  comments: null,
 );

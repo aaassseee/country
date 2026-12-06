@@ -66,6 +66,7 @@ const countrySubdivisionKHM1 = CountrySubdivision(
     'so': 'Banteay Meanchey Province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKHM10 = CountrySubdivision(
   alpha2: 'KH',
@@ -128,6 +129,7 @@ const countrySubdivisionKHM10 = CountrySubdivision(
     'so': 'Kratié Province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKHM11 = CountrySubdivision(
   alpha2: 'KH',
@@ -190,6 +192,7 @@ const countrySubdivisionKHM11 = CountrySubdivision(
     'so': 'Mondulkiri Province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKHM12 = CountrySubdivision(
   alpha2: 'KH',
@@ -292,6 +295,7 @@ const countrySubdivisionKHM12 = CountrySubdivision(
     'ps': 'پنوم پن'
   },
   type: 'autonomous_municipality',
+  comments: null,
 );
 const countrySubdivisionKHM13 = CountrySubdivision(
   alpha2: 'KH',
@@ -352,6 +356,7 @@ const countrySubdivisionKHM13 = CountrySubdivision(
     'he': 'מחוז פראה ויהאר'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKHM14 = CountrySubdivision(
   alpha2: 'KH',
@@ -413,6 +418,7 @@ const countrySubdivisionKHM14 = CountrySubdivision(
     'so': 'Prey Veng Province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKHM15 = CountrySubdivision(
   alpha2: 'KH',
@@ -476,6 +482,7 @@ const countrySubdivisionKHM15 = CountrySubdivision(
     'so': 'Pursat Province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKHM16 = CountrySubdivision(
   alpha2: 'KH',
@@ -545,6 +552,7 @@ const countrySubdivisionKHM16 = CountrySubdivision(
     'so': 'Ratanakiri Province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKHM17 = CountrySubdivision(
   alpha2: 'KH',
@@ -608,6 +616,7 @@ const countrySubdivisionKHM17 = CountrySubdivision(
     'so': 'Siem Reap Province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKHM18 = CountrySubdivision(
   alpha2: 'KH',
@@ -685,6 +694,7 @@ const countrySubdivisionKHM18 = CountrySubdivision(
     'cy': 'Talaith Sihanoukville'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKHM19 = CountrySubdivision(
   alpha2: 'KH',
@@ -746,6 +756,7 @@ const countrySubdivisionKHM19 = CountrySubdivision(
     'fa': 'استان استونگ ترنگ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKHM2 = CountrySubdivision(
   alpha2: 'KH',
@@ -805,6 +816,7 @@ const countrySubdivisionKHM2 = CountrySubdivision(
     'so': 'Battambang Province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKHM20 = CountrySubdivision(
   alpha2: 'KH',
@@ -869,6 +881,7 @@ const countrySubdivisionKHM20 = CountrySubdivision(
     'so': 'Svay Rieng Province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKHM21 = CountrySubdivision(
   alpha2: 'KH',
@@ -932,6 +945,7 @@ const countrySubdivisionKHM21 = CountrySubdivision(
     'so': 'Takéo Province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKHM22 = CountrySubdivision(
   alpha2: 'KH',
@@ -1002,6 +1016,7 @@ const countrySubdivisionKHM22 = CountrySubdivision(
     'so': 'Oddar Meanchey Province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKHM23 = CountrySubdivision(
   alpha2: 'KH',
@@ -1063,6 +1078,7 @@ const countrySubdivisionKHM23 = CountrySubdivision(
     'so': 'Kep Province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKHM24 = CountrySubdivision(
   alpha2: 'KH',
@@ -1123,6 +1139,7 @@ const countrySubdivisionKHM24 = CountrySubdivision(
     'cy': 'Pailin Province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKHM25 = CountrySubdivision(
   alpha2: 'KH',
@@ -1156,6 +1173,7 @@ const countrySubdivisionKHM25 = CountrySubdivision(
     'vi': 'Tbong Khmum'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKHM3 = CountrySubdivision(
   alpha2: 'KH',
@@ -1227,6 +1245,7 @@ const countrySubdivisionKHM3 = CountrySubdivision(
     'he': 'קמפונג צ׳אם'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKHM4 = CountrySubdivision(
   alpha2: 'KH',
@@ -1289,6 +1308,7 @@ const countrySubdivisionKHM4 = CountrySubdivision(
     'so': 'Kampong Chhnang Province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKHM5 = CountrySubdivision(
   alpha2: 'KH',
@@ -1356,6 +1376,7 @@ const countrySubdivisionKHM5 = CountrySubdivision(
     'so': 'Kampong Speu Province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKHM6 = CountrySubdivision(
   alpha2: 'KH',
@@ -1428,6 +1449,7 @@ const countrySubdivisionKHM6 = CountrySubdivision(
     'so': 'Kampong Thom Province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKHM7 = CountrySubdivision(
   alpha2: 'KH',
@@ -1490,6 +1512,7 @@ const countrySubdivisionKHM7 = CountrySubdivision(
     'so': 'Kampot Province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKHM8 = CountrySubdivision(
   alpha2: 'KH',
@@ -1552,6 +1575,7 @@ const countrySubdivisionKHM8 = CountrySubdivision(
     'so': 'Kandal Province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionKHM9 = CountrySubdivision(
   alpha2: 'KH',
@@ -1615,4 +1639,5 @@ const countrySubdivisionKHM9 = CountrySubdivision(
     'so': 'Koh Kong Province'
   },
   type: 'province',
+  comments: null,
 );

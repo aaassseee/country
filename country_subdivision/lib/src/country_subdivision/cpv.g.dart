@@ -45,6 +45,7 @@ const countrySubdivisionCPVB = CountrySubdivision(
     'uk': 'Барловенто (острови)'
   },
   type: 'geographical_region',
+  comments: null,
 );
 const countrySubdivisionCPVBR = CountrySubdivision(
   alpha2: 'CV',
@@ -100,6 +101,7 @@ const countrySubdivisionCPVBR = CountrySubdivision(
     'no': 'Brava'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCPVBV = CountrySubdivision(
   alpha2: 'CV',
@@ -157,6 +159,7 @@ const countrySubdivisionCPVBV = CountrySubdivision(
     'ceb': 'Concelho da Boa Vista'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCPVCA = CountrySubdivision(
   alpha2: 'CV',
@@ -216,6 +219,7 @@ const countrySubdivisionCPVCA = CountrySubdivision(
     'fa': 'سانتا کاتارینا (دماغه سبز)'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCPVCF = CountrySubdivision(
   alpha2: 'CV',
@@ -267,6 +271,7 @@ const countrySubdivisionCPVCF = CountrySubdivision(
     'fa': 'سانتا کاتارینا دو فگو (دماغه سبز)'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCPVCR = CountrySubdivision(
   alpha2: 'CV',
@@ -326,6 +331,7 @@ const countrySubdivisionCPVCR = CountrySubdivision(
     'fa': 'سانتا کروز (دماغه سبز)'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCPVCS = CountrySubdivision(
   alpha2: 'CV',
@@ -342,6 +348,7 @@ const countrySubdivisionCPVCS = CountrySubdivision(
           latitude: 15.1799619, longitude: -23.5979247)),
   translations: {'en': 'Calheta de São Miguel', 'ja': 'カリェタ・デ・サン・ミゲル'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCPVMA = CountrySubdivision(
   alpha2: 'CV',
@@ -376,6 +383,7 @@ const countrySubdivisionCPVMA = CountrySubdivision(
     'pl': 'Maio (concelho)'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCPVMO = CountrySubdivision(
   alpha2: 'CV',
@@ -432,6 +440,7 @@ const countrySubdivisionCPVMO = CountrySubdivision(
     'no': 'Mosteiros'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCPVPA = CountrySubdivision(
   alpha2: 'CV',
@@ -492,6 +501,7 @@ const countrySubdivisionCPVPA = CountrySubdivision(
     'sw': 'Paul, Cape Verde'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCPVPN = CountrySubdivision(
   alpha2: 'CV',
@@ -550,6 +560,7 @@ const countrySubdivisionCPVPN = CountrySubdivision(
     'fa': 'پورتو نوو (دماغه سبز)'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCPVPR = CountrySubdivision(
   alpha2: 'CV',
@@ -609,6 +620,7 @@ const countrySubdivisionCPVPR = CountrySubdivision(
     'no': 'Praia'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCPVRB = CountrySubdivision(
   alpha2: 'CV',
@@ -660,6 +672,7 @@ const countrySubdivisionCPVRB = CountrySubdivision(
     'no': 'Ribeira Brava'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCPVRG = CountrySubdivision(
   alpha2: 'CV',
@@ -717,6 +730,7 @@ const countrySubdivisionCPVRG = CountrySubdivision(
     'no': 'Ribeira Grande'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCPVRS = CountrySubdivision(
   alpha2: 'CV',
@@ -769,6 +783,7 @@ const countrySubdivisionCPVRS = CountrySubdivision(
     'fa': 'ریبیرا گرانده د سانتیاگو'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCPVS = CountrySubdivision(
   alpha2: 'CV',
@@ -811,6 +826,7 @@ const countrySubdivisionCPVS = CountrySubdivision(
     'uk': 'Сотавенто (острови)'
   },
   type: 'geographical_region',
+  comments: null,
 );
 const countrySubdivisionCPVSD = CountrySubdivision(
   alpha2: 'CV',
@@ -869,6 +885,7 @@ const countrySubdivisionCPVSD = CountrySubdivision(
     'fa': 'سائو دومینگوس (دماغه سبز)'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCPVSF = CountrySubdivision(
   alpha2: 'CV',
@@ -926,6 +943,7 @@ const countrySubdivisionCPVSF = CountrySubdivision(
     'fa': 'سائو فیلیپه (دماغه سبز)'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCPVSL = CountrySubdivision(
   alpha2: 'CV',
@@ -983,6 +1001,7 @@ const countrySubdivisionCPVSL = CountrySubdivision(
     'no': 'Sal'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCPVSM = CountrySubdivision(
   alpha2: 'CV',
@@ -1016,6 +1035,7 @@ const countrySubdivisionCPVSM = CountrySubdivision(
     'uk': 'Сан-Мігель (Кабо-Верде)'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCPVSN = CountrySubdivision(
   alpha2: 'CV',
@@ -1032,6 +1052,7 @@ const countrySubdivisionCPVSN = CountrySubdivision(
           latitude: 16.4791765, longitude: -24.4276023)),
   translations: {'en': 'São Nicolau', 'ja': 'サン・ニコラウ島'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCPVSO = CountrySubdivision(
   alpha2: 'CV',
@@ -1083,6 +1104,7 @@ const countrySubdivisionCPVSO = CountrySubdivision(
     'fa': 'سائو لورنچو دوس ارگیوس (دماغه سبز)'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCPVSS = CountrySubdivision(
   alpha2: 'CV',
@@ -1135,6 +1157,7 @@ const countrySubdivisionCPVSS = CountrySubdivision(
     'fa': 'سائو سالوادور دو موندو (دماغه سبز)'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCPVSV = CountrySubdivision(
   alpha2: 'CV',
@@ -1192,6 +1215,7 @@ const countrySubdivisionCPVSV = CountrySubdivision(
     'be': 'Сан-Вісенты'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCPVTA = CountrySubdivision(
   alpha2: 'CV',
@@ -1250,6 +1274,7 @@ const countrySubdivisionCPVTA = CountrySubdivision(
     'no': 'Tarrafal'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCPVTS = CountrySubdivision(
   alpha2: 'CV',
@@ -1300,4 +1325,5 @@ const countrySubdivisionCPVTS = CountrySubdivision(
     'no': 'Tarrafal de São Nicolau'
   },
   type: 'municipality',
+  comments: null,
 );

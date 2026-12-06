@@ -62,6 +62,7 @@ const countrySubdivisionLSOA = CountrySubdivision(
     'zu': 'Maseru, Isifunda'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLSOB = CountrySubdivision(
   alpha2: 'LS',
@@ -124,6 +125,7 @@ const countrySubdivisionLSOB = CountrySubdivision(
     'fa': 'ناحیه بوتا-بوته'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLSOC = CountrySubdivision(
   alpha2: 'LS',
@@ -185,6 +187,7 @@ const countrySubdivisionLSOC = CountrySubdivision(
     'ml': 'ലെരിബെ ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLSOD = CountrySubdivision(
   alpha2: 'LS',
@@ -248,6 +251,7 @@ const countrySubdivisionLSOD = CountrySubdivision(
     'he': 'בראה'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLSOE = CountrySubdivision(
   alpha2: 'LS',
@@ -311,6 +315,7 @@ const countrySubdivisionLSOE = CountrySubdivision(
     'he': 'מפטנג'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLSOF = CountrySubdivision(
   alpha2: 'LS',
@@ -371,6 +376,7 @@ const countrySubdivisionLSOF = CountrySubdivision(
     'hy': 'Մոհալես Հուկ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLSOG = CountrySubdivision(
   alpha2: 'LS',
@@ -431,6 +437,7 @@ const countrySubdivisionLSOG = CountrySubdivision(
     'fa': 'ناحیه قوتینگ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLSOH = CountrySubdivision(
   alpha2: 'LS',
@@ -491,6 +498,7 @@ const countrySubdivisionLSOH = CountrySubdivision(
     'he': 'קאצ׳ה׳ס נק'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLSOJ = CountrySubdivision(
   alpha2: 'LS',
@@ -552,6 +560,7 @@ const countrySubdivisionLSOJ = CountrySubdivision(
     'hy': 'Մոկոտլոնգ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLSOK = CountrySubdivision(
   alpha2: 'LS',
@@ -611,4 +620,5 @@ const countrySubdivisionLSOK = CountrySubdivision(
     'hy': 'Թաբա-Ցեկա'
   },
   type: 'district',
+  comments: null,
 );

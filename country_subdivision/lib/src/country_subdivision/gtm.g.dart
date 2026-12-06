@@ -64,6 +64,7 @@ const countrySubdivisionGTM16 = CountrySubdivision(
     'no': 'Alta Verapaz'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionGTM15 = CountrySubdivision(
   alpha2: 'GT',
@@ -128,6 +129,7 @@ const countrySubdivisionGTM15 = CountrySubdivision(
     'no': 'Baja Verapaz'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionGTM04 = CountrySubdivision(
   alpha2: 'GT',
@@ -192,6 +194,7 @@ const countrySubdivisionGTM04 = CountrySubdivision(
     'no': 'Chimaltenango'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionGTM20 = CountrySubdivision(
   alpha2: 'GT',
@@ -254,6 +257,7 @@ const countrySubdivisionGTM20 = CountrySubdivision(
     'no': 'Chiquimula'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionGTM05 = CountrySubdivision(
   alpha2: 'GT',
@@ -317,6 +321,7 @@ const countrySubdivisionGTM05 = CountrySubdivision(
     'no': 'Escuintla'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionGTM01 = CountrySubdivision(
   alpha2: 'GT',
@@ -383,6 +388,7 @@ const countrySubdivisionGTM01 = CountrySubdivision(
     'no': 'Guatemala'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionGTM13 = CountrySubdivision(
   alpha2: 'GT',
@@ -446,6 +452,7 @@ const countrySubdivisionGTM13 = CountrySubdivision(
     'no': 'Huehuetenango'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionGTM18 = CountrySubdivision(
   alpha2: 'GT',
@@ -509,6 +516,7 @@ const countrySubdivisionGTM18 = CountrySubdivision(
     'no': 'Izabal'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionGTM21 = CountrySubdivision(
   alpha2: 'GT',
@@ -572,6 +580,7 @@ const countrySubdivisionGTM21 = CountrySubdivision(
     'no': 'Jalapa'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionGTM22 = CountrySubdivision(
   alpha2: 'GT',
@@ -636,6 +645,7 @@ const countrySubdivisionGTM22 = CountrySubdivision(
     'no': 'Jutiapa'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionGTM17 = CountrySubdivision(
   alpha2: 'GT',
@@ -701,6 +711,7 @@ const countrySubdivisionGTM17 = CountrySubdivision(
     'no': 'Petén'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionGTM02 = CountrySubdivision(
   alpha2: 'GT',
@@ -762,6 +773,7 @@ const countrySubdivisionGTM02 = CountrySubdivision(
     'no': 'El Progreso'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionGTM14 = CountrySubdivision(
   alpha2: 'GT',
@@ -825,6 +837,7 @@ const countrySubdivisionGTM14 = CountrySubdivision(
     'no': 'Quiché'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionGTM09 = CountrySubdivision(
   alpha2: 'GT',
@@ -890,6 +903,7 @@ const countrySubdivisionGTM09 = CountrySubdivision(
     'no': 'Quetzaltenango'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionGTM11 = CountrySubdivision(
   alpha2: 'GT',
@@ -954,6 +968,7 @@ const countrySubdivisionGTM11 = CountrySubdivision(
     'no': 'Retalhuleu'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionGTM03 = CountrySubdivision(
   alpha2: 'GT',
@@ -1019,6 +1034,7 @@ const countrySubdivisionGTM03 = CountrySubdivision(
     'no': 'Sacatepéquez'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionGTM12 = CountrySubdivision(
   alpha2: 'GT',
@@ -1082,6 +1098,7 @@ const countrySubdivisionGTM12 = CountrySubdivision(
     'no': 'San Marcos (departement)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionGTM07 = CountrySubdivision(
   alpha2: 'GT',
@@ -1145,6 +1162,7 @@ const countrySubdivisionGTM07 = CountrySubdivision(
     'no': 'Sololá'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionGTM06 = CountrySubdivision(
   alpha2: 'GT',
@@ -1210,6 +1228,7 @@ const countrySubdivisionGTM06 = CountrySubdivision(
     'no': 'Santa Rosa (departement)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionGTM10 = CountrySubdivision(
   alpha2: 'GT',
@@ -1273,6 +1292,7 @@ const countrySubdivisionGTM10 = CountrySubdivision(
     'no': 'Suchitepéquez'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionGTM08 = CountrySubdivision(
   alpha2: 'GT',
@@ -1336,6 +1356,7 @@ const countrySubdivisionGTM08 = CountrySubdivision(
     'no': 'Totonicapán (departement)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionGTM19 = CountrySubdivision(
   alpha2: 'GT',
@@ -1399,4 +1420,5 @@ const countrySubdivisionGTM19 = CountrySubdivision(
     'no': 'Zacapa'
   },
   type: 'department',
+  comments: null,
 );

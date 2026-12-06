@@ -56,6 +56,7 @@ const countrySubdivisionDMA02 = CountrySubdivision(
     'no': 'Saint Andrew prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionDMA03 = CountrySubdivision(
   alpha2: 'DM',
@@ -113,6 +114,7 @@ const countrySubdivisionDMA03 = CountrySubdivision(
     'no': 'Saint David prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionDMA04 = CountrySubdivision(
   alpha2: 'DM',
@@ -170,6 +172,7 @@ const countrySubdivisionDMA04 = CountrySubdivision(
     'no': 'Saint George prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionDMA05 = CountrySubdivision(
   alpha2: 'DM',
@@ -228,6 +231,7 @@ const countrySubdivisionDMA05 = CountrySubdivision(
     'az': 'Sent-Con səmti'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionDMA06 = CountrySubdivision(
   alpha2: 'DM',
@@ -285,6 +289,7 @@ const countrySubdivisionDMA06 = CountrySubdivision(
     'no': 'Saint Joseph prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionDMA07 = CountrySubdivision(
   alpha2: 'DM',
@@ -342,6 +347,7 @@ const countrySubdivisionDMA07 = CountrySubdivision(
     'no': 'Saint Luke prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionDMA08 = CountrySubdivision(
   alpha2: 'DM',
@@ -399,6 +405,7 @@ const countrySubdivisionDMA08 = CountrySubdivision(
     'no': 'Saint Mark prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionDMA09 = CountrySubdivision(
   alpha2: 'DM',
@@ -456,6 +463,7 @@ const countrySubdivisionDMA09 = CountrySubdivision(
     'no': 'Saint Patrick prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionDMA10 = CountrySubdivision(
   alpha2: 'DM',
@@ -513,6 +521,7 @@ const countrySubdivisionDMA10 = CountrySubdivision(
     'no': 'Saint Paul prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionDMA11 = CountrySubdivision(
   alpha2: 'DM',
@@ -570,4 +579,5 @@ const countrySubdivisionDMA11 = CountrySubdivision(
     'no': 'Saint Peter prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );

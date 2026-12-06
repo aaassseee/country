@@ -48,6 +48,7 @@ const countrySubdivisionPRY1 = CountrySubdivision(
     'tr': 'Concepción ili, Paraguay'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionPRY10 = CountrySubdivision(
   alpha2: 'PY',
@@ -113,6 +114,7 @@ const countrySubdivisionPRY10 = CountrySubdivision(
     'be': 'Альта-Парана'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionPRY11 = CountrySubdivision(
   alpha2: 'PY',
@@ -178,6 +180,7 @@ const countrySubdivisionPRY11 = CountrySubdivision(
     'no': 'Sentral'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionPRY12 = CountrySubdivision(
   alpha2: 'PY',
@@ -243,6 +246,7 @@ const countrySubdivisionPRY12 = CountrySubdivision(
     'ro': 'Departamentul Ñeembucú (Paraguay)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionPRY13 = CountrySubdivision(
   alpha2: 'PY',
@@ -309,6 +313,7 @@ const countrySubdivisionPRY13 = CountrySubdivision(
     'be': 'Амамбай'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionPRY14 = CountrySubdivision(
   alpha2: 'PY',
@@ -374,6 +379,7 @@ const countrySubdivisionPRY14 = CountrySubdivision(
     'ro': 'Departamentul Canindeyú (Paraguay)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionPRY15 = CountrySubdivision(
   alpha2: 'PY',
@@ -438,6 +444,7 @@ const countrySubdivisionPRY15 = CountrySubdivision(
     'fa': 'بخش پرزیدنت هایز'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionPRY16 = CountrySubdivision(
   alpha2: 'PY',
@@ -504,6 +511,7 @@ const countrySubdivisionPRY16 = CountrySubdivision(
     'ro': 'Departamentul Alto Paraguay (Paraguay)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionPRY19 = CountrySubdivision(
   alpha2: 'PY',
@@ -570,6 +578,7 @@ const countrySubdivisionPRY19 = CountrySubdivision(
     'be': 'Бакерон'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionPRY2 = CountrySubdivision(
   alpha2: 'PY',
@@ -633,6 +642,7 @@ const countrySubdivisionPRY2 = CountrySubdivision(
     'no': 'San Pedro'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionPRY3 = CountrySubdivision(
   alpha2: 'PY',
@@ -698,6 +708,7 @@ const countrySubdivisionPRY3 = CountrySubdivision(
     'fa': 'بخش کوردیلرا'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionPRY4 = CountrySubdivision(
   alpha2: 'PY',
@@ -764,6 +775,7 @@ const countrySubdivisionPRY4 = CountrySubdivision(
     'fa': 'بخش گوآیرا'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionPRY5 = CountrySubdivision(
   alpha2: 'PY',
@@ -830,6 +842,7 @@ const countrySubdivisionPRY5 = CountrySubdivision(
     'hy': 'Կաագուասու'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionPRY6 = CountrySubdivision(
   alpha2: 'PY',
@@ -895,6 +908,7 @@ const countrySubdivisionPRY6 = CountrySubdivision(
     'he': 'מחוז קאאספה'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionPRY7 = CountrySubdivision(
   alpha2: 'PY',
@@ -960,6 +974,7 @@ const countrySubdivisionPRY7 = CountrySubdivision(
     'be': 'Ітапуа'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionPRY8 = CountrySubdivision(
   alpha2: 'PY',
@@ -1025,6 +1040,7 @@ const countrySubdivisionPRY8 = CountrySubdivision(
     'no': 'Misiones'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionPRY9 = CountrySubdivision(
   alpha2: 'PY',
@@ -1073,6 +1089,7 @@ const countrySubdivisionPRY9 = CountrySubdivision(
     'tr': 'Paraguarí (il)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionPRYASU = CountrySubdivision(
   alpha2: 'PY',
@@ -1171,4 +1188,5 @@ const countrySubdivisionPRYASU = CountrySubdivision(
     'yo_BJ': 'Asunción'
   },
   type: 'capital_city',
+  comments: null,
 );

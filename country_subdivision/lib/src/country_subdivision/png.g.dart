@@ -64,6 +64,7 @@ const countrySubdivisionPNGCPK = CountrySubdivision(
     'cy': 'Talaith Chimbu'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPNGCPM = CountrySubdivision(
   alpha2: 'PG',
@@ -126,6 +127,7 @@ const countrySubdivisionPNGCPM = CountrySubdivision(
     'no': 'Central'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPNGEBR = CountrySubdivision(
   alpha2: 'PG',
@@ -189,6 +191,7 @@ const countrySubdivisionPNGEBR = CountrySubdivision(
     'ca': 'East New Britain'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPNGEHG = CountrySubdivision(
   alpha2: 'PG',
@@ -251,6 +254,7 @@ const countrySubdivisionPNGEHG = CountrySubdivision(
     'ca': 'Eastern Highlands'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPNGEPW = CountrySubdivision(
   alpha2: 'PG',
@@ -315,6 +319,7 @@ const countrySubdivisionPNGEPW = CountrySubdivision(
     'cy': 'Talaith Enga'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPNGESW = CountrySubdivision(
   alpha2: 'PG',
@@ -378,6 +383,7 @@ const countrySubdivisionPNGESW = CountrySubdivision(
     'cy': 'Talaith Dwyrain Sepik'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPNGGPK = CountrySubdivision(
   alpha2: 'PG',
@@ -439,6 +445,7 @@ const countrySubdivisionPNGGPK = CountrySubdivision(
     'no': 'Gulf'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPNGHLA = CountrySubdivision(
   alpha2: 'PG',
@@ -472,6 +479,7 @@ const countrySubdivisionPNGHLA = CountrySubdivision(
     'bs': 'Hela'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPNGJWK = CountrySubdivision(
   alpha2: 'PG',
@@ -506,6 +514,7 @@ const countrySubdivisionPNGJWK = CountrySubdivision(
     'cy': 'Talaith Jiwaka'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPNGMBA = CountrySubdivision(
   alpha2: 'PG',
@@ -568,6 +577,7 @@ const countrySubdivisionPNGMBA = CountrySubdivision(
     'et': 'Milne Bay provints'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPNGMPL = CountrySubdivision(
   alpha2: 'PG',
@@ -631,6 +641,7 @@ const countrySubdivisionPNGMPL = CountrySubdivision(
     'cy': 'Talaith Morobe'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPNGMPM = CountrySubdivision(
   alpha2: 'PG',
@@ -695,6 +706,7 @@ const countrySubdivisionPNGMPM = CountrySubdivision(
     'cy': 'Talaith Madang'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPNGMRL = CountrySubdivision(
   alpha2: 'PG',
@@ -759,6 +771,7 @@ const countrySubdivisionPNGMRL = CountrySubdivision(
     'et': 'Manusi provints'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPNGNCD = CountrySubdivision(
   alpha2: 'PG',
@@ -857,6 +870,7 @@ const countrySubdivisionPNGNCD = CountrySubdivision(
     'so': 'Port Moresby'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionPNGNIK = CountrySubdivision(
   alpha2: 'PG',
@@ -919,6 +933,7 @@ const countrySubdivisionPNGNIK = CountrySubdivision(
     'ca': 'Província de Nova Irlanda'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPNGNPP = CountrySubdivision(
   alpha2: 'PG',
@@ -984,6 +999,7 @@ const countrySubdivisionPNGNPP = CountrySubdivision(
     'he': 'פרובינציית אורו'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPNGNSB = CountrySubdivision(
   alpha2: 'PG',
@@ -1050,6 +1066,7 @@ const countrySubdivisionPNGNSB = CountrySubdivision(
     'sr_Latn': 'Autonomna pokrajina Bogenvil'
   },
   type: 'autonomous_region',
+  comments: null,
 );
 const countrySubdivisionPNGSAN = CountrySubdivision(
   alpha2: 'PG',
@@ -1116,6 +1133,7 @@ const countrySubdivisionPNGSAN = CountrySubdivision(
     'ha_NE': 'Sandaun Province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPNGSHM = CountrySubdivision(
   alpha2: 'PG',
@@ -1177,6 +1195,7 @@ const countrySubdivisionPNGSHM = CountrySubdivision(
     'eu': 'Hegoaldeko Lur Garaiak'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPNGWBK = CountrySubdivision(
   alpha2: 'PG',
@@ -1241,6 +1260,7 @@ const countrySubdivisionPNGWBK = CountrySubdivision(
     'cs': 'Západní Nová Británie'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPNGWHM = CountrySubdivision(
   alpha2: 'PG',
@@ -1303,6 +1323,7 @@ const countrySubdivisionPNGWHM = CountrySubdivision(
     'ca': 'Western Highlands'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPNGWPD = CountrySubdivision(
   alpha2: 'PG',
@@ -1348,4 +1369,5 @@ const countrySubdivisionPNGWPD = CountrySubdivision(
     'ca': 'Western'
   },
   type: 'province',
+  comments: null,
 );

@@ -74,6 +74,7 @@ const countrySubdivisionUZBAN = CountrySubdivision(
     'sr_Latn': 'Andižanska oblast'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUZBBU = CountrySubdivision(
   alpha2: 'UZ',
@@ -156,6 +157,7 @@ const countrySubdivisionUZBBU = CountrySubdivision(
     'sr_Latn': 'Buharska oblast'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUZBFA = CountrySubdivision(
   alpha2: 'UZ',
@@ -229,6 +231,7 @@ const countrySubdivisionUZBFA = CountrySubdivision(
     'sr_Latn': 'Ferganska oblast'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUZBJI = CountrySubdivision(
   alpha2: 'UZ',
@@ -300,6 +303,7 @@ const countrySubdivisionUZBJI = CountrySubdivision(
     'sr_Latn': 'Džizakska oblast'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUZBNG = CountrySubdivision(
   alpha2: 'UZ',
@@ -373,6 +377,7 @@ const countrySubdivisionUZBNG = CountrySubdivision(
     'sr_Latn': 'Namanganska oblast'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUZBNW = CountrySubdivision(
   alpha2: 'UZ',
@@ -447,6 +452,7 @@ const countrySubdivisionUZBNW = CountrySubdivision(
     'sr_Latn': 'Navojska oblast'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUZBQA = CountrySubdivision(
   alpha2: 'UZ',
@@ -528,6 +534,7 @@ const countrySubdivisionUZBQA = CountrySubdivision(
     'sr_Latn': 'Kaškadarinska oblast'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUZBQR = CountrySubdivision(
   alpha2: 'UZ',
@@ -610,6 +617,7 @@ const countrySubdivisionUZBQR = CountrySubdivision(
     'gl': 'Karakalpaquistán'
   },
   type: 'republic',
+  comments: null,
 );
 const countrySubdivisionUZBSA = CountrySubdivision(
   alpha2: 'UZ',
@@ -685,6 +693,7 @@ const countrySubdivisionUZBSA = CountrySubdivision(
     'sr_Latn': 'Samarkandska oblast'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUZBSI = CountrySubdivision(
   alpha2: 'UZ',
@@ -758,6 +767,7 @@ const countrySubdivisionUZBSI = CountrySubdivision(
     'sr_Latn': 'Sirdarinska oblast'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUZBSU = CountrySubdivision(
   alpha2: 'UZ',
@@ -830,6 +840,7 @@ const countrySubdivisionUZBSU = CountrySubdivision(
     'sr_Latn': 'Surhandarinska oblast'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUZBTK = CountrySubdivision(
   alpha2: 'UZ',
@@ -928,6 +939,7 @@ const countrySubdivisionUZBTK = CountrySubdivision(
     'sd': 'تاشڪند'
   },
   type: 'capital_city',
+  comments: null,
 );
 const countrySubdivisionUZBTO = CountrySubdivision(
   alpha2: 'UZ',
@@ -1010,6 +1022,7 @@ const countrySubdivisionUZBTO = CountrySubdivision(
     'sr_Latn': 'Taškentska oblast'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionUZBXO = CountrySubdivision(
   alpha2: 'UZ',
@@ -1083,4 +1096,5 @@ const countrySubdivisionUZBXO = CountrySubdivision(
     'sr_Latn': 'Horezmska oblast'
   },
   type: 'region',
+  comments: null,
 );

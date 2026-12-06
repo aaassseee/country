@@ -96,6 +96,7 @@ const countrySubdivisionDEUBB = CountrySubdivision(
     'ml': 'ബ്രാൻഡൻബർഗ്'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionDEUBE = CountrySubdivision(
   alpha2: 'DE',
@@ -200,6 +201,7 @@ const countrySubdivisionDEUBE = CountrySubdivision(
     'km': 'ប៊ែរឡាំង'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionDEUBW = CountrySubdivision(
   alpha2: 'DE',
@@ -299,6 +301,7 @@ const countrySubdivisionDEUBW = CountrySubdivision(
     'ne': 'बाडेन-वुर्टेम्बर्ग'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionDEUBY = CountrySubdivision(
   alpha2: 'DE',
@@ -398,6 +401,7 @@ const countrySubdivisionDEUBY = CountrySubdivision(
     'ps': 'بایرن'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionDEUHB = CountrySubdivision(
   alpha2: 'DE',
@@ -492,6 +496,7 @@ const countrySubdivisionDEUHB = CountrySubdivision(
     'sw': 'Jimbo la Bremen'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionDEUHE = CountrySubdivision(
   alpha2: 'DE',
@@ -589,6 +594,7 @@ const countrySubdivisionDEUHE = CountrySubdivision(
     'ps': 'هسن'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionDEUHH = CountrySubdivision(
   alpha2: 'DE',
@@ -691,6 +697,7 @@ const countrySubdivisionDEUHH = CountrySubdivision(
     'ps': 'هامبورگ'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionDEUMV = CountrySubdivision(
   alpha2: 'DE',
@@ -785,6 +792,7 @@ const countrySubdivisionDEUMV = CountrySubdivision(
     'ml': 'മെക്ക്ലെൻബുർഗ്-ഫൊർപ്പോമേൻ'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionDEUNI = CountrySubdivision(
   alpha2: 'DE',
@@ -880,6 +888,7 @@ const countrySubdivisionDEUNI = CountrySubdivision(
     'ps': 'نیدرزاخسن'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionDEUNW = CountrySubdivision(
   alpha2: 'DE',
@@ -975,6 +984,7 @@ const countrySubdivisionDEUNW = CountrySubdivision(
     'ml': 'നോർത്ത് റൈൻ-വെസ്റ്റ്ഫാലിയ'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionDEURP = CountrySubdivision(
   alpha2: 'DE',
@@ -1072,6 +1082,7 @@ const countrySubdivisionDEURP = CountrySubdivision(
     'ml': 'റൈൻലാൻഡ്-പലാറ്റിനേറ്റ്'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionDEUSH = CountrySubdivision(
   alpha2: 'DE',
@@ -1167,6 +1178,7 @@ const countrySubdivisionDEUSH = CountrySubdivision(
     'ml': 'ഷ്ലെസ്വിഗ്-ഹോൾസ്റ്റൈൻ'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionDEUSL = CountrySubdivision(
   alpha2: 'DE',
@@ -1264,6 +1276,7 @@ const countrySubdivisionDEUSL = CountrySubdivision(
     'ml': 'സാർലാൻഡ്'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionDEUSN = CountrySubdivision(
   alpha2: 'DE',
@@ -1360,6 +1373,7 @@ const countrySubdivisionDEUSN = CountrySubdivision(
     'ps': 'زاخسن'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionDEUST = CountrySubdivision(
   alpha2: 'DE',
@@ -1453,6 +1467,7 @@ const countrySubdivisionDEUST = CountrySubdivision(
     'ml': 'സാക്സണി-അൻഹാൾട്ട്'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionDEUTH = CountrySubdivision(
   alpha2: 'DE',
@@ -1549,4 +1564,5 @@ const countrySubdivisionDEUTH = CountrySubdivision(
     'ps': 'تورینګن'
   },
   type: 'state',
+  comments: null,
 );

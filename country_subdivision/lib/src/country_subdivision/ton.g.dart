@@ -52,6 +52,7 @@ const countrySubdivisionTON01 = CountrySubdivision(
     'ccp': '𑄃𑄨𑄅𑄪𑄠'
   },
   type: 'division',
+  comments: null,
 );
 const countrySubdivisionTON02 = CountrySubdivision(
   alpha2: 'TO',
@@ -110,6 +111,7 @@ const countrySubdivisionTON02 = CountrySubdivision(
     'no': 'Ha’apai'
   },
   type: 'division',
+  comments: null,
 );
 const countrySubdivisionTON03 = CountrySubdivision(
   alpha2: 'TO',
@@ -169,6 +171,7 @@ const countrySubdivisionTON03 = CountrySubdivision(
     'fa': 'جزایر نیوآ'
   },
   type: 'division',
+  comments: null,
 );
 const countrySubdivisionTON04 = CountrySubdivision(
   alpha2: 'TO',
@@ -230,6 +233,7 @@ const countrySubdivisionTON04 = CountrySubdivision(
     'no': 'Tongatapu'
   },
   type: 'division',
+  comments: null,
 );
 const countrySubdivisionTON05 = CountrySubdivision(
   alpha2: 'TO',
@@ -289,4 +293,5 @@ const countrySubdivisionTON05 = CountrySubdivision(
     'no': 'Vava’u'
   },
   type: 'division',
+  comments: null,
 );

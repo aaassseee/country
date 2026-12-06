@@ -66,6 +66,7 @@ const countrySubdivisionISRD = CountrySubdivision(
     'ta': 'தெற்கு மாவட்டம்'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionISRHA = CountrySubdivision(
   alpha2: 'IL',
@@ -141,6 +142,7 @@ const countrySubdivisionISRHA = CountrySubdivision(
     'mn': 'Хайфа дүүрэг'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionISRJM = CountrySubdivision(
   alpha2: 'IL',
@@ -214,6 +216,7 @@ const countrySubdivisionISRJM = CountrySubdivision(
     'ta': 'எருசலேம் மாவட்டம்'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionISRM = CountrySubdivision(
   alpha2: 'IL',
@@ -289,6 +292,7 @@ const countrySubdivisionISRM = CountrySubdivision(
     'mn': 'Израилын төв дүүрэг'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionISRTA = CountrySubdivision(
   alpha2: 'IL',
@@ -354,6 +358,7 @@ const countrySubdivisionISRTA = CountrySubdivision(
     'ta': 'டெல் அவீவ் மாவட்டம்'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionISRZ = CountrySubdivision(
   alpha2: 'IL',
@@ -428,4 +433,5 @@ const countrySubdivisionISRZ = CountrySubdivision(
     'mn': 'Израилын умард дүүрэг'
   },
   type: 'district',
+  comments: null,
 );

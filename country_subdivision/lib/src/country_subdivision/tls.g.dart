@@ -59,6 +59,7 @@ const countrySubdivisionTLSAL = CountrySubdivision(
     'mk': 'Ајлеу (општина)'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionTLSAN = CountrySubdivision(
   alpha2: 'TL',
@@ -120,6 +121,7 @@ const countrySubdivisionTLSAN = CountrySubdivision(
     'mk': 'Ајнару (општина)'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionTLSBA = CountrySubdivision(
   alpha2: 'TL',
@@ -183,6 +185,7 @@ const countrySubdivisionTLSBA = CountrySubdivision(
     'mk': 'Баукау (општина)'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionTLSBO = CountrySubdivision(
   alpha2: 'TL',
@@ -244,6 +247,7 @@ const countrySubdivisionTLSBO = CountrySubdivision(
     'mk': 'Бобонару (општина)'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionTLSCO = CountrySubdivision(
   alpha2: 'TL',
@@ -305,6 +309,7 @@ const countrySubdivisionTLSCO = CountrySubdivision(
     'mk': 'Кова Лима (општина)'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionTLSDI = CountrySubdivision(
   alpha2: 'TL',
@@ -366,6 +371,7 @@ const countrySubdivisionTLSDI = CountrySubdivision(
     'mk': 'Дили (општина)'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionTLSER = CountrySubdivision(
   alpha2: 'TL',
@@ -426,6 +432,7 @@ const countrySubdivisionTLSER = CountrySubdivision(
     'mk': 'Ермера (општина)'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionTLSLA = CountrySubdivision(
   alpha2: 'TL',
@@ -487,6 +494,7 @@ const countrySubdivisionTLSLA = CountrySubdivision(
     'mk': 'Лаутен'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionTLSLI = CountrySubdivision(
   alpha2: 'TL',
@@ -548,6 +556,7 @@ const countrySubdivisionTLSLI = CountrySubdivision(
     'mk': 'Ликиса (општина)'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionTLSMF = CountrySubdivision(
   alpha2: 'TL',
@@ -610,6 +619,7 @@ const countrySubdivisionTLSMF = CountrySubdivision(
     'mk': 'Мануфахи (општина)'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionTLSMT = CountrySubdivision(
   alpha2: 'TL',
@@ -670,6 +680,7 @@ const countrySubdivisionTLSMT = CountrySubdivision(
     'mk': 'Манатуту (општина)'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionTLSOE = CountrySubdivision(
   alpha2: 'TL',
@@ -735,6 +746,7 @@ const countrySubdivisionTLSOE = CountrySubdivision(
     'sd': 'اوئيڪس پرڳڻو'
   },
   type: 'special_administrative_region',
+  comments: null,
 );
 const countrySubdivisionTLSVI = CountrySubdivision(
   alpha2: 'TL',
@@ -797,4 +809,5 @@ const countrySubdivisionTLSVI = CountrySubdivision(
     'mk': 'Викеке (општина)'
   },
   type: 'municipality',
+  comments: null,
 );

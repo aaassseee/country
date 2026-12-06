@@ -54,6 +54,7 @@ const countrySubdivisionPSEBTH = CountrySubdivision(
     'cy': 'Llywodraethiaeth Bethlehem'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionPSEDEB = CountrySubdivision(
   alpha2: 'PS',
@@ -107,6 +108,7 @@ const countrySubdivisionPSEDEB = CountrySubdivision(
     'cy': 'Llywodraethiaeth Deir al-Balah'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionPSEGZA = CountrySubdivision(
   alpha2: 'PS',
@@ -145,6 +147,7 @@ const countrySubdivisionPSEGZA = CountrySubdivision(
     'ta': 'காசா ஆளுநரகம்'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionPSEHBN = CountrySubdivision(
   alpha2: 'PS',
@@ -200,6 +203,7 @@ const countrySubdivisionPSEHBN = CountrySubdivision(
     'cy': 'Llywodraethiaeth Hebron'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionPSEJEM = CountrySubdivision(
   alpha2: 'PS',
@@ -237,6 +241,7 @@ const countrySubdivisionPSEJEM = CountrySubdivision(
     'tr': 'Kudüs valiliği'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionPSEJEN = CountrySubdivision(
   alpha2: 'PS',
@@ -275,6 +280,7 @@ const countrySubdivisionPSEJEN = CountrySubdivision(
     'th': 'เขตผู้ว่าการญินีน'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionPSEJRH = CountrySubdivision(
   alpha2: 'PS',
@@ -310,6 +316,7 @@ const countrySubdivisionPSEJRH = CountrySubdivision(
     'tr': 'Eriha valiliği'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionPSEKYS = CountrySubdivision(
   alpha2: 'PS',
@@ -347,6 +354,7 @@ const countrySubdivisionPSEKYS = CountrySubdivision(
     'ta': 'கான் யூனிஸ் ஆளுநரகம்'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionPSENBS = CountrySubdivision(
   alpha2: 'PS',
@@ -403,6 +411,7 @@ const countrySubdivisionPSENBS = CountrySubdivision(
     'hy': 'Նաբլուս'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionPSENGZ = CountrySubdivision(
   alpha2: 'PS',
@@ -458,6 +467,7 @@ const countrySubdivisionPSENGZ = CountrySubdivision(
     'cy': 'Llywodraethiaeth Gogledd Gaza'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionPSEQQA = CountrySubdivision(
   alpha2: 'PS',
@@ -513,6 +523,7 @@ const countrySubdivisionPSEQQA = CountrySubdivision(
     'cy': 'Llywodraethiaeth Qalqilya'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionPSERBH = CountrySubdivision(
   alpha2: 'PS',
@@ -567,6 +578,7 @@ const countrySubdivisionPSERBH = CountrySubdivision(
     'cy': 'Llywodraethiaeth Ramal-lâh ac Al-Bireh'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionPSERFH = CountrySubdivision(
   alpha2: 'PS',
@@ -605,6 +617,7 @@ const countrySubdivisionPSERFH = CountrySubdivision(
     'tr': 'Refah valiliği'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionPSESLT = CountrySubdivision(
   alpha2: 'PS',
@@ -659,6 +672,7 @@ const countrySubdivisionPSESLT = CountrySubdivision(
     'cy': 'Llywodraethiaeth Salfit'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionPSETBS = CountrySubdivision(
   alpha2: 'PS',
@@ -697,6 +711,7 @@ const countrySubdivisionPSETBS = CountrySubdivision(
     'ta': 'துபாஸ் ஆளுநரகம்'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionPSETKM = CountrySubdivision(
   alpha2: 'PS',
@@ -751,4 +766,5 @@ const countrySubdivisionPSETKM = CountrySubdivision(
     'cy': 'Rhanbarth Tulkarm'
   },
   type: 'governorate',
+  comments: null,
 );

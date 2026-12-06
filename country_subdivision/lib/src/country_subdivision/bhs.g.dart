@@ -55,6 +55,7 @@ const countrySubdivisionBHSAK = CountrySubdivision(
     'az': 'Aklins'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSBI = CountrySubdivision(
   alpha2: 'BS',
@@ -117,6 +118,7 @@ const countrySubdivisionBHSBI = CountrySubdivision(
     'no': 'Bimini'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSBP = CountrySubdivision(
   alpha2: 'BS',
@@ -168,6 +170,7 @@ const countrySubdivisionBHSBP = CountrySubdivision(
     'no': 'Black Point'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSBY = CountrySubdivision(
   alpha2: 'BS',
@@ -222,6 +225,7 @@ const countrySubdivisionBHSBY = CountrySubdivision(
     'az': 'Berri adaları'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSCE = CountrySubdivision(
   alpha2: 'BS',
@@ -273,6 +277,7 @@ const countrySubdivisionBHSCE = CountrySubdivision(
     'no': 'Central Eleuthera'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSCI = CountrySubdivision(
   alpha2: 'BS',
@@ -338,6 +343,7 @@ const countrySubdivisionBHSCI = CountrySubdivision(
     'az': 'Ket-Aylend (Baham adaları)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSCK = CountrySubdivision(
   alpha2: 'BS',
@@ -392,6 +398,7 @@ const countrySubdivisionBHSCK = CountrySubdivision(
     'fa': 'جزیره کروکد (باهاما)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSCO = CountrySubdivision(
   alpha2: 'BS',
@@ -445,6 +452,7 @@ const countrySubdivisionBHSCO = CountrySubdivision(
     'he': 'מרכז אבאקו'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSCS = CountrySubdivision(
   alpha2: 'BS',
@@ -495,6 +503,7 @@ const countrySubdivisionBHSCS = CountrySubdivision(
     'no': 'Central Andros'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSEG = CountrySubdivision(
   alpha2: 'BS',
@@ -547,6 +556,7 @@ const countrySubdivisionBHSEG = CountrySubdivision(
     'az': 'Şərqi Böyük Bahama'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSEX = CountrySubdivision(
   alpha2: 'BS',
@@ -606,6 +616,7 @@ const countrySubdivisionBHSEX = CountrySubdivision(
     'az': 'Eksuma'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSFP = CountrySubdivision(
   alpha2: 'BS',
@@ -669,6 +680,7 @@ const countrySubdivisionBHSFP = CountrySubdivision(
     'no': 'Freeport'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSGC = CountrySubdivision(
   alpha2: 'BS',
@@ -721,6 +733,7 @@ const countrySubdivisionBHSGC = CountrySubdivision(
     'az': 'Qrand-Ki adası'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSHI = CountrySubdivision(
   alpha2: 'BS',
@@ -781,6 +794,7 @@ const countrySubdivisionBHSHI = CountrySubdivision(
     'eu': 'Harbour uhartea'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSHT = CountrySubdivision(
   alpha2: 'BS',
@@ -832,6 +846,7 @@ const countrySubdivisionBHSHT = CountrySubdivision(
     'ceb': 'Hope Town District'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSIN = CountrySubdivision(
   alpha2: 'BS',
@@ -894,6 +909,7 @@ const countrySubdivisionBHSIN = CountrySubdivision(
     'az': 'İnaqua'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSLI = CountrySubdivision(
   alpha2: 'BS',
@@ -957,6 +973,7 @@ const countrySubdivisionBHSLI = CountrySubdivision(
     'ro': 'Long Island'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSMC = CountrySubdivision(
   alpha2: 'BS',
@@ -1009,6 +1026,7 @@ const countrySubdivisionBHSMC = CountrySubdivision(
     'no': 'Mangrove Cay'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSMG = CountrySubdivision(
   alpha2: 'BS',
@@ -1063,6 +1081,7 @@ const countrySubdivisionBHSMG = CountrySubdivision(
     'no': 'Mayaguana'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSMI = CountrySubdivision(
   alpha2: 'BS',
@@ -1112,6 +1131,7 @@ const countrySubdivisionBHSMI = CountrySubdivision(
     'no': 'Moores øya'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSNE = CountrySubdivision(
   alpha2: 'BS',
@@ -1163,6 +1183,7 @@ const countrySubdivisionBHSNE = CountrySubdivision(
     'no': 'Nord Eleuthera'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSNO = CountrySubdivision(
   alpha2: 'BS',
@@ -1215,6 +1236,7 @@ const countrySubdivisionBHSNO = CountrySubdivision(
     'no': 'Nord Abaco'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSNP = CountrySubdivision(
   alpha2: 'BS',
@@ -1238,6 +1260,7 @@ const countrySubdivisionBHSNP = CountrySubdivision(
     'sv': 'New Providence District'
   },
   type: 'island',
+  comments: null,
 );
 const countrySubdivisionBHSNS = CountrySubdivision(
   alpha2: 'BS',
@@ -1289,6 +1312,7 @@ const countrySubdivisionBHSNS = CountrySubdivision(
     'no': 'Nord Andros'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSRC = CountrySubdivision(
   alpha2: 'BS',
@@ -1342,6 +1366,7 @@ const countrySubdivisionBHSRC = CountrySubdivision(
     'az': 'Ram-Ki'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSRI = CountrySubdivision(
   alpha2: 'BS',
@@ -1401,6 +1426,7 @@ const countrySubdivisionBHSRI = CountrySubdivision(
     'az': 'Qreyt-Raqqed-Aylend'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSSA = CountrySubdivision(
   alpha2: 'BS',
@@ -1453,6 +1479,7 @@ const countrySubdivisionBHSSA = CountrySubdivision(
     'no': 'Sør Andros'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSSE = CountrySubdivision(
   alpha2: 'BS',
@@ -1505,6 +1532,7 @@ const countrySubdivisionBHSSE = CountrySubdivision(
     'no': 'Sør Eleuthera'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSSO = CountrySubdivision(
   alpha2: 'BS',
@@ -1558,6 +1586,7 @@ const countrySubdivisionBHSSO = CountrySubdivision(
     'az': 'Cənubi Abako'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSSS = CountrySubdivision(
   alpha2: 'BS',
@@ -1616,6 +1645,7 @@ const countrySubdivisionBHSSS = CountrySubdivision(
     'az': 'San Salvador adası'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSSW = CountrySubdivision(
   alpha2: 'BS',
@@ -1667,6 +1697,7 @@ const countrySubdivisionBHSSW = CountrySubdivision(
     'no': 'Spansk wells'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBHSWG = CountrySubdivision(
   alpha2: 'BS',
@@ -1718,4 +1749,5 @@ const countrySubdivisionBHSWG = CountrySubdivision(
     'no': 'West Grand Bahama'
   },
   type: 'district',
+  comments: null,
 );

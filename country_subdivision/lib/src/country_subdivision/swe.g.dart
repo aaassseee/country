@@ -77,6 +77,7 @@ const countrySubdivisionSWEAB = CountrySubdivision(
     'ga': 'Contae Stócólm'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionSWEAC = CountrySubdivision(
   alpha2: 'SE',
@@ -151,6 +152,7 @@ const countrySubdivisionSWEAC = CountrySubdivision(
     'hy': 'Վեստերբոտեն'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionSWEBD = CountrySubdivision(
   alpha2: 'SE',
@@ -226,6 +228,7 @@ const countrySubdivisionSWEBD = CountrySubdivision(
     'cy': 'Sir Norrbotten'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionSWEC = CountrySubdivision(
   alpha2: 'SE',
@@ -303,6 +306,7 @@ const countrySubdivisionSWEC = CountrySubdivision(
     'az': 'Uppsala dairəsi'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionSWED = CountrySubdivision(
   alpha2: 'SE',
@@ -380,6 +384,7 @@ const countrySubdivisionSWED = CountrySubdivision(
     'ga': 'Contae Södermanland'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionSWEE = CountrySubdivision(
   alpha2: 'SE',
@@ -455,6 +460,7 @@ const countrySubdivisionSWEE = CountrySubdivision(
     'cy': 'Sir Östergötland'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionSWEF = CountrySubdivision(
   alpha2: 'SE',
@@ -531,6 +537,7 @@ const countrySubdivisionSWEF = CountrySubdivision(
     'hy': 'Յոնչյոպինգ'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionSWEG = CountrySubdivision(
   alpha2: 'SE',
@@ -605,6 +612,7 @@ const countrySubdivisionSWEG = CountrySubdivision(
     'hy': 'Կրունուբերգ'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionSWEH = CountrySubdivision(
   alpha2: 'SE',
@@ -679,6 +687,7 @@ const countrySubdivisionSWEH = CountrySubdivision(
     'hy': 'Կալմար'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionSWEI = CountrySubdivision(
   alpha2: 'SE',
@@ -753,6 +762,7 @@ const countrySubdivisionSWEI = CountrySubdivision(
     'hy': 'Գոտլանդ'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionSWEK = CountrySubdivision(
   alpha2: 'SE',
@@ -828,6 +838,7 @@ const countrySubdivisionSWEK = CountrySubdivision(
     'cy': 'Sir Blekinge'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionSWEM = CountrySubdivision(
   alpha2: 'SE',
@@ -905,6 +916,7 @@ const countrySubdivisionSWEM = CountrySubdivision(
     'hy': 'Սկոնե'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionSWEN = CountrySubdivision(
   alpha2: 'SE',
@@ -983,6 +995,7 @@ const countrySubdivisionSWEN = CountrySubdivision(
     'sl': 'Halland'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionSWEO = CountrySubdivision(
   alpha2: 'SE',
@@ -1059,6 +1072,7 @@ const countrySubdivisionSWEO = CountrySubdivision(
     'az': 'Vestra-Qetaland'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionSWES = CountrySubdivision(
   alpha2: 'SE',
@@ -1134,6 +1148,7 @@ const countrySubdivisionSWES = CountrySubdivision(
     'hy': 'Վերմլանդ'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionSWET = CountrySubdivision(
   alpha2: 'SE',
@@ -1210,6 +1225,7 @@ const countrySubdivisionSWET = CountrySubdivision(
     'az': 'Erebru'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionSWEU = CountrySubdivision(
   alpha2: 'SE',
@@ -1284,6 +1300,7 @@ const countrySubdivisionSWEU = CountrySubdivision(
     'hy': 'Վեսթմանլանդ'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionSWEW = CountrySubdivision(
   alpha2: 'SE',
@@ -1359,6 +1376,7 @@ const countrySubdivisionSWEW = CountrySubdivision(
     'hy': 'Դալարնա'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionSWEX = CountrySubdivision(
   alpha2: 'SE',
@@ -1433,6 +1451,7 @@ const countrySubdivisionSWEX = CountrySubdivision(
     'cy': 'Sir Gävleborg'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionSWEY = CountrySubdivision(
   alpha2: 'SE',
@@ -1507,6 +1526,7 @@ const countrySubdivisionSWEY = CountrySubdivision(
     'hy': 'Վեսթերնորլանդ'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionSWEZ = CountrySubdivision(
   alpha2: 'SE',
@@ -1581,4 +1601,5 @@ const countrySubdivisionSWEZ = CountrySubdivision(
     'hy': 'Եմտլանդ լեն'
   },
   type: 'county',
+  comments: null,
 );

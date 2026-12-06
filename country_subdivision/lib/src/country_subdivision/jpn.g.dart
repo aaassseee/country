@@ -80,6 +80,7 @@ const countrySubdivisionJPN01 = CountrySubdivision(
     'ga': 'Maoracht Hokkaido'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN02 = CountrySubdivision(
   alpha2: 'JP',
@@ -165,6 +166,7 @@ const countrySubdivisionJPN02 = CountrySubdivision(
     'km': 'ខេត្តអាអូម៉ូរី'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN03 = CountrySubdivision(
   alpha2: 'JP',
@@ -248,6 +250,7 @@ const countrySubdivisionJPN03 = CountrySubdivision(
     'no': 'Iwate'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN04 = CountrySubdivision(
   alpha2: 'JP',
@@ -332,6 +335,7 @@ const countrySubdivisionJPN04 = CountrySubdivision(
     'uz': 'Miyagi prefekturasi'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN05 = CountrySubdivision(
   alpha2: 'JP',
@@ -417,6 +421,7 @@ const countrySubdivisionJPN05 = CountrySubdivision(
     'no': 'Akita'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN06 = CountrySubdivision(
   alpha2: 'JP',
@@ -499,6 +504,7 @@ const countrySubdivisionJPN06 = CountrySubdivision(
     'sl': 'Jamagata'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN07 = CountrySubdivision(
   alpha2: 'JP',
@@ -583,6 +589,7 @@ const countrySubdivisionJPN07 = CountrySubdivision(
     'km': 'ខេត្តហ្វូគូស៊ីម៉ា'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN08 = CountrySubdivision(
   alpha2: 'JP',
@@ -666,6 +673,7 @@ const countrySubdivisionJPN08 = CountrySubdivision(
     'no': 'Ibaraki'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN09 = CountrySubdivision(
   alpha2: 'JP',
@@ -746,6 +754,7 @@ const countrySubdivisionJPN09 = CountrySubdivision(
     'ka': 'ტოტიგის პრეფექტურა'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN10 = CountrySubdivision(
   alpha2: 'JP',
@@ -828,6 +837,7 @@ const countrySubdivisionJPN10 = CountrySubdivision(
     'no': 'Gunma'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN11 = CountrySubdivision(
   alpha2: 'JP',
@@ -912,6 +922,7 @@ const countrySubdivisionJPN11 = CountrySubdivision(
     'ka': 'საიტამის პრეფექტურა'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN12 = CountrySubdivision(
   alpha2: 'JP',
@@ -995,6 +1006,7 @@ const countrySubdivisionJPN12 = CountrySubdivision(
     'no': 'Chiba'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN13 = CountrySubdivision(
   alpha2: 'JP',
@@ -1102,6 +1114,7 @@ const countrySubdivisionJPN13 = CountrySubdivision(
     'sd': 'ٽوڪيو'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN14 = CountrySubdivision(
   alpha2: 'JP',
@@ -1186,6 +1199,7 @@ const countrySubdivisionJPN14 = CountrySubdivision(
     'no': 'Kanagawa'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN15 = CountrySubdivision(
   alpha2: 'JP',
@@ -1269,6 +1283,7 @@ const countrySubdivisionJPN15 = CountrySubdivision(
     'sl': 'prefektura Nigata'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN16 = CountrySubdivision(
   alpha2: 'JP',
@@ -1350,6 +1365,7 @@ const countrySubdivisionJPN16 = CountrySubdivision(
     'no': 'Toyama'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN17 = CountrySubdivision(
   alpha2: 'JP',
@@ -1430,6 +1446,7 @@ const countrySubdivisionJPN17 = CountrySubdivision(
     'no': 'Ishikawa'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN18 = CountrySubdivision(
   alpha2: 'JP',
@@ -1511,6 +1528,7 @@ const countrySubdivisionJPN18 = CountrySubdivision(
     'sl': 'prefektura Fukui'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN19 = CountrySubdivision(
   alpha2: 'JP',
@@ -1592,6 +1610,7 @@ const countrySubdivisionJPN19 = CountrySubdivision(
     'no': 'Yamanashi'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN20 = CountrySubdivision(
   alpha2: 'JP',
@@ -1673,6 +1692,7 @@ const countrySubdivisionJPN20 = CountrySubdivision(
     'no': 'Nagano'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN21 = CountrySubdivision(
   alpha2: 'JP',
@@ -1754,6 +1774,7 @@ const countrySubdivisionJPN21 = CountrySubdivision(
     'sl': 'prefektura Gifu'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN22 = CountrySubdivision(
   alpha2: 'JP',
@@ -1836,6 +1857,7 @@ const countrySubdivisionJPN22 = CountrySubdivision(
     'ka': 'სიძუოკის პრეფექტურა'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN23 = CountrySubdivision(
   alpha2: 'JP',
@@ -1922,6 +1944,7 @@ const countrySubdivisionJPN23 = CountrySubdivision(
     'or': 'ଆଇଚି ରାଜ୍ଯ'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN24 = CountrySubdivision(
   alpha2: 'JP',
@@ -2005,6 +2028,7 @@ const countrySubdivisionJPN24 = CountrySubdivision(
     'ka': 'მიეს პრეფექტურა'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN25 = CountrySubdivision(
   alpha2: 'JP',
@@ -2088,6 +2112,7 @@ const countrySubdivisionJPN25 = CountrySubdivision(
     'my': 'ရှိဂါ့စီရင်စု'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN26 = CountrySubdivision(
   alpha2: 'JP',
@@ -2169,6 +2194,7 @@ const countrySubdivisionJPN26 = CountrySubdivision(
     'ka': 'კიოტოს პრეფექტურა'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN27 = CountrySubdivision(
   alpha2: 'JP',
@@ -2252,6 +2278,7 @@ const countrySubdivisionJPN27 = CountrySubdivision(
     'ka': 'ოსაკის პრეფექტურა'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN28 = CountrySubdivision(
   alpha2: 'JP',
@@ -2334,6 +2361,7 @@ const countrySubdivisionJPN28 = CountrySubdivision(
     'ka': 'ჰიოგოს პრეფექტურა'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN29 = CountrySubdivision(
   alpha2: 'JP',
@@ -2417,6 +2445,7 @@ const countrySubdivisionJPN29 = CountrySubdivision(
     'hy': 'Նարա պրեֆեկտուրա'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN30 = CountrySubdivision(
   alpha2: 'JP',
@@ -2500,6 +2529,7 @@ const countrySubdivisionJPN30 = CountrySubdivision(
     'ka': 'ვაკაიამის პრეფექტურა'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN31 = CountrySubdivision(
   alpha2: 'JP',
@@ -2581,6 +2611,7 @@ const countrySubdivisionJPN31 = CountrySubdivision(
     'ka': 'ტოტორის პრეფექტურა'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN32 = CountrySubdivision(
   alpha2: 'JP',
@@ -2662,6 +2693,7 @@ const countrySubdivisionJPN32 = CountrySubdivision(
     'ka': 'სიმანეს პრეფექტურა'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN33 = CountrySubdivision(
   alpha2: 'JP',
@@ -2744,6 +2776,7 @@ const countrySubdivisionJPN33 = CountrySubdivision(
     'sl': 'Okajama'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN34 = CountrySubdivision(
   alpha2: 'JP',
@@ -2825,6 +2858,7 @@ const countrySubdivisionJPN34 = CountrySubdivision(
     'no': 'Hiroshima'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN35 = CountrySubdivision(
   alpha2: 'JP',
@@ -2907,6 +2941,7 @@ const countrySubdivisionJPN35 = CountrySubdivision(
     'no': 'Yamaguchi'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN36 = CountrySubdivision(
   alpha2: 'JP',
@@ -2987,6 +3022,7 @@ const countrySubdivisionJPN36 = CountrySubdivision(
     'sq': 'Prefektura Tokushima'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN37 = CountrySubdivision(
   alpha2: 'JP',
@@ -3067,6 +3103,7 @@ const countrySubdivisionJPN37 = CountrySubdivision(
     'km': 'ខេត្តកាហ្គាវ៉ា'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN38 = CountrySubdivision(
   alpha2: 'JP',
@@ -3148,6 +3185,7 @@ const countrySubdivisionJPN38 = CountrySubdivision(
     'no': 'Ehime'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN39 = CountrySubdivision(
   alpha2: 'JP',
@@ -3228,6 +3266,7 @@ const countrySubdivisionJPN39 = CountrySubdivision(
     'no': 'Kōchi'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN40 = CountrySubdivision(
   alpha2: 'JP',
@@ -3309,6 +3348,7 @@ const countrySubdivisionJPN40 = CountrySubdivision(
     'no': 'Fukuoka'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN41 = CountrySubdivision(
   alpha2: 'JP',
@@ -3389,6 +3429,7 @@ const countrySubdivisionJPN41 = CountrySubdivision(
     'ka': 'საგის პრეფექტურა'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN42 = CountrySubdivision(
   alpha2: 'JP',
@@ -3471,6 +3512,7 @@ const countrySubdivisionJPN42 = CountrySubdivision(
     'ka': 'ნაგასაკის პრეფექტურა'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN43 = CountrySubdivision(
   alpha2: 'JP',
@@ -3552,6 +3594,7 @@ const countrySubdivisionJPN43 = CountrySubdivision(
     'ka': 'კუმამოტოს პრეფექტურა'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN44 = CountrySubdivision(
   alpha2: 'JP',
@@ -3633,6 +3676,7 @@ const countrySubdivisionJPN44 = CountrySubdivision(
     'ka': 'ოიტის პრეფექტურა'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN45 = CountrySubdivision(
   alpha2: 'JP',
@@ -3714,6 +3758,7 @@ const countrySubdivisionJPN45 = CountrySubdivision(
     'ka': 'მიაძაკის პრეფექტურა'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN46 = CountrySubdivision(
   alpha2: 'JP',
@@ -3798,6 +3843,7 @@ const countrySubdivisionJPN46 = CountrySubdivision(
     'ky': 'Кагошима'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionJPN47 = CountrySubdivision(
   alpha2: 'JP',
@@ -3880,4 +3926,5 @@ const countrySubdivisionJPN47 = CountrySubdivision(
     'mn': 'Окинава'
   },
   type: 'prefecture',
+  comments: null,
 );

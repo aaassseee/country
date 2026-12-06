@@ -48,6 +48,7 @@ const countrySubdivisionBLZBZ = CountrySubdivision(
     'ar': 'مقاطعة بليز'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBLZCY = CountrySubdivision(
   alpha2: 'BZ',
@@ -108,6 +109,7 @@ const countrySubdivisionBLZCY = CountrySubdivision(
     'fa': 'ناحیه کایو'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBLZCZL = CountrySubdivision(
   alpha2: 'BZ',
@@ -168,6 +170,7 @@ const countrySubdivisionBLZCZL = CountrySubdivision(
     'cs': 'Distrikt Corozal'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBLZOW = CountrySubdivision(
   alpha2: 'BZ',
@@ -227,6 +230,7 @@ const countrySubdivisionBLZOW = CountrySubdivision(
     'no': 'Orange Walk'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBLZSC = CountrySubdivision(
   alpha2: 'BZ',
@@ -286,6 +290,7 @@ const countrySubdivisionBLZSC = CountrySubdivision(
     'no': 'Stann Creek'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBLZTOL = CountrySubdivision(
   alpha2: 'BZ',
@@ -346,4 +351,5 @@ const countrySubdivisionBLZTOL = CountrySubdivision(
     'no': 'Toledo'
   },
   type: 'district',
+  comments: null,
 );

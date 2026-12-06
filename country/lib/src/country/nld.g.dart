@@ -75,6 +75,7 @@ const countryNLD = Country(
   eeaMember: true,
   euMember: true,
   esmMember: false,
+  euvatMember: true,
   altCurrency: null,
   g7Member: false,
   g20Member: false,

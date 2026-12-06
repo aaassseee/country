@@ -69,6 +69,7 @@ const countrySubdivisionSVN001 = CountrySubdivision(
     'ps': 'آیدوشچینا'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN002 = CountrySubdivision(
   alpha2: 'SI',
@@ -134,6 +135,7 @@ const countrySubdivisionSVN002 = CountrySubdivision(
     'mk': 'Општина Белтинци'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN003 = CountrySubdivision(
   alpha2: 'SI',
@@ -200,6 +202,7 @@ const countrySubdivisionSVN003 = CountrySubdivision(
     'hu': 'Bled község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN004 = CountrySubdivision(
   alpha2: 'SI',
@@ -267,6 +270,7 @@ const countrySubdivisionSVN004 = CountrySubdivision(
     'fa': 'شهرداری بوهینج'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN005 = CountrySubdivision(
   alpha2: 'SI',
@@ -330,6 +334,7 @@ const countrySubdivisionSVN005 = CountrySubdivision(
     'cy': 'Bwrdeistref Borovnica'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN006 = CountrySubdivision(
   alpha2: 'SI',
@@ -395,6 +400,7 @@ const countrySubdivisionSVN006 = CountrySubdivision(
     'mk': 'Општина Бовец'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN007 = CountrySubdivision(
   alpha2: 'SI',
@@ -462,6 +468,7 @@ const countrySubdivisionSVN007 = CountrySubdivision(
     'mk': 'Општина Брда'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN008 = CountrySubdivision(
   alpha2: 'SI',
@@ -528,6 +535,7 @@ const countrySubdivisionSVN008 = CountrySubdivision(
     'fa': 'شهرداری برزوویکا'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN009 = CountrySubdivision(
   alpha2: 'SI',
@@ -593,6 +601,7 @@ const countrySubdivisionSVN009 = CountrySubdivision(
     'mk': 'Општина Брежице'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN010 = CountrySubdivision(
   alpha2: 'SI',
@@ -640,6 +649,7 @@ const countrySubdivisionSVN010 = CountrySubdivision(
     'mk': 'Општина Тишина'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN011 = CountrySubdivision(
   alpha2: 'SI',
@@ -705,6 +715,7 @@ const countrySubdivisionSVN011 = CountrySubdivision(
     'fa': 'شهرداری سیلجه'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN012 = CountrySubdivision(
   alpha2: 'SI',
@@ -769,6 +780,7 @@ const countrySubdivisionSVN012 = CountrySubdivision(
     'mk': 'Општина Церкље на Горењска'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN013 = CountrySubdivision(
   alpha2: 'SI',
@@ -834,6 +846,7 @@ const countrySubdivisionSVN013 = CountrySubdivision(
     'mk': 'Општина Церкница'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN014 = CountrySubdivision(
   alpha2: 'SI',
@@ -899,6 +912,7 @@ const countrySubdivisionSVN014 = CountrySubdivision(
     'mk': 'Општина Церкно'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN015 = CountrySubdivision(
   alpha2: 'SI',
@@ -964,6 +978,7 @@ const countrySubdivisionSVN015 = CountrySubdivision(
     'mk': 'Општина Чреншовци'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN016 = CountrySubdivision(
   alpha2: 'SI',
@@ -1027,6 +1042,7 @@ const countrySubdivisionSVN016 = CountrySubdivision(
     'mk': 'Општина Чрна на Корушка'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN017 = CountrySubdivision(
   alpha2: 'SI',
@@ -1091,6 +1107,7 @@ const countrySubdivisionSVN017 = CountrySubdivision(
     'mk': 'Општина Чрномељ'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN018 = CountrySubdivision(
   alpha2: 'SI',
@@ -1155,6 +1172,7 @@ const countrySubdivisionSVN018 = CountrySubdivision(
     'hu': 'Destrnik község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN019 = CountrySubdivision(
   alpha2: 'SI',
@@ -1219,6 +1237,7 @@ const countrySubdivisionSVN019 = CountrySubdivision(
     'he': 'דיוואצ׳ה'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN020 = CountrySubdivision(
   alpha2: 'SI',
@@ -1285,6 +1304,7 @@ const countrySubdivisionSVN020 = CountrySubdivision(
     'hu': 'Dobrepolje község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN021 = CountrySubdivision(
   alpha2: 'SI',
@@ -1347,6 +1367,7 @@ const countrySubdivisionSVN021 = CountrySubdivision(
     'cy': 'Bwrdeistref Dobrova–Polhov Gradec'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN022 = CountrySubdivision(
   alpha2: 'SI',
@@ -1410,6 +1431,7 @@ const countrySubdivisionSVN022 = CountrySubdivision(
     'cy': 'Bwrdeistref Dol pri Ljubljani'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN023 = CountrySubdivision(
   alpha2: 'SI',
@@ -1448,6 +1470,7 @@ const countrySubdivisionSVN023 = CountrySubdivision(
     'id': 'Munisipalitas Domžale'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN024 = CountrySubdivision(
   alpha2: 'SI',
@@ -1514,6 +1537,7 @@ const countrySubdivisionSVN024 = CountrySubdivision(
     'hu': 'Dornava község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN025 = CountrySubdivision(
   alpha2: 'SI',
@@ -1579,6 +1603,7 @@ const countrySubdivisionSVN025 = CountrySubdivision(
     'mk': 'Општина Дравоград'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN026 = CountrySubdivision(
   alpha2: 'SI',
@@ -1646,6 +1671,7 @@ const countrySubdivisionSVN026 = CountrySubdivision(
     'hu': 'Duplek község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN027 = CountrySubdivision(
   alpha2: 'SI',
@@ -1710,6 +1736,7 @@ const countrySubdivisionSVN027 = CountrySubdivision(
     'mk': 'Општина Горења Вас-Пољане'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN028 = CountrySubdivision(
   alpha2: 'SI',
@@ -1773,6 +1800,7 @@ const countrySubdivisionSVN028 = CountrySubdivision(
     'cy': 'Bwrdeistref Gorišnica'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN029 = CountrySubdivision(
   alpha2: 'SI',
@@ -1812,6 +1840,7 @@ const countrySubdivisionSVN029 = CountrySubdivision(
     'ru': 'Горня Радгона'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN030 = CountrySubdivision(
   alpha2: 'SI',
@@ -1875,6 +1904,7 @@ const countrySubdivisionSVN030 = CountrySubdivision(
     'cy': 'Bwrdeistref Gornji Grad'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN031 = CountrySubdivision(
   alpha2: 'SI',
@@ -1939,6 +1969,7 @@ const countrySubdivisionSVN031 = CountrySubdivision(
     'mk': 'Општина Горњи Петровци'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN032 = CountrySubdivision(
   alpha2: 'SI',
@@ -2004,6 +2035,7 @@ const countrySubdivisionSVN032 = CountrySubdivision(
     'hu': 'Grosuplje község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN033 = CountrySubdivision(
   alpha2: 'SI',
@@ -2070,6 +2102,7 @@ const countrySubdivisionSVN033 = CountrySubdivision(
     'mk': 'Општина Шаловци'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN034 = CountrySubdivision(
   alpha2: 'SI',
@@ -2134,6 +2167,7 @@ const countrySubdivisionSVN034 = CountrySubdivision(
     'mk': 'Општина Храстник'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN035 = CountrySubdivision(
   alpha2: 'SI',
@@ -2198,6 +2232,7 @@ const countrySubdivisionSVN035 = CountrySubdivision(
     'mk': 'Општина Хрпеље-Козина'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN036 = CountrySubdivision(
   alpha2: 'SI',
@@ -2238,6 +2273,7 @@ const countrySubdivisionSVN036 = CountrySubdivision(
     'tr': 'Idrija Belediyesi'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN037 = CountrySubdivision(
   alpha2: 'SI',
@@ -2302,6 +2338,7 @@ const countrySubdivisionSVN037 = CountrySubdivision(
     'fa': 'شهرداری ایگ'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN038 = CountrySubdivision(
   alpha2: 'SI',
@@ -2342,6 +2379,7 @@ const countrySubdivisionSVN038 = CountrySubdivision(
     'ru': 'Илирска Бистрица'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN039 = CountrySubdivision(
   alpha2: 'SI',
@@ -2407,6 +2445,7 @@ const countrySubdivisionSVN039 = CountrySubdivision(
     'mk': 'Општина Иванчна Горица'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN040 = CountrySubdivision(
   alpha2: 'SI',
@@ -2482,6 +2521,7 @@ const countrySubdivisionSVN040 = CountrySubdivision(
     'sq': 'Izola'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN041 = CountrySubdivision(
   alpha2: 'SI',
@@ -2550,6 +2590,7 @@ const countrySubdivisionSVN041 = CountrySubdivision(
     'cy': 'Bwrdeistref Jesenice'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN042 = CountrySubdivision(
   alpha2: 'SI',
@@ -2615,6 +2656,7 @@ const countrySubdivisionSVN042 = CountrySubdivision(
     'hu': 'Juršinci község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN043 = CountrySubdivision(
   alpha2: 'SI',
@@ -2679,6 +2721,7 @@ const countrySubdivisionSVN043 = CountrySubdivision(
     'fa': 'شهرداری کامنیک'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN044 = CountrySubdivision(
   alpha2: 'SI',
@@ -2743,6 +2786,7 @@ const countrySubdivisionSVN044 = CountrySubdivision(
     'mk': 'Канал на Соча'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN045 = CountrySubdivision(
   alpha2: 'SI',
@@ -2808,6 +2852,7 @@ const countrySubdivisionSVN045 = CountrySubdivision(
     'hu': 'Kidričevo község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN046 = CountrySubdivision(
   alpha2: 'SI',
@@ -2875,6 +2920,7 @@ const countrySubdivisionSVN046 = CountrySubdivision(
     'mk': 'Општина Кобарид'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN047 = CountrySubdivision(
   alpha2: 'SI',
@@ -2942,6 +2988,7 @@ const countrySubdivisionSVN047 = CountrySubdivision(
     'mk': 'Општина Кобиље'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN048 = CountrySubdivision(
   alpha2: 'SI',
@@ -3010,6 +3057,7 @@ const countrySubdivisionSVN048 = CountrySubdivision(
     'cy': 'Bwrdeistref Kočevje'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN049 = CountrySubdivision(
   alpha2: 'SI',
@@ -3077,6 +3125,7 @@ const countrySubdivisionSVN049 = CountrySubdivision(
     'mk': 'Општина Комен'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN050 = CountrySubdivision(
   alpha2: 'SI',
@@ -3120,6 +3169,7 @@ const countrySubdivisionSVN050 = CountrySubdivision(
     'tr': 'Koper Şehir Belediyesi'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN051 = CountrySubdivision(
   alpha2: 'SI',
@@ -3184,6 +3234,7 @@ const countrySubdivisionSVN051 = CountrySubdivision(
     'fa': 'شهرداری کوزجه'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN052 = CountrySubdivision(
   alpha2: 'SI',
@@ -3261,6 +3312,7 @@ const countrySubdivisionSVN052 = CountrySubdivision(
     'sq': 'Kranj'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN053 = CountrySubdivision(
   alpha2: 'SI',
@@ -3329,6 +3381,7 @@ const countrySubdivisionSVN053 = CountrySubdivision(
     'mk': 'Општина Крањска Гора'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN054 = CountrySubdivision(
   alpha2: 'SI',
@@ -3394,6 +3447,7 @@ const countrySubdivisionSVN054 = CountrySubdivision(
     'mk': 'Општина Кршко'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN055 = CountrySubdivision(
   alpha2: 'SI',
@@ -3460,6 +3514,7 @@ const countrySubdivisionSVN055 = CountrySubdivision(
     'mk': 'Општина Кунгота'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN056 = CountrySubdivision(
   alpha2: 'SI',
@@ -3526,6 +3581,7 @@ const countrySubdivisionSVN056 = CountrySubdivision(
     'mk': 'Општина Кузма'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN057 = CountrySubdivision(
   alpha2: 'SI',
@@ -3594,6 +3650,7 @@ const countrySubdivisionSVN057 = CountrySubdivision(
     'fa': 'شهرداری لاسکو'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN058 = CountrySubdivision(
   alpha2: 'SI',
@@ -3659,6 +3716,7 @@ const countrySubdivisionSVN058 = CountrySubdivision(
     'fa': 'شهرداری لنارت'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN059 = CountrySubdivision(
   alpha2: 'SI',
@@ -3732,6 +3790,7 @@ const countrySubdivisionSVN059 = CountrySubdivision(
     'mk': 'Општина Лендава'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN060 = CountrySubdivision(
   alpha2: 'SI',
@@ -3797,6 +3856,7 @@ const countrySubdivisionSVN060 = CountrySubdivision(
     'mk': 'Општина Литија'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN061 = CountrySubdivision(
   alpha2: 'SI',
@@ -3846,6 +3906,7 @@ const countrySubdivisionSVN061 = CountrySubdivision(
     'th': 'เทศบาลเมืองลูบลิยานา'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN062 = CountrySubdivision(
   alpha2: 'SI',
@@ -3911,6 +3972,7 @@ const countrySubdivisionSVN062 = CountrySubdivision(
     'fa': 'شهرداری لیوبنو'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN063 = CountrySubdivision(
   alpha2: 'SI',
@@ -3957,6 +4019,7 @@ const countrySubdivisionSVN063 = CountrySubdivision(
     'ru': 'Лютомер'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN064 = CountrySubdivision(
   alpha2: 'SI',
@@ -4024,6 +4087,7 @@ const countrySubdivisionSVN064 = CountrySubdivision(
     'hu': 'Logatec község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN065 = CountrySubdivision(
   alpha2: 'SI',
@@ -4089,6 +4153,7 @@ const countrySubdivisionSVN065 = CountrySubdivision(
     'mk': 'Општина Лошка Долина'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN066 = CountrySubdivision(
   alpha2: 'SI',
@@ -4154,6 +4219,7 @@ const countrySubdivisionSVN066 = CountrySubdivision(
     'fa': 'شهرداری لوچکی پوتوک'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN067 = CountrySubdivision(
   alpha2: 'SI',
@@ -4218,6 +4284,7 @@ const countrySubdivisionSVN067 = CountrySubdivision(
     'fa': 'شهرداری لوچه'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN068 = CountrySubdivision(
   alpha2: 'SI',
@@ -4283,6 +4350,7 @@ const countrySubdivisionSVN068 = CountrySubdivision(
     'fa': 'شهرداری لوکوویچا'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN069 = CountrySubdivision(
   alpha2: 'SI',
@@ -4347,6 +4415,7 @@ const countrySubdivisionSVN069 = CountrySubdivision(
     'hu': 'Majšperk község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN070 = CountrySubdivision(
   alpha2: 'SI',
@@ -4416,6 +4485,7 @@ const countrySubdivisionSVN070 = CountrySubdivision(
     'mk': 'Градска општина Марибор'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN071 = CountrySubdivision(
   alpha2: 'SI',
@@ -4482,6 +4552,7 @@ const countrySubdivisionSVN071 = CountrySubdivision(
     'cy': 'Bwrdeistref Medvode'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN072 = CountrySubdivision(
   alpha2: 'SI',
@@ -4547,6 +4618,7 @@ const countrySubdivisionSVN072 = CountrySubdivision(
     'mk': 'Општина Менгеш'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN073 = CountrySubdivision(
   alpha2: 'SI',
@@ -4614,6 +4686,7 @@ const countrySubdivisionSVN073 = CountrySubdivision(
     'cy': 'Bwrdeistref Metlika'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN074 = CountrySubdivision(
   alpha2: 'SI',
@@ -4652,6 +4725,7 @@ const countrySubdivisionSVN074 = CountrySubdivision(
     'zh': '梅日察區'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN075 = CountrySubdivision(
   alpha2: 'SI',
@@ -4716,6 +4790,7 @@ const countrySubdivisionSVN075 = CountrySubdivision(
     'mk': 'Општина Мирен-Костањевица'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN076 = CountrySubdivision(
   alpha2: 'SI',
@@ -4779,6 +4854,7 @@ const countrySubdivisionSVN076 = CountrySubdivision(
     'cy': 'Bwrdeistref Mislinja'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN077 = CountrySubdivision(
   alpha2: 'SI',
@@ -4842,6 +4918,7 @@ const countrySubdivisionSVN077 = CountrySubdivision(
     'cy': 'Bwrdeistref Moravče'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN078 = CountrySubdivision(
   alpha2: 'SI',
@@ -4907,6 +4984,7 @@ const countrySubdivisionSVN078 = CountrySubdivision(
     'mk': 'Општина Моравске Топлице'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN079 = CountrySubdivision(
   alpha2: 'SI',
@@ -4971,6 +5049,7 @@ const countrySubdivisionSVN079 = CountrySubdivision(
     'fa': 'شهرداری موزیرجه'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN080 = CountrySubdivision(
   alpha2: 'SI',
@@ -5037,6 +5116,7 @@ const countrySubdivisionSVN080 = CountrySubdivision(
     'mk': 'Градска општина Мурска Собота'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN081 = CountrySubdivision(
   alpha2: 'SI',
@@ -5102,6 +5182,7 @@ const countrySubdivisionSVN081 = CountrySubdivision(
     'mk': 'Општина Мута'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN082 = CountrySubdivision(
   alpha2: 'SI',
@@ -5166,6 +5247,7 @@ const countrySubdivisionSVN082 = CountrySubdivision(
     'fa': 'شهرداری ناکلو'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN083 = CountrySubdivision(
   alpha2: 'SI',
@@ -5230,6 +5312,7 @@ const countrySubdivisionSVN083 = CountrySubdivision(
     'fa': 'شهرداری نازارجه'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN084 = CountrySubdivision(
   alpha2: 'SI',
@@ -5294,6 +5377,7 @@ const countrySubdivisionSVN084 = CountrySubdivision(
     'cy': 'Bwrdeistref Nova Gorica City'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN085 = CountrySubdivision(
   alpha2: 'SI',
@@ -5359,6 +5443,7 @@ const countrySubdivisionSVN085 = CountrySubdivision(
     'hy': 'Նովո Մեստո համայնք'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN086 = CountrySubdivision(
   alpha2: 'SI',
@@ -5426,6 +5511,7 @@ const countrySubdivisionSVN086 = CountrySubdivision(
     'mk': 'Општина Одранци'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN087 = CountrySubdivision(
   alpha2: 'SI',
@@ -5494,6 +5580,7 @@ const countrySubdivisionSVN087 = CountrySubdivision(
     'cy': 'Bwrdeistref Ormož'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN088 = CountrySubdivision(
   alpha2: 'SI',
@@ -5538,6 +5625,7 @@ const countrySubdivisionSVN088 = CountrySubdivision(
     'ru': 'Осилница'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN089 = CountrySubdivision(
   alpha2: 'SI',
@@ -5603,6 +5691,7 @@ const countrySubdivisionSVN089 = CountrySubdivision(
     'fa': 'شهرداری پسنیکا'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN090 = CountrySubdivision(
   alpha2: 'SI',
@@ -5683,6 +5772,7 @@ const countrySubdivisionSVN090 = CountrySubdivision(
     'sq': 'Piran'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN091 = CountrySubdivision(
   alpha2: 'SI',
@@ -5748,6 +5838,7 @@ const countrySubdivisionSVN091 = CountrySubdivision(
     'mk': 'Општина Пивка'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN092 = CountrySubdivision(
   alpha2: 'SI',
@@ -5811,6 +5902,7 @@ const countrySubdivisionSVN092 = CountrySubdivision(
     'cy': 'Bwrdeistref Podčetrtek'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN093 = CountrySubdivision(
   alpha2: 'SI',
@@ -5876,6 +5968,7 @@ const countrySubdivisionSVN093 = CountrySubdivision(
     'mk': 'Општина Подвелка'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN094 = CountrySubdivision(
   alpha2: 'SI',
@@ -5940,6 +6033,7 @@ const countrySubdivisionSVN094 = CountrySubdivision(
     'mk': 'Општина Постојна'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN095 = CountrySubdivision(
   alpha2: 'SI',
@@ -6005,6 +6099,7 @@ const countrySubdivisionSVN095 = CountrySubdivision(
     'mk': 'Општина Преддвор'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN096 = CountrySubdivision(
   alpha2: 'SI',
@@ -6081,6 +6176,7 @@ const countrySubdivisionSVN096 = CountrySubdivision(
     'hy': 'Պտույ'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN097 = CountrySubdivision(
   alpha2: 'SI',
@@ -6120,6 +6216,7 @@ const countrySubdivisionSVN097 = CountrySubdivision(
     'zh': '普聰齊區'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN098 = CountrySubdivision(
   alpha2: 'SI',
@@ -6185,6 +6282,7 @@ const countrySubdivisionSVN098 = CountrySubdivision(
     'hu': 'Rače–Fram község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN099 = CountrySubdivision(
   alpha2: 'SI',
@@ -6249,6 +6347,7 @@ const countrySubdivisionSVN099 = CountrySubdivision(
     'mk': 'Општина Радече'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN100 = CountrySubdivision(
   alpha2: 'SI',
@@ -6292,6 +6391,7 @@ const countrySubdivisionSVN100 = CountrySubdivision(
     'ru': 'Раденци'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN101 = CountrySubdivision(
   alpha2: 'SI',
@@ -6356,6 +6456,7 @@ const countrySubdivisionSVN101 = CountrySubdivision(
     'mk': 'Општина Радље на Драва'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN102 = CountrySubdivision(
   alpha2: 'SI',
@@ -6423,6 +6524,7 @@ const countrySubdivisionSVN102 = CountrySubdivision(
     'mk': 'Општина Радовљица'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN103 = CountrySubdivision(
   alpha2: 'SI',
@@ -6491,6 +6593,7 @@ const countrySubdivisionSVN103 = CountrySubdivision(
     'mk': 'Општина Равне на Корушка'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN104 = CountrySubdivision(
   alpha2: 'SI',
@@ -6558,6 +6661,7 @@ const countrySubdivisionSVN104 = CountrySubdivision(
     'hu': 'Ribnica község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN105 = CountrySubdivision(
   alpha2: 'SI',
@@ -6623,6 +6727,7 @@ const countrySubdivisionSVN105 = CountrySubdivision(
     'mk': 'Општина Рогашовци'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN106 = CountrySubdivision(
   alpha2: 'SI',
@@ -6691,6 +6796,7 @@ const countrySubdivisionSVN106 = CountrySubdivision(
     'cy': 'Bwrdeistref Rogaška Slatina'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN107 = CountrySubdivision(
   alpha2: 'SI',
@@ -6755,6 +6861,7 @@ const countrySubdivisionSVN107 = CountrySubdivision(
     'fa': 'شهرداری روگاتک'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN108 = CountrySubdivision(
   alpha2: 'SI',
@@ -6819,6 +6926,7 @@ const countrySubdivisionSVN108 = CountrySubdivision(
     'mk': 'Општина Руше'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN109 = CountrySubdivision(
   alpha2: 'SI',
@@ -6884,6 +6992,7 @@ const countrySubdivisionSVN109 = CountrySubdivision(
     'hu': 'Semič község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN110 = CountrySubdivision(
   alpha2: 'SI',
@@ -6947,6 +7056,7 @@ const countrySubdivisionSVN110 = CountrySubdivision(
     'mk': 'Општина Севница'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN111 = CountrySubdivision(
   alpha2: 'SI',
@@ -7012,6 +7122,7 @@ const countrySubdivisionSVN111 = CountrySubdivision(
     'mk': 'Општина Сежана'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN112 = CountrySubdivision(
   alpha2: 'SI',
@@ -7074,6 +7185,7 @@ const countrySubdivisionSVN112 = CountrySubdivision(
     'fa': 'شهرداری شهر اسلوونی گرادچ'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN113 = CountrySubdivision(
   alpha2: 'SI',
@@ -7144,6 +7256,7 @@ const countrySubdivisionSVN113 = CountrySubdivision(
     'sq': 'Slovenska Bistrica'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN114 = CountrySubdivision(
   alpha2: 'SI',
@@ -7212,6 +7325,7 @@ const countrySubdivisionSVN114 = CountrySubdivision(
     'ko': '슬로벤스케코니체'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN115 = CountrySubdivision(
   alpha2: 'SI',
@@ -7276,6 +7390,7 @@ const countrySubdivisionSVN115 = CountrySubdivision(
     'hu': 'Starše község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN116 = CountrySubdivision(
   alpha2: 'SI',
@@ -7339,6 +7454,7 @@ const countrySubdivisionSVN116 = CountrySubdivision(
     'mk': 'Општина Свети Јуриј на Шчавница'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN117 = CountrySubdivision(
   alpha2: 'SI',
@@ -7403,6 +7519,7 @@ const countrySubdivisionSVN117 = CountrySubdivision(
     'fa': 'شهرداری شنیور'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN118 = CountrySubdivision(
   alpha2: 'SI',
@@ -7468,6 +7585,7 @@ const countrySubdivisionSVN118 = CountrySubdivision(
     'mk': 'Општина Шентиљ'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN119 = CountrySubdivision(
   alpha2: 'SI',
@@ -7531,6 +7649,7 @@ const countrySubdivisionSVN119 = CountrySubdivision(
     'cy': 'Bwrdeistref Šentjernej'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN120 = CountrySubdivision(
   alpha2: 'SI',
@@ -7595,6 +7714,7 @@ const countrySubdivisionSVN120 = CountrySubdivision(
     'mk': 'Општина Шентјур'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN121 = CountrySubdivision(
   alpha2: 'SI',
@@ -7658,6 +7778,7 @@ const countrySubdivisionSVN121 = CountrySubdivision(
     'cy': 'Bwrdeistref Škocjan'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN122 = CountrySubdivision(
   alpha2: 'SI',
@@ -7722,6 +7843,7 @@ const countrySubdivisionSVN122 = CountrySubdivision(
     'mk': 'Општина Шкофја Лока'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN123 = CountrySubdivision(
   alpha2: 'SI',
@@ -7784,6 +7906,7 @@ const countrySubdivisionSVN123 = CountrySubdivision(
     'ca': 'Municipi de Škofljica'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN124 = CountrySubdivision(
   alpha2: 'SI',
@@ -7848,6 +7971,7 @@ const countrySubdivisionSVN124 = CountrySubdivision(
     'cy': 'Bwrdeistref Šmarje pri Jelšah'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN125 = CountrySubdivision(
   alpha2: 'SI',
@@ -7912,6 +8036,7 @@ const countrySubdivisionSVN125 = CountrySubdivision(
     'hy': 'Շմարտնո օբ Պակի համայնք'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN126 = CountrySubdivision(
   alpha2: 'SI',
@@ -7976,6 +8101,7 @@ const countrySubdivisionSVN126 = CountrySubdivision(
     'cy': 'Bwrdeistref Šoštanj'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN127 = CountrySubdivision(
   alpha2: 'SI',
@@ -8039,6 +8165,7 @@ const countrySubdivisionSVN127 = CountrySubdivision(
     'cy': 'Bwrdeistref Štore'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN128 = CountrySubdivision(
   alpha2: 'SI',
@@ -8106,6 +8233,7 @@ const countrySubdivisionSVN128 = CountrySubdivision(
     'mk': 'Општина Толмин'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN129 = CountrySubdivision(
   alpha2: 'SI',
@@ -8159,6 +8287,7 @@ const countrySubdivisionSVN129 = CountrySubdivision(
     'hy': 'Տրբովլե համայնք'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN130 = CountrySubdivision(
   alpha2: 'SI',
@@ -8223,6 +8352,7 @@ const countrySubdivisionSVN130 = CountrySubdivision(
     'hu': 'Trebnje község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN131 = CountrySubdivision(
   alpha2: 'SI',
@@ -8289,6 +8419,7 @@ const countrySubdivisionSVN131 = CountrySubdivision(
     'mk': 'Општина Тржич'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN132 = CountrySubdivision(
   alpha2: 'SI',
@@ -8333,6 +8464,7 @@ const countrySubdivisionSVN132 = CountrySubdivision(
     'ru': 'Турнишче'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN133 = CountrySubdivision(
   alpha2: 'SI',
@@ -8371,6 +8503,7 @@ const countrySubdivisionSVN133 = CountrySubdivision(
     'ja': 'ベレニエ'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN134 = CountrySubdivision(
   alpha2: 'SI',
@@ -8435,6 +8568,7 @@ const countrySubdivisionSVN134 = CountrySubdivision(
     'mk': 'Општина Велике Лашче'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN135 = CountrySubdivision(
   alpha2: 'SI',
@@ -8478,6 +8612,7 @@ const countrySubdivisionSVN135 = CountrySubdivision(
     'id': 'Munisipalitas Videm'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN136 = CountrySubdivision(
   alpha2: 'SI',
@@ -8544,6 +8679,7 @@ const countrySubdivisionSVN136 = CountrySubdivision(
     'mk': 'Општина Випава'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN137 = CountrySubdivision(
   alpha2: 'SI',
@@ -8609,6 +8745,7 @@ const countrySubdivisionSVN137 = CountrySubdivision(
     'fa': 'شهرداری ویتانجه'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN138 = CountrySubdivision(
   alpha2: 'SI',
@@ -8674,6 +8811,7 @@ const countrySubdivisionSVN138 = CountrySubdivision(
     'cy': 'Bwrdeistref Vodice'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN139 = CountrySubdivision(
   alpha2: 'SI',
@@ -8738,6 +8876,7 @@ const countrySubdivisionSVN139 = CountrySubdivision(
     'hu': 'Vojnik község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN140 = CountrySubdivision(
   alpha2: 'SI',
@@ -8805,6 +8944,7 @@ const countrySubdivisionSVN140 = CountrySubdivision(
     'hu': 'Vrhnika község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN141 = CountrySubdivision(
   alpha2: 'SI',
@@ -8869,6 +9009,7 @@ const countrySubdivisionSVN141 = CountrySubdivision(
     'fa': 'ووزنیکا'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN142 = CountrySubdivision(
   alpha2: 'SI',
@@ -8908,6 +9049,7 @@ const countrySubdivisionSVN142 = CountrySubdivision(
     'sv': 'Zagorje ob Savi'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN143 = CountrySubdivision(
   alpha2: 'SI',
@@ -8971,6 +9113,7 @@ const countrySubdivisionSVN143 = CountrySubdivision(
     'cy': 'Bwrdeistref Zavrč'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN144 = CountrySubdivision(
   alpha2: 'SI',
@@ -9034,6 +9177,7 @@ const countrySubdivisionSVN144 = CountrySubdivision(
     'hu': 'Zreče község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN146 = CountrySubdivision(
   alpha2: 'SI',
@@ -9098,6 +9242,7 @@ const countrySubdivisionSVN146 = CountrySubdivision(
     'mk': 'Општина Железники'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN147 = CountrySubdivision(
   alpha2: 'SI',
@@ -9145,6 +9290,7 @@ const countrySubdivisionSVN147 = CountrySubdivision(
     'mk': 'Општина Жири'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN148 = CountrySubdivision(
   alpha2: 'SI',
@@ -9219,6 +9365,7 @@ const countrySubdivisionSVN148 = CountrySubdivision(
     'fa': 'شهرداری بندیکت'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN149 = CountrySubdivision(
   alpha2: 'SI',
@@ -9283,6 +9430,7 @@ const countrySubdivisionSVN149 = CountrySubdivision(
     'mk': 'Општина Бистрица на Сутла'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN150 = CountrySubdivision(
   alpha2: 'SI',
@@ -9350,6 +9498,7 @@ const countrySubdivisionSVN150 = CountrySubdivision(
     'mk': 'Општина Блоке'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN151 = CountrySubdivision(
   alpha2: 'SI',
@@ -9413,6 +9562,7 @@ const countrySubdivisionSVN151 = CountrySubdivision(
     'cy': 'Bwrdeistref Braslovče'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN152 = CountrySubdivision(
   alpha2: 'SI',
@@ -9479,6 +9629,7 @@ const countrySubdivisionSVN152 = CountrySubdivision(
     'mk': 'Општина Цанкова'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN153 = CountrySubdivision(
   alpha2: 'SI',
@@ -9542,6 +9693,7 @@ const countrySubdivisionSVN153 = CountrySubdivision(
     'cy': 'Bwrdeistref Cerkvenjak'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN154 = CountrySubdivision(
   alpha2: 'SI',
@@ -9608,6 +9760,7 @@ const countrySubdivisionSVN154 = CountrySubdivision(
     'fa': 'شهرداری دوبجه'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN155 = CountrySubdivision(
   alpha2: 'SI',
@@ -9672,6 +9825,7 @@ const countrySubdivisionSVN155 = CountrySubdivision(
     'fa': 'شهرداری دوبرنا'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN156 = CountrySubdivision(
   alpha2: 'SI',
@@ -9714,6 +9868,7 @@ const countrySubdivisionSVN156 = CountrySubdivision(
     'ru': 'Добровник'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN157 = CountrySubdivision(
   alpha2: 'SI',
@@ -9777,6 +9932,7 @@ const countrySubdivisionSVN157 = CountrySubdivision(
     'hu': 'Dolenjske Toplice község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN158 = CountrySubdivision(
   alpha2: 'SI',
@@ -9844,6 +10000,7 @@ const countrySubdivisionSVN158 = CountrySubdivision(
     'mk': 'Општина Град'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN159 = CountrySubdivision(
   alpha2: 'SI',
@@ -9910,6 +10067,7 @@ const countrySubdivisionSVN159 = CountrySubdivision(
     'hu': 'Hajdina község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN160 = CountrySubdivision(
   alpha2: 'SI',
@@ -9974,6 +10132,7 @@ const countrySubdivisionSVN160 = CountrySubdivision(
     'hu': 'Hoče - Slivnica község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN161 = CountrySubdivision(
   alpha2: 'SI',
@@ -10040,6 +10199,7 @@ const countrySubdivisionSVN161 = CountrySubdivision(
     'mk': 'Општина Ходош'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN162 = CountrySubdivision(
   alpha2: 'SI',
@@ -10106,6 +10266,7 @@ const countrySubdivisionSVN162 = CountrySubdivision(
     'hu': 'Horjul község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN163 = CountrySubdivision(
   alpha2: 'SI',
@@ -10172,6 +10333,7 @@ const countrySubdivisionSVN163 = CountrySubdivision(
     'mk': 'Општина Језерско'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN164 = CountrySubdivision(
   alpha2: 'SI',
@@ -10236,6 +10398,7 @@ const countrySubdivisionSVN164 = CountrySubdivision(
     'fa': 'شهرداری کامندا'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN165 = CountrySubdivision(
   alpha2: 'SI',
@@ -10302,6 +10465,7 @@ const countrySubdivisionSVN165 = CountrySubdivision(
     'hu': 'Kostel község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN166 = CountrySubdivision(
   alpha2: 'SI',
@@ -10367,6 +10531,7 @@ const countrySubdivisionSVN166 = CountrySubdivision(
     'mk': 'Општина Крижевци'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN167 = CountrySubdivision(
   alpha2: 'SI',
@@ -10409,6 +10574,7 @@ const countrySubdivisionSVN167 = CountrySubdivision(
     'ru': 'Ловренс на Похорю'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN168 = CountrySubdivision(
   alpha2: 'SI',
@@ -10474,6 +10640,7 @@ const countrySubdivisionSVN168 = CountrySubdivision(
     'hu': 'Markovci község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN169 = CountrySubdivision(
   alpha2: 'SI',
@@ -10516,6 +10683,7 @@ const countrySubdivisionSVN169 = CountrySubdivision(
     'ru': 'Миклавж на Дравскем полю'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN170 = CountrySubdivision(
   alpha2: 'SI',
@@ -10579,6 +10747,7 @@ const countrySubdivisionSVN170 = CountrySubdivision(
     'hu': 'Mirna Peč község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN171 = CountrySubdivision(
   alpha2: 'SI',
@@ -10642,6 +10811,7 @@ const countrySubdivisionSVN171 = CountrySubdivision(
     'hu': 'Oplotnica község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN172 = CountrySubdivision(
   alpha2: 'SI',
@@ -10706,6 +10876,7 @@ const countrySubdivisionSVN172 = CountrySubdivision(
     'fa': 'شهرداری پودلنیک'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN173 = CountrySubdivision(
   alpha2: 'SI',
@@ -10769,6 +10940,7 @@ const countrySubdivisionSVN173 = CountrySubdivision(
     'cy': 'Bwrdeistref Polzela'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN174 = CountrySubdivision(
   alpha2: 'SI',
@@ -10832,6 +11004,7 @@ const countrySubdivisionSVN174 = CountrySubdivision(
     'cy': 'Bwrdeistref Prebold'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN175 = CountrySubdivision(
   alpha2: 'SI',
@@ -10898,6 +11071,7 @@ const countrySubdivisionSVN175 = CountrySubdivision(
     'mk': 'Општина Преваље'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN176 = CountrySubdivision(
   alpha2: 'SI',
@@ -10963,6 +11137,7 @@ const countrySubdivisionSVN176 = CountrySubdivision(
     'mk': 'Општина Разкрижје'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN177 = CountrySubdivision(
   alpha2: 'SI',
@@ -11027,6 +11202,7 @@ const countrySubdivisionSVN177 = CountrySubdivision(
     'mk': 'Општина Рибница на Похорје'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN178 = CountrySubdivision(
   alpha2: 'SI',
@@ -11091,6 +11267,7 @@ const countrySubdivisionSVN178 = CountrySubdivision(
     'mk': 'Општина Селница на Драва'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN179 = CountrySubdivision(
   alpha2: 'SI',
@@ -11155,6 +11332,7 @@ const countrySubdivisionSVN179 = CountrySubdivision(
     'fa': 'شهرداری سودراچیکا'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN180 = CountrySubdivision(
   alpha2: 'SI',
@@ -11195,6 +11373,7 @@ const countrySubdivisionSVN180 = CountrySubdivision(
     'zh': '索爾察瓦區'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN181 = CountrySubdivision(
   alpha2: 'SI',
@@ -11256,6 +11435,7 @@ const countrySubdivisionSVN181 = CountrySubdivision(
     'ko': '스베타아나'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN182 = CountrySubdivision(
   alpha2: 'SI',
@@ -11322,6 +11502,7 @@ const countrySubdivisionSVN182 = CountrySubdivision(
     'ko': '스베티안드라시우슬로벤스키흐고리차흐'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN183 = CountrySubdivision(
   alpha2: 'SI',
@@ -11388,6 +11569,7 @@ const countrySubdivisionSVN183 = CountrySubdivision(
     'mk': 'Општина Шемпетер-Вртојба'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN184 = CountrySubdivision(
   alpha2: 'SI',
@@ -11452,6 +11634,7 @@ const countrySubdivisionSVN184 = CountrySubdivision(
     'cy': 'Bwrdeistref Tabor'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN185 = CountrySubdivision(
   alpha2: 'SI',
@@ -11515,6 +11698,7 @@ const countrySubdivisionSVN185 = CountrySubdivision(
     'zh': '特爾諾沃村區'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN186 = CountrySubdivision(
   alpha2: 'SI',
@@ -11581,6 +11765,7 @@ const countrySubdivisionSVN186 = CountrySubdivision(
     'mk': 'Општина Трзин'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN187 = CountrySubdivision(
   alpha2: 'SI',
@@ -11647,6 +11832,7 @@ const countrySubdivisionSVN187 = CountrySubdivision(
     'mk': 'Општина Велика Полана'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN188 = CountrySubdivision(
   alpha2: 'SI',
@@ -11711,6 +11897,7 @@ const countrySubdivisionSVN188 = CountrySubdivision(
     'mk': 'Општина Вержеј'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN189 = CountrySubdivision(
   alpha2: 'SI',
@@ -11776,6 +11963,7 @@ const countrySubdivisionSVN189 = CountrySubdivision(
     'fa': 'شهرداری ورانسکو'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN190 = CountrySubdivision(
   alpha2: 'SI',
@@ -11843,6 +12031,7 @@ const countrySubdivisionSVN190 = CountrySubdivision(
     'cy': 'Bwrdeistref Žalec'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN191 = CountrySubdivision(
   alpha2: 'SI',
@@ -11906,6 +12095,7 @@ const countrySubdivisionSVN191 = CountrySubdivision(
     'cy': 'Bwrdeistref Žetale'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN192 = CountrySubdivision(
   alpha2: 'SI',
@@ -11972,6 +12162,7 @@ const countrySubdivisionSVN192 = CountrySubdivision(
     'mk': 'Општина Жировница'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN193 = CountrySubdivision(
   alpha2: 'SI',
@@ -12039,6 +12230,7 @@ const countrySubdivisionSVN193 = CountrySubdivision(
     'et': 'Žužemberki vald'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN194 = CountrySubdivision(
   alpha2: 'SI',
@@ -12103,6 +12295,7 @@ const countrySubdivisionSVN194 = CountrySubdivision(
     'cy': 'Bwrdeistref Šmartno pri Litiji'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN195 = CountrySubdivision(
   alpha2: 'SI',
@@ -12137,6 +12330,7 @@ const countrySubdivisionSVN195 = CountrySubdivision(
     'mk': 'Општина Апаче'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN196 = CountrySubdivision(
   alpha2: 'SI',
@@ -12167,6 +12361,7 @@ const countrySubdivisionSVN196 = CountrySubdivision(
     'tr': 'Cirkulane Belediyesi'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN197 = CountrySubdivision(
   alpha2: 'SI',
@@ -12199,6 +12394,7 @@ const countrySubdivisionSVN197 = CountrySubdivision(
     'ru': 'Костаньевица на Крки'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN198 = CountrySubdivision(
   alpha2: 'SI',
@@ -12233,6 +12429,7 @@ const countrySubdivisionSVN198 = CountrySubdivision(
     'ru': 'Маколе'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN199 = CountrySubdivision(
   alpha2: 'SI',
@@ -12267,6 +12464,7 @@ const countrySubdivisionSVN199 = CountrySubdivision(
     'id': 'Munisipalitas Mokronog-Trebelno'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN200 = CountrySubdivision(
   alpha2: 'SI',
@@ -12302,6 +12500,7 @@ const countrySubdivisionSVN200 = CountrySubdivision(
     'ru': 'Поличане'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN201 = CountrySubdivision(
   alpha2: 'SI',
@@ -12338,6 +12537,7 @@ const countrySubdivisionSVN201 = CountrySubdivision(
     'ru': 'Ренче Вогрско'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN202 = CountrySubdivision(
   alpha2: 'SI',
@@ -12373,6 +12573,7 @@ const countrySubdivisionSVN202 = CountrySubdivision(
     'ru': 'Шредище на Драви'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN203 = CountrySubdivision(
   alpha2: 'SI',
@@ -12407,6 +12608,7 @@ const countrySubdivisionSVN203 = CountrySubdivision(
     'id': 'Munisipalitas Straža'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN204 = CountrySubdivision(
   alpha2: 'SI',
@@ -12442,6 +12644,7 @@ const countrySubdivisionSVN204 = CountrySubdivision(
     'ru': 'Светы Троица в Словенких горицах'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN205 = CountrySubdivision(
   alpha2: 'SI',
@@ -12475,6 +12678,7 @@ const countrySubdivisionSVN205 = CountrySubdivision(
     'ru': 'Свети Томаж'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN206 = CountrySubdivision(
   alpha2: 'SI',
@@ -12503,6 +12707,7 @@ const countrySubdivisionSVN206 = CountrySubdivision(
     'ru': 'Шмарьешке Топлице'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN207 = CountrySubdivision(
   alpha2: 'SI',
@@ -12539,6 +12744,7 @@ const countrySubdivisionSVN207 = CountrySubdivision(
     'ru': 'Горье'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN208 = CountrySubdivision(
   alpha2: 'SI',
@@ -12576,6 +12782,7 @@ const countrySubdivisionSVN208 = CountrySubdivision(
     'ru': 'Лог-Драгомер'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN209 = CountrySubdivision(
   alpha2: 'SI',
@@ -12610,6 +12817,7 @@ const countrySubdivisionSVN209 = CountrySubdivision(
     'ru': 'Речица на Савиньи'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN210 = CountrySubdivision(
   alpha2: 'SI',
@@ -12647,6 +12855,7 @@ const countrySubdivisionSVN210 = CountrySubdivision(
     'ru': 'Свети Юрий в Словенских горицах'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN211 = CountrySubdivision(
   alpha2: 'SI',
@@ -12682,6 +12891,7 @@ const countrySubdivisionSVN211 = CountrySubdivision(
     'ru': 'Шентруперт'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN212 = CountrySubdivision(
   alpha2: 'SI',
@@ -12713,6 +12923,7 @@ const countrySubdivisionSVN212 = CountrySubdivision(
     'zh': '米爾納區'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSVN213 = CountrySubdivision(
   alpha2: 'SI',
@@ -12766,4 +12977,5 @@ const countrySubdivisionSVN213 = CountrySubdivision(
     'mk': 'Општина Анкаран'
   },
   type: 'municipality',
+  comments: null,
 );

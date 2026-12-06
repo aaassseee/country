@@ -65,6 +65,7 @@ const countrySubdivisionVNM01 = CountrySubdivision(
     'my': 'လိုင်ချောင်ပြည်နယ်'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM02 = CountrySubdivision(
   alpha2: 'VN',
@@ -131,6 +132,7 @@ const countrySubdivisionVNM02 = CountrySubdivision(
     'my': 'လောင်ကိုင်ပြည်နယ်'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM03 = CountrySubdivision(
   alpha2: 'VN',
@@ -196,6 +198,7 @@ const countrySubdivisionVNM03 = CountrySubdivision(
     'my': 'ဟာကျန်ပြည်နယ်'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM04 = CountrySubdivision(
   alpha2: 'VN',
@@ -261,6 +264,7 @@ const countrySubdivisionVNM04 = CountrySubdivision(
     'km': 'ខេត្តកាវបាង'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM05 = CountrySubdivision(
   alpha2: 'VN',
@@ -327,6 +331,7 @@ const countrySubdivisionVNM05 = CountrySubdivision(
     'he': 'סן לה'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM06 = CountrySubdivision(
   alpha2: 'VN',
@@ -392,6 +397,7 @@ const countrySubdivisionVNM06 = CountrySubdivision(
     'he': 'יין באי'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM07 = CountrySubdivision(
   alpha2: 'VN',
@@ -459,6 +465,7 @@ const countrySubdivisionVNM07 = CountrySubdivision(
     'my': 'တူယန်ကွမ်းပြည်နယ်'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM09 = CountrySubdivision(
   alpha2: 'VN',
@@ -527,6 +534,7 @@ const countrySubdivisionVNM09 = CountrySubdivision(
     'km': 'ខេត្តឡាំងសឹន'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM13 = CountrySubdivision(
   alpha2: 'VN',
@@ -595,6 +603,7 @@ const countrySubdivisionVNM13 = CountrySubdivision(
     'km': 'ខេត្តក្វាងនិញ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM14 = CountrySubdivision(
   alpha2: 'VN',
@@ -659,6 +668,7 @@ const countrySubdivisionVNM14 = CountrySubdivision(
     'he': 'קואנג בין'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM18 = CountrySubdivision(
   alpha2: 'VN',
@@ -727,6 +737,7 @@ const countrySubdivisionVNM18 = CountrySubdivision(
     'ca': 'Ninh Binh'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM20 = CountrySubdivision(
   alpha2: 'VN',
@@ -792,6 +803,7 @@ const countrySubdivisionVNM20 = CountrySubdivision(
     'he': 'טאי בינה'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM21 = CountrySubdivision(
   alpha2: 'VN',
@@ -856,6 +868,7 @@ const countrySubdivisionVNM21 = CountrySubdivision(
     'he': 'טהאינג הואה'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM22 = CountrySubdivision(
   alpha2: 'VN',
@@ -923,6 +936,7 @@ const countrySubdivisionVNM22 = CountrySubdivision(
     'he': 'נגה אן'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM23 = CountrySubdivision(
   alpha2: 'VN',
@@ -988,6 +1002,7 @@ const countrySubdivisionVNM23 = CountrySubdivision(
     'he': 'הא טינג'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM24 = CountrySubdivision(
   alpha2: 'VN',
@@ -1070,6 +1085,7 @@ const countrySubdivisionVNM24 = CountrySubdivision(
     'no': 'Quang Binh'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM25 = CountrySubdivision(
   alpha2: 'VN',
@@ -1135,6 +1151,7 @@ const countrySubdivisionVNM25 = CountrySubdivision(
     'he': 'קואנג צ׳י'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM26 = CountrySubdivision(
   alpha2: 'VN',
@@ -1199,6 +1216,7 @@ const countrySubdivisionVNM26 = CountrySubdivision(
     'hu': 'Thừa Thiên-Huế'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM27 = CountrySubdivision(
   alpha2: 'VN',
@@ -1264,6 +1282,7 @@ const countrySubdivisionVNM27 = CountrySubdivision(
     'ca': 'Quảng Nam'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM28 = CountrySubdivision(
   alpha2: 'VN',
@@ -1330,6 +1349,7 @@ const countrySubdivisionVNM28 = CountrySubdivision(
     'he': 'קון טום'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM29 = CountrySubdivision(
   alpha2: 'VN',
@@ -1396,6 +1416,7 @@ const countrySubdivisionVNM29 = CountrySubdivision(
     'he': 'קואנג נגאי'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM30 = CountrySubdivision(
   alpha2: 'VN',
@@ -1463,6 +1484,7 @@ const countrySubdivisionVNM30 = CountrySubdivision(
     'km': 'ចារ៉ាយ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM31 = CountrySubdivision(
   alpha2: 'VN',
@@ -1525,6 +1547,7 @@ const countrySubdivisionVNM31 = CountrySubdivision(
     'he': 'בין דינג'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM32 = CountrySubdivision(
   alpha2: 'VN',
@@ -1589,6 +1612,7 @@ const countrySubdivisionVNM32 = CountrySubdivision(
     'he': 'פו יין'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM33 = CountrySubdivision(
   alpha2: 'VN',
@@ -1654,6 +1678,7 @@ const countrySubdivisionVNM33 = CountrySubdivision(
     'he': 'דאקלאק'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM34 = CountrySubdivision(
   alpha2: 'VN',
@@ -1721,6 +1746,7 @@ const countrySubdivisionVNM34 = CountrySubdivision(
     'km': 'កៅធរៈ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM35 = CountrySubdivision(
   alpha2: 'VN',
@@ -1787,6 +1813,7 @@ const countrySubdivisionVNM35 = CountrySubdivision(
     'he': 'לם דאונגם'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM36 = CountrySubdivision(
   alpha2: 'VN',
@@ -1852,6 +1879,7 @@ const countrySubdivisionVNM36 = CountrySubdivision(
     'so': 'Ninh Thuan'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM37 = CountrySubdivision(
   alpha2: 'VN',
@@ -1917,6 +1945,7 @@ const countrySubdivisionVNM37 = CountrySubdivision(
     'he': 'טאי נין'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM39 = CountrySubdivision(
   alpha2: 'VN',
@@ -1970,6 +1999,7 @@ const countrySubdivisionVNM39 = CountrySubdivision(
     'tr': 'Đồng Nai ili'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM40 = CountrySubdivision(
   alpha2: 'VN',
@@ -2031,6 +2061,7 @@ const countrySubdivisionVNM40 = CountrySubdivision(
     'no': 'Binh Thuan'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM41 = CountrySubdivision(
   alpha2: 'VN',
@@ -2099,6 +2130,7 @@ const countrySubdivisionVNM41 = CountrySubdivision(
     'he': 'לאונגם אנג'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM43 = CountrySubdivision(
   alpha2: 'VN',
@@ -2164,6 +2196,7 @@ const countrySubdivisionVNM43 = CountrySubdivision(
     'km': 'ខេត្តអូរកាប់'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM44 = CountrySubdivision(
   alpha2: 'VN',
@@ -2230,6 +2263,7 @@ const countrySubdivisionVNM44 = CountrySubdivision(
     'he': 'אנג יאנג'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM45 = CountrySubdivision(
   alpha2: 'VN',
@@ -2294,6 +2328,7 @@ const countrySubdivisionVNM45 = CountrySubdivision(
     'he': 'דאונגם טהאפ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM46 = CountrySubdivision(
   alpha2: 'VN',
@@ -2359,6 +2394,7 @@ const countrySubdivisionVNM46 = CountrySubdivision(
     'he': 'טיין יאנג'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM47 = CountrySubdivision(
   alpha2: 'VN',
@@ -2424,6 +2460,7 @@ const countrySubdivisionVNM47 = CountrySubdivision(
     'so': 'Kien Giang'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM49 = CountrySubdivision(
   alpha2: 'VN',
@@ -2490,6 +2527,7 @@ const countrySubdivisionVNM49 = CountrySubdivision(
     'be': 'Віньлонг'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM50 = CountrySubdivision(
   alpha2: 'VN',
@@ -2557,6 +2595,7 @@ const countrySubdivisionVNM50 = CountrySubdivision(
     'km': 'ខេត្តកំពង់ឫស្សី'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM51 = CountrySubdivision(
   alpha2: 'VN',
@@ -2622,6 +2661,7 @@ const countrySubdivisionVNM51 = CountrySubdivision(
     'he': 'טרווינה'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM52 = CountrySubdivision(
   alpha2: 'VN',
@@ -2690,6 +2730,7 @@ const countrySubdivisionVNM52 = CountrySubdivision(
     'he': 'שאוקפ צ׳אנג'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM53 = CountrySubdivision(
   alpha2: 'VN',
@@ -2742,6 +2783,7 @@ const countrySubdivisionVNM53 = CountrySubdivision(
     'tr': 'Bắc Kạn (il)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM54 = CountrySubdivision(
   alpha2: 'VN',
@@ -2807,6 +2849,7 @@ const countrySubdivisionVNM54 = CountrySubdivision(
     'km': 'ខេត្តបាកយ៉ាង'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM55 = CountrySubdivision(
   alpha2: 'VN',
@@ -2870,6 +2913,7 @@ const countrySubdivisionVNM55 = CountrySubdivision(
     'he': 'בק ליאו'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM56 = CountrySubdivision(
   alpha2: 'VN',
@@ -2936,6 +2980,7 @@ const countrySubdivisionVNM56 = CountrySubdivision(
     'he': 'באק נינג'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM57 = CountrySubdivision(
   alpha2: 'VN',
@@ -2999,6 +3044,7 @@ const countrySubdivisionVNM57 = CountrySubdivision(
     'he': 'בין ייאנג'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM58 = CountrySubdivision(
   alpha2: 'VN',
@@ -3061,6 +3107,7 @@ const countrySubdivisionVNM58 = CountrySubdivision(
     'he': 'בין פייק'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM59 = CountrySubdivision(
   alpha2: 'VN',
@@ -3128,6 +3175,7 @@ const countrySubdivisionVNM59 = CountrySubdivision(
     'he': 'קה מאו'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM61 = CountrySubdivision(
   alpha2: 'VN',
@@ -3191,6 +3239,7 @@ const countrySubdivisionVNM61 = CountrySubdivision(
     'he': 'האי זיינג'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM63 = CountrySubdivision(
   alpha2: 'VN',
@@ -3254,6 +3303,7 @@ const countrySubdivisionVNM63 = CountrySubdivision(
     'no': 'Ha Nam'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM66 = CountrySubdivision(
   alpha2: 'VN',
@@ -3304,6 +3354,7 @@ const countrySubdivisionVNM66 = CountrySubdivision(
     'tr': 'Hưng Yên (il)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM67 = CountrySubdivision(
   alpha2: 'VN',
@@ -3367,6 +3418,7 @@ const countrySubdivisionVNM67 = CountrySubdivision(
     'no': 'Nam Dinh'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM68 = CountrySubdivision(
   alpha2: 'VN',
@@ -3433,6 +3485,7 @@ const countrySubdivisionVNM68 = CountrySubdivision(
     'km': 'ខេត្តហ៊្វូថោះ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM69 = CountrySubdivision(
   alpha2: 'VN',
@@ -3500,6 +3553,7 @@ const countrySubdivisionVNM69 = CountrySubdivision(
     'km': 'ខេត្តថាយង្វៀន'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM70 = CountrySubdivision(
   alpha2: 'VN',
@@ -3565,6 +3619,7 @@ const countrySubdivisionVNM70 = CountrySubdivision(
     'he': 'מחוז וין פוק'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM71 = CountrySubdivision(
   alpha2: 'VN',
@@ -3628,6 +3683,7 @@ const countrySubdivisionVNM71 = CountrySubdivision(
     'no': 'Dien Bien'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM72 = CountrySubdivision(
   alpha2: 'VN',
@@ -3690,6 +3746,7 @@ const countrySubdivisionVNM72 = CountrySubdivision(
     'he': 'דאק נאונגם'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNM73 = CountrySubdivision(
   alpha2: 'VN',
@@ -3752,6 +3809,7 @@ const countrySubdivisionVNM73 = CountrySubdivision(
     'sk': 'Hậu Giang'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVNMCT = CountrySubdivision(
   alpha2: 'VN',
@@ -3828,6 +3886,7 @@ const countrySubdivisionVNMCT = CountrySubdivision(
     'ga': 'Cần Thơ'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionVNMDN = CountrySubdivision(
   alpha2: 'VN',
@@ -3920,6 +3979,7 @@ const countrySubdivisionVNMDN = CountrySubdivision(
     'ky': 'Дананг'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionVNMHN = CountrySubdivision(
   alpha2: 'VN',
@@ -4023,6 +4083,7 @@ const countrySubdivisionVNMHN = CountrySubdivision(
     'ps': 'هانوی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionVNMHP = CountrySubdivision(
   alpha2: 'VN',
@@ -4103,6 +4164,7 @@ const countrySubdivisionVNMHP = CountrySubdivision(
     'uz': 'Xayfon'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionVNMSG = CountrySubdivision(
   alpha2: 'VN',
@@ -4205,4 +4267,5 @@ const countrySubdivisionVNMSG = CountrySubdivision(
     'pa': 'ਹੋ ਚੀ ਮਿਨ ਸ਼ਹਿਰ'
   },
   type: 'municipality',
+  comments: null,
 );

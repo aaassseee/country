@@ -63,6 +63,7 @@ const countrySubdivisionTWNCHA = CountrySubdivision(
     'fa': 'شهرستان جانگوآ'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionTWNCYI = CountrySubdivision(
   alpha2: 'TW',
@@ -125,6 +126,7 @@ const countrySubdivisionTWNCYI = CountrySubdivision(
     'hu': 'Csiaji²'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionTWNCYQ = CountrySubdivision(
   alpha2: 'TW',
@@ -190,6 +192,7 @@ const countrySubdivisionTWNCYQ = CountrySubdivision(
     'cy': 'Sir Chiayi²'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionTWNHSQ = CountrySubdivision(
   alpha2: 'TW',
@@ -253,6 +256,7 @@ const countrySubdivisionTWNHSQ = CountrySubdivision(
     'fa': 'شهرستان هسینچو'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionTWNHSZ = CountrySubdivision(
   alpha2: 'TW',
@@ -321,6 +325,7 @@ const countrySubdivisionTWNHSZ = CountrySubdivision(
     'ga': 'Hsinchu'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionTWNHUA = CountrySubdivision(
   alpha2: 'TW',
@@ -385,6 +390,7 @@ const countrySubdivisionTWNHUA = CountrySubdivision(
     'ml': 'ഹുവാലിയെൻ കൗണ്ടി'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionTWNILA = CountrySubdivision(
   alpha2: 'TW',
@@ -447,6 +453,7 @@ const countrySubdivisionTWNILA = CountrySubdivision(
     'no': 'Yilan Fylke'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionTWNKEE = CountrySubdivision(
   alpha2: 'TW',
@@ -511,6 +518,7 @@ const countrySubdivisionTWNKEE = CountrySubdivision(
     'ga': 'Keelung'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionTWNKHH = CountrySubdivision(
   alpha2: 'TW',
@@ -595,6 +603,7 @@ const countrySubdivisionTWNKHH = CountrySubdivision(
     'so': 'Kaohsiung'
   },
   type: 'special_municipality',
+  comments: null,
 );
 const countrySubdivisionTWNKIN = CountrySubdivision(
   alpha2: 'TW',
@@ -658,6 +667,7 @@ const countrySubdivisionTWNKIN = CountrySubdivision(
     'yo_BJ': 'Kinmen'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionTWNLIE = CountrySubdivision(
   alpha2: 'TW',
@@ -684,6 +694,7 @@ const countrySubdivisionTWNLIE = CountrySubdivision(
     'ru': 'Ляньцзян'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionTWNMIA = CountrySubdivision(
   alpha2: 'TW',
@@ -747,6 +758,7 @@ const countrySubdivisionTWNMIA = CountrySubdivision(
     'ca': 'comtat de Miaoli'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionTWNNAN = CountrySubdivision(
   alpha2: 'TW',
@@ -810,6 +822,7 @@ const countrySubdivisionTWNNAN = CountrySubdivision(
     'ml': 'നാൻറ്റൗ കൗണ്ടി'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionTWNNWT = CountrySubdivision(
   alpha2: 'TW',
@@ -875,6 +888,7 @@ const countrySubdivisionTWNNWT = CountrySubdivision(
     'yue_Hans': '新北市'
   },
   type: 'special_municipality',
+  comments: null,
 );
 const countrySubdivisionTWNPEN = CountrySubdivision(
   alpha2: 'TW',
@@ -927,6 +941,7 @@ const countrySubdivisionTWNPEN = CountrySubdivision(
     'ur': 'پینگہو'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionTWNPIF = CountrySubdivision(
   alpha2: 'TW',
@@ -993,6 +1008,7 @@ const countrySubdivisionTWNPIF = CountrySubdivision(
     'he': 'מחוז פינגטונג'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionTWNTAO = CountrySubdivision(
   alpha2: 'TW',
@@ -1061,6 +1077,7 @@ const countrySubdivisionTWNTAO = CountrySubdivision(
     'ha_NE': 'Taoyuan'
   },
   type: 'special_municipality',
+  comments: null,
 );
 const countrySubdivisionTWNTNN = CountrySubdivision(
   alpha2: 'TW',
@@ -1135,6 +1152,7 @@ const countrySubdivisionTWNTNN = CountrySubdivision(
     'sl': 'Tajnan'
   },
   type: 'special_municipality',
+  comments: null,
 );
 const countrySubdivisionTWNTPE = CountrySubdivision(
   alpha2: 'TW',
@@ -1237,6 +1255,7 @@ const countrySubdivisionTWNTPE = CountrySubdivision(
     'ps': 'تایپي'
   },
   type: 'special_municipality',
+  comments: null,
 );
 const countrySubdivisionTWNTTT = CountrySubdivision(
   alpha2: 'TW',
@@ -1300,6 +1319,7 @@ const countrySubdivisionTWNTTT = CountrySubdivision(
     'he': 'מחוז טייטונג'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionTWNTXG = CountrySubdivision(
   alpha2: 'TW',
@@ -1369,6 +1389,7 @@ const countrySubdivisionTWNTXG = CountrySubdivision(
     'hr': 'Taichung'
   },
   type: 'special_municipality',
+  comments: null,
 );
 const countrySubdivisionTWNYUN = CountrySubdivision(
   alpha2: 'TW',
@@ -1432,4 +1453,5 @@ const countrySubdivisionTWNYUN = CountrySubdivision(
     'ca': 'Comarca de Yunlin'
   },
   type: 'county',
+  comments: null,
 );

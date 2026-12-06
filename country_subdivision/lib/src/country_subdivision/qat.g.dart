@@ -111,6 +111,7 @@ const countrySubdivisionQATDA = CountrySubdivision(
     'sd': 'دوحہ'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionQATKH = CountrySubdivision(
   alpha2: 'QA',
@@ -170,6 +171,7 @@ const countrySubdivisionQATKH = CountrySubdivision(
     'ro': 'Al Khor'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionQATMS = CountrySubdivision(
   alpha2: 'QA',
@@ -229,6 +231,7 @@ const countrySubdivisionQATMS = CountrySubdivision(
     'ro': 'Madinat ash Shamal'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionQATRA = CountrySubdivision(
   alpha2: 'QA',
@@ -294,6 +297,7 @@ const countrySubdivisionQATRA = CountrySubdivision(
     'ro': 'Al Rayyan'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionQATSH = CountrySubdivision(
   alpha2: 'QA',
@@ -318,6 +322,7 @@ const countrySubdivisionQATSH = CountrySubdivision(
     'tr': 'El Şahaniye'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionQATUS = CountrySubdivision(
   alpha2: 'QA',
@@ -377,6 +382,7 @@ const countrySubdivisionQATUS = CountrySubdivision(
     'so': 'Umm Salal'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionQATWA = CountrySubdivision(
   alpha2: 'QA',
@@ -440,6 +446,7 @@ const countrySubdivisionQATWA = CountrySubdivision(
     'hu': 'Al-Vakra'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionQATZA = CountrySubdivision(
   alpha2: 'QA',
@@ -491,4 +498,5 @@ const countrySubdivisionQATZA = CountrySubdivision(
     'ro': 'Al Daayen'
   },
   type: 'municipality',
+  comments: null,
 );

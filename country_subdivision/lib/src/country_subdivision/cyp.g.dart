@@ -61,6 +61,7 @@ const countrySubdivisionCYP01 = CountrySubdivision(
     'lv': 'Nikosijas eparhija'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCYP02 = CountrySubdivision(
   alpha2: 'CY',
@@ -129,6 +130,7 @@ const countrySubdivisionCYP02 = CountrySubdivision(
     'eu': 'Limasolgo barrutia'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCYP03 = CountrySubdivision(
   alpha2: 'CY',
@@ -196,6 +198,7 @@ const countrySubdivisionCYP03 = CountrySubdivision(
     'eu': 'Larnakako barrutia'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCYP04 = CountrySubdivision(
   alpha2: 'CY',
@@ -255,6 +258,7 @@ const countrySubdivisionCYP04 = CountrySubdivision(
     'id': 'Distrik Famagusta'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCYP05 = CountrySubdivision(
   alpha2: 'CY',
@@ -314,6 +318,7 @@ const countrySubdivisionCYP05 = CountrySubdivision(
     'lv': 'Pafas eparhija'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCYP06 = CountrySubdivision(
   alpha2: 'CY',
@@ -381,4 +386,5 @@ const countrySubdivisionCYP06 = CountrySubdivision(
     'eu': 'Kireniako barrutia'
   },
   type: 'district',
+  comments: null,
 );

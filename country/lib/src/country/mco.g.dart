@@ -60,6 +60,7 @@ const countryMCO = Country(
   eeaMember: false,
   euMember: false,
   esmMember: false,
+  euvatMember: true,
   altCurrency: null,
   g7Member: false,
   g20Member: false,
