@@ -74,6 +74,7 @@ const countrySubdivisionSVKBC = CountrySubdivision(
     'sl': 'Banskobistriški okraj'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSVKBL = CountrySubdivision(
   alpha2: 'SK',
@@ -151,6 +152,7 @@ const countrySubdivisionSVKBL = CountrySubdivision(
     'sl': 'Bratislavski okraj'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSVKKI = CountrySubdivision(
   alpha2: 'SK',
@@ -226,6 +228,7 @@ const countrySubdivisionSVKKI = CountrySubdivision(
     'sl': 'Regija Košice'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSVKNI = CountrySubdivision(
   alpha2: 'SK',
@@ -300,6 +303,7 @@ const countrySubdivisionSVKNI = CountrySubdivision(
     'sl': 'Nitranski okraj'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSVKPV = CountrySubdivision(
   alpha2: 'SK',
@@ -375,6 +379,7 @@ const countrySubdivisionSVKPV = CountrySubdivision(
     'sl': 'Prešovski okraj'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSVKTA = CountrySubdivision(
   alpha2: 'SK',
@@ -451,6 +456,7 @@ const countrySubdivisionSVKTA = CountrySubdivision(
     'sl': 'Trnavski okraj'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSVKTC = CountrySubdivision(
   alpha2: 'SK',
@@ -525,6 +531,7 @@ const countrySubdivisionSVKTC = CountrySubdivision(
     'sl': 'Trenčinski okraj'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSVKZI = CountrySubdivision(
   alpha2: 'SK',
@@ -601,4 +608,5 @@ const countrySubdivisionSVKZI = CountrySubdivision(
     'sl': 'Žilinski okraj'
   },
   type: 'region',
+  comments: null,
 );

@@ -69,6 +69,7 @@ const countrySubdivisionVUTMAP = CountrySubdivision(
     'he': 'מחוז מאלאמפה'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVUTPAM = CountrySubdivision(
   alpha2: 'VU',
@@ -137,6 +138,7 @@ const countrySubdivisionVUTPAM = CountrySubdivision(
     'cs': 'Penama'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVUTSAM = CountrySubdivision(
   alpha2: 'VU',
@@ -200,6 +202,7 @@ const countrySubdivisionVUTSAM = CountrySubdivision(
     'no': 'Sanma'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVUTSEE = CountrySubdivision(
   alpha2: 'VU',
@@ -264,6 +267,7 @@ const countrySubdivisionVUTSEE = CountrySubdivision(
     'mk': 'Шефа'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVUTTAE = CountrySubdivision(
   alpha2: 'VU',
@@ -326,6 +330,7 @@ const countrySubdivisionVUTTAE = CountrySubdivision(
     'mk': 'Тафеа'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionVUTTOB = CountrySubdivision(
   alpha2: 'VU',
@@ -388,4 +393,5 @@ const countrySubdivisionVUTTOB = CountrySubdivision(
     'mk': 'Торба (покраина)'
   },
   type: 'province',
+  comments: null,
 );

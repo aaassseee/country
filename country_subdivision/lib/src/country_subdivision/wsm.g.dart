@@ -59,6 +59,7 @@ const countrySubdivisionWSMAA = CountrySubdivision(
     'no': 'A’ana'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionWSMAL = CountrySubdivision(
   alpha2: 'WS',
@@ -120,6 +121,7 @@ const countrySubdivisionWSMAL = CountrySubdivision(
     'mk': 'Аига-и-ле-Таи'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionWSMAT = CountrySubdivision(
   alpha2: 'WS',
@@ -180,6 +182,7 @@ const countrySubdivisionWSMAT = CountrySubdivision(
     'fa': 'بخش آتوآ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionWSMFA = CountrySubdivision(
   alpha2: 'WS',
@@ -240,6 +243,7 @@ const countrySubdivisionWSMFA = CountrySubdivision(
     'mk': 'Фасалелеага'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionWSMGE = CountrySubdivision(
   alpha2: 'WS',
@@ -302,6 +306,7 @@ const countrySubdivisionWSMGE = CountrySubdivision(
     'mk': 'Гагаемауга'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionWSMGI = CountrySubdivision(
   alpha2: 'WS',
@@ -364,6 +369,7 @@ const countrySubdivisionWSMGI = CountrySubdivision(
     'mk': 'Гагаифомауга'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionWSMPA = CountrySubdivision(
   alpha2: 'WS',
@@ -426,6 +432,7 @@ const countrySubdivisionWSMPA = CountrySubdivision(
     'mk': 'Палаули'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionWSMSA = CountrySubdivision(
   alpha2: 'WS',
@@ -486,6 +493,7 @@ const countrySubdivisionWSMSA = CountrySubdivision(
     'mk': 'Сатупаитеја'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionWSMTU = CountrySubdivision(
   alpha2: 'WS',
@@ -549,6 +557,7 @@ const countrySubdivisionWSMTU = CountrySubdivision(
     'hy': 'Տուամասագա'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionWSMVF = CountrySubdivision(
   alpha2: 'WS',
@@ -608,6 +617,7 @@ const countrySubdivisionWSMVF = CountrySubdivision(
     'mk': 'Ва-о-Фоноти'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionWSMVS = CountrySubdivision(
   alpha2: 'WS',
@@ -670,4 +680,5 @@ const countrySubdivisionWSMVS = CountrySubdivision(
     'mk': 'Ваисигано'
   },
   type: 'district',
+  comments: null,
 );

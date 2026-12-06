@@ -52,6 +52,7 @@ dart run build_runner build --delete-conflicting-outputs
 | geo             | &check;  | Geographic center and bounds                     |
 | translations    | &cross;  | Subdivision name by locale                       |
 | type            | &check;  | Subdivision type, such as state or province      |
+| comments        | &check;  | Additional comments, such as cross references    |
 
 ## Maintainer
 

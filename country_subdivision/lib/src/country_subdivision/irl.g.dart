@@ -66,6 +66,7 @@ const countrySubdivisionIRLC = CountrySubdivision(
     'ro': 'Connacht'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRLCE = CountrySubdivision(
   alpha2: 'IE',
@@ -143,6 +144,7 @@ const countrySubdivisionIRLCE = CountrySubdivision(
     'hy': 'Քլեր'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionIRLCN = CountrySubdivision(
   alpha2: 'IE',
@@ -218,6 +220,7 @@ const countrySubdivisionIRLCN = CountrySubdivision(
     'no': 'Cavan'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionIRLCO = CountrySubdivision(
   alpha2: 'IE',
@@ -296,6 +299,7 @@ const countrySubdivisionIRLCO = CountrySubdivision(
     'hr': 'Cork (okrug)'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionIRLCW = CountrySubdivision(
   alpha2: 'IE',
@@ -374,6 +378,7 @@ const countrySubdivisionIRLCW = CountrySubdivision(
     'kk': 'Карлоу (графтық)'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionIRLD = CountrySubdivision(
   alpha2: 'IE',
@@ -438,6 +443,7 @@ const countrySubdivisionIRLD = CountrySubdivision(
     'sw': 'Wilaya ya Dublin'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionIRLDL = CountrySubdivision(
   alpha2: 'IE',
@@ -514,6 +520,7 @@ const countrySubdivisionIRLDL = CountrySubdivision(
     'sq': 'Qarku i Donegal'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionIRLG = CountrySubdivision(
   alpha2: 'IE',
@@ -591,6 +598,7 @@ const countrySubdivisionIRLG = CountrySubdivision(
     'hy': 'Գոլուեյ'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionIRLKE = CountrySubdivision(
   alpha2: 'IE',
@@ -669,6 +677,7 @@ const countrySubdivisionIRLKE = CountrySubdivision(
     'hy': 'Քիլդեր կոմսություն'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionIRLKK = CountrySubdivision(
   alpha2: 'IE',
@@ -746,6 +755,7 @@ const countrySubdivisionIRLKK = CountrySubdivision(
     'az': 'Kilkenni qraflığı'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionIRLKY = CountrySubdivision(
   alpha2: 'IE',
@@ -822,6 +832,7 @@ const countrySubdivisionIRLKY = CountrySubdivision(
     'hy': 'Քերի կոմսություն'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionIRLL = CountrySubdivision(
   alpha2: 'IE',
@@ -885,6 +896,7 @@ const countrySubdivisionIRLL = CountrySubdivision(
     'ro': 'Leinster'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRLLD = CountrySubdivision(
   alpha2: 'IE',
@@ -959,6 +971,7 @@ const countrySubdivisionIRLLD = CountrySubdivision(
     'zh': '朗福德郡'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionIRLLH = CountrySubdivision(
   alpha2: 'IE',
@@ -1034,6 +1047,7 @@ const countrySubdivisionIRLLH = CountrySubdivision(
     'zh': '劳斯郡'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionIRLLK = CountrySubdivision(
   alpha2: 'IE',
@@ -1109,6 +1123,7 @@ const countrySubdivisionIRLLK = CountrySubdivision(
     'zh': '利默里克郡'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionIRLLM = CountrySubdivision(
   alpha2: 'IE',
@@ -1181,6 +1196,7 @@ const countrySubdivisionIRLLM = CountrySubdivision(
     'et': 'Leitrimi krahvkond'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionIRLLS = CountrySubdivision(
   alpha2: 'IE',
@@ -1254,6 +1270,7 @@ const countrySubdivisionIRLLS = CountrySubdivision(
     'zh': '萊伊什郡'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionIRLM = CountrySubdivision(
   alpha2: 'IE',
@@ -1321,6 +1338,7 @@ const countrySubdivisionIRLM = CountrySubdivision(
     'ps': 'مونسټر (آیرلنډ)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRLMH = CountrySubdivision(
   alpha2: 'IE',
@@ -1396,6 +1414,7 @@ const countrySubdivisionIRLMH = CountrySubdivision(
     'zh': '米斯郡'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionIRLMN = CountrySubdivision(
   alpha2: 'IE',
@@ -1469,6 +1488,7 @@ const countrySubdivisionIRLMN = CountrySubdivision(
     'zh': '莫纳亨郡'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionIRLMO = CountrySubdivision(
   alpha2: 'IE',
@@ -1546,6 +1566,7 @@ const countrySubdivisionIRLMO = CountrySubdivision(
     'sl': 'Grofija Mayo'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionIRLOY = CountrySubdivision(
   alpha2: 'IE',
@@ -1621,6 +1642,7 @@ const countrySubdivisionIRLOY = CountrySubdivision(
     'az': 'Offali'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionIRLRN = CountrySubdivision(
   alpha2: 'IE',
@@ -1697,6 +1719,7 @@ const countrySubdivisionIRLRN = CountrySubdivision(
     'hu': 'Roscommon megye'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionIRLSO = CountrySubdivision(
   alpha2: 'IE',
@@ -1774,6 +1797,7 @@ const countrySubdivisionIRLSO = CountrySubdivision(
     'et': 'Sligo krahvkond'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionIRLTA = CountrySubdivision(
   alpha2: 'IE',
@@ -1847,6 +1871,7 @@ const countrySubdivisionIRLTA = CountrySubdivision(
     'hu': 'Tipperary megye'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionIRLU = CountrySubdivision(
   alpha2: 'IE',
@@ -1919,6 +1944,7 @@ const countrySubdivisionIRLU = CountrySubdivision(
     'sd': 'اولسٽر'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRLWD = CountrySubdivision(
   alpha2: 'IE',
@@ -1993,6 +2019,7 @@ const countrySubdivisionIRLWD = CountrySubdivision(
     'zh': '沃特福德郡'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionIRLWH = CountrySubdivision(
   alpha2: 'IE',
@@ -2066,6 +2093,7 @@ const countrySubdivisionIRLWH = CountrySubdivision(
     'kk': 'Уэстмит'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionIRLWW = CountrySubdivision(
   alpha2: 'IE',
@@ -2141,6 +2169,7 @@ const countrySubdivisionIRLWW = CountrySubdivision(
     'zh': '威克洛郡'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionIRLWX = CountrySubdivision(
   alpha2: 'IE',
@@ -2216,4 +2245,5 @@ const countrySubdivisionIRLWX = CountrySubdivision(
     'hy': 'Ուեքսֆորդ'
   },
   type: 'county',
+  comments: null,
 );

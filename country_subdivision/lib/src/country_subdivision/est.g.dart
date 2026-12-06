@@ -9,6 +9,7 @@ const countrySubdivisionEST130 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Alutaguse'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST141 = CountrySubdivision(
   alpha2: 'EE',
@@ -19,6 +20,7 @@ const countrySubdivisionEST141 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Anija'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST142 = CountrySubdivision(
   alpha2: 'EE',
@@ -29,6 +31,7 @@ const countrySubdivisionEST142 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Antsla'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST171 = CountrySubdivision(
   alpha2: 'EE',
@@ -39,6 +42,7 @@ const countrySubdivisionEST171 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Elva'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST184 = CountrySubdivision(
   alpha2: 'EE',
@@ -49,6 +53,7 @@ const countrySubdivisionEST184 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Haapsalu'},
   type: 'urban_municipality',
+  comments: null,
 );
 const countrySubdivisionEST191 = CountrySubdivision(
   alpha2: 'EE',
@@ -59,6 +64,7 @@ const countrySubdivisionEST191 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Haljala'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST198 = CountrySubdivision(
   alpha2: 'EE',
@@ -69,6 +75,7 @@ const countrySubdivisionEST198 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Harku'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST205 = CountrySubdivision(
   alpha2: 'EE',
@@ -79,6 +86,7 @@ const countrySubdivisionEST205 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Hiiumaa'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST214 = CountrySubdivision(
   alpha2: 'EE',
@@ -89,6 +97,7 @@ const countrySubdivisionEST214 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Häädemeeste'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST245 = CountrySubdivision(
   alpha2: 'EE',
@@ -99,6 +108,7 @@ const countrySubdivisionEST245 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Jõelähtme'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST247 = CountrySubdivision(
   alpha2: 'EE',
@@ -109,6 +119,7 @@ const countrySubdivisionEST247 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Jõgeva'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST251 = CountrySubdivision(
   alpha2: 'EE',
@@ -119,6 +130,7 @@ const countrySubdivisionEST251 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Jõhvi'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST255 = CountrySubdivision(
   alpha2: 'EE',
@@ -129,6 +141,7 @@ const countrySubdivisionEST255 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Järva'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST272 = CountrySubdivision(
   alpha2: 'EE',
@@ -139,6 +152,7 @@ const countrySubdivisionEST272 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Kadrina'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST283 = CountrySubdivision(
   alpha2: 'EE',
@@ -149,6 +163,7 @@ const countrySubdivisionEST283 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Kambja'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST284 = CountrySubdivision(
   alpha2: 'EE',
@@ -159,6 +174,7 @@ const countrySubdivisionEST284 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Kanepi'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST291 = CountrySubdivision(
   alpha2: 'EE',
@@ -169,6 +185,7 @@ const countrySubdivisionEST291 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Kastre'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST293 = CountrySubdivision(
   alpha2: 'EE',
@@ -179,6 +196,7 @@ const countrySubdivisionEST293 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Kehtna'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST296 = CountrySubdivision(
   alpha2: 'EE',
@@ -189,6 +207,7 @@ const countrySubdivisionEST296 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Keila'},
   type: 'urban_municipality',
+  comments: null,
 );
 const countrySubdivisionEST303 = CountrySubdivision(
   alpha2: 'EE',
@@ -199,6 +218,7 @@ const countrySubdivisionEST303 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Kihnu'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST305 = CountrySubdivision(
   alpha2: 'EE',
@@ -209,6 +229,7 @@ const countrySubdivisionEST305 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Kiili'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST317 = CountrySubdivision(
   alpha2: 'EE',
@@ -219,6 +240,7 @@ const countrySubdivisionEST317 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Kohila'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST321 = CountrySubdivision(
   alpha2: 'EE',
@@ -229,6 +251,7 @@ const countrySubdivisionEST321 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Kohtla-Järve'},
   type: 'urban_municipality',
+  comments: null,
 );
 const countrySubdivisionEST338 = CountrySubdivision(
   alpha2: 'EE',
@@ -239,6 +262,7 @@ const countrySubdivisionEST338 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Kose'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST353 = CountrySubdivision(
   alpha2: 'EE',
@@ -249,6 +273,7 @@ const countrySubdivisionEST353 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Kuusalu'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST37 = CountrySubdivision(
   alpha2: 'EE',
@@ -325,6 +350,7 @@ const countrySubdivisionEST37 = CountrySubdivision(
     'cy': 'Sir Harju'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionEST39 = CountrySubdivision(
   alpha2: 'EE',
@@ -400,6 +426,7 @@ const countrySubdivisionEST39 = CountrySubdivision(
     'cy': 'Sir Hiiu'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionEST424 = CountrySubdivision(
   alpha2: 'EE',
@@ -410,6 +437,7 @@ const countrySubdivisionEST424 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Loksa'},
   type: 'urban_municipality',
+  comments: null,
 );
 const countrySubdivisionEST430 = CountrySubdivision(
   alpha2: 'EE',
@@ -420,6 +448,7 @@ const countrySubdivisionEST430 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Lääneranna'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST431 = CountrySubdivision(
   alpha2: 'EE',
@@ -430,6 +459,7 @@ const countrySubdivisionEST431 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Lääne-Harju'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST432 = CountrySubdivision(
   alpha2: 'EE',
@@ -440,6 +470,7 @@ const countrySubdivisionEST432 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Luunja'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST441 = CountrySubdivision(
   alpha2: 'EE',
@@ -450,6 +481,7 @@ const countrySubdivisionEST441 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Lääne-Nigula'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST442 = CountrySubdivision(
   alpha2: 'EE',
@@ -460,6 +492,7 @@ const countrySubdivisionEST442 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Lüganuse'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST446 = CountrySubdivision(
   alpha2: 'EE',
@@ -470,6 +503,7 @@ const countrySubdivisionEST446 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Maardu'},
   type: 'urban_municipality',
+  comments: null,
 );
 const countrySubdivisionEST45 = CountrySubdivision(
   alpha2: 'EE',
@@ -543,6 +577,7 @@ const countrySubdivisionEST45 = CountrySubdivision(
     'no': 'Ida-Viru'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionEST478 = CountrySubdivision(
   alpha2: 'EE',
@@ -553,6 +588,7 @@ const countrySubdivisionEST478 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Muhu'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST480 = CountrySubdivision(
   alpha2: 'EE',
@@ -563,6 +599,7 @@ const countrySubdivisionEST480 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Mulgi'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST486 = CountrySubdivision(
   alpha2: 'EE',
@@ -573,6 +610,7 @@ const countrySubdivisionEST486 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Mustvee'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST50 = CountrySubdivision(
   alpha2: 'EE',
@@ -646,6 +684,7 @@ const countrySubdivisionEST50 = CountrySubdivision(
     'no': 'Jõgeva'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionEST503 = CountrySubdivision(
   alpha2: 'EE',
@@ -656,6 +695,7 @@ const countrySubdivisionEST503 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Märjamaa'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST511 = CountrySubdivision(
   alpha2: 'EE',
@@ -666,6 +706,7 @@ const countrySubdivisionEST511 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Narva'},
   type: 'urban_municipality',
+  comments: null,
 );
 const countrySubdivisionEST514 = CountrySubdivision(
   alpha2: 'EE',
@@ -676,6 +717,7 @@ const countrySubdivisionEST514 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Narva-Jõesuu'},
   type: 'urban_municipality',
+  comments: null,
 );
 const countrySubdivisionEST52 = CountrySubdivision(
   alpha2: 'EE',
@@ -751,6 +793,7 @@ const countrySubdivisionEST52 = CountrySubdivision(
     'no': 'Järva'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionEST528 = CountrySubdivision(
   alpha2: 'EE',
@@ -761,6 +804,7 @@ const countrySubdivisionEST528 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Nõo'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST557 = CountrySubdivision(
   alpha2: 'EE',
@@ -771,6 +815,7 @@ const countrySubdivisionEST557 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Otepää'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST56 = CountrySubdivision(
   alpha2: 'EE',
@@ -845,6 +890,7 @@ const countrySubdivisionEST56 = CountrySubdivision(
     'no': 'Lääne'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionEST567 = CountrySubdivision(
   alpha2: 'EE',
@@ -855,6 +901,7 @@ const countrySubdivisionEST567 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Paide'},
   type: 'urban_municipality',
+  comments: null,
 );
 const countrySubdivisionEST586 = CountrySubdivision(
   alpha2: 'EE',
@@ -865,6 +912,7 @@ const countrySubdivisionEST586 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Peipsiääre'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST60 = CountrySubdivision(
   alpha2: 'EE',
@@ -937,6 +985,7 @@ const countrySubdivisionEST60 = CountrySubdivision(
     'no': 'Lääne-Viru'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionEST615 = CountrySubdivision(
   alpha2: 'EE',
@@ -947,6 +996,7 @@ const countrySubdivisionEST615 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Põhja-Sakala'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST618 = CountrySubdivision(
   alpha2: 'EE',
@@ -957,6 +1007,7 @@ const countrySubdivisionEST618 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Põltsamaa'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST622 = CountrySubdivision(
   alpha2: 'EE',
@@ -967,6 +1018,7 @@ const countrySubdivisionEST622 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Põlva'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST624 = CountrySubdivision(
   alpha2: 'EE',
@@ -977,6 +1029,7 @@ const countrySubdivisionEST624 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Pärnu'},
   type: 'urban_municipality',
+  comments: null,
 );
 const countrySubdivisionEST638 = CountrySubdivision(
   alpha2: 'EE',
@@ -987,6 +1040,7 @@ const countrySubdivisionEST638 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Põhja-Pärnumaa'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST64 = CountrySubdivision(
   alpha2: 'EE',
@@ -1060,6 +1114,7 @@ const countrySubdivisionEST64 = CountrySubdivision(
     'no': 'Põlva'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionEST651 = CountrySubdivision(
   alpha2: 'EE',
@@ -1070,6 +1125,7 @@ const countrySubdivisionEST651 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Raasiku'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST653 = CountrySubdivision(
   alpha2: 'EE',
@@ -1080,6 +1136,7 @@ const countrySubdivisionEST653 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Rae'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST661 = CountrySubdivision(
   alpha2: 'EE',
@@ -1090,6 +1147,7 @@ const countrySubdivisionEST661 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Rakvere'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST663 = CountrySubdivision(
   alpha2: 'EE',
@@ -1100,6 +1158,7 @@ const countrySubdivisionEST663 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Rakvere'},
   type: 'urban_municipality',
+  comments: null,
 );
 const countrySubdivisionEST668 = CountrySubdivision(
   alpha2: 'EE',
@@ -1110,6 +1169,7 @@ const countrySubdivisionEST668 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Rapla'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST68 = CountrySubdivision(
   alpha2: 'EE',
@@ -1185,6 +1245,7 @@ const countrySubdivisionEST68 = CountrySubdivision(
     'no': 'Pärnu'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionEST689 = CountrySubdivision(
   alpha2: 'EE',
@@ -1195,6 +1256,7 @@ const countrySubdivisionEST689 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Ruhnu'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST698 = CountrySubdivision(
   alpha2: 'EE',
@@ -1205,6 +1267,7 @@ const countrySubdivisionEST698 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Rõuge'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST708 = CountrySubdivision(
   alpha2: 'EE',
@@ -1215,6 +1278,7 @@ const countrySubdivisionEST708 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Räpina'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST71 = CountrySubdivision(
   alpha2: 'EE',
@@ -1289,6 +1353,7 @@ const countrySubdivisionEST71 = CountrySubdivision(
     'no': 'Rapla'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionEST712 = CountrySubdivision(
   alpha2: 'EE',
@@ -1299,6 +1364,7 @@ const countrySubdivisionEST712 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Saarde'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST714 = CountrySubdivision(
   alpha2: 'EE',
@@ -1309,6 +1375,7 @@ const countrySubdivisionEST714 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Saaremaa'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST719 = CountrySubdivision(
   alpha2: 'EE',
@@ -1319,6 +1386,7 @@ const countrySubdivisionEST719 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Saku'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST726 = CountrySubdivision(
   alpha2: 'EE',
@@ -1329,6 +1397,7 @@ const countrySubdivisionEST726 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Saue'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST732 = CountrySubdivision(
   alpha2: 'EE',
@@ -1339,6 +1408,7 @@ const countrySubdivisionEST732 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Setomaa'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST735 = CountrySubdivision(
   alpha2: 'EE',
@@ -1349,6 +1419,7 @@ const countrySubdivisionEST735 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Sillamäe'},
   type: 'urban_municipality',
+  comments: null,
 );
 const countrySubdivisionEST74 = CountrySubdivision(
   alpha2: 'EE',
@@ -1414,6 +1485,7 @@ const countrySubdivisionEST74 = CountrySubdivision(
     'cy': 'Sir Saare'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionEST784 = CountrySubdivision(
   alpha2: 'EE',
@@ -1424,6 +1496,7 @@ const countrySubdivisionEST784 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Tallinn'},
   type: 'urban_municipality',
+  comments: null,
 );
 const countrySubdivisionEST79 = CountrySubdivision(
   alpha2: 'EE',
@@ -1498,6 +1571,7 @@ const countrySubdivisionEST79 = CountrySubdivision(
     'no': 'Tartu'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionEST792 = CountrySubdivision(
   alpha2: 'EE',
@@ -1508,6 +1582,7 @@ const countrySubdivisionEST792 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Tapa'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST793 = CountrySubdivision(
   alpha2: 'EE',
@@ -1518,6 +1593,7 @@ const countrySubdivisionEST793 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Tartu'},
   type: 'urban_municipality',
+  comments: null,
 );
 const countrySubdivisionEST796 = CountrySubdivision(
   alpha2: 'EE',
@@ -1528,6 +1604,7 @@ const countrySubdivisionEST796 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Tartu'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST803 = CountrySubdivision(
   alpha2: 'EE',
@@ -1538,6 +1615,7 @@ const countrySubdivisionEST803 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Toila'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST809 = CountrySubdivision(
   alpha2: 'EE',
@@ -1548,6 +1626,7 @@ const countrySubdivisionEST809 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Tori'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST81 = CountrySubdivision(
   alpha2: 'EE',
@@ -1621,6 +1700,7 @@ const countrySubdivisionEST81 = CountrySubdivision(
     'no': 'Valga'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionEST824 = CountrySubdivision(
   alpha2: 'EE',
@@ -1631,6 +1711,7 @@ const countrySubdivisionEST824 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Tõrva'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST834 = CountrySubdivision(
   alpha2: 'EE',
@@ -1641,6 +1722,7 @@ const countrySubdivisionEST834 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Türi'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST84 = CountrySubdivision(
   alpha2: 'EE',
@@ -1716,6 +1798,7 @@ const countrySubdivisionEST84 = CountrySubdivision(
     'cy': 'Sir Viljandi'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionEST855 = CountrySubdivision(
   alpha2: 'EE',
@@ -1726,6 +1809,7 @@ const countrySubdivisionEST855 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Valga'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST87 = CountrySubdivision(
   alpha2: 'EE',
@@ -1799,6 +1883,7 @@ const countrySubdivisionEST87 = CountrySubdivision(
     'no': 'Võru'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionEST890 = CountrySubdivision(
   alpha2: 'EE',
@@ -1809,6 +1894,7 @@ const countrySubdivisionEST890 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Viimsi'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST897 = CountrySubdivision(
   alpha2: 'EE',
@@ -1819,6 +1905,7 @@ const countrySubdivisionEST897 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Viljandi'},
   type: 'urban_municipality',
+  comments: null,
 );
 const countrySubdivisionEST899 = CountrySubdivision(
   alpha2: 'EE',
@@ -1829,6 +1916,7 @@ const countrySubdivisionEST899 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Viljandi'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST901 = CountrySubdivision(
   alpha2: 'EE',
@@ -1839,6 +1927,7 @@ const countrySubdivisionEST901 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Vinni'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST903 = CountrySubdivision(
   alpha2: 'EE',
@@ -1849,6 +1938,7 @@ const countrySubdivisionEST903 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Viru-Nigula'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST907 = CountrySubdivision(
   alpha2: 'EE',
@@ -1859,6 +1949,7 @@ const countrySubdivisionEST907 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Vormsi'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST917 = CountrySubdivision(
   alpha2: 'EE',
@@ -1869,6 +1960,7 @@ const countrySubdivisionEST917 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Võru'},
   type: 'rural_municipality',
+  comments: null,
 );
 const countrySubdivisionEST919 = CountrySubdivision(
   alpha2: 'EE',
@@ -1879,6 +1971,7 @@ const countrySubdivisionEST919 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Võru'},
   type: 'urban_municipality',
+  comments: null,
 );
 const countrySubdivisionEST928 = CountrySubdivision(
   alpha2: 'EE',
@@ -1889,4 +1982,5 @@ const countrySubdivisionEST928 = CountrySubdivision(
   geo: null,
   translations: {'en': 'Väike-Maarja'},
   type: 'rural_municipality',
+  comments: null,
 );

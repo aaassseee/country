@@ -32,6 +32,7 @@ const countrySubdivisionLBNAK = CountrySubdivision(
     'tr': 'Akkar ili'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionLBNAS = CountrySubdivision(
   alpha2: 'LB',
@@ -92,6 +93,7 @@ const countrySubdivisionLBNAS = CountrySubdivision(
     'be': 'Паўночны Ліван'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionLBNBA = CountrySubdivision(
   alpha2: 'LB',
@@ -163,6 +165,7 @@ const countrySubdivisionLBNBA = CountrySubdivision(
     'cs': 'Bejrútský governorát'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionLBNBH = CountrySubdivision(
   alpha2: 'LB',
@@ -197,6 +200,7 @@ const countrySubdivisionLBNBH = CountrySubdivision(
     'tr': 'Baalbek-Hermel ili'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionLBNBI = CountrySubdivision(
   alpha2: 'LB',
@@ -253,6 +257,7 @@ const countrySubdivisionLBNBI = CountrySubdivision(
     'ta': 'பெக்கா ஆளுநரகம்'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionLBNJA = CountrySubdivision(
   alpha2: 'LB',
@@ -303,6 +308,7 @@ const countrySubdivisionLBNJA = CountrySubdivision(
     'ta': 'தெற்கு ஆளுநரகம்'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionLBNJL = CountrySubdivision(
   alpha2: 'LB',
@@ -368,6 +374,7 @@ const countrySubdivisionLBNJL = CountrySubdivision(
     'hi': 'जबल लिबनान प्रान्त'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionLBNNA = CountrySubdivision(
   alpha2: 'LB',
@@ -435,4 +442,5 @@ const countrySubdivisionLBNNA = CountrySubdivision(
     'az': 'Nəbətiyyə mühafəzəsi'
   },
   type: 'governorate',
+  comments: null,
 );

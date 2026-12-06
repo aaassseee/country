@@ -67,6 +67,7 @@ const countrySubdivisionNAMCA = CountrySubdivision(
     'zu': 'Zambezi Region'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNAMER = CountrySubdivision(
   alpha2: 'NA',
@@ -135,6 +136,7 @@ const countrySubdivisionNAMER = CountrySubdivision(
     'mk': 'Еронго'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNAMHA = CountrySubdivision(
   alpha2: 'NA',
@@ -201,6 +203,7 @@ const countrySubdivisionNAMHA = CountrySubdivision(
     'mk': 'Хардап'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNAMKA = CountrySubdivision(
   alpha2: 'NA',
@@ -267,6 +270,7 @@ const countrySubdivisionNAMKA = CountrySubdivision(
     'hy': 'Կարաս'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNAMKE = CountrySubdivision(
   alpha2: 'NA',
@@ -306,6 +310,7 @@ const countrySubdivisionNAMKE = CountrySubdivision(
     'mk': 'Источно Каванго'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNAMKH = CountrySubdivision(
   alpha2: 'NA',
@@ -371,6 +376,7 @@ const countrySubdivisionNAMKH = CountrySubdivision(
     'mk': 'Комас'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNAMKU = CountrySubdivision(
   alpha2: 'NA',
@@ -436,6 +442,7 @@ const countrySubdivisionNAMKU = CountrySubdivision(
     'gl': 'Kunene'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNAMKW = CountrySubdivision(
   alpha2: 'NA',
@@ -475,6 +482,7 @@ const countrySubdivisionNAMKW = CountrySubdivision(
     'zh': '西卡万戈区'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNAMOD = CountrySubdivision(
   alpha2: 'NA',
@@ -540,6 +548,7 @@ const countrySubdivisionNAMOD = CountrySubdivision(
     'mk': 'Очозондјупа'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNAMOH = CountrySubdivision(
   alpha2: 'NA',
@@ -592,6 +601,7 @@ const countrySubdivisionNAMOH = CountrySubdivision(
     'mk': 'Омахеке'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNAMON = CountrySubdivision(
   alpha2: 'NA',
@@ -656,6 +666,7 @@ const countrySubdivisionNAMON = CountrySubdivision(
     'he': 'אושנה'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNAMOS = CountrySubdivision(
   alpha2: 'NA',
@@ -722,6 +733,7 @@ const countrySubdivisionNAMOS = CountrySubdivision(
     'mk': 'Омусати'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNAMOT = CountrySubdivision(
   alpha2: 'NA',
@@ -784,6 +796,7 @@ const countrySubdivisionNAMOT = CountrySubdivision(
     'et': 'Oshikoto ringkond'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionNAMOW = CountrySubdivision(
   alpha2: 'NA',
@@ -847,4 +860,5 @@ const countrySubdivisionNAMOW = CountrySubdivision(
     'no': 'Ohangwena'
   },
   type: 'region',
+  comments: null,
 );

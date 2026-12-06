@@ -56,6 +56,7 @@ const countrySubdivisionJAM01 = CountrySubdivision(
     'fa': 'پریش کینگستون'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionJAM02 = CountrySubdivision(
   alpha2: 'JM',
@@ -117,6 +118,7 @@ const countrySubdivisionJAM02 = CountrySubdivision(
     'ka': 'სენტ-ენდრიუ'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionJAM03 = CountrySubdivision(
   alpha2: 'JM',
@@ -177,6 +179,7 @@ const countrySubdivisionJAM03 = CountrySubdivision(
     'fa': 'پریش سنت توماس (جامائیکا)'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionJAM04 = CountrySubdivision(
   alpha2: 'JM',
@@ -236,6 +239,7 @@ const countrySubdivisionJAM04 = CountrySubdivision(
     'fa': 'پورتلند پریش'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionJAM05 = CountrySubdivision(
   alpha2: 'JM',
@@ -294,6 +298,7 @@ const countrySubdivisionJAM05 = CountrySubdivision(
     'ca': 'Saint Mary'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionJAM06 = CountrySubdivision(
   alpha2: 'JM',
@@ -355,6 +360,7 @@ const countrySubdivisionJAM06 = CountrySubdivision(
     'hy': 'Սենթ Էն շրջան'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionJAM07 = CountrySubdivision(
   alpha2: 'JM',
@@ -419,6 +425,7 @@ const countrySubdivisionJAM07 = CountrySubdivision(
     'no': 'Trelawny prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionJAM08 = CountrySubdivision(
   alpha2: 'JM',
@@ -480,6 +487,7 @@ const countrySubdivisionJAM08 = CountrySubdivision(
     'fa': 'پاریس سنت جیمز (جامائیکا)'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionJAM09 = CountrySubdivision(
   alpha2: 'JM',
@@ -541,6 +549,7 @@ const countrySubdivisionJAM09 = CountrySubdivision(
     'no': 'Hanover prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionJAM10 = CountrySubdivision(
   alpha2: 'JM',
@@ -599,6 +608,7 @@ const countrySubdivisionJAM10 = CountrySubdivision(
     'fa': 'بخش وست مورلند'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionJAM11 = CountrySubdivision(
   alpha2: 'JM',
@@ -658,6 +668,7 @@ const countrySubdivisionJAM11 = CountrySubdivision(
     'ca': 'Parròquia de Saint Elizabeth'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionJAM12 = CountrySubdivision(
   alpha2: 'JM',
@@ -718,6 +729,7 @@ const countrySubdivisionJAM12 = CountrySubdivision(
     'fa': 'پریش منچستر'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionJAM13 = CountrySubdivision(
   alpha2: 'JM',
@@ -777,6 +789,7 @@ const countrySubdivisionJAM13 = CountrySubdivision(
     'he': 'מחוז קלרנדון'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionJAM14 = CountrySubdivision(
   alpha2: 'JM',
@@ -835,4 +848,5 @@ const countrySubdivisionJAM14 = CountrySubdivision(
     'ca': 'Saint Catherine'
   },
   type: 'parish',
+  comments: null,
 );

@@ -73,6 +73,7 @@ const countrySubdivisionDNK81 = CountrySubdivision(
     'sq': 'Rajoni i Danimarkës Veriore'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionDNK82 = CountrySubdivision(
   alpha2: 'DK',
@@ -153,6 +154,7 @@ const countrySubdivisionDNK82 = CountrySubdivision(
     'sq': 'Rajoni i Danimarkës Qendrore'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionDNK83 = CountrySubdivision(
   alpha2: 'DK',
@@ -229,6 +231,7 @@ const countrySubdivisionDNK83 = CountrySubdivision(
     'sq': 'Rajoni i Danimarkës Jugore'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionDNK84 = CountrySubdivision(
   alpha2: 'DK',
@@ -308,6 +311,7 @@ const countrySubdivisionDNK84 = CountrySubdivision(
     'sq': 'Rajoni i Madh i Danimarkës'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionDNK85 = CountrySubdivision(
   alpha2: 'DK',
@@ -376,4 +380,5 @@ const countrySubdivisionDNK85 = CountrySubdivision(
     'ur': 'زیلینڈ علاقہ'
   },
   type: 'region',
+  comments: null,
 );

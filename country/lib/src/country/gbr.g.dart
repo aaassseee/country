@@ -86,6 +86,7 @@ const countryGBR = Country(
   eeaMember: false,
   euMember: false,
   esmMember: false,
+  euvatMember: false,
   altCurrency: null,
   g7Member: true,
   g20Member: true,

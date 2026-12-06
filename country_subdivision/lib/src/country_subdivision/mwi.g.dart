@@ -64,6 +64,7 @@ const countrySubdivisionMWIBA = CountrySubdivision(
     'zu': 'Balaka District'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWIBL = CountrySubdivision(
   alpha2: 'MW',
@@ -129,6 +130,7 @@ const countrySubdivisionMWIBL = CountrySubdivision(
     'sw': 'Wilaya ya Blantyre'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWIC = CountrySubdivision(
   alpha2: 'MW',
@@ -175,6 +177,7 @@ const countrySubdivisionMWIC = CountrySubdivision(
     'sw': 'Kanda ya Kati, Malawi'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMWICK = CountrySubdivision(
   alpha2: 'MW',
@@ -238,6 +241,7 @@ const countrySubdivisionMWICK = CountrySubdivision(
     'sw': 'Wilaya ya Chikwawa'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWICR = CountrySubdivision(
   alpha2: 'MW',
@@ -301,6 +305,7 @@ const countrySubdivisionMWICR = CountrySubdivision(
     'sw': 'Wilaya ya Chiradzulu'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWICT = CountrySubdivision(
   alpha2: 'MW',
@@ -366,6 +371,7 @@ const countrySubdivisionMWICT = CountrySubdivision(
     'sw': 'Wilaya ya Chitipa'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWIDE = CountrySubdivision(
   alpha2: 'MW',
@@ -429,6 +435,7 @@ const countrySubdivisionMWIDE = CountrySubdivision(
     'sw': 'Wilaya ya Dedza'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWIDO = CountrySubdivision(
   alpha2: 'MW',
@@ -492,6 +499,7 @@ const countrySubdivisionMWIDO = CountrySubdivision(
     'sw': 'Wilaya ya Dowa'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWIKR = CountrySubdivision(
   alpha2: 'MW',
@@ -540,6 +548,7 @@ const countrySubdivisionMWIKR = CountrySubdivision(
     'sw': 'Wilaya ya Karonga'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWIKS = CountrySubdivision(
   alpha2: 'MW',
@@ -604,6 +613,7 @@ const countrySubdivisionMWIKS = CountrySubdivision(
     'sw': 'Wilaya ya Kasungu'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWILI = CountrySubdivision(
   alpha2: 'MW',
@@ -669,6 +679,7 @@ const countrySubdivisionMWILI = CountrySubdivision(
     'sw': 'Wilaya ya Lilongwe'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWILK = CountrySubdivision(
   alpha2: 'MW',
@@ -733,6 +744,7 @@ const countrySubdivisionMWILK = CountrySubdivision(
     'sw': 'Wilaya ya Likoma'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWIMC = CountrySubdivision(
   alpha2: 'MW',
@@ -795,6 +807,7 @@ const countrySubdivisionMWIMC = CountrySubdivision(
     'sw': 'Wilaya ya Mchinji'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWIMG = CountrySubdivision(
   alpha2: 'MW',
@@ -857,6 +870,7 @@ const countrySubdivisionMWIMG = CountrySubdivision(
     'sw': 'Wilaya ya Mangochi'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWIMH = CountrySubdivision(
   alpha2: 'MW',
@@ -920,6 +934,7 @@ const countrySubdivisionMWIMH = CountrySubdivision(
     'sw': 'Wilaya ya Machinga'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWIMU = CountrySubdivision(
   alpha2: 'MW',
@@ -983,6 +998,7 @@ const countrySubdivisionMWIMU = CountrySubdivision(
     'sw': 'Wilaya ya Mulanje'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWIMW = CountrySubdivision(
   alpha2: 'MW',
@@ -1046,6 +1062,7 @@ const countrySubdivisionMWIMW = CountrySubdivision(
     'sw': 'Wilaya ya Mwanza, Malawi'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWIMZ = CountrySubdivision(
   alpha2: 'MW',
@@ -1113,6 +1130,7 @@ const countrySubdivisionMWIMZ = CountrySubdivision(
     'sw': 'Wilaya ya Mzimba'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWIN = CountrySubdivision(
   alpha2: 'MW',
@@ -1158,6 +1176,7 @@ const countrySubdivisionMWIN = CountrySubdivision(
     'sw': 'Kanda ya Kaskazini, Malawi'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMWINB = CountrySubdivision(
   alpha2: 'MW',
@@ -1222,6 +1241,7 @@ const countrySubdivisionMWINB = CountrySubdivision(
     'sw': 'Wilaya ya Nkhata Bay'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWINE = CountrySubdivision(
   alpha2: 'MW',
@@ -1277,6 +1297,7 @@ const countrySubdivisionMWINE = CountrySubdivision(
     'sw': 'Wilaya ya Neno'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWINI = CountrySubdivision(
   alpha2: 'MW',
@@ -1339,6 +1360,7 @@ const countrySubdivisionMWINI = CountrySubdivision(
     'sw': 'Wilaya ya Ntchisi'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWINK = CountrySubdivision(
   alpha2: 'MW',
@@ -1403,6 +1425,7 @@ const countrySubdivisionMWINK = CountrySubdivision(
     'sw': 'Wilaya ya Nkhotakota'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWINS = CountrySubdivision(
   alpha2: 'MW',
@@ -1465,6 +1488,7 @@ const countrySubdivisionMWINS = CountrySubdivision(
     'sw': 'Wilaya ya Nsanje'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWINU = CountrySubdivision(
   alpha2: 'MW',
@@ -1528,6 +1552,7 @@ const countrySubdivisionMWINU = CountrySubdivision(
     'sw': 'Wilaya ya Ntcheu'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWIPH = CountrySubdivision(
   alpha2: 'MW',
@@ -1591,6 +1616,7 @@ const countrySubdivisionMWIPH = CountrySubdivision(
     'sw': 'Wilaya ya Phalombe'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWIRU = CountrySubdivision(
   alpha2: 'MW',
@@ -1655,6 +1681,7 @@ const countrySubdivisionMWIRU = CountrySubdivision(
     'sw': 'Wilaya ya Rumphi'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWIS = CountrySubdivision(
   alpha2: 'MW',
@@ -1699,6 +1726,7 @@ const countrySubdivisionMWIS = CountrySubdivision(
     'sw': 'Kanda ya Kusini, Malawi'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMWISA = CountrySubdivision(
   alpha2: 'MW',
@@ -1761,6 +1789,7 @@ const countrySubdivisionMWISA = CountrySubdivision(
     'sw': 'Wilaya ya Salima'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWITH = CountrySubdivision(
   alpha2: 'MW',
@@ -1805,6 +1834,7 @@ const countrySubdivisionMWITH = CountrySubdivision(
     'sw': 'Wilaya ya Thyolo'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMWIZO = CountrySubdivision(
   alpha2: 'MW',
@@ -1851,4 +1881,5 @@ const countrySubdivisionMWIZO = CountrySubdivision(
     'sw': 'Wilaya ya Zomba'
   },
   type: 'district',
+  comments: null,
 );

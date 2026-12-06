@@ -67,6 +67,7 @@ const countrySubdivisionNRU01 = CountrySubdivision(
     'hy': 'Այվո'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionNRU02 = CountrySubdivision(
   alpha2: 'NR',
@@ -133,6 +134,7 @@ const countrySubdivisionNRU02 = CountrySubdivision(
     'fa': 'بخش آنابار'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionNRU03 = CountrySubdivision(
   alpha2: 'NR',
@@ -196,6 +198,7 @@ const countrySubdivisionNRU03 = CountrySubdivision(
     'fa': 'بخش آنتان'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionNRU04 = CountrySubdivision(
   alpha2: 'NR',
@@ -259,6 +262,7 @@ const countrySubdivisionNRU04 = CountrySubdivision(
     'fa': 'بخش انیبیر'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionNRU05 = CountrySubdivision(
   alpha2: 'NR',
@@ -322,6 +326,7 @@ const countrySubdivisionNRU05 = CountrySubdivision(
     'fa': 'بخش بایتسی'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionNRU06 = CountrySubdivision(
   alpha2: 'NR',
@@ -388,6 +393,7 @@ const countrySubdivisionNRU06 = CountrySubdivision(
     'fa': 'بخش بوئه'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionNRU07 = CountrySubdivision(
   alpha2: 'NR',
@@ -454,6 +460,7 @@ const countrySubdivisionNRU07 = CountrySubdivision(
     'fa': 'بخش بوادا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionNRU08 = CountrySubdivision(
   alpha2: 'NR',
@@ -523,6 +530,7 @@ const countrySubdivisionNRU08 = CountrySubdivision(
     'ps': 'دنیګومودو'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionNRU09 = CountrySubdivision(
   alpha2: 'NR',
@@ -585,6 +593,7 @@ const countrySubdivisionNRU09 = CountrySubdivision(
     'fa': 'بخش اوا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionNRU10 = CountrySubdivision(
   alpha2: 'NR',
@@ -648,6 +657,7 @@ const countrySubdivisionNRU10 = CountrySubdivision(
     'fa': 'ناحیه ایجوو'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionNRU11 = CountrySubdivision(
   alpha2: 'NR',
@@ -714,6 +724,7 @@ const countrySubdivisionNRU11 = CountrySubdivision(
     'fa': 'بخش مننگ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionNRU12 = CountrySubdivision(
   alpha2: 'NR',
@@ -778,6 +789,7 @@ const countrySubdivisionNRU12 = CountrySubdivision(
     'fa': 'بخش نیبوک'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionNRU13 = CountrySubdivision(
   alpha2: 'NR',
@@ -841,6 +853,7 @@ const countrySubdivisionNRU13 = CountrySubdivision(
     'fa': 'ناحیه اوابو'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionNRU14 = CountrySubdivision(
   alpha2: 'NR',
@@ -927,4 +940,5 @@ const countrySubdivisionNRU14 = CountrySubdivision(
     'is': 'Jaren'
   },
   type: 'district',
+  comments: null,
 );

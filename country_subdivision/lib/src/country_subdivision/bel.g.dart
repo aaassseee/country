@@ -100,6 +100,7 @@ const countrySubdivisionBELBRU = CountrySubdivision(
     'yo_BJ': 'Brussels'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionBELVAN = CountrySubdivision(
   alpha2: 'BE',
@@ -180,6 +181,7 @@ const countrySubdivisionBELVAN = CountrySubdivision(
     'sq': 'Provinca Antwerp'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBELVBR = CountrySubdivision(
   alpha2: 'BE',
@@ -264,6 +266,7 @@ const countrySubdivisionBELVBR = CountrySubdivision(
     'sq': 'Brabanti Flamand'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBELVLG = CountrySubdivision(
   alpha2: 'BE',
@@ -341,6 +344,7 @@ const countrySubdivisionBELVLG = CountrySubdivision(
     'uz': 'Flamand regioni'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionBELVLI = CountrySubdivision(
   alpha2: 'BE',
@@ -420,6 +424,7 @@ const countrySubdivisionBELVLI = CountrySubdivision(
     'sq': 'Limburg (Belgjikë)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBELVOV = CountrySubdivision(
   alpha2: 'BE',
@@ -504,6 +509,7 @@ const countrySubdivisionBELVOV = CountrySubdivision(
     'sq': 'Flandria Lindore'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBELVWV = CountrySubdivision(
   alpha2: 'BE',
@@ -589,6 +595,7 @@ const countrySubdivisionBELVWV = CountrySubdivision(
     'sq': 'Flandria Perëndimore'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBELWAL = CountrySubdivision(
   alpha2: 'BE',
@@ -664,6 +671,7 @@ const countrySubdivisionBELWAL = CountrySubdivision(
     'sq': 'Valonia'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionBELWBR = CountrySubdivision(
   alpha2: 'BE',
@@ -744,6 +752,7 @@ const countrySubdivisionBELWBR = CountrySubdivision(
     'sq': 'Brabanti Valonas'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBELWHT = CountrySubdivision(
   alpha2: 'BE',
@@ -823,6 +832,7 @@ const countrySubdivisionBELWHT = CountrySubdivision(
     'sq': 'Provinca Hainaut'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBELWLG = CountrySubdivision(
   alpha2: 'BE',
@@ -903,6 +913,7 @@ const countrySubdivisionBELWLG = CountrySubdivision(
     'sq': 'Provinca Liège'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBELWLX = CountrySubdivision(
   alpha2: 'BE',
@@ -981,6 +992,7 @@ const countrySubdivisionBELWLX = CountrySubdivision(
     'sq': 'Luksemburg (Belgjikë)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBELWNA = CountrySubdivision(
   alpha2: 'BE',
@@ -1058,4 +1070,5 @@ const countrySubdivisionBELWNA = CountrySubdivision(
     'sq': 'Provinca Namur'
   },
   type: 'province',
+  comments: null,
 );

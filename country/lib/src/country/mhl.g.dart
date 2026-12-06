@@ -67,6 +67,7 @@ const countryMHL = Country(
   eeaMember: false,
   euMember: false,
   esmMember: false,
+  euvatMember: false,
   altCurrency: null,
   g7Member: false,
   g20Member: false,

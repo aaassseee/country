@@ -66,6 +66,7 @@ const countrySubdivisionBTN11 = CountrySubdivision(
     'no': 'Paro'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBTN12 = CountrySubdivision(
   alpha2: 'BT',
@@ -133,6 +134,7 @@ const countrySubdivisionBTN12 = CountrySubdivision(
     'he': 'צ׳וקה'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBTN13 = CountrySubdivision(
   alpha2: 'BT',
@@ -197,6 +199,7 @@ const countrySubdivisionBTN13 = CountrySubdivision(
     'no': 'Haa'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBTN14 = CountrySubdivision(
   alpha2: 'BT',
@@ -262,6 +265,7 @@ const countrySubdivisionBTN14 = CountrySubdivision(
     'mk': 'Самце (џонгхаг)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBTN15 = CountrySubdivision(
   alpha2: 'BT',
@@ -329,6 +333,7 @@ const countrySubdivisionBTN15 = CountrySubdivision(
     'no': 'Thimphu distrikt'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBTN21 = CountrySubdivision(
   alpha2: 'BT',
@@ -375,6 +380,7 @@ const countrySubdivisionBTN21 = CountrySubdivision(
     'id': 'Distrik Tsirang'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBTN22 = CountrySubdivision(
   alpha2: 'BT',
@@ -422,6 +428,7 @@ const countrySubdivisionBTN22 = CountrySubdivision(
     'id': 'Distrik Dagana'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBTN23 = CountrySubdivision(
   alpha2: 'BT',
@@ -488,6 +495,7 @@ const countrySubdivisionBTN23 = CountrySubdivision(
     'he': 'פונקה'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBTN24 = CountrySubdivision(
   alpha2: 'BT',
@@ -558,6 +566,7 @@ const countrySubdivisionBTN24 = CountrySubdivision(
     'fa': 'ناحیه وانگدودودرنگ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBTN31 = CountrySubdivision(
   alpha2: 'BT',
@@ -607,6 +616,7 @@ const countrySubdivisionBTN31 = CountrySubdivision(
     'ml': 'സർപംഗ് ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBTN32 = CountrySubdivision(
   alpha2: 'BT',
@@ -669,6 +679,7 @@ const countrySubdivisionBTN32 = CountrySubdivision(
     'he': 'טונגסה'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBTN33 = CountrySubdivision(
   alpha2: 'BT',
@@ -737,6 +748,7 @@ const countrySubdivisionBTN33 = CountrySubdivision(
     'sl': 'Okraj Bumtang'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBTN34 = CountrySubdivision(
   alpha2: 'BT',
@@ -799,6 +811,7 @@ const countrySubdivisionBTN34 = CountrySubdivision(
     'ml': 'ഴെംഗാങ്'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBTN41 = CountrySubdivision(
   alpha2: 'BT',
@@ -862,6 +875,7 @@ const countrySubdivisionBTN41 = CountrySubdivision(
     'my': 'တြာရှီဂန်ခရိုင်'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBTN42 = CountrySubdivision(
   alpha2: 'BT',
@@ -923,6 +937,7 @@ const countrySubdivisionBTN42 = CountrySubdivision(
     'no': 'Mongar'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBTN43 = CountrySubdivision(
   alpha2: 'BT',
@@ -985,6 +1000,7 @@ const countrySubdivisionBTN43 = CountrySubdivision(
     'ml': 'പെമാഗാറ്റ്ഷെൽ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBTN44 = CountrySubdivision(
   alpha2: 'BT',
@@ -1046,6 +1062,7 @@ const countrySubdivisionBTN44 = CountrySubdivision(
     'no': 'Lhuntse'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBTN45 = CountrySubdivision(
   alpha2: 'BT',
@@ -1108,6 +1125,7 @@ const countrySubdivisionBTN45 = CountrySubdivision(
     'my': 'ဆမ်ဒြပ်ဂျုံခါရ် ခရိုင်'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBTNGA = CountrySubdivision(
   alpha2: 'BT',
@@ -1170,6 +1188,7 @@ const countrySubdivisionBTNGA = CountrySubdivision(
     'no': 'Gasa'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBTNTY = CountrySubdivision(
   alpha2: 'BT',
@@ -1233,4 +1252,5 @@ const countrySubdivisionBTNTY = CountrySubdivision(
     'no': 'Trashiyangtse'
   },
   type: 'district',
+  comments: null,
 );

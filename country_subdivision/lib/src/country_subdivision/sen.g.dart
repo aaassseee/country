@@ -65,6 +65,7 @@ const countrySubdivisionSENDB = CountrySubdivision(
     'sw': 'Mkoa wa Diourbel'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSENDK = CountrySubdivision(
   alpha2: 'SN',
@@ -130,6 +131,7 @@ const countrySubdivisionSENDK = CountrySubdivision(
     'sw': 'Mkoa wa Dakar'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSENFK = CountrySubdivision(
   alpha2: 'SN',
@@ -193,6 +195,7 @@ const countrySubdivisionSENFK = CountrySubdivision(
     'sw': 'Mkoa wa Fatick'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSENKA = CountrySubdivision(
   alpha2: 'SN',
@@ -247,6 +250,7 @@ const countrySubdivisionSENKA = CountrySubdivision(
     'sw': 'Mkoa wa Kaffrine'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSENKD = CountrySubdivision(
   alpha2: 'SN',
@@ -312,6 +316,7 @@ const countrySubdivisionSENKD = CountrySubdivision(
     'sw': 'Mkoa wa Kolda'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSENKE = CountrySubdivision(
   alpha2: 'SN',
@@ -366,6 +371,7 @@ const countrySubdivisionSENKE = CountrySubdivision(
     'sw': 'Mkoa wa Kedougou'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSENKL = CountrySubdivision(
   alpha2: 'SN',
@@ -427,6 +433,7 @@ const countrySubdivisionSENKL = CountrySubdivision(
     'sw': 'Mkoa wa Kaolack'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSENLG = CountrySubdivision(
   alpha2: 'SN',
@@ -492,6 +499,7 @@ const countrySubdivisionSENLG = CountrySubdivision(
     'sw': 'Mkoa wa Louga'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSENMT = CountrySubdivision(
   alpha2: 'SN',
@@ -553,6 +561,7 @@ const countrySubdivisionSENMT = CountrySubdivision(
     'sw': 'Mkoa wa Matam'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSENSE = CountrySubdivision(
   alpha2: 'SN',
@@ -610,6 +619,7 @@ const countrySubdivisionSENSE = CountrySubdivision(
     'sw': 'Mkoa wa Sedhiou'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSENSL = CountrySubdivision(
   alpha2: 'SN',
@@ -675,6 +685,7 @@ const countrySubdivisionSENSL = CountrySubdivision(
     'sw': 'Mkoa wa Saint-Louis'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSENTC = CountrySubdivision(
   alpha2: 'SN',
@@ -738,6 +749,7 @@ const countrySubdivisionSENTC = CountrySubdivision(
     'sw': 'Mkoa wa Tambacounda'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSENTH = CountrySubdivision(
   alpha2: 'SN',
@@ -801,6 +813,7 @@ const countrySubdivisionSENTH = CountrySubdivision(
     'sw': 'Mkoa wa Thies'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSENZG = CountrySubdivision(
   alpha2: 'SN',
@@ -863,4 +876,5 @@ const countrySubdivisionSENZG = CountrySubdivision(
     'sw': 'Mkoa wa Ziguinchor'
   },
   type: 'region',
+  comments: null,
 );

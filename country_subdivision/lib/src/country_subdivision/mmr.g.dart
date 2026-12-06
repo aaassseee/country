@@ -64,6 +64,7 @@ const countrySubdivisionMMR01 = CountrySubdivision(
     'ky': 'Сикайн (оодан)'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMMR02 = CountrySubdivision(
   alpha2: 'MM',
@@ -126,6 +127,7 @@ const countrySubdivisionMMR02 = CountrySubdivision(
     'km': 'តំបន់បាហ្គោ'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMMR03 = CountrySubdivision(
   alpha2: 'MM',
@@ -189,6 +191,7 @@ const countrySubdivisionMMR03 = CountrySubdivision(
     'ky': 'Магуэ (оодан)'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMMR04 = CountrySubdivision(
   alpha2: 'MM',
@@ -256,6 +259,7 @@ const countrySubdivisionMMR04 = CountrySubdivision(
     'ro': 'Regiunea Mandalay'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMMR05 = CountrySubdivision(
   alpha2: 'MM',
@@ -320,6 +324,7 @@ const countrySubdivisionMMR05 = CountrySubdivision(
     'ky': 'Танинтайи'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMMR06 = CountrySubdivision(
   alpha2: 'MM',
@@ -389,6 +394,7 @@ const countrySubdivisionMMR06 = CountrySubdivision(
     'km': 'តំបន់យ៉ាំងហ្គូន'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMMR07 = CountrySubdivision(
   alpha2: 'MM',
@@ -459,6 +465,7 @@ const countrySubdivisionMMR07 = CountrySubdivision(
     'my': 'ဧရာဝတီတိုင်း'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMMR11 = CountrySubdivision(
   alpha2: 'MM',
@@ -532,6 +539,7 @@ const countrySubdivisionMMR11 = CountrySubdivision(
     'ky': 'Качин (штат)'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMMR12 = CountrySubdivision(
   alpha2: 'MM',
@@ -601,6 +609,7 @@ const countrySubdivisionMMR12 = CountrySubdivision(
     'ro': 'Statul Kayah'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMMR13 = CountrySubdivision(
   alpha2: 'MM',
@@ -668,6 +677,7 @@ const countrySubdivisionMMR13 = CountrySubdivision(
     'ro': 'Statul Kayin'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMMR14 = CountrySubdivision(
   alpha2: 'MM',
@@ -737,6 +747,7 @@ const countrySubdivisionMMR14 = CountrySubdivision(
     'my': 'ချင်းပြည်နယ်'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMMR15 = CountrySubdivision(
   alpha2: 'MM',
@@ -806,6 +817,7 @@ const countrySubdivisionMMR15 = CountrySubdivision(
     'ky': 'Мон (штат)'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMMR16 = CountrySubdivision(
   alpha2: 'MM',
@@ -874,6 +886,7 @@ const countrySubdivisionMMR16 = CountrySubdivision(
     'ky': 'Ракхайн'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMMR17 = CountrySubdivision(
   alpha2: 'MM',
@@ -947,6 +960,7 @@ const countrySubdivisionMMR17 = CountrySubdivision(
     'pa': 'ਸ਼ਾਨ ਰਾਜ'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionMMR18 = CountrySubdivision(
   alpha2: 'MM',
@@ -981,4 +995,5 @@ const countrySubdivisionMMR18 = CountrySubdivision(
     'mr': 'नेप्यिडॉ केंद्रशासित प्रदेश'
   },
   type: 'union_territory',
+  comments: null,
 );

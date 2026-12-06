@@ -49,6 +49,7 @@ const countrySubdivisionOMNBJ = CountrySubdivision(
     'no': 'Sør-Al Batinah'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionOMNBS = CountrySubdivision(
   alpha2: 'OM',
@@ -82,6 +83,7 @@ const countrySubdivisionOMNBS = CountrySubdivision(
     'th': 'เขตผู้ว่าราชการอัลบาฏินะฮ์เหนือ'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionOMNBU = CountrySubdivision(
   alpha2: 'OM',
@@ -137,6 +139,7 @@ const countrySubdivisionOMNBU = CountrySubdivision(
     'ca': 'Al-Buraymī'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionOMNDA = CountrySubdivision(
   alpha2: 'OM',
@@ -197,6 +200,7 @@ const countrySubdivisionOMNDA = CountrySubdivision(
     'so': 'Ad Dakhiliyah Governorate'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionOMNMA = CountrySubdivision(
   alpha2: 'OM',
@@ -259,6 +263,7 @@ const countrySubdivisionOMNMA = CountrySubdivision(
     'be': 'Маскат'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionOMNMU = CountrySubdivision(
   alpha2: 'OM',
@@ -328,6 +333,7 @@ const countrySubdivisionOMNMU = CountrySubdivision(
     'he': 'מוסנדם'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionOMNSJ = CountrySubdivision(
   alpha2: 'OM',
@@ -381,6 +387,7 @@ const countrySubdivisionOMNSJ = CountrySubdivision(
     'ca': 'Governació d’Ash Sharqiyah Sud'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionOMNSS = CountrySubdivision(
   alpha2: 'OM',
@@ -432,6 +439,7 @@ const countrySubdivisionOMNSS = CountrySubdivision(
     'no': 'Nord-Ash Sharqiyah'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionOMNWU = CountrySubdivision(
   alpha2: 'OM',
@@ -491,6 +499,7 @@ const countrySubdivisionOMNWU = CountrySubdivision(
     'no': 'Al Wusta'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionOMNZA = CountrySubdivision(
   alpha2: 'OM',
@@ -551,6 +560,7 @@ const countrySubdivisionOMNZA = CountrySubdivision(
     'no': 'Ad Dhahirah'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionOMNZU = CountrySubdivision(
   alpha2: 'OM',
@@ -606,4 +616,5 @@ const countrySubdivisionOMNZU = CountrySubdivision(
     'no': 'Dhofar'
   },
   type: 'governorate',
+  comments: null,
 );

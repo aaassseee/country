@@ -63,6 +63,7 @@ const countrySubdivisionJORAJ = CountrySubdivision(
     'cy': 'Ardal Lywodraethol Ajlwn'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionJORAM = CountrySubdivision(
   alpha2: 'JO',
@@ -125,6 +126,7 @@ const countrySubdivisionJORAM = CountrySubdivision(
     'sd': 'امان گورنري'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionJORAQ = CountrySubdivision(
   alpha2: 'JO',
@@ -185,6 +187,7 @@ const countrySubdivisionJORAQ = CountrySubdivision(
     'ga': 'Gobharnóireacht Aqaba'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionJORAT = CountrySubdivision(
   alpha2: 'JO',
@@ -243,6 +246,7 @@ const countrySubdivisionJORAT = CountrySubdivision(
     'no': 'Tafilah Governorate'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionJORAZ = CountrySubdivision(
   alpha2: 'JO',
@@ -306,6 +310,7 @@ const countrySubdivisionJORAZ = CountrySubdivision(
     'hy': 'Զարքայի մարզ'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionJORBA = CountrySubdivision(
   alpha2: 'JO',
@@ -367,6 +372,7 @@ const countrySubdivisionJORBA = CountrySubdivision(
     'no': 'Balqa'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionJORIR = CountrySubdivision(
   alpha2: 'JO',
@@ -429,6 +435,7 @@ const countrySubdivisionJORIR = CountrySubdivision(
     'cy': 'Ardal Lywodraethol Irbid'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionJORJA = CountrySubdivision(
   alpha2: 'JO',
@@ -489,6 +496,7 @@ const countrySubdivisionJORJA = CountrySubdivision(
     'no': 'Jerash'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionJORKA = CountrySubdivision(
   alpha2: 'JO',
@@ -550,6 +558,7 @@ const countrySubdivisionJORKA = CountrySubdivision(
     'hy': 'Քարաքի մարզ'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionJORMA = CountrySubdivision(
   alpha2: 'JO',
@@ -611,6 +620,7 @@ const countrySubdivisionJORMA = CountrySubdivision(
     'cs': 'Mafrak (guvernorát)'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionJORMD = CountrySubdivision(
   alpha2: 'JO',
@@ -671,6 +681,7 @@ const countrySubdivisionJORMD = CountrySubdivision(
     'cy': 'Ardal Lywodraethol Madaba'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionJORMN = CountrySubdivision(
   alpha2: 'JO',
@@ -731,4 +742,5 @@ const countrySubdivisionJORMN = CountrySubdivision(
     'cy': 'Ardal Lywodraethol Ma’an'
   },
   type: 'governorate',
+  comments: null,
 );

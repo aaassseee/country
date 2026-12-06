@@ -75,6 +75,7 @@ const countrySubdivisionHRV01 = CountrySubdivision(
     'cy': 'Sir Zagreb'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHRV02 = CountrySubdivision(
   alpha2: 'HR',
@@ -149,6 +150,7 @@ const countrySubdivisionHRV02 = CountrySubdivision(
     'ga': 'Contae Krapina-Zagorje'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHRV03 = CountrySubdivision(
   alpha2: 'HR',
@@ -224,6 +226,7 @@ const countrySubdivisionHRV03 = CountrySubdivision(
     'ga': 'Contae Sisak-Moslavina'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHRV04 = CountrySubdivision(
   alpha2: 'HR',
@@ -301,6 +304,7 @@ const countrySubdivisionHRV04 = CountrySubdivision(
     'he': 'מחוז קרלובץ'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHRV05 = CountrySubdivision(
   alpha2: 'HR',
@@ -376,6 +380,7 @@ const countrySubdivisionHRV05 = CountrySubdivision(
     'cy': 'Sir Varaždin'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHRV06 = CountrySubdivision(
   alpha2: 'HR',
@@ -450,6 +455,7 @@ const countrySubdivisionHRV06 = CountrySubdivision(
     'ga': 'Contae Koprivnica-Križevci'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHRV07 = CountrySubdivision(
   alpha2: 'HR',
@@ -526,6 +532,7 @@ const countrySubdivisionHRV07 = CountrySubdivision(
     'ga': 'Contae Bjelovar-Bilogora'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHRV08 = CountrySubdivision(
   alpha2: 'HR',
@@ -603,6 +610,7 @@ const countrySubdivisionHRV08 = CountrySubdivision(
     'ga': 'Contae Primorje-Gorski Kotar'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHRV09 = CountrySubdivision(
   alpha2: 'HR',
@@ -680,6 +688,7 @@ const countrySubdivisionHRV09 = CountrySubdivision(
     'ga': 'Contae Lika-Senj'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHRV10 = CountrySubdivision(
   alpha2: 'HR',
@@ -755,6 +764,7 @@ const countrySubdivisionHRV10 = CountrySubdivision(
     'ga': 'Contae Virovitica-Podravina'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHRV11 = CountrySubdivision(
   alpha2: 'HR',
@@ -829,6 +839,7 @@ const countrySubdivisionHRV11 = CountrySubdivision(
     'ga': 'Contae Požega-Slavonia'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHRV12 = CountrySubdivision(
   alpha2: 'HR',
@@ -906,6 +917,7 @@ const countrySubdivisionHRV12 = CountrySubdivision(
     'he': 'ברוד-פוזבינה'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHRV13 = CountrySubdivision(
   alpha2: 'HR',
@@ -986,6 +998,7 @@ const countrySubdivisionHRV13 = CountrySubdivision(
     'ga': 'Contae Zadar'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHRV14 = CountrySubdivision(
   alpha2: 'HR',
@@ -1061,6 +1074,7 @@ const countrySubdivisionHRV14 = CountrySubdivision(
     'ga': 'Contae Osijek-Baranja'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHRV15 = CountrySubdivision(
   alpha2: 'HR',
@@ -1138,6 +1152,7 @@ const countrySubdivisionHRV15 = CountrySubdivision(
     'he': 'מחוז שיבניק-קנין'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHRV16 = CountrySubdivision(
   alpha2: 'HR',
@@ -1213,6 +1228,7 @@ const countrySubdivisionHRV16 = CountrySubdivision(
     'ga': 'Contae Vukovar-Syrmia'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHRV17 = CountrySubdivision(
   alpha2: 'HR',
@@ -1289,6 +1305,7 @@ const countrySubdivisionHRV17 = CountrySubdivision(
     'ga': 'Contae Split-Dalmatia'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHRV18 = CountrySubdivision(
   alpha2: 'HR',
@@ -1366,6 +1383,7 @@ const countrySubdivisionHRV18 = CountrySubdivision(
     'ga': 'Contae Istria'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHRV19 = CountrySubdivision(
   alpha2: 'HR',
@@ -1444,6 +1462,7 @@ const countrySubdivisionHRV19 = CountrySubdivision(
     'ga': 'Contae Dubrovnik-Neretva'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHRV20 = CountrySubdivision(
   alpha2: 'HR',
@@ -1519,6 +1538,7 @@ const countrySubdivisionHRV20 = CountrySubdivision(
     'hy': 'Մեջիմուրսկա'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionHRV21 = CountrySubdivision(
   alpha2: 'HR',
@@ -1620,4 +1640,5 @@ const countrySubdivisionHRV21 = CountrySubdivision(
     'sd': 'زغرب'
   },
   type: 'city',
+  comments: null,
 );

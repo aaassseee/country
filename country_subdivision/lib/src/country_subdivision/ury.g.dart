@@ -67,6 +67,7 @@ const countrySubdivisionURYAR = CountrySubdivision(
     'ro': 'Departamentul Artigas'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionURYCA = CountrySubdivision(
   alpha2: 'UY',
@@ -134,6 +135,7 @@ const countrySubdivisionURYCA = CountrySubdivision(
     'ro': 'Departamentul Canelones'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionURYCL = CountrySubdivision(
   alpha2: 'UY',
@@ -200,6 +202,7 @@ const countrySubdivisionURYCL = CountrySubdivision(
     'no': 'Cerro Largo'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionURYCO = CountrySubdivision(
   alpha2: 'UY',
@@ -268,6 +271,7 @@ const countrySubdivisionURYCO = CountrySubdivision(
     'ro': 'Departmentul Colonia'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionURYDU = CountrySubdivision(
   alpha2: 'UY',
@@ -335,6 +339,7 @@ const countrySubdivisionURYDU = CountrySubdivision(
     'ro': 'Departamentul Durazno'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionURYFD = CountrySubdivision(
   alpha2: 'UY',
@@ -401,6 +406,7 @@ const countrySubdivisionURYFD = CountrySubdivision(
     'ro': 'Departamentul Florida'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionURYFS = CountrySubdivision(
   alpha2: 'UY',
@@ -467,6 +473,7 @@ const countrySubdivisionURYFS = CountrySubdivision(
     'ro': 'Departamentul Flores'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionURYLA = CountrySubdivision(
   alpha2: 'UY',
@@ -533,6 +540,7 @@ const countrySubdivisionURYLA = CountrySubdivision(
     'ro': 'Departamentul Lavalleja'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionURYMA = CountrySubdivision(
   alpha2: 'UY',
@@ -599,6 +607,7 @@ const countrySubdivisionURYMA = CountrySubdivision(
     'ro': 'Departamentul Maldonado'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionURYMO = CountrySubdivision(
   alpha2: 'UY',
@@ -698,6 +707,7 @@ const countrySubdivisionURYMO = CountrySubdivision(
     'ps': 'مونټي ویډو'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionURYPA = CountrySubdivision(
   alpha2: 'UY',
@@ -764,6 +774,7 @@ const countrySubdivisionURYPA = CountrySubdivision(
     'ro': 'Departamentul Paysandú'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionURYRN = CountrySubdivision(
   alpha2: 'UY',
@@ -831,6 +842,7 @@ const countrySubdivisionURYRN = CountrySubdivision(
     'ro': 'Departamentul Río Negro'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionURYRO = CountrySubdivision(
   alpha2: 'UY',
@@ -896,6 +908,7 @@ const countrySubdivisionURYRO = CountrySubdivision(
     'ro': 'Departamentul Rocha'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionURYRV = CountrySubdivision(
   alpha2: 'UY',
@@ -962,6 +975,7 @@ const countrySubdivisionURYRV = CountrySubdivision(
     'ro': 'Departamentul Rivera'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionURYSA = CountrySubdivision(
   alpha2: 'UY',
@@ -1030,6 +1044,7 @@ const countrySubdivisionURYSA = CountrySubdivision(
     'ro': 'Departamentul Salto'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionURYSJ = CountrySubdivision(
   alpha2: 'UY',
@@ -1097,6 +1112,7 @@ const countrySubdivisionURYSJ = CountrySubdivision(
     'ro': 'Departamentul San José'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionURYSO = CountrySubdivision(
   alpha2: 'UY',
@@ -1162,6 +1178,7 @@ const countrySubdivisionURYSO = CountrySubdivision(
     'ro': 'Departamentul Soriano'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionURYTA = CountrySubdivision(
   alpha2: 'UY',
@@ -1229,6 +1246,7 @@ const countrySubdivisionURYTA = CountrySubdivision(
     'ro': 'Departamentul Tacuarembó'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionURYTT = CountrySubdivision(
   alpha2: 'UY',
@@ -1296,4 +1314,5 @@ const countrySubdivisionURYTT = CountrySubdivision(
     'ro': 'Departamentul Treinta y Tres'
   },
   type: 'department',
+  comments: null,
 );

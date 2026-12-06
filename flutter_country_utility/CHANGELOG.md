@@ -1,3 +1,8 @@
+## 6.1.0
+
+* update dependencies
+* exclude build output from analysis
+
 ## 6.0.0
 
 ### Breaking

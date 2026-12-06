@@ -63,6 +63,7 @@ const countrySubdivisionLBRBG = CountrySubdivision(
     'uz': 'Bong okrugi'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionLBRBM = CountrySubdivision(
   alpha2: 'LR',
@@ -129,6 +130,7 @@ const countrySubdivisionLBRBM = CountrySubdivision(
     'uz': 'Bomi okrugi'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionLBRCM = CountrySubdivision(
   alpha2: 'LR',
@@ -190,6 +192,7 @@ const countrySubdivisionLBRCM = CountrySubdivision(
     'no': 'Grand Cape Mount'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionLBRGB = CountrySubdivision(
   alpha2: 'LR',
@@ -251,6 +254,7 @@ const countrySubdivisionLBRGB = CountrySubdivision(
     'no': 'Grand Bassa'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionLBRGG = CountrySubdivision(
   alpha2: 'LR',
@@ -312,6 +316,7 @@ const countrySubdivisionLBRGG = CountrySubdivision(
     'no': 'Grand Gedeh'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionLBRGK = CountrySubdivision(
   alpha2: 'LR',
@@ -374,6 +379,7 @@ const countrySubdivisionLBRGK = CountrySubdivision(
     'cy': 'Sir Grand Kru'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionLBRGP = CountrySubdivision(
   alpha2: 'LR',
@@ -430,6 +436,7 @@ const countrySubdivisionLBRGP = CountrySubdivision(
     'cy': 'Sir Gbarpolu'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionLBRLO = CountrySubdivision(
   alpha2: 'LR',
@@ -493,6 +500,7 @@ const countrySubdivisionLBRLO = CountrySubdivision(
     'uz': 'Lofa okrugi'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionLBRMG = CountrySubdivision(
   alpha2: 'LR',
@@ -555,6 +563,7 @@ const countrySubdivisionLBRMG = CountrySubdivision(
     'cy': 'Sir Margibi'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionLBRMO = CountrySubdivision(
   alpha2: 'LR',
@@ -618,6 +627,7 @@ const countrySubdivisionLBRMO = CountrySubdivision(
     'so': 'Montserrado County'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionLBRMY = CountrySubdivision(
   alpha2: 'LR',
@@ -681,6 +691,7 @@ const countrySubdivisionLBRMY = CountrySubdivision(
     'uz': 'Maryland okrugi'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionLBRNI = CountrySubdivision(
   alpha2: 'LR',
@@ -743,6 +754,7 @@ const countrySubdivisionLBRNI = CountrySubdivision(
     'uz': 'Nimba okrugi'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionLBRRG = CountrySubdivision(
   alpha2: 'LR',
@@ -799,6 +811,7 @@ const countrySubdivisionLBRRG = CountrySubdivision(
     'uz': 'River Gee okrugi'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionLBRRI = CountrySubdivision(
   alpha2: 'LR',
@@ -859,6 +872,7 @@ const countrySubdivisionLBRRI = CountrySubdivision(
     'no': 'Rivercess'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionLBRSI = CountrySubdivision(
   alpha2: 'LR',
@@ -921,6 +935,7 @@ const countrySubdivisionLBRSI = CountrySubdivision(
     'cy': 'Sir Sinoe'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionLBRX1 = CountrySubdivision(
   alpha2: 'LR',
@@ -937,6 +952,7 @@ const countrySubdivisionLBRX1 = CountrySubdivision(
           latitude: 6.829072, longitude: -10.9533111)),
   translations: {'en': 'Gbarpolu'},
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionLBRX2 = CountrySubdivision(
   alpha2: 'LR',
@@ -953,4 +969,5 @@ const countrySubdivisionLBRX2 = CountrySubdivision(
           latitude: 4.8041949, longitude: -8.328244999999999)),
   translations: {'en': 'River Gee'},
   type: 'county',
+  comments: null,
 );

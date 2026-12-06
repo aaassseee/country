@@ -75,6 +75,7 @@ const countrySubdivisionARGA = CountrySubdivision(
     'yue_Hans': '萨他省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionARGB = CountrySubdivision(
   alpha2: 'AR',
@@ -156,6 +157,7 @@ const countrySubdivisionARGB = CountrySubdivision(
     'az': 'Buenos-Ayres əyaləti'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionARGC = CountrySubdivision(
   alpha2: 'AR',
@@ -259,6 +261,7 @@ const countrySubdivisionARGC = CountrySubdivision(
     'yo_BJ': 'Buenos Aires'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionARGD = CountrySubdivision(
   alpha2: 'AR',
@@ -336,6 +339,7 @@ const countrySubdivisionARGD = CountrySubdivision(
     'yue_Hans': '圣路易斯省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionARGE = CountrySubdivision(
   alpha2: 'AR',
@@ -414,6 +418,7 @@ const countrySubdivisionARGE = CountrySubdivision(
     'yue_Hans': '恩特里利奥斯省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionARGF = CountrySubdivision(
   alpha2: 'AR',
@@ -490,6 +495,7 @@ const countrySubdivisionARGF = CountrySubdivision(
     'yue_Hans': '拉里奥哈省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionARGG = CountrySubdivision(
   alpha2: 'AR',
@@ -564,6 +570,7 @@ const countrySubdivisionARGG = CountrySubdivision(
     'yue_Hans': '圣地牙哥－德艾斯特罗省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionARGH = CountrySubdivision(
   alpha2: 'AR',
@@ -643,6 +650,7 @@ const countrySubdivisionARGH = CountrySubdivision(
     'no': 'Chaco'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionARGJ = CountrySubdivision(
   alpha2: 'AR',
@@ -719,6 +727,7 @@ const countrySubdivisionARGJ = CountrySubdivision(
     'yue_Hans': '圣环省 (阿根廷)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionARGK = CountrySubdivision(
   alpha2: 'AR',
@@ -797,6 +806,7 @@ const countrySubdivisionARGK = CountrySubdivision(
     'no': 'Catamarca'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionARGL = CountrySubdivision(
   alpha2: 'AR',
@@ -871,6 +881,7 @@ const countrySubdivisionARGL = CountrySubdivision(
     'yue_Hans': '拉班帕省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionARGM = CountrySubdivision(
   alpha2: 'AR',
@@ -950,6 +961,7 @@ const countrySubdivisionARGM = CountrySubdivision(
     'hy': 'Մենդոսա'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionARGN = CountrySubdivision(
   alpha2: 'AR',
@@ -1026,6 +1038,7 @@ const countrySubdivisionARGN = CountrySubdivision(
     'yue_Hans': '美斯奥尼斯省 (阿根廷)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionARGP = CountrySubdivision(
   alpha2: 'AR',
@@ -1101,6 +1114,7 @@ const countrySubdivisionARGP = CountrySubdivision(
     'yue_Hans': '福尔摩沙省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionARGQ = CountrySubdivision(
   alpha2: 'AR',
@@ -1178,6 +1192,7 @@ const countrySubdivisionARGQ = CountrySubdivision(
     'no': 'Neuquén'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionARGR = CountrySubdivision(
   alpha2: 'AR',
@@ -1254,6 +1269,7 @@ const countrySubdivisionARGR = CountrySubdivision(
     'yue_Hans': '尼格路河省 (阿根廷)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionARGS = CountrySubdivision(
   alpha2: 'AR',
@@ -1331,6 +1347,7 @@ const countrySubdivisionARGS = CountrySubdivision(
     'yue_Hans': '圣大非省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionARGT = CountrySubdivision(
   alpha2: 'AR',
@@ -1407,6 +1424,7 @@ const countrySubdivisionARGT = CountrySubdivision(
     'yue_Hans': '图古曼省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionARGU = CountrySubdivision(
   alpha2: 'AR',
@@ -1487,6 +1505,7 @@ const countrySubdivisionARGU = CountrySubdivision(
     'et': 'Chubuti provints'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionARGV = CountrySubdivision(
   alpha2: 'AR',
@@ -1565,6 +1584,7 @@ const countrySubdivisionARGV = CountrySubdivision(
     'yue_Hans': '火地省 (阿根廷)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionARGW = CountrySubdivision(
   alpha2: 'AR',
@@ -1640,6 +1660,7 @@ const countrySubdivisionARGW = CountrySubdivision(
     'yue_Hans': '高连特斯省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionARGX = CountrySubdivision(
   alpha2: 'AR',
@@ -1719,6 +1740,7 @@ const countrySubdivisionARGX = CountrySubdivision(
     'sl': 'Córdoba'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionARGY = CountrySubdivision(
   alpha2: 'AR',
@@ -1798,6 +1820,7 @@ const countrySubdivisionARGY = CountrySubdivision(
     'yue_Hans': '胡胡伊省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionARGZ = CountrySubdivision(
   alpha2: 'AR',
@@ -1876,4 +1899,5 @@ const countrySubdivisionARGZ = CountrySubdivision(
     'no': 'Santa Cruz'
   },
   type: 'province',
+  comments: null,
 );

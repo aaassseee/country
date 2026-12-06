@@ -19,6 +19,7 @@ const countrySubdivisionFIN01 = CountrySubdivision(
     'ja': 'オーランド諸島'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionFIN02 = CountrySubdivision(
   alpha2: 'FI',
@@ -85,6 +86,7 @@ const countrySubdivisionFIN02 = CountrySubdivision(
     'bs': 'Južna Karelija'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionFIN03 = CountrySubdivision(
   alpha2: 'FI',
@@ -152,6 +154,7 @@ const countrySubdivisionFIN03 = CountrySubdivision(
     'he': 'אוסטרובוטניה הדרומית'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionFIN04 = CountrySubdivision(
   alpha2: 'FI',
@@ -219,6 +222,7 @@ const countrySubdivisionFIN04 = CountrySubdivision(
     'he': 'סאבו הדרומית'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionFIN05 = CountrySubdivision(
   alpha2: 'FI',
@@ -287,6 +291,7 @@ const countrySubdivisionFIN05 = CountrySubdivision(
     'bs': 'Kainuu'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionFIN06 = CountrySubdivision(
   alpha2: 'FI',
@@ -353,6 +358,7 @@ const countrySubdivisionFIN06 = CountrySubdivision(
     'hy': 'Կանտա-Խյամե'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionFIN07 = CountrySubdivision(
   alpha2: 'FI',
@@ -418,6 +424,7 @@ const countrySubdivisionFIN07 = CountrySubdivision(
     'ga': 'Lár na hOstrabóitne'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionFIN08 = CountrySubdivision(
   alpha2: 'FI',
@@ -486,6 +493,7 @@ const countrySubdivisionFIN08 = CountrySubdivision(
     'is': 'Mið-Finnland'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionFIN09 = CountrySubdivision(
   alpha2: 'FI',
@@ -553,6 +561,7 @@ const countrySubdivisionFIN09 = CountrySubdivision(
     'hy': 'Կյումենլաակսո'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionFIN10 = CountrySubdivision(
   alpha2: 'FI',
@@ -620,6 +629,7 @@ const countrySubdivisionFIN10 = CountrySubdivision(
     'is': 'Lappland'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionFIN11 = CountrySubdivision(
   alpha2: 'FI',
@@ -688,6 +698,7 @@ const countrySubdivisionFIN11 = CountrySubdivision(
     'he': 'פירקאנמה'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionFIN12 = CountrySubdivision(
   alpha2: 'FI',
@@ -740,6 +751,7 @@ const countrySubdivisionFIN12 = CountrySubdivision(
     'ga': 'An Ostrabóitne'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionFIN13 = CountrySubdivision(
   alpha2: 'FI',
@@ -808,6 +820,7 @@ const countrySubdivisionFIN13 = CountrySubdivision(
     'ga': 'An Chairéil Thuaidh'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionFIN14 = CountrySubdivision(
   alpha2: 'FI',
@@ -878,6 +891,7 @@ const countrySubdivisionFIN14 = CountrySubdivision(
     'is': 'Norður-Austurbotn'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionFIN15 = CountrySubdivision(
   alpha2: 'FI',
@@ -946,6 +960,7 @@ const countrySubdivisionFIN15 = CountrySubdivision(
     'ga': 'An tSabhóin Thuaidh'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionFIN16 = CountrySubdivision(
   alpha2: 'FI',
@@ -1011,6 +1026,7 @@ const countrySubdivisionFIN16 = CountrySubdivision(
     'bs': 'Päijänne Tavastija'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionFIN17 = CountrySubdivision(
   alpha2: 'FI',
@@ -1081,6 +1097,7 @@ const countrySubdivisionFIN17 = CountrySubdivision(
     'is': 'Satakunta'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionFIN18 = CountrySubdivision(
   alpha2: 'FI',
@@ -1155,6 +1172,7 @@ const countrySubdivisionFIN18 = CountrySubdivision(
     'sl': 'Uusimaa'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionFIN19 = CountrySubdivision(
   alpha2: 'FI',
@@ -1224,4 +1242,5 @@ const countrySubdivisionFIN19 = CountrySubdivision(
     'mk': 'Југозападна Финска'
   },
   type: 'region',
+  comments: null,
 );

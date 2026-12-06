@@ -51,6 +51,7 @@ const countrySubdivisionTUN11 = CountrySubdivision(
     'zu': 'Tunis Governorate'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionTUN12 = CountrySubdivision(
   alpha2: 'TN',
@@ -106,6 +107,7 @@ const countrySubdivisionTUN12 = CountrySubdivision(
     'th': 'เขตผู้ว่าการอัรยานะฮ์'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionTUN13 = CountrySubdivision(
   alpha2: 'TN',
@@ -171,6 +173,7 @@ const countrySubdivisionTUN13 = CountrySubdivision(
     'he': 'בן ערוס'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionTUN14 = CountrySubdivision(
   alpha2: 'TN',
@@ -233,6 +236,7 @@ const countrySubdivisionTUN14 = CountrySubdivision(
     'no': 'Manouba'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionTUN21 = CountrySubdivision(
   alpha2: 'TN',
@@ -295,6 +299,7 @@ const countrySubdivisionTUN21 = CountrySubdivision(
     'no': 'Nabeul'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionTUN22 = CountrySubdivision(
   alpha2: 'TN',
@@ -356,6 +361,7 @@ const countrySubdivisionTUN22 = CountrySubdivision(
     'no': 'Zaghouan (guvernement)'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionTUN23 = CountrySubdivision(
   alpha2: 'TN',
@@ -421,6 +427,7 @@ const countrySubdivisionTUN23 = CountrySubdivision(
     'he': 'בנזרט (מחוז)'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionTUN31 = CountrySubdivision(
   alpha2: 'TN',
@@ -475,6 +482,7 @@ const countrySubdivisionTUN31 = CountrySubdivision(
     'th': 'เขตผู้ว่าการบาญะฮ์'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionTUN32 = CountrySubdivision(
   alpha2: 'TN',
@@ -538,6 +546,7 @@ const countrySubdivisionTUN32 = CountrySubdivision(
     'he': 'מחוז ג׳נדובה'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionTUN33 = CountrySubdivision(
   alpha2: 'TN',
@@ -601,6 +610,7 @@ const countrySubdivisionTUN33 = CountrySubdivision(
     'he': 'מחוז כף'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionTUN34 = CountrySubdivision(
   alpha2: 'TN',
@@ -662,6 +672,7 @@ const countrySubdivisionTUN34 = CountrySubdivision(
     'no': 'Siliana'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionTUN41 = CountrySubdivision(
   alpha2: 'TN',
@@ -712,6 +723,7 @@ const countrySubdivisionTUN41 = CountrySubdivision(
     'uz': 'Qayravon viloyati'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionTUN42 = CountrySubdivision(
   alpha2: 'TN',
@@ -775,6 +787,7 @@ const countrySubdivisionTUN42 = CountrySubdivision(
     'he': 'קסרין'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionTUN43 = CountrySubdivision(
   alpha2: 'TN',
@@ -838,6 +851,7 @@ const countrySubdivisionTUN43 = CountrySubdivision(
     'he': 'מחוז סידי בוזיד'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionTUN51 = CountrySubdivision(
   alpha2: 'TN',
@@ -900,6 +914,7 @@ const countrySubdivisionTUN51 = CountrySubdivision(
     'no': 'Sousse'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionTUN52 = CountrySubdivision(
   alpha2: 'TN',
@@ -965,6 +980,7 @@ const countrySubdivisionTUN52 = CountrySubdivision(
     'sq': 'Monastir'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionTUN53 = CountrySubdivision(
   alpha2: 'TN',
@@ -1028,6 +1044,7 @@ const countrySubdivisionTUN53 = CountrySubdivision(
     'he': 'מהדיה'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionTUN61 = CountrySubdivision(
   alpha2: 'TN',
@@ -1092,6 +1109,7 @@ const countrySubdivisionTUN61 = CountrySubdivision(
     'no': 'Sfax'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionTUN71 = CountrySubdivision(
   alpha2: 'TN',
@@ -1156,6 +1174,7 @@ const countrySubdivisionTUN71 = CountrySubdivision(
     'he': 'גפסה'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionTUN72 = CountrySubdivision(
   alpha2: 'TN',
@@ -1218,6 +1237,7 @@ const countrySubdivisionTUN72 = CountrySubdivision(
     'he': 'טוזור'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionTUN73 = CountrySubdivision(
   alpha2: 'TN',
@@ -1281,6 +1301,7 @@ const countrySubdivisionTUN73 = CountrySubdivision(
     'he': 'קבילי'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionTUN81 = CountrySubdivision(
   alpha2: 'TN',
@@ -1345,6 +1366,7 @@ const countrySubdivisionTUN81 = CountrySubdivision(
     'he': 'גאבס'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionTUN82 = CountrySubdivision(
   alpha2: 'TN',
@@ -1408,6 +1430,7 @@ const countrySubdivisionTUN82 = CountrySubdivision(
     'he': 'מחוז מדנין'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionTUN83 = CountrySubdivision(
   alpha2: 'TN',
@@ -1469,4 +1492,5 @@ const countrySubdivisionTUN83 = CountrySubdivision(
     'no': 'Tataouine'
   },
   type: 'governorate',
+  comments: null,
 );

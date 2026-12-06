@@ -74,6 +74,7 @@ const countrySubdivisionAGOBGO = CountrySubdivision(
     'cy': 'Talaith Bengo'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAGOBGU = CountrySubdivision(
   alpha2: 'AO',
@@ -149,6 +150,7 @@ const countrySubdivisionAGOBGU = CountrySubdivision(
     'et': 'Benguela provints'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAGOBIE = CountrySubdivision(
   alpha2: 'AO',
@@ -222,6 +224,7 @@ const countrySubdivisionAGOBIE = CountrySubdivision(
     'et': 'Bié provints'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAGOCAB = CountrySubdivision(
   alpha2: 'AO',
@@ -301,6 +304,7 @@ const countrySubdivisionAGOCAB = CountrySubdivision(
     'ky': 'Кабинда'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAGOCCU = CountrySubdivision(
   alpha2: 'AO',
@@ -373,6 +377,7 @@ const countrySubdivisionAGOCCU = CountrySubdivision(
     'et': 'Kuando Kubango provints'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAGOCNN = CountrySubdivision(
   alpha2: 'AO',
@@ -445,6 +450,7 @@ const countrySubdivisionAGOCNN = CountrySubdivision(
     'gl': 'Provincia de Cunene'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAGOCNO = CountrySubdivision(
   alpha2: 'AO',
@@ -517,6 +523,7 @@ const countrySubdivisionAGOCNO = CountrySubdivision(
     'gl': 'Cuanza Norte'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAGOCUS = CountrySubdivision(
   alpha2: 'AO',
@@ -588,6 +595,7 @@ const countrySubdivisionAGOCUS = CountrySubdivision(
     'gl': 'Cuanza Sul'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAGOHUA = CountrySubdivision(
   alpha2: 'AO',
@@ -660,6 +668,7 @@ const countrySubdivisionAGOHUA = CountrySubdivision(
     'cy': 'Talaith Huambo'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAGOHUI = CountrySubdivision(
   alpha2: 'AO',
@@ -731,6 +740,7 @@ const countrySubdivisionAGOHUI = CountrySubdivision(
     'et': 'Huíla provints'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAGOLNO = CountrySubdivision(
   alpha2: 'AO',
@@ -802,6 +812,7 @@ const countrySubdivisionAGOLNO = CountrySubdivision(
     'et': 'Põhja-Lunda provints'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAGOLSU = CountrySubdivision(
   alpha2: 'AO',
@@ -873,6 +884,7 @@ const countrySubdivisionAGOLSU = CountrySubdivision(
     'et': 'Lõuna-Lunda provints'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAGOLUA = CountrySubdivision(
   alpha2: 'AO',
@@ -947,6 +959,7 @@ const countrySubdivisionAGOLUA = CountrySubdivision(
     'ml': 'ലുവാണ്ട പ്രവശ്യ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAGOMAL = CountrySubdivision(
   alpha2: 'AO',
@@ -1018,6 +1031,7 @@ const countrySubdivisionAGOMAL = CountrySubdivision(
     'et': 'Malanje provints'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAGOMOX = CountrySubdivision(
   alpha2: 'AO',
@@ -1091,6 +1105,7 @@ const countrySubdivisionAGOMOX = CountrySubdivision(
     'cy': 'Talaith Moxico'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAGONAM = CountrySubdivision(
   alpha2: 'AO',
@@ -1164,6 +1179,7 @@ const countrySubdivisionAGONAM = CountrySubdivision(
     'et': 'Namibe provints'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAGOUIG = CountrySubdivision(
   alpha2: 'AO',
@@ -1235,6 +1251,7 @@ const countrySubdivisionAGOUIG = CountrySubdivision(
     'et': 'Uíge provints'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAGOZAI = CountrySubdivision(
   alpha2: 'AO',
@@ -1306,4 +1323,5 @@ const countrySubdivisionAGOZAI = CountrySubdivision(
     'gl': 'Provincia de Zaire'
   },
   type: 'province',
+  comments: null,
 );

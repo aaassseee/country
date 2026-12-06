@@ -57,6 +57,7 @@ const countrySubdivisionLVA002 = CountrySubdivision(
     'cy': 'Bwrdeistref Aizkraukle'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA007 = CountrySubdivision(
   alpha2: 'LV',
@@ -114,6 +115,7 @@ const countrySubdivisionLVA007 = CountrySubdivision(
     'cy': 'Bwrdeistref Alūksne'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA011 = CountrySubdivision(
   alpha2: 'LV',
@@ -174,6 +176,7 @@ const countrySubdivisionLVA011 = CountrySubdivision(
     'sk': 'Ādaži (kraj/okres)'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA015 = CountrySubdivision(
   alpha2: 'LV',
@@ -231,6 +234,7 @@ const countrySubdivisionLVA015 = CountrySubdivision(
     'cy': 'Bwrdeistref Balvi'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA016 = CountrySubdivision(
   alpha2: 'LV',
@@ -288,6 +292,7 @@ const countrySubdivisionLVA016 = CountrySubdivision(
     'cy': 'Bwrdeistref Bauska'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA022 = CountrySubdivision(
   alpha2: 'LV',
@@ -346,6 +351,7 @@ const countrySubdivisionLVA022 = CountrySubdivision(
     'hy': 'Ցեսիսի շրջան'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA026 = CountrySubdivision(
   alpha2: 'LV',
@@ -403,6 +409,7 @@ const countrySubdivisionLVA026 = CountrySubdivision(
     'cy': 'Bwrdeistref Dobele'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA033 = CountrySubdivision(
   alpha2: 'LV',
@@ -460,6 +467,7 @@ const countrySubdivisionLVA033 = CountrySubdivision(
     'cy': 'Bwrdeistref Gulbene'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA041 = CountrySubdivision(
   alpha2: 'LV',
@@ -517,6 +525,7 @@ const countrySubdivisionLVA041 = CountrySubdivision(
     'cy': 'Bwrdeistref Jelgava'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA042 = CountrySubdivision(
   alpha2: 'LV',
@@ -575,6 +584,7 @@ const countrySubdivisionLVA042 = CountrySubdivision(
     'cy': 'Bwrdeistref Jēkabpils'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA047 = CountrySubdivision(
   alpha2: 'LV',
@@ -632,6 +642,7 @@ const countrySubdivisionLVA047 = CountrySubdivision(
     'hy': 'Կրասլավայի շրջան'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA050 = CountrySubdivision(
   alpha2: 'LV',
@@ -690,6 +701,7 @@ const countrySubdivisionLVA050 = CountrySubdivision(
     'hy': 'Կուլդիգայի շրջան'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA052 = CountrySubdivision(
   alpha2: 'LV',
@@ -748,6 +760,7 @@ const countrySubdivisionLVA052 = CountrySubdivision(
     'cy': 'Bwrdeistref Ķekava'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA054 = CountrySubdivision(
   alpha2: 'LV',
@@ -805,6 +818,7 @@ const countrySubdivisionLVA054 = CountrySubdivision(
     'cy': 'Bwrdeistref Limbaži'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA056 = CountrySubdivision(
   alpha2: 'LV',
@@ -863,6 +877,7 @@ const countrySubdivisionLVA056 = CountrySubdivision(
     'cy': 'Bwrdeistref Līvāni'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA058 = CountrySubdivision(
   alpha2: 'LV',
@@ -921,6 +936,7 @@ const countrySubdivisionLVA058 = CountrySubdivision(
     'hy': 'Լուձայի շրջան'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA059 = CountrySubdivision(
   alpha2: 'LV',
@@ -983,6 +999,7 @@ const countrySubdivisionLVA059 = CountrySubdivision(
     'hy': 'Մադոնայի շրջան'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA062 = CountrySubdivision(
   alpha2: 'LV',
@@ -1042,6 +1059,7 @@ const countrySubdivisionLVA062 = CountrySubdivision(
     'cy': 'Bwrdeistref Mārupe'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA067 = CountrySubdivision(
   alpha2: 'LV',
@@ -1100,6 +1118,7 @@ const countrySubdivisionLVA067 = CountrySubdivision(
     'cy': 'Bwrdeistref Ogre'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA068 = CountrySubdivision(
   alpha2: 'LV',
@@ -1158,6 +1177,7 @@ const countrySubdivisionLVA068 = CountrySubdivision(
     'cy': 'Bwrdeistref Olaine'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA073 = CountrySubdivision(
   alpha2: 'LV',
@@ -1216,6 +1236,7 @@ const countrySubdivisionLVA073 = CountrySubdivision(
     'hy': 'Պրեյլյիի շրջան'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA077 = CountrySubdivision(
   alpha2: 'LV',
@@ -1274,6 +1295,7 @@ const countrySubdivisionLVA077 = CountrySubdivision(
     'hy': 'Ռեզեկնեի շրջան'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA080 = CountrySubdivision(
   alpha2: 'LV',
@@ -1332,6 +1354,7 @@ const countrySubdivisionLVA080 = CountrySubdivision(
     'hy': 'Ռոպաժիի շրջան'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA087 = CountrySubdivision(
   alpha2: 'LV',
@@ -1390,6 +1413,7 @@ const countrySubdivisionLVA087 = CountrySubdivision(
     'cy': 'Bwrdeistref Salaspils'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA088 = CountrySubdivision(
   alpha2: 'LV',
@@ -1454,6 +1478,7 @@ const countrySubdivisionLVA088 = CountrySubdivision(
     'cy': 'Bwrdeistref Saldus'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA089 = CountrySubdivision(
   alpha2: 'LV',
@@ -1512,6 +1537,7 @@ const countrySubdivisionLVA089 = CountrySubdivision(
     'hy': 'Սաուլկրաստիի շրջան'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA091 = CountrySubdivision(
   alpha2: 'LV',
@@ -1570,6 +1596,7 @@ const countrySubdivisionLVA091 = CountrySubdivision(
     'hy': 'Սիգուլդայի շրջան'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA094 = CountrySubdivision(
   alpha2: 'LV',
@@ -1628,6 +1655,7 @@ const countrySubdivisionLVA094 = CountrySubdivision(
     'cy': 'Bwrdeistref Smiltene'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA097 = CountrySubdivision(
   alpha2: 'LV',
@@ -1692,6 +1720,7 @@ const countrySubdivisionLVA097 = CountrySubdivision(
     'cy': 'Bwrdeistref Talsi'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA099 = CountrySubdivision(
   alpha2: 'LV',
@@ -1758,6 +1787,7 @@ const countrySubdivisionLVA099 = CountrySubdivision(
     'cy': 'Bwrdeistref Tukums'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA101 = CountrySubdivision(
   alpha2: 'LV',
@@ -1816,6 +1846,7 @@ const countrySubdivisionLVA101 = CountrySubdivision(
     'cy': 'Bwrdeistref Valka'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA102 = CountrySubdivision(
   alpha2: 'LV',
@@ -1874,6 +1905,7 @@ const countrySubdivisionLVA102 = CountrySubdivision(
     'cy': 'Bwrdeistref Varakļāni'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA106 = CountrySubdivision(
   alpha2: 'LV',
@@ -1938,6 +1970,7 @@ const countrySubdivisionLVA106 = CountrySubdivision(
     'cy': 'Bwrdeistref Ventspils'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA111 = CountrySubdivision(
   alpha2: 'LV',
@@ -1956,6 +1989,7 @@ const countrySubdivisionLVA111 = CountrySubdivision(
     'zh': '上道加瓦市镇'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA112 = CountrySubdivision(
   alpha2: 'LV',
@@ -1973,6 +2007,7 @@ const countrySubdivisionLVA112 = CountrySubdivision(
     'zh': '南库尔泽梅市镇'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVA113 = CountrySubdivision(
   alpha2: 'LV',
@@ -1993,6 +2028,7 @@ const countrySubdivisionLVA113 = CountrySubdivision(
     'zh': '瓦尔米耶拉市镇'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionLVADGV = CountrySubdivision(
   alpha2: 'LV',
@@ -2076,6 +2112,7 @@ const countrySubdivisionLVADGV = CountrySubdivision(
     'yue_Hans': '陶格夫匹尔斯'
   },
   type: 'state_city',
+  comments: null,
 );
 const countrySubdivisionLVAJEL = CountrySubdivision(
   alpha2: 'LV',
@@ -2158,6 +2195,7 @@ const countrySubdivisionLVAJEL = CountrySubdivision(
     'yue_Hans': '叶尔加瓦'
   },
   type: 'state_city',
+  comments: null,
 );
 const countrySubdivisionLVAJUR = CountrySubdivision(
   alpha2: 'LV',
@@ -2239,6 +2277,7 @@ const countrySubdivisionLVAJUR = CountrySubdivision(
     'yue_Hans': '尤尔马拉'
   },
   type: 'state_city',
+  comments: null,
 );
 const countrySubdivisionLVALPX = CountrySubdivision(
   alpha2: 'LV',
@@ -2321,6 +2360,7 @@ const countrySubdivisionLVALPX = CountrySubdivision(
     'yue_Hans': '利耶帕亚'
   },
   type: 'state_city',
+  comments: null,
 );
 const countrySubdivisionLVAREZ = CountrySubdivision(
   alpha2: 'LV',
@@ -2403,6 +2443,7 @@ const countrySubdivisionLVAREZ = CountrySubdivision(
     'yue_Hans': '雷泽克内'
   },
   type: 'state_city',
+  comments: null,
 );
 const countrySubdivisionLVARIX = CountrySubdivision(
   alpha2: 'LV',
@@ -2503,6 +2544,7 @@ const countrySubdivisionLVARIX = CountrySubdivision(
     'ps': 'ریګا'
   },
   type: 'state_city',
+  comments: null,
 );
 const countrySubdivisionLVAVEN = CountrySubdivision(
   alpha2: 'LV',
@@ -2584,4 +2626,5 @@ const countrySubdivisionLVAVEN = CountrySubdivision(
     'yue_Hans': '云特史比斯'
   },
   type: 'state_city',
+  comments: null,
 );

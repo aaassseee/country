@@ -66,6 +66,7 @@ const countrySubdivisionBWACE = CountrySubdivision(
     'zu': 'Central District, Butswana'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBWACH = CountrySubdivision(
   alpha2: 'BW',
@@ -94,6 +95,7 @@ const countrySubdivisionBWACH = CountrySubdivision(
     'ru': 'Чобе'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBWAFR = CountrySubdivision(
   alpha2: 'BW',
@@ -160,6 +162,7 @@ const countrySubdivisionBWAFR = CountrySubdivision(
     'sr_Latn': 'Fransistaun'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionBWAGA = CountrySubdivision(
   alpha2: 'BW',
@@ -254,6 +257,7 @@ const countrySubdivisionBWAGA = CountrySubdivision(
     'ps': 'ګابورون'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionBWAGH = CountrySubdivision(
   alpha2: 'BW',
@@ -318,6 +322,7 @@ const countrySubdivisionBWAGH = CountrySubdivision(
     'fa': 'منطقه قانزی'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBWAJW = CountrySubdivision(
   alpha2: 'BW',
@@ -372,6 +377,7 @@ const countrySubdivisionBWAJW = CountrySubdivision(
     'no': 'Jwaneng'
   },
   type: 'town',
+  comments: null,
 );
 const countrySubdivisionBWAKG = CountrySubdivision(
   alpha2: 'BW',
@@ -437,6 +443,7 @@ const countrySubdivisionBWAKG = CountrySubdivision(
     'hy': 'Կգալագադի'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBWAKL = CountrySubdivision(
   alpha2: 'BW',
@@ -502,6 +509,7 @@ const countrySubdivisionBWAKL = CountrySubdivision(
     'hy': 'Կգատլենգ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBWAKW = CountrySubdivision(
   alpha2: 'BW',
@@ -566,6 +574,7 @@ const countrySubdivisionBWAKW = CountrySubdivision(
     'fa': 'منطقه کوئننگ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBWALO = CountrySubdivision(
   alpha2: 'BW',
@@ -623,6 +632,7 @@ const countrySubdivisionBWALO = CountrySubdivision(
     'no': 'Lobatse'
   },
   type: 'town',
+  comments: null,
 );
 const countrySubdivisionBWANE = CountrySubdivision(
   alpha2: 'BW',
@@ -686,6 +696,7 @@ const countrySubdivisionBWANE = CountrySubdivision(
     'fa': 'ناحیه شمال شرقی (بوتسوانا)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBWANW = CountrySubdivision(
   alpha2: 'BW',
@@ -750,6 +761,7 @@ const countrySubdivisionBWANW = CountrySubdivision(
     'fa': 'ناحیه شمال غربی (بوتسوانا)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBWASE = CountrySubdivision(
   alpha2: 'BW',
@@ -814,6 +826,7 @@ const countrySubdivisionBWASE = CountrySubdivision(
     'no': 'South-East'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBWASO = CountrySubdivision(
   alpha2: 'BW',
@@ -879,6 +892,7 @@ const countrySubdivisionBWASO = CountrySubdivision(
     'fa': 'بخش جنوبی (بوتسوانا)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBWASP = CountrySubdivision(
   alpha2: 'BW',
@@ -934,6 +948,7 @@ const countrySubdivisionBWASP = CountrySubdivision(
     'eu': 'Selebi-Phikwe'
   },
   type: 'town',
+  comments: null,
 );
 const countrySubdivisionBWAST = CountrySubdivision(
   alpha2: 'BW',
@@ -984,4 +999,5 @@ const countrySubdivisionBWAST = CountrySubdivision(
     'no': 'Sowa'
   },
   type: 'town',
+  comments: null,
 );

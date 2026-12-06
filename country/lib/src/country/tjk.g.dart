@@ -67,6 +67,7 @@ const countryTJK = Country(
   eeaMember: false,
   euMember: false,
   esmMember: false,
+  euvatMember: false,
   altCurrency: 'RUB',
   g7Member: false,
   g20Member: false,

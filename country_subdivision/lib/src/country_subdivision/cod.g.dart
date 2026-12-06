@@ -73,6 +73,7 @@ const countrySubdivisionCODBC = CountrySubdivision(
     'zu': 'Kongo Central'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCODBU = CountrySubdivision(
   alpha2: 'CD',
@@ -111,6 +112,7 @@ const countrySubdivisionCODBU = CountrySubdivision(
     'id': 'Provinsi Bas-Uélé'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCODEQ = CountrySubdivision(
   alpha2: 'CD',
@@ -175,6 +177,7 @@ const countrySubdivisionCODEQ = CountrySubdivision(
     'he': 'מחוז אקווטור'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCODHK = CountrySubdivision(
   alpha2: 'CD',
@@ -217,6 +220,7 @@ const countrySubdivisionCODHK = CountrySubdivision(
     'id': 'Provinsi Haut-Katanga'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCODHL = CountrySubdivision(
   alpha2: 'CD',
@@ -257,6 +261,7 @@ const countrySubdivisionCODHL = CountrySubdivision(
     'id': 'Provinsi Haut-Lomami'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCODHU = CountrySubdivision(
   alpha2: 'CD',
@@ -296,6 +301,7 @@ const countrySubdivisionCODHU = CountrySubdivision(
     'id': 'Provinsi Haut-Uélé'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCODIT = CountrySubdivision(
   alpha2: 'CD',
@@ -311,6 +317,7 @@ const countrySubdivisionCODIT = CountrySubdivision(
     'ccp': '𑄃𑄭𑄑𑄪𑄢𑄨'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCODKC = CountrySubdivision(
   alpha2: 'CD',
@@ -348,6 +355,7 @@ const countrySubdivisionCODKC = CountrySubdivision(
     'no': 'Lulua'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCODKE = CountrySubdivision(
   alpha2: 'CD',
@@ -413,6 +421,7 @@ const countrySubdivisionCODKE = CountrySubdivision(
     'no': 'Kasaï-Oriental'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCODKG = CountrySubdivision(
   alpha2: 'CD',
@@ -455,6 +464,7 @@ const countrySubdivisionCODKG = CountrySubdivision(
     'yue_Hans': '关果省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCODKL = CountrySubdivision(
   alpha2: 'CD',
@@ -495,6 +505,7 @@ const countrySubdivisionCODKL = CountrySubdivision(
     'id': 'Provinsi Kwilu'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCODKN = CountrySubdivision(
   alpha2: 'CD',
@@ -596,6 +607,7 @@ const countrySubdivisionCODKN = CountrySubdivision(
     'ps': 'کینشاسا'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionCODKS = CountrySubdivision(
   alpha2: 'CD',
@@ -624,6 +636,7 @@ const countrySubdivisionCODKS = CountrySubdivision(
     'zh': '开赛'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCODLO = CountrySubdivision(
   alpha2: 'CD',
@@ -663,6 +676,7 @@ const countrySubdivisionCODLO = CountrySubdivision(
     'id': 'Provinsi Lomami'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCODLU = CountrySubdivision(
   alpha2: 'CD',
@@ -701,6 +715,7 @@ const countrySubdivisionCODLU = CountrySubdivision(
     'id': 'Provinsi Lualaba'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCODMA = CountrySubdivision(
   alpha2: 'CD',
@@ -769,6 +784,7 @@ const countrySubdivisionCODMA = CountrySubdivision(
     'eu': 'Maniema'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCODMN = CountrySubdivision(
   alpha2: 'CD',
@@ -806,6 +822,7 @@ const countrySubdivisionCODMN = CountrySubdivision(
     'id': 'Provinsi Mai-Ndombe'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCODMO = CountrySubdivision(
   alpha2: 'CD',
@@ -844,6 +861,7 @@ const countrySubdivisionCODMO = CountrySubdivision(
     'id': 'Provinsi Mongala'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCODNK = CountrySubdivision(
   alpha2: 'CD',
@@ -913,6 +931,7 @@ const countrySubdivisionCODNK = CountrySubdivision(
     'he': 'קיוו צפון'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCODNU = CountrySubdivision(
   alpha2: 'CD',
@@ -950,6 +969,7 @@ const countrySubdivisionCODNU = CountrySubdivision(
     'fa': 'نورد اوبانگی'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCODSA = CountrySubdivision(
   alpha2: 'CD',
@@ -989,6 +1009,7 @@ const countrySubdivisionCODSA = CountrySubdivision(
     'yue_Hans': '桑库鲁省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCODSK = CountrySubdivision(
   alpha2: 'CD',
@@ -1059,6 +1080,7 @@ const countrySubdivisionCODSK = CountrySubdivision(
     'hy': 'Հարավային Կիվու'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCODSU = CountrySubdivision(
   alpha2: 'CD',
@@ -1096,6 +1118,7 @@ const countrySubdivisionCODSU = CountrySubdivision(
     'id': 'Provinsi Sud-Ubangi'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCODTA = CountrySubdivision(
   alpha2: 'CD',
@@ -1136,6 +1159,7 @@ const countrySubdivisionCODTA = CountrySubdivision(
     'id': 'Provinsi Tanganyika'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCODTO = CountrySubdivision(
   alpha2: 'CD',
@@ -1175,6 +1199,7 @@ const countrySubdivisionCODTO = CountrySubdivision(
     'id': 'Provinsi Tshopo'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCODTU = CountrySubdivision(
   alpha2: 'CD',
@@ -1213,4 +1238,5 @@ const countrySubdivisionCODTU = CountrySubdivision(
     'id': 'Provinsi Tshuapa'
   },
   type: 'province',
+  comments: null,
 );

@@ -68,6 +68,7 @@ const countrySubdivisionCRIA = CountrySubdivision(
     'cy': 'Talaith Alajuela'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCRIC = CountrySubdivision(
   alpha2: 'CR',
@@ -125,6 +126,7 @@ const countrySubdivisionCRIC = CountrySubdivision(
     'th': 'จังหวัดการ์ตาโก'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCRIG = CountrySubdivision(
   alpha2: 'CR',
@@ -193,6 +195,7 @@ const countrySubdivisionCRIG = CountrySubdivision(
     'eu': 'Guanacaste probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCRIH = CountrySubdivision(
   alpha2: 'CR',
@@ -253,6 +256,7 @@ const countrySubdivisionCRIH = CountrySubdivision(
     'th': 'จังหวัดเอเรเดีย'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCRIL = CountrySubdivision(
   alpha2: 'CR',
@@ -311,6 +315,7 @@ const countrySubdivisionCRIL = CountrySubdivision(
     'th': 'จังหวัดลิมอน'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCRIP = CountrySubdivision(
   alpha2: 'CR',
@@ -379,6 +384,7 @@ const countrySubdivisionCRIP = CountrySubdivision(
     'ml': 'പുണ്ടാരെനാസ് പ്രവിശ്യ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCRISJ = CountrySubdivision(
   alpha2: 'CR',
@@ -448,4 +454,5 @@ const countrySubdivisionCRISJ = CountrySubdivision(
     'cy': 'Talaith San José'
   },
   type: 'province',
+  comments: null,
 );

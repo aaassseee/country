@@ -46,6 +46,7 @@ const countrySubdivisionMKD101 = CountrySubdivision(
     'pt': 'Município de Veles'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD102 = CountrySubdivision(
   alpha2: 'MK',
@@ -112,6 +113,7 @@ const countrySubdivisionMKD102 = CountrySubdivision(
     'fa': 'شهرداری گرادسکو'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD103 = CountrySubdivision(
   alpha2: 'MK',
@@ -158,6 +160,7 @@ const countrySubdivisionMKD103 = CountrySubdivision(
     'id': 'Munisipalitas Demir Kapija'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD104 = CountrySubdivision(
   alpha2: 'MK',
@@ -224,6 +227,7 @@ const countrySubdivisionMKD104 = CountrySubdivision(
     'fa': 'شهرداری کاوادارسی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD105 = CountrySubdivision(
   alpha2: 'MK',
@@ -289,6 +293,7 @@ const countrySubdivisionMKD105 = CountrySubdivision(
     'fa': 'شهرداری لوزوو'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD106 = CountrySubdivision(
   alpha2: 'MK',
@@ -355,6 +360,7 @@ const countrySubdivisionMKD106 = CountrySubdivision(
     'fa': 'شهرداری ناپینو'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD107 = CountrySubdivision(
   alpha2: 'MK',
@@ -401,6 +407,7 @@ const countrySubdivisionMKD107 = CountrySubdivision(
     'ru': 'Росоман'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD108 = CountrySubdivision(
   alpha2: 'MK',
@@ -466,6 +473,7 @@ const countrySubdivisionMKD108 = CountrySubdivision(
     'fa': 'شهرداری سوتی نیکول'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD109 = CountrySubdivision(
   alpha2: 'MK',
@@ -532,6 +540,7 @@ const countrySubdivisionMKD109 = CountrySubdivision(
     'cy': 'Bwrdeistref Čaška'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD201 = CountrySubdivision(
   alpha2: 'MK',
@@ -597,6 +606,7 @@ const countrySubdivisionMKD201 = CountrySubdivision(
     'cy': 'Bwrdeistref Berovo'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD202 = CountrySubdivision(
   alpha2: 'MK',
@@ -662,6 +672,7 @@ const countrySubdivisionMKD202 = CountrySubdivision(
     'fa': 'شهرداری وینیکا (مقدونیه شمالی)'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD203 = CountrySubdivision(
   alpha2: 'MK',
@@ -728,6 +739,7 @@ const countrySubdivisionMKD203 = CountrySubdivision(
     'fa': 'شهرداری دلچهو'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD204 = CountrySubdivision(
   alpha2: 'MK',
@@ -792,6 +804,7 @@ const countrySubdivisionMKD204 = CountrySubdivision(
     'fa': 'شهرداری زرنوچی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD205 = CountrySubdivision(
   alpha2: 'MK',
@@ -856,6 +869,7 @@ const countrySubdivisionMKD205 = CountrySubdivision(
     'fa': 'شهرداری کربینچی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD206 = CountrySubdivision(
   alpha2: 'MK',
@@ -920,6 +934,7 @@ const countrySubdivisionMKD206 = CountrySubdivision(
     'cy': 'Bwrdeistref Kočani'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD207 = CountrySubdivision(
   alpha2: 'MK',
@@ -984,6 +999,7 @@ const countrySubdivisionMKD207 = CountrySubdivision(
     'cy': 'Bwrdeistref Makedonska Kamenica'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD208 = CountrySubdivision(
   alpha2: 'MK',
@@ -1048,6 +1064,7 @@ const countrySubdivisionMKD208 = CountrySubdivision(
     'cy': 'Bwrdeistref Pehčevo'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD209 = CountrySubdivision(
   alpha2: 'MK',
@@ -1113,6 +1130,7 @@ const countrySubdivisionMKD209 = CountrySubdivision(
     'fa': 'شهرداری پروبیستیپ'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD210 = CountrySubdivision(
   alpha2: 'MK',
@@ -1178,6 +1196,7 @@ const countrySubdivisionMKD210 = CountrySubdivision(
     'mr': 'सिसिनोवो-ऑब्लेसेवो म्युन्सिपाल्टी'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD211 = CountrySubdivision(
   alpha2: 'MK',
@@ -1243,6 +1262,7 @@ const countrySubdivisionMKD211 = CountrySubdivision(
     'he': 'עיריית שטיפ'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD301 = CountrySubdivision(
   alpha2: 'MK',
@@ -1289,6 +1309,7 @@ const countrySubdivisionMKD301 = CountrySubdivision(
     'ru': 'Вевчани'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD303 = CountrySubdivision(
   alpha2: 'MK',
@@ -1354,6 +1375,7 @@ const countrySubdivisionMKD303 = CountrySubdivision(
     'fa': 'شهرداری دبار'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD304 = CountrySubdivision(
   alpha2: 'MK',
@@ -1421,6 +1443,7 @@ const countrySubdivisionMKD304 = CountrySubdivision(
     'fa': 'شهرداری دبارکا'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD307 = CountrySubdivision(
   alpha2: 'MK',
@@ -1487,6 +1510,7 @@ const countrySubdivisionMKD307 = CountrySubdivision(
     'fa': 'شهرداری کیشوو'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD308 = CountrySubdivision(
   alpha2: 'MK',
@@ -1552,6 +1576,7 @@ const countrySubdivisionMKD308 = CountrySubdivision(
     'he': 'עיריית מקדונסקי ברוד'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD310 = CountrySubdivision(
   alpha2: 'MK',
@@ -1623,6 +1648,7 @@ const countrySubdivisionMKD310 = CountrySubdivision(
     'ro': 'Comuna Ohrida'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD311 = CountrySubdivision(
   alpha2: 'MK',
@@ -1688,6 +1714,7 @@ const countrySubdivisionMKD311 = CountrySubdivision(
     'fa': 'شهرداری پلاسنیکا'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD312 = CountrySubdivision(
   alpha2: 'MK',
@@ -1754,6 +1781,7 @@ const countrySubdivisionMKD312 = CountrySubdivision(
     'fa': 'شهرداری استروگا'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD313 = CountrySubdivision(
   alpha2: 'MK',
@@ -1818,6 +1846,7 @@ const countrySubdivisionMKD313 = CountrySubdivision(
     'cy': 'Bwrdeistref Centar Župa'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD401 = CountrySubdivision(
   alpha2: 'MK',
@@ -1884,6 +1913,7 @@ const countrySubdivisionMKD401 = CountrySubdivision(
     'fa': 'شهرداری بوگدانچی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD402 = CountrySubdivision(
   alpha2: 'MK',
@@ -1949,6 +1979,7 @@ const countrySubdivisionMKD402 = CountrySubdivision(
     'fa': 'شهرداری بوسیلوو'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD403 = CountrySubdivision(
   alpha2: 'MK',
@@ -1997,6 +2028,7 @@ const countrySubdivisionMKD403 = CountrySubdivision(
     'pt': 'Município de Valandovo'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD404 = CountrySubdivision(
   alpha2: 'MK',
@@ -2063,6 +2095,7 @@ const countrySubdivisionMKD404 = CountrySubdivision(
     'cy': 'Bwrdeistref Vasilevo'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD405 = CountrySubdivision(
   alpha2: 'MK',
@@ -2112,6 +2145,7 @@ const countrySubdivisionMKD405 = CountrySubdivision(
     'sv': 'Gevgelija'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD406 = CountrySubdivision(
   alpha2: 'MK',
@@ -2161,6 +2195,7 @@ const countrySubdivisionMKD406 = CountrySubdivision(
     'pl': 'Gmina Dojran'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD407 = CountrySubdivision(
   alpha2: 'MK',
@@ -2226,6 +2261,7 @@ const countrySubdivisionMKD407 = CountrySubdivision(
     'fa': 'شهرداری کونسه'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD408 = CountrySubdivision(
   alpha2: 'MK',
@@ -2291,6 +2327,7 @@ const countrySubdivisionMKD408 = CountrySubdivision(
     'fa': 'شهرداری نوو سلو'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD409 = CountrySubdivision(
   alpha2: 'MK',
@@ -2356,6 +2393,7 @@ const countrySubdivisionMKD409 = CountrySubdivision(
     'fa': 'شهرداری رادویچ'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD410 = CountrySubdivision(
   alpha2: 'MK',
@@ -2423,6 +2461,7 @@ const countrySubdivisionMKD410 = CountrySubdivision(
     'hy': 'Ստրումիցա'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD501 = CountrySubdivision(
   alpha2: 'MK',
@@ -2491,6 +2530,7 @@ const countrySubdivisionMKD501 = CountrySubdivision(
     'hu': 'Bitola község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD502 = CountrySubdivision(
   alpha2: 'MK',
@@ -2539,6 +2579,7 @@ const countrySubdivisionMKD502 = CountrySubdivision(
     'id': 'Munisipalitas Demir Hisar'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD503 = CountrySubdivision(
   alpha2: 'MK',
@@ -2605,6 +2646,7 @@ const countrySubdivisionMKD503 = CountrySubdivision(
     'fa': 'شهرداری دولننی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD504 = CountrySubdivision(
   alpha2: 'MK',
@@ -2669,6 +2711,7 @@ const countrySubdivisionMKD504 = CountrySubdivision(
     'cy': 'Bwrdeistref Krivogaštani'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD505 = CountrySubdivision(
   alpha2: 'MK',
@@ -2736,6 +2779,7 @@ const countrySubdivisionMKD505 = CountrySubdivision(
     'fa': 'شهرداری کروشوو'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD506 = CountrySubdivision(
   alpha2: 'MK',
@@ -2783,6 +2827,7 @@ const countrySubdivisionMKD506 = CountrySubdivision(
     'pt': 'Município de Mogila'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD507 = CountrySubdivision(
   alpha2: 'MK',
@@ -2830,6 +2875,7 @@ const countrySubdivisionMKD507 = CountrySubdivision(
     'tr': 'Novatsi'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD508 = CountrySubdivision(
   alpha2: 'MK',
@@ -2901,6 +2947,7 @@ const countrySubdivisionMKD508 = CountrySubdivision(
     'ro': 'Prilep'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD509 = CountrySubdivision(
   alpha2: 'MK',
@@ -2966,6 +3013,7 @@ const countrySubdivisionMKD509 = CountrySubdivision(
     'cy': 'Bwrdeistref Resen'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD601 = CountrySubdivision(
   alpha2: 'MK',
@@ -3031,6 +3079,7 @@ const countrySubdivisionMKD601 = CountrySubdivision(
     'fa': 'شهرداری بوگووینژ'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD602 = CountrySubdivision(
   alpha2: 'MK',
@@ -3097,6 +3146,7 @@ const countrySubdivisionMKD602 = CountrySubdivision(
     'fa': 'شهرداری بروونیکا'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD603 = CountrySubdivision(
   alpha2: 'MK',
@@ -3143,6 +3193,7 @@ const countrySubdivisionMKD603 = CountrySubdivision(
     'pt': 'Município de Vrapčište'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD604 = CountrySubdivision(
   alpha2: 'MK',
@@ -3210,6 +3261,7 @@ const countrySubdivisionMKD604 = CountrySubdivision(
     'fa': 'شهرداری گوستیور'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD605 = CountrySubdivision(
   alpha2: 'MK',
@@ -3274,6 +3326,7 @@ const countrySubdivisionMKD605 = CountrySubdivision(
     'cy': 'Bwrdeistref Želino'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD606 = CountrySubdivision(
   alpha2: 'MK',
@@ -3338,6 +3391,7 @@ const countrySubdivisionMKD606 = CountrySubdivision(
     'cy': 'Bwrdeistref Jegunovce'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD607 = CountrySubdivision(
   alpha2: 'MK',
@@ -3405,6 +3459,7 @@ const countrySubdivisionMKD607 = CountrySubdivision(
     'fa': 'شهرداری مارووو و روستوچا'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD608 = CountrySubdivision(
   alpha2: 'MK',
@@ -3470,6 +3525,7 @@ const countrySubdivisionMKD608 = CountrySubdivision(
     'fa': 'شهرداری تره'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD609 = CountrySubdivision(
   alpha2: 'MK',
@@ -3536,6 +3592,7 @@ const countrySubdivisionMKD609 = CountrySubdivision(
     'fa': 'شهرداری تتوو'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD701 = CountrySubdivision(
   alpha2: 'MK',
@@ -3601,6 +3658,7 @@ const countrySubdivisionMKD701 = CountrySubdivision(
     'fa': 'شهرداری کراتوو'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD702 = CountrySubdivision(
   alpha2: 'MK',
@@ -3666,6 +3724,7 @@ const countrySubdivisionMKD702 = CountrySubdivision(
     'hu': 'Kriva Palanka község'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD703 = CountrySubdivision(
   alpha2: 'MK',
@@ -3733,6 +3792,7 @@ const countrySubdivisionMKD703 = CountrySubdivision(
     'fa': 'شهرداری کومانوو'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD704 = CountrySubdivision(
   alpha2: 'MK',
@@ -3798,6 +3858,7 @@ const countrySubdivisionMKD704 = CountrySubdivision(
     'fa': 'شهرداری لیپکوو'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD705 = CountrySubdivision(
   alpha2: 'MK',
@@ -3863,6 +3924,7 @@ const countrySubdivisionMKD705 = CountrySubdivision(
     'cy': 'Bwrdeistref Rankovce'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD706 = CountrySubdivision(
   alpha2: 'MK',
@@ -3908,6 +3970,7 @@ const countrySubdivisionMKD706 = CountrySubdivision(
     'ru': 'Старо-Нагоричане'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD801 = CountrySubdivision(
   alpha2: 'MK',
@@ -3955,6 +4018,7 @@ const countrySubdivisionMKD801 = CountrySubdivision(
     'ur': 'آئرودروم بلدیہ'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD802 = CountrySubdivision(
   alpha2: 'MK',
@@ -4022,6 +4086,7 @@ const countrySubdivisionMKD802 = CountrySubdivision(
     'fa': 'شهرداری آراچینوو'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD803 = CountrySubdivision(
   alpha2: 'MK',
@@ -4067,6 +4132,7 @@ const countrySubdivisionMKD803 = CountrySubdivision(
     'ur': 'بلدیہ بوتل'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD804 = CountrySubdivision(
   alpha2: 'MK',
@@ -4114,6 +4180,7 @@ const countrySubdivisionMKD804 = CountrySubdivision(
     'ur': 'غازی بابا بلدیہ'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD805 = CountrySubdivision(
   alpha2: 'MK',
@@ -4159,6 +4226,7 @@ const countrySubdivisionMKD805 = CountrySubdivision(
     'ur': 'گیورچہ پیتروو بلدیہ'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD806 = CountrySubdivision(
   alpha2: 'MK',
@@ -4224,6 +4292,7 @@ const countrySubdivisionMKD806 = CountrySubdivision(
     'fa': 'شهرداری زلنیکوو'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD807 = CountrySubdivision(
   alpha2: 'MK',
@@ -4289,6 +4358,7 @@ const countrySubdivisionMKD807 = CountrySubdivision(
     'fa': 'شهرداری ایلدن'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD808 = CountrySubdivision(
   alpha2: 'MK',
@@ -4335,6 +4405,7 @@ const countrySubdivisionMKD808 = CountrySubdivision(
     'ur': 'کارپوش بلدیہ'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD809 = CountrySubdivision(
   alpha2: 'MK',
@@ -4380,6 +4451,7 @@ const countrySubdivisionMKD809 = CountrySubdivision(
     'ur': 'کیسالا وودا بلدیہ'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD810 = CountrySubdivision(
   alpha2: 'MK',
@@ -4425,6 +4497,7 @@ const countrySubdivisionMKD810 = CountrySubdivision(
     'ru': 'Петровец'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD811 = CountrySubdivision(
   alpha2: 'MK',
@@ -4470,6 +4543,7 @@ const countrySubdivisionMKD811 = CountrySubdivision(
     'ur': 'سارای بلدیہ'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD812 = CountrySubdivision(
   alpha2: 'MK',
@@ -4535,6 +4609,7 @@ const countrySubdivisionMKD812 = CountrySubdivision(
     'fa': 'شهرداری سوپیشت'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD813 = CountrySubdivision(
   alpha2: 'MK',
@@ -4599,6 +4674,7 @@ const countrySubdivisionMKD813 = CountrySubdivision(
     'cy': 'Bwrdeistref Studeničani'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD814 = CountrySubdivision(
   alpha2: 'MK',
@@ -4643,6 +4719,7 @@ const countrySubdivisionMKD814 = CountrySubdivision(
     'ur': 'سینتر بلدیہ'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD815 = CountrySubdivision(
   alpha2: 'MK',
@@ -4686,6 +4763,7 @@ const countrySubdivisionMKD815 = CountrySubdivision(
     'ur': 'بلدیہ چائر'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD816 = CountrySubdivision(
   alpha2: 'MK',
@@ -4752,6 +4830,7 @@ const countrySubdivisionMKD816 = CountrySubdivision(
     'fa': 'شهرداری چوچر-ساندوو'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMKD817 = CountrySubdivision(
   alpha2: 'MK',
@@ -4798,4 +4877,5 @@ const countrySubdivisionMKD817 = CountrySubdivision(
     'ur': 'شوتو اوریزاری بلدیہ'
   },
   type: 'municipality',
+  comments: null,
 );

@@ -93,6 +93,7 @@ const countrySubdivisionCIVAB = CountrySubdivision(
     'sd': 'عابدجان'
   },
   type: 'autonomous_district',
+  comments: null,
 );
 const countrySubdivisionCIVBS = CountrySubdivision(
   alpha2: 'CI',
@@ -144,6 +145,7 @@ const countrySubdivisionCIVBS = CountrySubdivision(
     'sw': 'Jimbo la Bas-Sassandra'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCIVCM = CountrySubdivision(
   alpha2: 'CI',
@@ -173,6 +175,7 @@ const countrySubdivisionCIVCM = CountrySubdivision(
     'sw': 'Wilaya ya Comoé'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCIVDN = CountrySubdivision(
   alpha2: 'CI',
@@ -225,6 +228,7 @@ const countrySubdivisionCIVDN = CountrySubdivision(
     'sw': 'Wilaya ya Denguélé'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCIVGD = CountrySubdivision(
   alpha2: 'CI',
@@ -253,6 +257,7 @@ const countrySubdivisionCIVGD = CountrySubdivision(
     'ja': 'ゴー＝ジブア地方'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCIVLC = CountrySubdivision(
   alpha2: 'CI',
@@ -280,6 +285,7 @@ const countrySubdivisionCIVLC = CountrySubdivision(
     'sw': 'Wilaya ya Lacs'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCIVLG = CountrySubdivision(
   alpha2: 'CI',
@@ -306,6 +312,7 @@ const countrySubdivisionCIVLG = CountrySubdivision(
     'sw': 'Wilaya ya Lagunes'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCIVMG = CountrySubdivision(
   alpha2: 'CI',
@@ -333,6 +340,7 @@ const countrySubdivisionCIVMG = CountrySubdivision(
     'sw': 'Wilaya ya Montagnes'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCIVSM = CountrySubdivision(
   alpha2: 'CI',
@@ -359,6 +367,7 @@ const countrySubdivisionCIVSM = CountrySubdivision(
     'ja': 'サッサンドラ＝マラウェ地方'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCIVSV = CountrySubdivision(
   alpha2: 'CI',
@@ -411,6 +420,7 @@ const countrySubdivisionCIVSV = CountrySubdivision(
     'sw': 'Jimbo la Savanes'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCIVVB = CountrySubdivision(
   alpha2: 'CI',
@@ -462,6 +472,7 @@ const countrySubdivisionCIVVB = CountrySubdivision(
     'sw': 'Jimbo la Vallée du Bandama'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCIVWR = CountrySubdivision(
   alpha2: 'CI',
@@ -490,6 +501,7 @@ const countrySubdivisionCIVWR = CountrySubdivision(
     'sw': 'Jimbo la Woroba'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionCIVYM = CountrySubdivision(
   alpha2: 'CI',
@@ -585,6 +597,7 @@ const countrySubdivisionCIVYM = CountrySubdivision(
     'sd': 'يامسوڪرو'
   },
   type: 'autonomous_district',
+  comments: null,
 );
 const countrySubdivisionCIVZZ = CountrySubdivision(
   alpha2: 'CI',
@@ -645,4 +658,5 @@ const countrySubdivisionCIVZZ = CountrySubdivision(
     'hy': 'Զանզանի շրջան'
   },
   type: 'district',
+  comments: null,
 );

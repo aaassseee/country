@@ -70,6 +70,7 @@ const countrySubdivisionBOLB = CountrySubdivision(
     'yue_Hans': '啤尼省'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionBOLC = CountrySubdivision(
   alpha2: 'BO',
@@ -143,6 +144,7 @@ const countrySubdivisionBOLC = CountrySubdivision(
     'yue_Hans': '哥茶班巴省'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionBOLH = CountrySubdivision(
   alpha2: 'BO',
@@ -214,6 +216,7 @@ const countrySubdivisionBOLH = CountrySubdivision(
     'yue_Hans': '朱基萨卡省'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionBOLL = CountrySubdivision(
   alpha2: 'BO',
@@ -286,6 +289,7 @@ const countrySubdivisionBOLL = CountrySubdivision(
     'yue_Hans': '拉巴士省 (玻利维亚)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionBOLN = CountrySubdivision(
   alpha2: 'BO',
@@ -357,6 +361,7 @@ const countrySubdivisionBOLN = CountrySubdivision(
     'yue_Hans': '攀多省'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionBOLO = CountrySubdivision(
   alpha2: 'BO',
@@ -430,6 +435,7 @@ const countrySubdivisionBOLO = CountrySubdivision(
     'yue_Hans': '柯鲁罗省'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionBOLP = CountrySubdivision(
   alpha2: 'BO',
@@ -502,6 +508,7 @@ const countrySubdivisionBOLP = CountrySubdivision(
     'he': 'מחוז פוטוסי'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionBOLS = CountrySubdivision(
   alpha2: 'BO',
@@ -577,6 +584,7 @@ const countrySubdivisionBOLS = CountrySubdivision(
     'hy': 'Սանտա Կրուզ'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionBOLT = CountrySubdivision(
   alpha2: 'BO',
@@ -649,4 +657,5 @@ const countrySubdivisionBOLT = CountrySubdivision(
     'he': 'מחוז טאריחה'
   },
   type: 'department',
+  comments: null,
 );

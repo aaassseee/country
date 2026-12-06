@@ -66,6 +66,7 @@ const countrySubdivisionDJIAR = CountrySubdivision(
     'zu': 'Arta Region'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionDJIAS = CountrySubdivision(
   alpha2: 'DJ',
@@ -131,6 +132,7 @@ const countrySubdivisionDJIAS = CountrySubdivision(
     'he': 'עלי סביח'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionDJIDI = CountrySubdivision(
   alpha2: 'DJ',
@@ -196,6 +198,7 @@ const countrySubdivisionDJIDI = CountrySubdivision(
     'eu': 'Dikhil eskualdea'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionDJIDJ = CountrySubdivision(
   alpha2: 'DJ',
@@ -293,6 +296,7 @@ const countrySubdivisionDJIDJ = CountrySubdivision(
     'yo_BJ': 'Ìlú Djibouti'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionDJIOB = CountrySubdivision(
   alpha2: 'DJ',
@@ -360,6 +364,7 @@ const countrySubdivisionDJIOB = CountrySubdivision(
     'he': 'מחוז אובוק'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionDJITA = CountrySubdivision(
   alpha2: 'DJ',
@@ -426,4 +431,5 @@ const countrySubdivisionDJITA = CountrySubdivision(
     'he': 'טאג׳ורה'
   },
   type: 'region',
+  comments: null,
 );

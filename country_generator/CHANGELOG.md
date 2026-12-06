@@ -1,3 +1,14 @@
+## 7.1.0
+
+### Added
+
+* generate `euvatMember` for country object, falling back to `eu_member` when `euvat_member` is missing
+* generate `comments` for subdivision object
+
+### Fix
+
+* keep subdivision geo data when only one of `latitude` or `longitude` is available instead of dropping it
+
 ## 7.0.0
 
 ### Breaking

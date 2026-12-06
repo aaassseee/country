@@ -79,6 +79,7 @@ const countrySubdivisionALB01 = CountrySubdivision(
     'sr_Latn': 'Okrug Berat'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionALB02 = CountrySubdivision(
   alpha2: 'AL',
@@ -157,6 +158,7 @@ const countrySubdivisionALB02 = CountrySubdivision(
     'sr_Latn': 'Okrug Drač'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionALB03 = CountrySubdivision(
   alpha2: 'AL',
@@ -226,6 +228,7 @@ const countrySubdivisionALB03 = CountrySubdivision(
     'sr_Latn': 'Okrug Elbasan'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionALB04 = CountrySubdivision(
   alpha2: 'AL',
@@ -295,6 +298,7 @@ const countrySubdivisionALB04 = CountrySubdivision(
     'sr_Latn': 'Okrug Fjer'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionALB05 = CountrySubdivision(
   alpha2: 'AL',
@@ -374,6 +378,7 @@ const countrySubdivisionALB05 = CountrySubdivision(
     'sr_Latn': 'Okrug Đirokastra'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionALB06 = CountrySubdivision(
   alpha2: 'AL',
@@ -451,6 +456,7 @@ const countrySubdivisionALB06 = CountrySubdivision(
     'sr_Latn': 'Okrug Korča'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionALB07 = CountrySubdivision(
   alpha2: 'AL',
@@ -518,6 +524,7 @@ const countrySubdivisionALB07 = CountrySubdivision(
     'sr_Latn': 'Okrug Kukes'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionALB08 = CountrySubdivision(
   alpha2: 'AL',
@@ -585,6 +592,7 @@ const countrySubdivisionALB08 = CountrySubdivision(
     'sr_Latn': 'Okrug Lješ'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionALB09 = CountrySubdivision(
   alpha2: 'AL',
@@ -653,6 +661,7 @@ const countrySubdivisionALB09 = CountrySubdivision(
     'sr_Latn': 'Okrug Diber'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionALB10 = CountrySubdivision(
   alpha2: 'AL',
@@ -721,6 +730,7 @@ const countrySubdivisionALB10 = CountrySubdivision(
     'lv': 'Škodras ķarka'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionALB11 = CountrySubdivision(
   alpha2: 'AL',
@@ -792,6 +802,7 @@ const countrySubdivisionALB11 = CountrySubdivision(
     'sr_Latn': 'Okrug Tirana'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionALB12 = CountrySubdivision(
   alpha2: 'AL',
@@ -870,4 +881,5 @@ const countrySubdivisionALB12 = CountrySubdivision(
     'sr_Latn': 'Okrug Valona'
   },
   type: 'county',
+  comments: null,
 );

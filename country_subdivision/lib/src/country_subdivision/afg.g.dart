@@ -78,6 +78,7 @@ const countrySubdivisionAFGBAL = CountrySubdivision(
     'yue_Hans': '巴赫省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGBAM = CountrySubdivision(
   alpha2: 'AF',
@@ -158,6 +159,7 @@ const countrySubdivisionAFGBAM = CountrySubdivision(
     'yue_Hans': '巴米扬省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGBDG = CountrySubdivision(
   alpha2: 'AF',
@@ -237,6 +239,7 @@ const countrySubdivisionAFGBDG = CountrySubdivision(
     'yue_Hans': '巴德杰斯省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGBDS = CountrySubdivision(
   alpha2: 'AF',
@@ -320,6 +323,7 @@ const countrySubdivisionAFGBDS = CountrySubdivision(
     'yue_Hans': '巴达山省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGBGL = CountrySubdivision(
   alpha2: 'AF',
@@ -396,6 +400,7 @@ const countrySubdivisionAFGBGL = CountrySubdivision(
     'yue_Hans': '巴格兰省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGDAY = CountrySubdivision(
   alpha2: 'AF',
@@ -467,6 +472,7 @@ const countrySubdivisionAFGDAY = CountrySubdivision(
     'yue_Hans': '戴管地省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGFRA = CountrySubdivision(
   alpha2: 'AF',
@@ -543,6 +549,7 @@ const countrySubdivisionAFGFRA = CountrySubdivision(
     'yue_Hans': '法拿省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGFYB = CountrySubdivision(
   alpha2: 'AF',
@@ -619,6 +626,7 @@ const countrySubdivisionAFGFYB = CountrySubdivision(
     'yue_Hans': '法利亚布省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGGHA = CountrySubdivision(
   alpha2: 'AF',
@@ -698,6 +706,7 @@ const countrySubdivisionAFGGHA = CountrySubdivision(
     'yue_Hans': '加兹尼省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGGHO = CountrySubdivision(
   alpha2: 'AF',
@@ -776,6 +785,7 @@ const countrySubdivisionAFGGHO = CountrySubdivision(
     'yue_Hans': '古亚省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGHEL = CountrySubdivision(
   alpha2: 'AF',
@@ -856,6 +866,7 @@ const countrySubdivisionAFGHEL = CountrySubdivision(
     'yue_Hans': '希奥曼省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGHER = CountrySubdivision(
   alpha2: 'AF',
@@ -933,6 +944,7 @@ const countrySubdivisionAFGHER = CountrySubdivision(
     'yue_Hans': '赫拉特省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGJOW = CountrySubdivision(
   alpha2: 'AF',
@@ -1010,6 +1022,7 @@ const countrySubdivisionAFGJOW = CountrySubdivision(
     'yue_Hans': '祖兹赞省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGKAB = CountrySubdivision(
   alpha2: 'AF',
@@ -1089,6 +1102,7 @@ const countrySubdivisionAFGKAB = CountrySubdivision(
     'yue_Hans': '喀布尔省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGKAN = CountrySubdivision(
   alpha2: 'AF',
@@ -1166,6 +1180,7 @@ const countrySubdivisionAFGKAN = CountrySubdivision(
     'yue_Hans': '坎大哈省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGKAP = CountrySubdivision(
   alpha2: 'AF',
@@ -1242,6 +1257,7 @@ const countrySubdivisionAFGKAP = CountrySubdivision(
     'yue_Hans': '卡皮沙省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGKDZ = CountrySubdivision(
   alpha2: 'AF',
@@ -1320,6 +1336,7 @@ const countrySubdivisionAFGKDZ = CountrySubdivision(
     'yue_Hans': '昆都士省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGKHO = CountrySubdivision(
   alpha2: 'AF',
@@ -1397,6 +1414,7 @@ const countrySubdivisionAFGKHO = CountrySubdivision(
     'yue_Hans': '荷斯特省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGKNR = CountrySubdivision(
   alpha2: 'AF',
@@ -1473,6 +1491,7 @@ const countrySubdivisionAFGKNR = CountrySubdivision(
     'yue_Hans': '古拿省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGLAG = CountrySubdivision(
   alpha2: 'AF',
@@ -1548,6 +1567,7 @@ const countrySubdivisionAFGLAG = CountrySubdivision(
     'yue_Hans': '勒曼省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGLOG = CountrySubdivision(
   alpha2: 'AF',
@@ -1618,6 +1638,7 @@ const countrySubdivisionAFGLOG = CountrySubdivision(
     'yue_Hans': '洛加省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGNAN = CountrySubdivision(
   alpha2: 'AF',
@@ -1696,6 +1717,7 @@ const countrySubdivisionAFGNAN = CountrySubdivision(
     'yue_Hans': '楠格哈省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGNIM = CountrySubdivision(
   alpha2: 'AF',
@@ -1774,6 +1796,7 @@ const countrySubdivisionAFGNIM = CountrySubdivision(
     'yue_Hans': '廉鲁兹省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGNUR = CountrySubdivision(
   alpha2: 'AF',
@@ -1855,6 +1878,7 @@ const countrySubdivisionAFGNUR = CountrySubdivision(
     'yue_Hans': '努利斯坦省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGPAN = CountrySubdivision(
   alpha2: 'AF',
@@ -1926,6 +1950,7 @@ const countrySubdivisionAFGPAN = CountrySubdivision(
     'yue_Hans': '班哲斯省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGPAR = CountrySubdivision(
   alpha2: 'AF',
@@ -2003,6 +2028,7 @@ const countrySubdivisionAFGPAR = CountrySubdivision(
     'yue_Hans': '帕湾省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGPIA = CountrySubdivision(
   alpha2: 'AF',
@@ -2079,6 +2105,7 @@ const countrySubdivisionAFGPIA = CountrySubdivision(
     'yue_Hans': '帕提亚省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGPKA = CountrySubdivision(
   alpha2: 'AF',
@@ -2154,6 +2181,7 @@ const countrySubdivisionAFGPKA = CountrySubdivision(
     'yue_Hans': '帕提卡省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGSAM = CountrySubdivision(
   alpha2: 'AF',
@@ -2230,6 +2258,7 @@ const countrySubdivisionAFGSAM = CountrySubdivision(
     'yue_Hans': '沙曼根省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGSAR = CountrySubdivision(
   alpha2: 'AF',
@@ -2305,6 +2334,7 @@ const countrySubdivisionAFGSAR = CountrySubdivision(
     'yue_Hans': '萨亚普省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGTAK = CountrySubdivision(
   alpha2: 'AF',
@@ -2380,6 +2410,7 @@ const countrySubdivisionAFGTAK = CountrySubdivision(
     'yue_Hans': '塔哈省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGURU = CountrySubdivision(
   alpha2: 'AF',
@@ -2451,6 +2482,7 @@ const countrySubdivisionAFGURU = CountrySubdivision(
     'yue_Hans': '乌鲁兹根省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGWAR = CountrySubdivision(
   alpha2: 'AF',
@@ -2526,6 +2558,7 @@ const countrySubdivisionAFGWAR = CountrySubdivision(
     'yue_Hans': '华达省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionAFGZAB = CountrySubdivision(
   alpha2: 'AF',
@@ -2601,4 +2634,5 @@ const countrySubdivisionAFGZAB = CountrySubdivision(
     'yue_Hans': '扎布省'
   },
   type: 'province',
+  comments: null,
 );

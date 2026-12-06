@@ -87,6 +87,7 @@ const countrySubdivisionCHNAH = CountrySubdivision(
     'sd': 'اينھئي صوبو'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCHNBJ = CountrySubdivision(
   alpha2: 'CN',
@@ -192,6 +193,7 @@ const countrySubdivisionCHNBJ = CountrySubdivision(
     'zu': 'Beijing'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCHNCQ = CountrySubdivision(
   alpha2: 'CN',
@@ -285,6 +287,7 @@ const countrySubdivisionCHNCQ = CountrySubdivision(
     'sw': 'Chongqing'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCHNFJ = CountrySubdivision(
   alpha2: 'CN',
@@ -366,6 +369,7 @@ const countrySubdivisionCHNFJ = CountrySubdivision(
     'kk': 'Фуцзянь'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCHNGD = CountrySubdivision(
   alpha2: 'CN',
@@ -453,6 +457,7 @@ const countrySubdivisionCHNGD = CountrySubdivision(
     'sd': 'گوئينگڊانگ صوبو'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCHNGS = CountrySubdivision(
   alpha2: 'CN',
@@ -538,6 +543,7 @@ const countrySubdivisionCHNGS = CountrySubdivision(
     'sd': 'گينسو صوبو'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCHNGX = CountrySubdivision(
   alpha2: 'CN',
@@ -624,6 +630,7 @@ const countrySubdivisionCHNGX = CountrySubdivision(
     'sl': 'Guangši'
   },
   type: 'autonomous_region',
+  comments: null,
 );
 const countrySubdivisionCHNGZ = CountrySubdivision(
   alpha2: 'CN',
@@ -705,6 +712,7 @@ const countrySubdivisionCHNGZ = CountrySubdivision(
     'sl': 'Guidžov'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCHNHA = CountrySubdivision(
   alpha2: 'CN',
@@ -791,6 +799,7 @@ const countrySubdivisionCHNHA = CountrySubdivision(
     'sd': 'ھينان صوبو'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCHNHB = CountrySubdivision(
   alpha2: 'CN',
@@ -878,6 +887,7 @@ const countrySubdivisionCHNHB = CountrySubdivision(
     'sk': 'Chu-pej'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCHNHE = CountrySubdivision(
   alpha2: 'CN',
@@ -962,6 +972,7 @@ const countrySubdivisionCHNHE = CountrySubdivision(
     'sd': 'ھيبئي صوبو'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCHNHI = CountrySubdivision(
   alpha2: 'CN',
@@ -1048,6 +1059,7 @@ const countrySubdivisionCHNHI = CountrySubdivision(
     'sd': 'ھائنان صوبو'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCHNHK = CountrySubdivision(
   alpha2: 'CN',
@@ -1147,6 +1159,7 @@ const countrySubdivisionCHNHK = CountrySubdivision(
     'sd': 'هانگ ڪانگ'
   },
   type: 'special_administrative_region',
+  comments: null,
 );
 const countrySubdivisionCHNHL = CountrySubdivision(
   alpha2: 'CN',
@@ -1229,6 +1242,7 @@ const countrySubdivisionCHNHL = CountrySubdivision(
     'sd': 'ھيلانگجيئينگ صوبو'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCHNHN = CountrySubdivision(
   alpha2: 'CN',
@@ -1314,6 +1328,7 @@ const countrySubdivisionCHNHN = CountrySubdivision(
     'sd': 'ھونان صوبو'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCHNJL = CountrySubdivision(
   alpha2: 'CN',
@@ -1397,6 +1412,7 @@ const countrySubdivisionCHNJL = CountrySubdivision(
     'sd': 'جيلن صوبو'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCHNJS = CountrySubdivision(
   alpha2: 'CN',
@@ -1480,6 +1496,7 @@ const countrySubdivisionCHNJS = CountrySubdivision(
     'sd': 'جئانگسو صوبو'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCHNJX = CountrySubdivision(
   alpha2: 'CN',
@@ -1562,6 +1579,7 @@ const countrySubdivisionCHNJX = CountrySubdivision(
     'sd': 'جئانگشي صوبو'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCHNLN = CountrySubdivision(
   alpha2: 'CN',
@@ -1646,6 +1664,7 @@ const countrySubdivisionCHNLN = CountrySubdivision(
     'sd': 'لئائوننگ صوبو'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCHNMO = CountrySubdivision(
   alpha2: 'CN',
@@ -1655,7 +1674,7 @@ const countrySubdivisionCHNMO = CountrySubdivision(
   unofficialNames: ['Aomen (zh) ***'],
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
-          latitude: 52.07663429999999, longitude: 4.313052),
+          latitude: 22.198745, longitude: 113.543873),
       maxCoordinate: CountrySubdivisionCoordinate(
           latitude: 52.0766395, longitude: 4.313068599999999),
       minCoordinate: CountrySubdivisionCoordinate(
@@ -1749,6 +1768,7 @@ const countrySubdivisionCHNMO = CountrySubdivision(
     'sd': 'ميڪائو'
   },
   type: 'special_administrative_region',
+  comments: null,
 );
 const countrySubdivisionCHNNM = CountrySubdivision(
   alpha2: 'CN',
@@ -1837,6 +1857,7 @@ const countrySubdivisionCHNNM = CountrySubdivision(
     'ky': 'Ички Моңголия'
   },
   type: 'autonomous_region',
+  comments: null,
 );
 const countrySubdivisionCHNNX = CountrySubdivision(
   alpha2: 'CN',
@@ -1924,6 +1945,7 @@ const countrySubdivisionCHNNX = CountrySubdivision(
     'sl': 'Ningšja'
   },
   type: 'autonomous_region',
+  comments: null,
 );
 const countrySubdivisionCHNQH = CountrySubdivision(
   alpha2: 'CN',
@@ -2006,6 +2028,7 @@ const countrySubdivisionCHNQH = CountrySubdivision(
     'sl': 'Činghaj'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCHNSC = CountrySubdivision(
   alpha2: 'CN',
@@ -2094,6 +2117,7 @@ const countrySubdivisionCHNSC = CountrySubdivision(
     'sd': 'سيچوان صوبو'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCHNSD = CountrySubdivision(
   alpha2: 'CN',
@@ -2178,6 +2202,7 @@ const countrySubdivisionCHNSD = CountrySubdivision(
     'sq': 'Shandong'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCHNSH = CountrySubdivision(
   alpha2: 'CN',
@@ -2278,6 +2303,7 @@ const countrySubdivisionCHNSH = CountrySubdivision(
     'km': 'ស៊ាងហៃ'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCHNSN = CountrySubdivision(
   alpha2: 'CN',
@@ -2362,6 +2388,7 @@ const countrySubdivisionCHNSN = CountrySubdivision(
     'sl': 'Šaanši'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCHNSX = CountrySubdivision(
   alpha2: 'CN',
@@ -2444,6 +2471,7 @@ const countrySubdivisionCHNSX = CountrySubdivision(
     'is': 'Shansi'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCHNTJ = CountrySubdivision(
   alpha2: 'CN',
@@ -2538,6 +2566,7 @@ const countrySubdivisionCHNTJ = CountrySubdivision(
     'sw': 'Tianjin'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionCHNTW = CountrySubdivision(
   alpha2: 'CN',
@@ -2586,6 +2615,7 @@ const countrySubdivisionCHNTW = CountrySubdivision(
     'sd': 'تائيوان صوبو'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCHNXJ = CountrySubdivision(
   alpha2: 'CN',
@@ -2680,6 +2710,7 @@ const countrySubdivisionCHNXJ = CountrySubdivision(
     'sl': 'Šindžjang'
   },
   type: 'autonomous_region',
+  comments: null,
 );
 const countrySubdivisionCHNXZ = CountrySubdivision(
   alpha2: 'CN',
@@ -2769,6 +2800,7 @@ const countrySubdivisionCHNXZ = CountrySubdivision(
     'tk': 'Tibet Awtonom Sebiti'
   },
   type: 'autonomous_region',
+  comments: null,
 );
 const countrySubdivisionCHNYN = CountrySubdivision(
   alpha2: 'CN',
@@ -2854,6 +2886,7 @@ const countrySubdivisionCHNYN = CountrySubdivision(
     'sd': 'يونان صوبو'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCHNZJ = CountrySubdivision(
   alpha2: 'CN',
@@ -2939,4 +2972,5 @@ const countrySubdivisionCHNZJ = CountrySubdivision(
     'sd': 'ججيئانگ صوبو'
   },
   type: 'province',
+  comments: null,
 );

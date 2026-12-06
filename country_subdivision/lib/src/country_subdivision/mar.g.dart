@@ -52,6 +52,7 @@ const countrySubdivisionMAR01 = CountrySubdivision(
     'zh': '丹吉爾-得土安大區'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMAR02 = CountrySubdivision(
   alpha2: 'MA',
@@ -112,6 +113,7 @@ const countrySubdivisionMAR02 = CountrySubdivision(
     'vi': 'Gharb-Chrarda-Béni Hssen'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMAR03 = CountrySubdivision(
   alpha2: 'MA',
@@ -169,6 +171,7 @@ const countrySubdivisionMAR03 = CountrySubdivision(
     'vi': 'Taza-Al Hoceima-Taounate'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMAR04 = CountrySubdivision(
   alpha2: 'MA',
@@ -225,6 +228,7 @@ const countrySubdivisionMAR04 = CountrySubdivision(
     'vi': 'Oriental'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMAR05 = CountrySubdivision(
   alpha2: 'MA',
@@ -284,6 +288,7 @@ const countrySubdivisionMAR05 = CountrySubdivision(
     'vi': 'Fès-Boulemane'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMAR06 = CountrySubdivision(
   alpha2: 'MA',
@@ -342,6 +347,7 @@ const countrySubdivisionMAR06 = CountrySubdivision(
     'vi': 'Meknès-Tafilalet'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMAR07 = CountrySubdivision(
   alpha2: 'MA',
@@ -400,6 +406,7 @@ const countrySubdivisionMAR07 = CountrySubdivision(
     'vi': 'Rabat-Salé-Zemmour-Zaer'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMAR08 = CountrySubdivision(
   alpha2: 'MA',
@@ -457,6 +464,7 @@ const countrySubdivisionMAR08 = CountrySubdivision(
     'vi': 'Grand Casablanca'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMAR09 = CountrySubdivision(
   alpha2: 'MA',
@@ -514,6 +522,7 @@ const countrySubdivisionMAR09 = CountrySubdivision(
     'vi': 'Chaouia-Ouardigha'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMAR10 = CountrySubdivision(
   alpha2: 'MA',
@@ -573,6 +582,7 @@ const countrySubdivisionMAR10 = CountrySubdivision(
     'vi': 'Doukkala-Abda'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMAR11 = CountrySubdivision(
   alpha2: 'MA',
@@ -629,6 +639,7 @@ const countrySubdivisionMAR11 = CountrySubdivision(
     'vi': 'Marrakesh-Tensift-El Haouz'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMAR12 = CountrySubdivision(
   alpha2: 'MA',
@@ -686,6 +697,7 @@ const countrySubdivisionMAR12 = CountrySubdivision(
     'vi': 'Tadla-Azilal'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMARAGD = CountrySubdivision(
   alpha2: 'MA',
@@ -762,6 +774,7 @@ const countrySubdivisionMARAGD = CountrySubdivision(
     'no': 'Agadir'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionMARAOU = CountrySubdivision(
   alpha2: 'MA',
@@ -794,6 +807,7 @@ const countrySubdivisionMARAOU = CountrySubdivision(
     'pl': 'Ausard (prowincja)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARASZ = CountrySubdivision(
   alpha2: 'MA',
@@ -827,6 +841,7 @@ const countrySubdivisionMARASZ = CountrySubdivision(
     'cy': 'Talaith Assa-Zag'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARAZI = CountrySubdivision(
   alpha2: 'MA',
@@ -860,6 +875,7 @@ const countrySubdivisionMARAZI = CountrySubdivision(
     'da': 'Azilal (provins)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARBAH = CountrySubdivision(
   alpha2: 'MA',
@@ -876,6 +892,7 @@ const countrySubdivisionMARBAH = CountrySubdivision(
           latitude: 30.0648089, longitude: -9.166395699999999)),
   translations: {'en': 'Aït Baha', 'ja': 'アイト・バハ州'},
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARBEM = CountrySubdivision(
   alpha2: 'MA',
@@ -909,6 +926,7 @@ const countrySubdivisionMARBEM = CountrySubdivision(
     'da': 'Béni-Mellal (provins)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARBER = CountrySubdivision(
   alpha2: 'MA',
@@ -942,6 +960,7 @@ const countrySubdivisionMARBER = CountrySubdivision(
     'cy': 'Talaith Berkane'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARBES = CountrySubdivision(
   alpha2: 'MA',
@@ -975,6 +994,7 @@ const countrySubdivisionMARBES = CountrySubdivision(
     'pt': 'Benslimane (província)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARBOD = CountrySubdivision(
   alpha2: 'MA',
@@ -1007,6 +1027,7 @@ const countrySubdivisionMARBOD = CountrySubdivision(
     'ru': 'Буждур'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARBOM = CountrySubdivision(
   alpha2: 'MA',
@@ -1039,6 +1060,7 @@ const countrySubdivisionMARBOM = CountrySubdivision(
     'fa': 'استان بولمان'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARBRR = CountrySubdivision(
   alpha2: 'MA',
@@ -1063,6 +1085,7 @@ const countrySubdivisionMARBRR = CountrySubdivision(
     'ur': 'برشید صوبہ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARCAS = CountrySubdivision(
   alpha2: 'MA',
@@ -1161,6 +1184,7 @@ const countrySubdivisionMARCAS = CountrySubdivision(
     'ga': 'Casablanca'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionMARCHE = CountrySubdivision(
   alpha2: 'MA',
@@ -1195,6 +1219,7 @@ const countrySubdivisionMARCHE = CountrySubdivision(
     'uk': 'Шафшаван (провінція)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARCHI = CountrySubdivision(
   alpha2: 'MA',
@@ -1229,6 +1254,7 @@ const countrySubdivisionMARCHI = CountrySubdivision(
     'cy': 'Talaith Chichaoua'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARCHT = CountrySubdivision(
   alpha2: 'MA',
@@ -1262,6 +1288,7 @@ const countrySubdivisionMARCHT = CountrySubdivision(
     'cy': 'Talaith Shtouka Ait Baha'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARDRI = CountrySubdivision(
   alpha2: 'MA',
@@ -1285,6 +1312,7 @@ const countrySubdivisionMARDRI = CountrySubdivision(
     'ur': 'دریوش صوبہ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARERR = CountrySubdivision(
   alpha2: 'MA',
@@ -1318,6 +1346,7 @@ const countrySubdivisionMARERR = CountrySubdivision(
     'ro': 'Errachidia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARESI = CountrySubdivision(
   alpha2: 'MA',
@@ -1352,6 +1381,7 @@ const countrySubdivisionMARESI = CountrySubdivision(
     'cy': 'Talaith Essaouira'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARESM = CountrySubdivision(
   alpha2: 'MA',
@@ -1384,6 +1414,7 @@ const countrySubdivisionMARESM = CountrySubdivision(
     'ru': 'Эс-Семара'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARFAH = CountrySubdivision(
   alpha2: 'MA',
@@ -1419,6 +1450,7 @@ const countrySubdivisionMARFAH = CountrySubdivision(
     'pt': 'Fahs-Anjra'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARFES = CountrySubdivision(
   alpha2: 'MA',
@@ -1510,6 +1542,7 @@ const countrySubdivisionMARFES = CountrySubdivision(
     'yue_Hans': '非斯'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionMARFIG = CountrySubdivision(
   alpha2: 'MA',
@@ -1544,6 +1577,7 @@ const countrySubdivisionMARFIG = CountrySubdivision(
     'ru': 'Фигиг'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARFQH = CountrySubdivision(
   alpha2: 'MA',
@@ -1570,6 +1604,7 @@ const countrySubdivisionMARFQH = CountrySubdivision(
     'ja': 'フキレ・ベンヌ・サラ州'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARGUE = CountrySubdivision(
   alpha2: 'MA',
@@ -1627,6 +1662,7 @@ const countrySubdivisionMARGUE = CountrySubdivision(
     'cy': 'Talaith Guelmim'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARGUF = CountrySubdivision(
   alpha2: 'MA',
@@ -1655,6 +1691,7 @@ const countrySubdivisionMARGUF = CountrySubdivision(
     'ur': 'جرسیف صوبہ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARHAJ = CountrySubdivision(
   alpha2: 'MA',
@@ -1685,6 +1722,7 @@ const countrySubdivisionMARHAJ = CountrySubdivision(
     'cy': 'Talaith El Hajeb'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARHAO = CountrySubdivision(
   alpha2: 'MA',
@@ -1722,6 +1760,7 @@ const countrySubdivisionMARHAO = CountrySubdivision(
     'uk': 'Провінція Аль-Хауз'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARHOC = CountrySubdivision(
   alpha2: 'MA',
@@ -1757,6 +1796,7 @@ const countrySubdivisionMARHOC = CountrySubdivision(
     'pt': 'Al Hoceima (província)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARIFR = CountrySubdivision(
   alpha2: 'MA',
@@ -1790,6 +1830,7 @@ const countrySubdivisionMARIFR = CountrySubdivision(
     'uk': 'Іфран (провінція)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARINE = CountrySubdivision(
   alpha2: 'MA',
@@ -1817,6 +1858,7 @@ const countrySubdivisionMARINE = CountrySubdivision(
     'eu': 'Inezgane-Ait Melloul prefektura'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionMARJDI = CountrySubdivision(
   alpha2: 'MA',
@@ -1849,6 +1891,7 @@ const countrySubdivisionMARJDI = CountrySubdivision(
     'pt': 'El Jadida (província)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARJRA = CountrySubdivision(
   alpha2: 'MA',
@@ -1882,6 +1925,7 @@ const countrySubdivisionMARJRA = CountrySubdivision(
     'cy': 'Talaith Jerada'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARKEN = CountrySubdivision(
   alpha2: 'MA',
@@ -1917,6 +1961,7 @@ const countrySubdivisionMARKEN = CountrySubdivision(
     'pt': 'Quenitra (província)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARKES = CountrySubdivision(
   alpha2: 'MA',
@@ -1951,6 +1996,7 @@ const countrySubdivisionMARKES = CountrySubdivision(
     'cy': 'Talaith Kelaat Sraghna'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARKHE = CountrySubdivision(
   alpha2: 'MA',
@@ -1983,6 +2029,7 @@ const countrySubdivisionMARKHE = CountrySubdivision(
     'pt': 'Khémisset (província)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARKHN = CountrySubdivision(
   alpha2: 'MA',
@@ -2013,6 +2060,7 @@ const countrySubdivisionMARKHN = CountrySubdivision(
     'cy': 'Talaith Khénifra'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARKHO = CountrySubdivision(
   alpha2: 'MA',
@@ -2045,6 +2093,7 @@ const countrySubdivisionMARKHO = CountrySubdivision(
     'pt': 'Khouribga (província)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARLAA = CountrySubdivision(
   alpha2: 'MA',
@@ -2076,6 +2125,7 @@ const countrySubdivisionMARLAA = CountrySubdivision(
     'ccp': '𑄣𑄬𑄃𑄯𑄚𑄴'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARLAR = CountrySubdivision(
   alpha2: 'MA',
@@ -2112,6 +2162,7 @@ const countrySubdivisionMARLAR = CountrySubdivision(
     'pt': 'Larache (província)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARMAR = CountrySubdivision(
   alpha2: 'MA',
@@ -2141,6 +2192,7 @@ const countrySubdivisionMARMAR = CountrySubdivision(
     'ru': 'Марракеш'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionMARMDF = CountrySubdivision(
   alpha2: 'MA',
@@ -2166,6 +2218,7 @@ const countrySubdivisionMARMDF = CountrySubdivision(
     'pt': 'M’diq-Fnideq'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionMARMED = CountrySubdivision(
   alpha2: 'MA',
@@ -2197,6 +2250,7 @@ const countrySubdivisionMARMED = CountrySubdivision(
     'pt': 'Médiouna (província)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARMEK = CountrySubdivision(
   alpha2: 'MA',
@@ -2271,6 +2325,7 @@ const countrySubdivisionMARMEK = CountrySubdivision(
     'no': 'Meknes'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionMARMEL = CountrySubdivision(
   alpha2: 'MA',
@@ -2287,6 +2342,7 @@ const countrySubdivisionMARMEL = CountrySubdivision(
           latitude: 30.3045765, longitude: -9.5496081)),
   translations: {'en': 'Aït Melloul'},
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARMID = CountrySubdivision(
   alpha2: 'MA',
@@ -2313,6 +2369,7 @@ const countrySubdivisionMARMID = CountrySubdivision(
     'nl': 'Midelt'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARMMD = CountrySubdivision(
   alpha2: 'MA',
@@ -2383,6 +2440,7 @@ const countrySubdivisionMARMMD = CountrySubdivision(
     'no': 'Marrakech'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARMMN = CountrySubdivision(
   alpha2: 'MA',
@@ -2453,6 +2511,7 @@ const countrySubdivisionMARMMN = CountrySubdivision(
     'no': 'Marrakech²'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARMOH = CountrySubdivision(
   alpha2: 'MA',
@@ -2512,6 +2571,7 @@ const countrySubdivisionMARMOH = CountrySubdivision(
     'sw': 'Mohammedia'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionMARMOU = CountrySubdivision(
   alpha2: 'MA',
@@ -2543,6 +2603,7 @@ const countrySubdivisionMARMOU = CountrySubdivision(
     'cy': 'Talaith Moulay Yacoub'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARNAD = CountrySubdivision(
   alpha2: 'MA',
@@ -2581,6 +2642,7 @@ const countrySubdivisionMARNAD = CountrySubdivision(
     'pt': 'Nador (província)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARNOU = CountrySubdivision(
   alpha2: 'MA',
@@ -2611,6 +2673,7 @@ const countrySubdivisionMARNOU = CountrySubdivision(
     'pt': 'Nouaceur (província)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMAROUA = CountrySubdivision(
   alpha2: 'MA',
@@ -2644,6 +2707,7 @@ const countrySubdivisionMAROUA = CountrySubdivision(
     'cy': 'Talaith Ouarzazate'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMAROUD = CountrySubdivision(
   alpha2: 'MA',
@@ -2701,6 +2765,7 @@ const countrySubdivisionMAROUD = CountrySubdivision(
     'cy': 'Talaith Oued Ed-Dahab'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMAROUJ = CountrySubdivision(
   alpha2: 'MA',
@@ -2777,6 +2842,7 @@ const countrySubdivisionMAROUJ = CountrySubdivision(
     'sw': 'Oujda'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionMAROUZ = CountrySubdivision(
   alpha2: 'MA',
@@ -2805,6 +2871,7 @@ const countrySubdivisionMAROUZ = CountrySubdivision(
     'ur': 'وزان صوبہ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARRAB = CountrySubdivision(
   alpha2: 'MA',
@@ -2898,6 +2965,7 @@ const countrySubdivisionMARRAB = CountrySubdivision(
     'yo_BJ': 'Rabat'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionMARREH = CountrySubdivision(
   alpha2: 'MA',
@@ -2921,6 +2989,7 @@ const countrySubdivisionMARREH = CountrySubdivision(
     'ur': 'رحامنہ صوبہ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARSAF = CountrySubdivision(
   alpha2: 'MA',
@@ -2954,6 +3023,7 @@ const countrySubdivisionMARSAF = CountrySubdivision(
     'pt': 'Safim (província)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARSAL = CountrySubdivision(
   alpha2: 'MA',
@@ -3028,6 +3098,7 @@ const countrySubdivisionMARSAL = CountrySubdivision(
     'ha_NE': 'Salé'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionMARSEF = CountrySubdivision(
   alpha2: 'MA',
@@ -3059,6 +3130,7 @@ const countrySubdivisionMARSEF = CountrySubdivision(
     'cy': 'Talaith Sefrou'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARSET = CountrySubdivision(
   alpha2: 'MA',
@@ -3091,6 +3163,7 @@ const countrySubdivisionMARSET = CountrySubdivision(
     'pt': 'Settat (província)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARSIB = CountrySubdivision(
   alpha2: 'MA',
@@ -3117,6 +3190,7 @@ const countrySubdivisionMARSIB = CountrySubdivision(
     'ur': 'صوبہ سیدی بنور'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARSIF = CountrySubdivision(
   alpha2: 'MA',
@@ -3146,6 +3220,7 @@ const countrySubdivisionMARSIF = CountrySubdivision(
     'ru': 'Сиди-Ифни'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARSIK = CountrySubdivision(
   alpha2: 'MA',
@@ -3180,6 +3255,7 @@ const countrySubdivisionMARSIK = CountrySubdivision(
     'pt': 'Sidi Kacem (província)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARSIL = CountrySubdivision(
   alpha2: 'MA',
@@ -3206,6 +3282,7 @@ const countrySubdivisionMARSIL = CountrySubdivision(
     'ur': 'سیدی سلیمان صوبہ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARSKH = CountrySubdivision(
   alpha2: 'MA',
@@ -3266,6 +3343,7 @@ const countrySubdivisionMARSKH = CountrySubdivision(
     'ga': 'Temara'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionMARSYB = CountrySubdivision(
   alpha2: 'MA',
@@ -3342,6 +3420,7 @@ const countrySubdivisionMARSYB = CountrySubdivision(
     'no': 'Marrakech³'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARTAF = CountrySubdivision(
   alpha2: 'MA',
@@ -3368,6 +3447,7 @@ const countrySubdivisionMARTAF = CountrySubdivision(
     'ja': 'タルファヤ州'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARTAI = CountrySubdivision(
   alpha2: 'MA',
@@ -3401,6 +3481,7 @@ const countrySubdivisionMARTAI = CountrySubdivision(
     'ru': 'Таурирт'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARTAO = CountrySubdivision(
   alpha2: 'MA',
@@ -3433,6 +3514,7 @@ const countrySubdivisionMARTAO = CountrySubdivision(
     'pt': 'Taounate (província)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARTAR = CountrySubdivision(
   alpha2: 'MA',
@@ -3466,6 +3548,7 @@ const countrySubdivisionMARTAR = CountrySubdivision(
     'cy': 'Talaith Taroudant'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARTAT = CountrySubdivision(
   alpha2: 'MA',
@@ -3497,6 +3580,7 @@ const countrySubdivisionMARTAT = CountrySubdivision(
     'cy': 'Talaith Tata'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARTAZ = CountrySubdivision(
   alpha2: 'MA',
@@ -3529,6 +3613,7 @@ const countrySubdivisionMARTAZ = CountrySubdivision(
     'pt': 'Taza (província)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARTET = CountrySubdivision(
   alpha2: 'MA',
@@ -3562,6 +3647,7 @@ const countrySubdivisionMARTET = CountrySubdivision(
     'pt': 'Tetuão (província)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARTIN = CountrySubdivision(
   alpha2: 'MA',
@@ -3588,6 +3674,7 @@ const countrySubdivisionMARTIN = CountrySubdivision(
     'ur': 'تنغیر صوبہ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARTIZ = CountrySubdivision(
   alpha2: 'MA',
@@ -3621,6 +3708,7 @@ const countrySubdivisionMARTIZ = CountrySubdivision(
     'cy': 'Talaith Tiznit'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARTNG = CountrySubdivision(
   alpha2: 'MA',
@@ -3709,6 +3797,7 @@ const countrySubdivisionMARTNG = CountrySubdivision(
     'uz': 'Tanjer'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionMARTNT = CountrySubdivision(
   alpha2: 'MA',
@@ -3741,6 +3830,7 @@ const countrySubdivisionMARTNT = CountrySubdivision(
     'cy': 'Talaith Tan-Tan'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARX1 = CountrySubdivision(
   alpha2: 'MA',
@@ -3757,6 +3847,7 @@ const countrySubdivisionMARX1 = CountrySubdivision(
           latitude: 27.6665817, longitude: -13.1729662)),
   translations: {'en': 'Laayoune-Boujdour-Sakia El Hamra'},
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARYUS = CountrySubdivision(
   alpha2: 'MA',
@@ -3778,6 +3869,7 @@ const countrySubdivisionMARYUS = CountrySubdivision(
     'ur': 'یوسفیہ صوبہ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMARZAG = CountrySubdivision(
   alpha2: 'MA',
@@ -3811,4 +3903,5 @@ const countrySubdivisionMARZAG = CountrySubdivision(
     'ru': 'Загора'
   },
   type: 'province',
+  comments: null,
 );

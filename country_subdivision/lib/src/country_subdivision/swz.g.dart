@@ -66,6 +66,7 @@ const countrySubdivisionSWZHH = CountrySubdivision(
     'zu': 'IHhohho'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSWZLU = CountrySubdivision(
   alpha2: 'SZ',
@@ -130,6 +131,7 @@ const countrySubdivisionSWZLU = CountrySubdivision(
     'sr_Latn': 'Lubombo'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSWZMA = CountrySubdivision(
   alpha2: 'SZ',
@@ -194,6 +196,7 @@ const countrySubdivisionSWZMA = CountrySubdivision(
     'sr_Latn': 'Manzini (pokrajina)'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSWZSH = CountrySubdivision(
   alpha2: 'SZ',
@@ -258,4 +261,5 @@ const countrySubdivisionSWZSH = CountrySubdivision(
     'sr_Latn': 'Šiselveni'
   },
   type: 'region',
+  comments: null,
 );

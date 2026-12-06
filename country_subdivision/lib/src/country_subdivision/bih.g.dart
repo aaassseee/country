@@ -72,6 +72,7 @@ const countrySubdivisionBIHBIH = CountrySubdivision(
     'lv': 'Bosnijas un Hercegovinas Federācija'
   },
   type: 'entity',
+  comments: null,
 );
 const countrySubdivisionBIHBRC = CountrySubdivision(
   alpha2: 'BA',
@@ -143,6 +144,7 @@ const countrySubdivisionBIHBRC = CountrySubdivision(
     'no': 'Brčko-distriktet'
   },
   type: 'district_with_special_status',
+  comments: null,
 );
 const countrySubdivisionBIHSRP = CountrySubdivision(
   alpha2: 'BA',
@@ -222,4 +224,5 @@ const countrySubdivisionBIHSRP = CountrySubdivision(
     'my': 'ဆာ့ပ်စ်ကာသမ္မတနိုင်ငံ'
   },
   type: 'entity',
+  comments: null,
 );

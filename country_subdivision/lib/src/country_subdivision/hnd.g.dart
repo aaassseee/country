@@ -65,6 +65,7 @@ const countrySubdivisionHNDAT = CountrySubdivision(
     'sr_Latn': 'Atlantida (Honduras)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHNDCH = CountrySubdivision(
   alpha2: 'HN',
@@ -129,6 +130,7 @@ const countrySubdivisionHNDCH = CountrySubdivision(
     'no': 'Choluteca'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHNDCL = CountrySubdivision(
   alpha2: 'HN',
@@ -194,6 +196,7 @@ const countrySubdivisionHNDCL = CountrySubdivision(
     'sr_Latn': 'Kolon (Honduras)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHNDCM = CountrySubdivision(
   alpha2: 'HN',
@@ -246,6 +249,7 @@ const countrySubdivisionHNDCM = CountrySubdivision(
     'tr': 'Comayagua ili'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHNDCP = CountrySubdivision(
   alpha2: 'HN',
@@ -309,6 +313,7 @@ const countrySubdivisionHNDCP = CountrySubdivision(
     'ro': 'Copán'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHNDCR = CountrySubdivision(
   alpha2: 'HN',
@@ -374,6 +379,7 @@ const countrySubdivisionHNDCR = CountrySubdivision(
     'ro': 'Cortés'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHNDEP = CountrySubdivision(
   alpha2: 'HN',
@@ -438,6 +444,7 @@ const countrySubdivisionHNDEP = CountrySubdivision(
     'ro': 'El Paraíso'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHNDFM = CountrySubdivision(
   alpha2: 'HN',
@@ -502,6 +509,7 @@ const countrySubdivisionHNDFM = CountrySubdivision(
     'ro': 'Francisco Morazán'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHNDGD = CountrySubdivision(
   alpha2: 'HN',
@@ -567,6 +575,7 @@ const countrySubdivisionHNDGD = CountrySubdivision(
     'ro': 'Gracias a Dios'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHNDIB = CountrySubdivision(
   alpha2: 'HN',
@@ -636,6 +645,7 @@ const countrySubdivisionHNDIB = CountrySubdivision(
     'no': 'Bay Islands department'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHNDIN = CountrySubdivision(
   alpha2: 'HN',
@@ -699,6 +709,7 @@ const countrySubdivisionHNDIN = CountrySubdivision(
     'ro': 'Departamentul Intibucá'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHNDLE = CountrySubdivision(
   alpha2: 'HN',
@@ -762,6 +773,7 @@ const countrySubdivisionHNDLE = CountrySubdivision(
     'ro': 'Departamentul Lempira'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHNDLP = CountrySubdivision(
   alpha2: 'HN',
@@ -826,6 +838,7 @@ const countrySubdivisionHNDLP = CountrySubdivision(
     'ro': 'Departamentul La Paz (Honduras)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHNDOC = CountrySubdivision(
   alpha2: 'HN',
@@ -889,6 +902,7 @@ const countrySubdivisionHNDOC = CountrySubdivision(
     'ro': 'Departamentul Ocotepeque'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHNDOL = CountrySubdivision(
   alpha2: 'HN',
@@ -953,6 +967,7 @@ const countrySubdivisionHNDOL = CountrySubdivision(
     'ro': 'Departamentul Olancho'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHNDSB = CountrySubdivision(
   alpha2: 'HN',
@@ -1017,6 +1032,7 @@ const countrySubdivisionHNDSB = CountrySubdivision(
     'ro': 'Departamentul Santa Bárbara, Honduras'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHNDVA = CountrySubdivision(
   alpha2: 'HN',
@@ -1082,6 +1098,7 @@ const countrySubdivisionHNDVA = CountrySubdivision(
     'ro': 'Departamentul Valle'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionHNDYO = CountrySubdivision(
   alpha2: 'HN',
@@ -1145,4 +1162,5 @@ const countrySubdivisionHNDYO = CountrySubdivision(
     'ro': 'Departamentul Yoro'
   },
   type: 'department',
+  comments: null,
 );

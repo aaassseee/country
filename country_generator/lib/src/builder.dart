@@ -186,6 +186,7 @@ class CountryGeneratorBuilder extends Builder {
           '  geo: ${_subdivisionGeoClassString(subdivision['geo'])},',
           '  translations: ${_stringMapClassString(subdivision['translations'])},',
           '  type: ${_nullableStringClassString(subdivision['type'])},',
+          '  comments: ${_nullableStringClassString(subdivision['comments'])},',
           ');',
         ].join('\n');
 
@@ -285,7 +286,7 @@ class CountryGeneratorBuilder extends Builder {
   String _subdivisionGeoClassString(dynamic geo) {
     if (geo == null) return 'null';
     final map = Map<String, dynamic>.from(geo as Map);
-    if (map['latitude'] == null || map['longitude'] == null) return 'null';
+    if (map['latitude'] == null && map['longitude'] == null) return 'null';
     final maxCoordinate = map['max_latitude'] == null ||
             map['max_longitude'] == null
         ? 'null'
@@ -362,6 +363,7 @@ class CountryGeneratorBuilder extends Builder {
       '  eeaMember: ${country['eea_member'] ?? false},',
       '  euMember: ${country['eu_member'] ?? false},',
       '  esmMember: ${country['esm_member'] ?? false},',
+      '  euvatMember: ${country['euvat_member'] ?? country['eu_member'] ?? false},',
       '  altCurrency: ${_nullableJsonStringClassString(country['alt_currency'])},',
       '  g7Member: ${country['g7_member'] ?? false},',
       '  g20Member: ${country['g20_member'] ?? false},',

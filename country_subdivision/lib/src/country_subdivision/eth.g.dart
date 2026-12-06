@@ -101,6 +101,7 @@ const countrySubdivisionETHAA = CountrySubdivision(
     'zu': 'Addis Ababa'
   },
   type: 'administration',
+  comments: null,
 );
 const countrySubdivisionETHAF = CountrySubdivision(
   alpha2: 'ET',
@@ -173,6 +174,7 @@ const countrySubdivisionETHAF = CountrySubdivision(
     'mk': 'Афар'
   },
   type: 'regional_state',
+  comments: null,
 );
 const countrySubdivisionETHAM = CountrySubdivision(
   alpha2: 'ET',
@@ -246,6 +248,7 @@ const countrySubdivisionETHAM = CountrySubdivision(
     'gl': 'Rexión de Amhara'
   },
   type: 'regional_state',
+  comments: null,
 );
 const countrySubdivisionETHBE = CountrySubdivision(
   alpha2: 'ET',
@@ -316,6 +319,7 @@ const countrySubdivisionETHBE = CountrySubdivision(
     'gl': 'Rexión de Benishangul-Gumuz'
   },
   type: 'regional_state',
+  comments: null,
 );
 const countrySubdivisionETHDD = CountrySubdivision(
   alpha2: 'ET',
@@ -396,6 +400,7 @@ const countrySubdivisionETHDD = CountrySubdivision(
     'hy': 'Դիրե Դաուա'
   },
   type: 'administration',
+  comments: null,
 );
 const countrySubdivisionETHGA = CountrySubdivision(
   alpha2: 'ET',
@@ -466,6 +471,7 @@ const countrySubdivisionETHGA = CountrySubdivision(
     'hy': 'Գամբելայի մարզ'
   },
   type: 'regional_state',
+  comments: null,
 );
 const countrySubdivisionETHHA = CountrySubdivision(
   alpha2: 'ET',
@@ -536,6 +542,7 @@ const countrySubdivisionETHHA = CountrySubdivision(
     'hy': 'Հարարի'
   },
   type: 'regional_state',
+  comments: null,
 );
 const countrySubdivisionETHOR = CountrySubdivision(
   alpha2: 'ET',
@@ -608,6 +615,7 @@ const countrySubdivisionETHOR = CountrySubdivision(
     'hy': 'Օրոմիա'
   },
   type: 'regional_state',
+  comments: null,
 );
 const countrySubdivisionETHSN = CountrySubdivision(
   alpha2: 'ET',
@@ -681,6 +689,7 @@ const countrySubdivisionETHSN = CountrySubdivision(
     'so': 'Southern Nations, Nationalities, and Peoples’ Region'
   },
   type: 'regional_state',
+  comments: null,
 );
 const countrySubdivisionETHSO = CountrySubdivision(
   alpha2: 'ET',
@@ -752,6 +761,7 @@ const countrySubdivisionETHSO = CountrySubdivision(
     'gl': 'Rexión de Somali'
   },
   type: 'regional_state',
+  comments: null,
 );
 const countrySubdivisionETHTI = CountrySubdivision(
   alpha2: 'ET',
@@ -826,4 +836,5 @@ const countrySubdivisionETHTI = CountrySubdivision(
     'ne': 'टिग्रे क्षेत्र'
   },
   type: 'regional_state',
+  comments: null,
 );

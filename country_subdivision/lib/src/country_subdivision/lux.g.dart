@@ -44,6 +44,7 @@ const countrySubdivisionLUXCA = CountrySubdivision(
     'zh': '卡佩伦县'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionLUXCL = CountrySubdivision(
   alpha2: 'LU',
@@ -90,6 +91,7 @@ const countrySubdivisionLUXCL = CountrySubdivision(
     'th': 'อำเภอเคลียร์ฟ'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionLUXDI = CountrySubdivision(
   alpha2: 'LU',
@@ -138,6 +140,7 @@ const countrySubdivisionLUXDI = CountrySubdivision(
     'th': 'อำเภอดิกเคริช'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionLUXEC = CountrySubdivision(
   alpha2: 'LU',
@@ -182,6 +185,7 @@ const countrySubdivisionLUXEC = CountrySubdivision(
     'th': 'อำเภอเอียชเทอร์นัค'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionLUXES = CountrySubdivision(
   alpha2: 'LU',
@@ -226,6 +230,7 @@ const countrySubdivisionLUXES = CountrySubdivision(
     'th': 'อำเภอแอฌวลต์เซิชท์'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionLUXGR = CountrySubdivision(
   alpha2: 'LU',
@@ -274,6 +279,7 @@ const countrySubdivisionLUXGR = CountrySubdivision(
     'ja': 'グレーヴェンマハ郡'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionLUXLU = CountrySubdivision(
   alpha2: 'LU',
@@ -319,6 +325,7 @@ const countrySubdivisionLUXLU = CountrySubdivision(
     'uk': 'Люксембург (кантон)'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionLUXME = CountrySubdivision(
   alpha2: 'LU',
@@ -363,6 +370,7 @@ const countrySubdivisionLUXME = CountrySubdivision(
     'th': 'อำเภอเมียร์ช'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionLUXRD = CountrySubdivision(
   alpha2: 'LU',
@@ -406,6 +414,7 @@ const countrySubdivisionLUXRD = CountrySubdivision(
     'th': 'อำเภอเร็ยเดิน'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionLUXRM = CountrySubdivision(
   alpha2: 'LU',
@@ -451,6 +460,7 @@ const countrySubdivisionLUXRM = CountrySubdivision(
     'th': 'อำเภอเร็ยเมิช'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionLUXVD = CountrySubdivision(
   alpha2: 'LU',
@@ -495,6 +505,7 @@ const countrySubdivisionLUXVD = CountrySubdivision(
     'th': 'อำเภอไฟอาเนิน'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionLUXWI = CountrySubdivision(
   alpha2: 'LU',
@@ -539,4 +550,5 @@ const countrySubdivisionLUXWI = CountrySubdivision(
     'th': 'อำเภอโวลตส์'
   },
   type: 'canton',
+  comments: null,
 );

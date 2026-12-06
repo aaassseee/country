@@ -65,6 +65,7 @@ const countrySubdivisionCMRAD = CountrySubdivision(
     'sw': 'Mkoa wa Adamawa'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCMRCE = CountrySubdivision(
   alpha2: 'CM',
@@ -132,6 +133,7 @@ const countrySubdivisionCMRCE = CountrySubdivision(
     'sw': 'Mkoa wa Kati, Kamerun'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCMREN = CountrySubdivision(
   alpha2: 'CM',
@@ -197,6 +199,7 @@ const countrySubdivisionCMREN = CountrySubdivision(
     'sw': 'Mkoa wa Kaskazini ya Mbali, Kamerun'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCMRES = CountrySubdivision(
   alpha2: 'CM',
@@ -265,6 +268,7 @@ const countrySubdivisionCMRES = CountrySubdivision(
     'sw': 'Mkoa wa Mashariki, Kamerun'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCMRLT = CountrySubdivision(
   alpha2: 'CM',
@@ -331,6 +335,7 @@ const countrySubdivisionCMRLT = CountrySubdivision(
     'sw': 'Mkoa wa Pwani, Kamerun'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCMRNO = CountrySubdivision(
   alpha2: 'CM',
@@ -398,6 +403,7 @@ const countrySubdivisionCMRNO = CountrySubdivision(
     'sw': 'Mkoa wa Kaskazini, Kamerun'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCMRNW = CountrySubdivision(
   alpha2: 'CM',
@@ -463,6 +469,7 @@ const countrySubdivisionCMRNW = CountrySubdivision(
     'sw': 'Mkoa wa Kaskazini-Magharibi, Kamerun'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCMROU = CountrySubdivision(
   alpha2: 'CM',
@@ -530,6 +537,7 @@ const countrySubdivisionCMROU = CountrySubdivision(
     'sw': 'Mkoa wa Magharibi, Kamerun'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCMRSU = CountrySubdivision(
   alpha2: 'CM',
@@ -597,6 +605,7 @@ const countrySubdivisionCMRSU = CountrySubdivision(
     'sw': 'Mkoa wa Kusini, Kamerun'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCMRSW = CountrySubdivision(
   alpha2: 'CM',
@@ -663,4 +672,5 @@ const countrySubdivisionCMRSW = CountrySubdivision(
     'sw': 'Mkoa wa Kusini-Magharibi, Kamerun'
   },
   type: 'region',
+  comments: null,
 );

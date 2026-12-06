@@ -72,6 +72,7 @@ const countrySubdivisionAZEABS = CountrySubdivision(
     'uz': 'Absheron tumani'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEAGA = CountrySubdivision(
   alpha2: 'AZ',
@@ -141,6 +142,7 @@ const countrySubdivisionAZEAGA = CountrySubdivision(
     'ka': 'აღსთაფის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEAGC = CountrySubdivision(
   alpha2: 'AZ',
@@ -211,6 +213,7 @@ const countrySubdivisionAZEAGC = CountrySubdivision(
     'sd': 'آغجابادي ريئن'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEAGM = CountrySubdivision(
   alpha2: 'AZ',
@@ -281,6 +284,7 @@ const countrySubdivisionAZEAGM = CountrySubdivision(
     'hr': 'Agdamski rajon'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEAGS = CountrySubdivision(
   alpha2: 'AZ',
@@ -350,6 +354,7 @@ const countrySubdivisionAZEAGS = CountrySubdivision(
     'ka': 'აღდაშის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEAGU = CountrySubdivision(
   alpha2: 'AZ',
@@ -418,6 +423,7 @@ const countrySubdivisionAZEAGU = CountrySubdivision(
     'hr': 'Ahsujski rajon'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEAST = CountrySubdivision(
   alpha2: 'AZ',
@@ -486,6 +492,7 @@ const countrySubdivisionAZEAST = CountrySubdivision(
     'ka': 'ასტარის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEBA = CountrySubdivision(
   alpha2: 'AZ',
@@ -590,6 +597,7 @@ const countrySubdivisionAZEBA = CountrySubdivision(
     'zu': 'Baku'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionAZEBAB = CountrySubdivision(
   alpha2: 'AZ',
@@ -655,6 +663,7 @@ const countrySubdivisionAZEBAB = CountrySubdivision(
     'ka': 'ბაბექის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEBAL = CountrySubdivision(
   alpha2: 'AZ',
@@ -723,6 +732,7 @@ const countrySubdivisionAZEBAL = CountrySubdivision(
     'hr': 'Belokanski rajon'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEBAR = CountrySubdivision(
   alpha2: 'AZ',
@@ -790,6 +800,7 @@ const countrySubdivisionAZEBAR = CountrySubdivision(
     'hr': 'Bardinski rajon'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEBEY = CountrySubdivision(
   alpha2: 'AZ',
@@ -859,6 +870,7 @@ const countrySubdivisionAZEBEY = CountrySubdivision(
     'ka': 'ბეილაგანის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEBIL = CountrySubdivision(
   alpha2: 'AZ',
@@ -926,6 +938,7 @@ const countrySubdivisionAZEBIL = CountrySubdivision(
     'sq': 'Bilasuvar'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZECAB = CountrySubdivision(
   alpha2: 'AZ',
@@ -994,6 +1007,7 @@ const countrySubdivisionAZECAB = CountrySubdivision(
     'uz': 'Jabrayil tumani'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZECAL = CountrySubdivision(
   alpha2: 'AZ',
@@ -1062,6 +1076,7 @@ const countrySubdivisionAZECAL = CountrySubdivision(
     'ka': 'ჯალილაბადის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZECUL = CountrySubdivision(
   alpha2: 'AZ',
@@ -1127,6 +1142,7 @@ const countrySubdivisionAZECUL = CountrySubdivision(
     'hr': 'Džulfinski rajon'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEDAS = CountrySubdivision(
   alpha2: 'AZ',
@@ -1196,6 +1212,7 @@ const countrySubdivisionAZEDAS = CountrySubdivision(
     'ka': 'დაშქესანის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEFUZ = CountrySubdivision(
   alpha2: 'AZ',
@@ -1266,6 +1283,7 @@ const countrySubdivisionAZEFUZ = CountrySubdivision(
     'uz': 'Fuzuliy tumani'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEGA = CountrySubdivision(
   alpha2: 'AZ',
@@ -1349,6 +1367,7 @@ const countrySubdivisionAZEGA = CountrySubdivision(
     'yue_Hans': '占贾'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionAZEGAD = CountrySubdivision(
   alpha2: 'AZ',
@@ -1417,6 +1436,7 @@ const countrySubdivisionAZEGAD = CountrySubdivision(
     'hr': 'Kedabekski rajon'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEGOR = CountrySubdivision(
   alpha2: 'AZ',
@@ -1485,6 +1505,7 @@ const countrySubdivisionAZEGOR = CountrySubdivision(
     'hr': 'Geranbojski rajon'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEGOY = CountrySubdivision(
   alpha2: 'AZ',
@@ -1552,6 +1573,7 @@ const countrySubdivisionAZEGOY = CountrySubdivision(
     'ka': 'გოქჩაის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEGYG = CountrySubdivision(
   alpha2: 'AZ',
@@ -1598,6 +1620,7 @@ const countrySubdivisionAZEGYG = CountrySubdivision(
     'uk': 'Гейгельський район'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEHAC = CountrySubdivision(
   alpha2: 'AZ',
@@ -1666,6 +1689,7 @@ const countrySubdivisionAZEHAC = CountrySubdivision(
     'ka': 'ჰაჯიყაბულის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEIMI = CountrySubdivision(
   alpha2: 'AZ',
@@ -1732,6 +1756,7 @@ const countrySubdivisionAZEIMI = CountrySubdivision(
     'ka': 'იმიშლის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEISM = CountrySubdivision(
   alpha2: 'AZ',
@@ -1798,6 +1823,7 @@ const countrySubdivisionAZEISM = CountrySubdivision(
     'ka': 'ისმაილის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEKAL = CountrySubdivision(
   alpha2: 'AZ',
@@ -1867,6 +1893,7 @@ const countrySubdivisionAZEKAL = CountrySubdivision(
     'ka': 'ქალბაჯარის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEKAN = CountrySubdivision(
   alpha2: 'AZ',
@@ -1925,6 +1952,7 @@ const countrySubdivisionAZEKAN = CountrySubdivision(
     'ka': 'კანგარლის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEKUR = CountrySubdivision(
   alpha2: 'AZ',
@@ -1990,6 +2018,7 @@ const countrySubdivisionAZEKUR = CountrySubdivision(
     'ka': 'ქურდამირის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZELA = CountrySubdivision(
   alpha2: 'AZ',
@@ -2056,6 +2085,7 @@ const countrySubdivisionAZELA = CountrySubdivision(
     'ka': 'ლენქორანის რაიონი'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionAZELAC = CountrySubdivision(
   alpha2: 'AZ',
@@ -2110,6 +2140,7 @@ const countrySubdivisionAZELAC = CountrySubdivision(
     'uk': 'Лачинський район'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZELAN = CountrySubdivision(
   alpha2: 'AZ',
@@ -2185,6 +2216,7 @@ const countrySubdivisionAZELAN = CountrySubdivision(
     'hu': 'Lənkəran'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZELER = CountrySubdivision(
   alpha2: 'AZ',
@@ -2250,6 +2282,7 @@ const countrySubdivisionAZELER = CountrySubdivision(
     'ka': 'ლერიქის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEMAS = CountrySubdivision(
   alpha2: 'AZ',
@@ -2314,6 +2347,7 @@ const countrySubdivisionAZEMAS = CountrySubdivision(
     'ka': 'მასალის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEMI = CountrySubdivision(
   alpha2: 'AZ',
@@ -2388,6 +2422,7 @@ const countrySubdivisionAZEMI = CountrySubdivision(
     'uz': 'Mingechaur'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionAZENA = CountrySubdivision(
   alpha2: 'AZ',
@@ -2412,6 +2447,7 @@ const countrySubdivisionAZENA = CountrySubdivision(
     'tk': 'Naftalan'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionAZENEF = CountrySubdivision(
   alpha2: 'AZ',
@@ -2476,6 +2512,7 @@ const countrySubdivisionAZENEF = CountrySubdivision(
     'ka': 'ნეფთჩალის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZENV = CountrySubdivision(
   alpha2: 'AZ',
@@ -2555,6 +2592,7 @@ const countrySubdivisionAZENV = CountrySubdivision(
     'yue_Hans': '纳希契凡'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionAZENX = CountrySubdivision(
   alpha2: 'AZ',
@@ -2640,6 +2678,7 @@ const countrySubdivisionAZENX = CountrySubdivision(
     'yue_Hans': '纳希契凡自治共和国'
   },
   type: 'autonomous_republic',
+  comments: null,
 );
 const countrySubdivisionAZEOGU = CountrySubdivision(
   alpha2: 'AZ',
@@ -2706,6 +2745,7 @@ const countrySubdivisionAZEOGU = CountrySubdivision(
     'ka': 'ოღუზის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEORD = CountrySubdivision(
   alpha2: 'AZ',
@@ -2771,6 +2811,7 @@ const countrySubdivisionAZEORD = CountrySubdivision(
     'hr': 'Ordubadski rajon'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEQAB = CountrySubdivision(
   alpha2: 'AZ',
@@ -2841,6 +2882,7 @@ const countrySubdivisionAZEQAB = CountrySubdivision(
     'ka': 'გაბალის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEQAX = CountrySubdivision(
   alpha2: 'AZ',
@@ -2907,6 +2949,7 @@ const countrySubdivisionAZEQAX = CountrySubdivision(
     'uz': 'Qax tumani'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEQAZ = CountrySubdivision(
   alpha2: 'AZ',
@@ -2976,6 +3019,7 @@ const countrySubdivisionAZEQAZ = CountrySubdivision(
     'ka': 'ყაზახის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEQBA = CountrySubdivision(
   alpha2: 'AZ',
@@ -3042,6 +3086,7 @@ const countrySubdivisionAZEQBA = CountrySubdivision(
     'hr': 'Kubinski rajon'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEQBI = CountrySubdivision(
   alpha2: 'AZ',
@@ -3108,6 +3153,7 @@ const countrySubdivisionAZEQBI = CountrySubdivision(
     'uz': 'Gubadli tumani'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEQOB = CountrySubdivision(
   alpha2: 'AZ',
@@ -3173,6 +3219,7 @@ const countrySubdivisionAZEQOB = CountrySubdivision(
     'hr': 'Gobustanski rajon'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEQUS = CountrySubdivision(
   alpha2: 'AZ',
@@ -3239,6 +3286,7 @@ const countrySubdivisionAZEQUS = CountrySubdivision(
     'ka': 'გუსარის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZESA = CountrySubdivision(
   alpha2: 'AZ',
@@ -3318,6 +3366,7 @@ const countrySubdivisionAZESA = CountrySubdivision(
     'sk': 'Şəki'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionAZESAB = CountrySubdivision(
   alpha2: 'AZ',
@@ -3391,6 +3440,7 @@ const countrySubdivisionAZESAB = CountrySubdivision(
     'uz': 'Sabirobod'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZESAD = CountrySubdivision(
   alpha2: 'AZ',
@@ -3456,6 +3506,7 @@ const countrySubdivisionAZESAD = CountrySubdivision(
     'ka': 'სადარაქის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZESAH = CountrySubdivision(
   alpha2: 'AZ',
@@ -3519,6 +3570,7 @@ const countrySubdivisionAZESAH = CountrySubdivision(
     'hr': 'Šahbuški rajon'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZESAK = CountrySubdivision(
   alpha2: 'AZ',
@@ -3586,6 +3638,7 @@ const countrySubdivisionAZESAK = CountrySubdivision(
     'ka': 'შაქის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZESAL = CountrySubdivision(
   alpha2: 'AZ',
@@ -3651,6 +3704,7 @@ const countrySubdivisionAZESAL = CountrySubdivision(
     'ka': 'სალიანის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZESAR = CountrySubdivision(
   alpha2: 'AZ',
@@ -3703,6 +3757,7 @@ const countrySubdivisionAZESAR = CountrySubdivision(
     'hr': 'Šarurski rajon'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZESAT = CountrySubdivision(
   alpha2: 'AZ',
@@ -3767,6 +3822,7 @@ const countrySubdivisionAZESAT = CountrySubdivision(
     'ka': 'საათლის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZESBN = CountrySubdivision(
   alpha2: 'AZ',
@@ -3829,6 +3885,7 @@ const countrySubdivisionAZESBN = CountrySubdivision(
     'ka': 'შაბრანის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZESIY = CountrySubdivision(
   alpha2: 'AZ',
@@ -3895,6 +3952,7 @@ const countrySubdivisionAZESIY = CountrySubdivision(
     'ka': 'სიაზანის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZESKR = CountrySubdivision(
   alpha2: 'AZ',
@@ -3962,6 +4020,7 @@ const countrySubdivisionAZESKR = CountrySubdivision(
     'hr': 'Šamkirski rajon'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZESM = CountrySubdivision(
   alpha2: 'AZ',
@@ -4045,6 +4104,7 @@ const countrySubdivisionAZESM = CountrySubdivision(
     'sd': 'سومقاييت'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionAZESMI = CountrySubdivision(
   alpha2: 'AZ',
@@ -4101,6 +4161,7 @@ const countrySubdivisionAZESMI = CountrySubdivision(
     'ur': 'ضلع شماخی'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZESMX = CountrySubdivision(
   alpha2: 'AZ',
@@ -4166,6 +4227,7 @@ const countrySubdivisionAZESMX = CountrySubdivision(
     'ka': 'სამუხის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZESR = CountrySubdivision(
   alpha2: 'AZ',
@@ -4217,6 +4279,7 @@ const countrySubdivisionAZESR = CountrySubdivision(
     'hr': 'Širvan (Azerbajdžan)'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionAZESUS = CountrySubdivision(
   alpha2: 'AZ',
@@ -4286,6 +4349,7 @@ const countrySubdivisionAZESUS = CountrySubdivision(
     'ka': 'შუშის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZETAR = CountrySubdivision(
   alpha2: 'AZ',
@@ -4353,6 +4417,7 @@ const countrySubdivisionAZETAR = CountrySubdivision(
     'ka': 'ტერტერის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZETOV = CountrySubdivision(
   alpha2: 'AZ',
@@ -4419,6 +4484,7 @@ const countrySubdivisionAZETOV = CountrySubdivision(
     'ka': 'თოუზი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEUCA = CountrySubdivision(
   alpha2: 'AZ',
@@ -4483,6 +4549,7 @@ const countrySubdivisionAZEUCA = CountrySubdivision(
     'ka': 'უჯარის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEXA = CountrySubdivision(
   alpha2: 'AZ',
@@ -4568,6 +4635,7 @@ const countrySubdivisionAZEXA = CountrySubdivision(
     'ps': 'استپاناکرت'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionAZEXAC = CountrySubdivision(
   alpha2: 'AZ',
@@ -4634,6 +4702,7 @@ const countrySubdivisionAZEXAC = CountrySubdivision(
     'hr': 'Hačmaski rajon'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEXCI = CountrySubdivision(
   alpha2: 'AZ',
@@ -4702,6 +4771,7 @@ const countrySubdivisionAZEXCI = CountrySubdivision(
     'hr': 'Hodžalinski rajon'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEXIZ = CountrySubdivision(
   alpha2: 'AZ',
@@ -4754,6 +4824,7 @@ const countrySubdivisionAZEXIZ = CountrySubdivision(
     'sd': 'خيزي ريئن'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEXVD = CountrySubdivision(
   alpha2: 'AZ',
@@ -4811,6 +4882,7 @@ const countrySubdivisionAZEXVD = CountrySubdivision(
     'uk': 'Ходжавендський район'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEYAR = CountrySubdivision(
   alpha2: 'AZ',
@@ -4876,6 +4948,7 @@ const countrySubdivisionAZEYAR = CountrySubdivision(
     'ka': 'იარდიმლის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEYE = CountrySubdivision(
   alpha2: 'AZ',
@@ -4933,6 +5006,7 @@ const countrySubdivisionAZEYE = CountrySubdivision(
     'vi': 'Yevlakh²'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionAZEYEV = CountrySubdivision(
   alpha2: 'AZ',
@@ -4999,6 +5073,7 @@ const countrySubdivisionAZEYEV = CountrySubdivision(
     'ka': 'ევლახის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEZAN = CountrySubdivision(
   alpha2: 'AZ',
@@ -5066,6 +5141,7 @@ const countrySubdivisionAZEZAN = CountrySubdivision(
     'uz': 'Zangilan tumani'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEZAQ = CountrySubdivision(
   alpha2: 'AZ',
@@ -5134,6 +5210,7 @@ const countrySubdivisionAZEZAQ = CountrySubdivision(
     'hr': 'Zakataljski rajon'
   },
   type: 'rayon',
+  comments: null,
 );
 const countrySubdivisionAZEZAR = CountrySubdivision(
   alpha2: 'AZ',
@@ -5198,4 +5275,5 @@ const countrySubdivisionAZEZAR = CountrySubdivision(
     'ka': 'ზარდაბის რაიონი'
   },
   type: 'rayon',
+  comments: null,
 );

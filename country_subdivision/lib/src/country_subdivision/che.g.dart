@@ -86,6 +86,7 @@ const countrySubdivisionCHEAG = CountrySubdivision(
     'ps': 'آرګاو'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionCHEAI = CountrySubdivision(
   alpha2: 'CH',
@@ -170,6 +171,7 @@ const countrySubdivisionCHEAI = CountrySubdivision(
     'ps': 'آفنڅل یننر هودن'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionCHEAR = CountrySubdivision(
   alpha2: 'CH',
@@ -255,6 +257,7 @@ const countrySubdivisionCHEAR = CountrySubdivision(
     'ps': 'آفنڅل اوزر هودن'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionCHEBE = CountrySubdivision(
   alpha2: 'CH',
@@ -339,6 +342,7 @@ const countrySubdivisionCHEBE = CountrySubdivision(
     'hy': 'Բեռն'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionCHEBL = CountrySubdivision(
   alpha2: 'CH',
@@ -422,6 +426,7 @@ const countrySubdivisionCHEBL = CountrySubdivision(
     'ps': 'بازل'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionCHEBS = CountrySubdivision(
   alpha2: 'CH',
@@ -505,6 +510,7 @@ const countrySubdivisionCHEBS = CountrySubdivision(
     'hy': 'Բազել Շտադտ'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionCHEFR = CountrySubdivision(
   alpha2: 'CH',
@@ -589,6 +595,7 @@ const countrySubdivisionCHEFR = CountrySubdivision(
     'hy': 'Ֆրիբուրգ'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionCHEGE = CountrySubdivision(
   alpha2: 'CH',
@@ -668,6 +675,7 @@ const countrySubdivisionCHEGE = CountrySubdivision(
     'ga': 'cantún na Ginéive'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionCHEGL = CountrySubdivision(
   alpha2: 'CH',
@@ -751,6 +759,7 @@ const countrySubdivisionCHEGL = CountrySubdivision(
     'ga': 'cantún Glarus'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionCHEGR = CountrySubdivision(
   alpha2: 'CH',
@@ -838,6 +847,7 @@ const countrySubdivisionCHEGR = CountrySubdivision(
     'ps': 'ګراو بوندن'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionCHEJU = CountrySubdivision(
   alpha2: 'CH',
@@ -921,6 +931,7 @@ const countrySubdivisionCHEJU = CountrySubdivision(
     'hy': 'Յուրա'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionCHELU = CountrySubdivision(
   alpha2: 'CH',
@@ -1005,6 +1016,7 @@ const countrySubdivisionCHELU = CountrySubdivision(
     'hy': 'Լյուցերն'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionCHENE = CountrySubdivision(
   alpha2: 'CH',
@@ -1091,6 +1103,7 @@ const countrySubdivisionCHENE = CountrySubdivision(
     'ps': 'نوین بورګ'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionCHENW = CountrySubdivision(
   alpha2: 'CH',
@@ -1173,6 +1186,7 @@ const countrySubdivisionCHENW = CountrySubdivision(
     'ps': 'نید والدن'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionCHEOW = CountrySubdivision(
   alpha2: 'CH',
@@ -1257,6 +1271,7 @@ const countrySubdivisionCHEOW = CountrySubdivision(
     'ps': 'اوب والدن'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionCHESG = CountrySubdivision(
   alpha2: 'CH',
@@ -1342,6 +1357,7 @@ const countrySubdivisionCHESG = CountrySubdivision(
     'hy': 'Սուրբ Գալլենի կանտոն'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionCHESH = CountrySubdivision(
   alpha2: 'CH',
@@ -1423,6 +1439,7 @@ const countrySubdivisionCHESH = CountrySubdivision(
     'hy': 'Շաֆհաուզեն կանտոն'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionCHESO = CountrySubdivision(
   alpha2: 'CH',
@@ -1506,6 +1523,7 @@ const countrySubdivisionCHESO = CountrySubdivision(
     'hy': 'Զոլոտուրն'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionCHESZ = CountrySubdivision(
   alpha2: 'CH',
@@ -1591,6 +1609,7 @@ const countrySubdivisionCHESZ = CountrySubdivision(
     'ga': 'Schwyz'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionCHETG = CountrySubdivision(
   alpha2: 'CH',
@@ -1677,6 +1696,7 @@ const countrySubdivisionCHETG = CountrySubdivision(
     'ps': 'تورګاو'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionCHETI = CountrySubdivision(
   alpha2: 'CH',
@@ -1763,6 +1783,7 @@ const countrySubdivisionCHETI = CountrySubdivision(
     'ga': 'cantún Ticino'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionCHEUR = CountrySubdivision(
   alpha2: 'CH',
@@ -1848,6 +1869,7 @@ const countrySubdivisionCHEUR = CountrySubdivision(
     'ps': 'اوري (کانتون)'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionCHEVD = CountrySubdivision(
   alpha2: 'CH',
@@ -1935,6 +1957,7 @@ const countrySubdivisionCHEVD = CountrySubdivision(
     'sl': 'Vaud'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionCHEVS = CountrySubdivision(
   alpha2: 'CH',
@@ -2021,6 +2044,7 @@ const countrySubdivisionCHEVS = CountrySubdivision(
     'ps': 'والیز'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionCHEZG = CountrySubdivision(
   alpha2: 'CH',
@@ -2105,6 +2129,7 @@ const countrySubdivisionCHEZG = CountrySubdivision(
     'hy': 'Ցուգի կանտոն'
   },
   type: 'canton',
+  comments: null,
 );
 const countrySubdivisionCHEZH = CountrySubdivision(
   alpha2: 'CH',
@@ -2191,4 +2216,5 @@ const countrySubdivisionCHEZH = CountrySubdivision(
     'ga': 'cantún Zürich'
   },
   type: 'canton',
+  comments: null,
 );

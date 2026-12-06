@@ -26,6 +26,7 @@ const countrySubdivisionZWEBU = CountrySubdivision(
     'zh': '布拉瓦约省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZWEHA = CountrySubdivision(
   alpha2: 'ZW',
@@ -61,6 +62,7 @@ const countrySubdivisionZWEHA = CountrySubdivision(
     'zu': 'Harare, Isifundazwe'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZWEMA = CountrySubdivision(
   alpha2: 'ZW',
@@ -128,6 +130,7 @@ const countrySubdivisionZWEMA = CountrySubdivision(
     'zu': 'Manicaland'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZWEMC = CountrySubdivision(
   alpha2: 'ZW',
@@ -194,6 +197,7 @@ const countrySubdivisionZWEMC = CountrySubdivision(
     'zu': 'Mashonaland Central'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZWEME = CountrySubdivision(
   alpha2: 'ZW',
@@ -261,6 +265,7 @@ const countrySubdivisionZWEME = CountrySubdivision(
     'zu': 'Mashonaland East'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZWEMI = CountrySubdivision(
   alpha2: 'ZW',
@@ -327,6 +332,7 @@ const countrySubdivisionZWEMI = CountrySubdivision(
     'zu': 'Midlands (Isifundazwe)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZWEMN = CountrySubdivision(
   alpha2: 'ZW',
@@ -394,6 +400,7 @@ const countrySubdivisionZWEMN = CountrySubdivision(
     'zu': 'Matabeleland North'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZWEMS = CountrySubdivision(
   alpha2: 'ZW',
@@ -461,6 +468,7 @@ const countrySubdivisionZWEMS = CountrySubdivision(
     'zu': 'Matabeleland South'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZWEMV = CountrySubdivision(
   alpha2: 'ZW',
@@ -528,6 +536,7 @@ const countrySubdivisionZWEMV = CountrySubdivision(
     'zu': 'Masvingo (Isifundazwe)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZWEMW = CountrySubdivision(
   alpha2: 'ZW',
@@ -595,4 +604,5 @@ const countrySubdivisionZWEMW = CountrySubdivision(
     'zu': 'Mashonaland West'
   },
   type: 'province',
+  comments: null,
 );

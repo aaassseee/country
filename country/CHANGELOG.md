@@ -1,3 +1,18 @@
+## 7.1.0
+
+### Added
+
+- Added `euvatMember`, reporting whether a country participates in the European Union VAT area. Countries without an explicit `euvat_member` flag fall back to `euMember`.
+
+### Data
+
+- Updated generated country data and bumped the countries submodule.
+
+### Internal
+
+- Added tests covering EU VAT membership.
+- Enabled commit message spell checking and ignored JetBrains IDE project files.
+
 ## 7.0.0
 
 ### Breaking

@@ -81,6 +81,7 @@ const countrySubdivisionZAFEC = CountrySubdivision(
     'yo_BJ': 'Eastern Cape'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZAFFS = CountrySubdivision(
   alpha2: 'ZA',
@@ -166,6 +167,7 @@ const countrySubdivisionZAFFS = CountrySubdivision(
     'ga': 'an Saorstát Oráisteach'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZAFGP = CountrySubdivision(
   alpha2: 'ZA',
@@ -250,6 +252,7 @@ const countrySubdivisionZAFGP = CountrySubdivision(
     'hu': 'Gauteng'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZAFLP = CountrySubdivision(
   alpha2: 'ZA',
@@ -333,6 +336,7 @@ const countrySubdivisionZAFLP = CountrySubdivision(
     'hu': 'Limpopo (tartomány)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZAFMP = CountrySubdivision(
   alpha2: 'ZA',
@@ -415,6 +419,7 @@ const countrySubdivisionZAFMP = CountrySubdivision(
     'hu': 'Mpumalanga'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZAFNC = CountrySubdivision(
   alpha2: 'ZA',
@@ -497,6 +502,7 @@ const countrySubdivisionZAFNC = CountrySubdivision(
     'gl': 'Cabo Setentrional'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZAFNW = CountrySubdivision(
   alpha2: 'ZA',
@@ -577,6 +583,7 @@ const countrySubdivisionZAFNW = CountrySubdivision(
     'no': 'North West'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZAFWC = CountrySubdivision(
   alpha2: 'ZA',
@@ -660,6 +667,7 @@ const countrySubdivisionZAFWC = CountrySubdivision(
     'yo_BJ': 'Western Cape'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZAFZN = CountrySubdivision(
   alpha2: 'ZA',
@@ -744,4 +752,5 @@ const countrySubdivisionZAFZN = CountrySubdivision(
     'yo_BJ': 'KwaZulu-Natal'
   },
   type: 'province',
+  comments: null,
 );

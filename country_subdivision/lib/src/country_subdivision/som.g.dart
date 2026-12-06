@@ -51,6 +51,7 @@ const countrySubdivisionSOMAW = CountrySubdivision(
     'zu': 'Awdal'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSOMBK = CountrySubdivision(
   alpha2: 'SO',
@@ -115,6 +116,7 @@ const countrySubdivisionSOMBK = CountrySubdivision(
     'yue_Hans': '巴科勒'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSOMBN = CountrySubdivision(
   alpha2: 'SO',
@@ -179,6 +181,7 @@ const countrySubdivisionSOMBN = CountrySubdivision(
     'sw': 'Banaadir'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSOMBR = CountrySubdivision(
   alpha2: 'SO',
@@ -244,6 +247,7 @@ const countrySubdivisionSOMBR = CountrySubdivision(
     'yue_Hans': '巴里 (索马里)'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSOMBY = CountrySubdivision(
   alpha2: 'SO',
@@ -310,6 +314,7 @@ const countrySubdivisionSOMBY = CountrySubdivision(
     'yue_Hans': '拜'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSOMGA = CountrySubdivision(
   alpha2: 'SO',
@@ -375,6 +380,7 @@ const countrySubdivisionSOMGA = CountrySubdivision(
     'yue_Hans': '加勒古杜德'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSOMGE = CountrySubdivision(
   alpha2: 'SO',
@@ -440,6 +446,7 @@ const countrySubdivisionSOMGE = CountrySubdivision(
     'yue_Hans': '盖多'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSOMHI = CountrySubdivision(
   alpha2: 'SO',
@@ -504,6 +511,7 @@ const countrySubdivisionSOMHI = CountrySubdivision(
     'yue_Hans': '希兰'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSOMJD = CountrySubdivision(
   alpha2: 'SO',
@@ -569,6 +577,7 @@ const countrySubdivisionSOMJD = CountrySubdivision(
     'yue_Hans': '中朱巴'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSOMJH = CountrySubdivision(
   alpha2: 'SO',
@@ -634,6 +643,7 @@ const countrySubdivisionSOMJH = CountrySubdivision(
     'yue_Hans': '下朱巴'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSOMMU = CountrySubdivision(
   alpha2: 'SO',
@@ -701,6 +711,7 @@ const countrySubdivisionSOMMU = CountrySubdivision(
     'yue_Hans': '穆杜格'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSOMNU = CountrySubdivision(
   alpha2: 'SO',
@@ -765,6 +776,7 @@ const countrySubdivisionSOMNU = CountrySubdivision(
     'yue_Hans': '努加尔'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSOMSA = CountrySubdivision(
   alpha2: 'SO',
@@ -814,6 +826,7 @@ const countrySubdivisionSOMSA = CountrySubdivision(
     'yue_Hans': '萨纳格'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSOMSD = CountrySubdivision(
   alpha2: 'SO',
@@ -879,6 +892,7 @@ const countrySubdivisionSOMSD = CountrySubdivision(
     'yue_Hans': '中谢贝利'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSOMSH = CountrySubdivision(
   alpha2: 'SO',
@@ -944,6 +958,7 @@ const countrySubdivisionSOMSH = CountrySubdivision(
     'yue_Hans': '下谢贝利'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSOMSO = CountrySubdivision(
   alpha2: 'SO',
@@ -995,6 +1010,7 @@ const countrySubdivisionSOMSO = CountrySubdivision(
     'yue_Hans': '苏尔 (索马里)'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSOMTO = CountrySubdivision(
   alpha2: 'SO',
@@ -1043,6 +1059,7 @@ const countrySubdivisionSOMTO = CountrySubdivision(
     'yue_Hans': '托格代尔'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSOMWO = CountrySubdivision(
   alpha2: 'SO',
@@ -1092,4 +1109,5 @@ const countrySubdivisionSOMWO = CountrySubdivision(
     'yue_Hans': '沃戈伊加勒贝德'
   },
   type: 'region',
+  comments: null,
 );

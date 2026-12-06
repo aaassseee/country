@@ -85,6 +85,7 @@ const countrySubdivisionGRC69 = CountrySubdivision(
     'yue_Hans': '阿索斯山'
   },
   type: 'self-governed_part',
+  comments: null,
 );
 const countrySubdivisionGRCA = CountrySubdivision(
   alpha2: 'GR',
@@ -155,6 +156,7 @@ const countrySubdivisionGRCA = CountrySubdivision(
     'no': 'Øst-Makedonia og Thrakia'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionGRCB = CountrySubdivision(
   alpha2: 'GR',
@@ -226,6 +228,7 @@ const countrySubdivisionGRCB = CountrySubdivision(
     'cy': 'Macedonia Canolog'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionGRCC = CountrySubdivision(
   alpha2: 'GR',
@@ -297,6 +300,7 @@ const countrySubdivisionGRCC = CountrySubdivision(
     'ky': 'Батыш Македония'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionGRCD = CountrySubdivision(
   alpha2: 'GR',
@@ -369,6 +373,7 @@ const countrySubdivisionGRCD = CountrySubdivision(
     'ceb': 'Epirus'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionGRCE = CountrySubdivision(
   alpha2: 'GR',
@@ -444,6 +449,7 @@ const countrySubdivisionGRCE = CountrySubdivision(
     'kk': 'Фессалия'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionGRCF = CountrySubdivision(
   alpha2: 'GR',
@@ -492,6 +498,7 @@ const countrySubdivisionGRCF = CountrySubdivision(
     'mk': 'Јонски Острови'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionGRCG = CountrySubdivision(
   alpha2: 'GR',
@@ -561,6 +568,7 @@ const countrySubdivisionGRCG = CountrySubdivision(
     'eu': 'Mendebaldeko Grezia'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionGRCH = CountrySubdivision(
   alpha2: 'GR',
@@ -621,6 +629,7 @@ const countrySubdivisionGRCH = CountrySubdivision(
     'ka': 'ცენტრალური საბერძნეთი'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionGRCI = CountrySubdivision(
   alpha2: 'GR',
@@ -688,6 +697,7 @@ const countrySubdivisionGRCI = CountrySubdivision(
     'he': 'מחוז אטיקה'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionGRCJ = CountrySubdivision(
   alpha2: 'GR',
@@ -757,6 +767,7 @@ const countrySubdivisionGRCJ = CountrySubdivision(
     'eu': 'Peloponeso (periferia)'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionGRCK = CountrySubdivision(
   alpha2: 'GR',
@@ -827,6 +838,7 @@ const countrySubdivisionGRCK = CountrySubdivision(
     'sq': 'Egjeu Verior'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionGRCL = CountrySubdivision(
   alpha2: 'GR',
@@ -897,6 +909,7 @@ const countrySubdivisionGRCL = CountrySubdivision(
     'sq': 'Egjeu Jugor'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionGRCM = CountrySubdivision(
   alpha2: 'GR',
@@ -933,4 +946,5 @@ const countrySubdivisionGRCM = CountrySubdivision(
     'uk': 'Крит'
   },
   type: 'administrative_region',
+  comments: null,
 );

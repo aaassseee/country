@@ -59,6 +59,7 @@ const countrySubdivisionSAU01 = CountrySubdivision(
     'uz': 'Riyod viloyati'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSAU02 = CountrySubdivision(
   alpha2: 'SA',
@@ -134,6 +135,7 @@ const countrySubdivisionSAU02 = CountrySubdivision(
     'uz': 'Makka viloyati'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSAU03 = CountrySubdivision(
   alpha2: 'SA',
@@ -202,6 +204,7 @@ const countrySubdivisionSAU03 = CountrySubdivision(
     'no': 'Medina'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSAU04 = CountrySubdivision(
   alpha2: 'SA',
@@ -271,6 +274,7 @@ const countrySubdivisionSAU04 = CountrySubdivision(
     'uz': 'Sharqiy viloyati, Saudi Arabistoni'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSAU05 = CountrySubdivision(
   alpha2: 'SA',
@@ -343,6 +347,7 @@ const countrySubdivisionSAU05 = CountrySubdivision(
     'uz': 'Al-Qassim viloyati'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSAU06 = CountrySubdivision(
   alpha2: 'SA',
@@ -413,6 +418,7 @@ const countrySubdivisionSAU06 = CountrySubdivision(
     'uz': 'Hail viloyati'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSAU07 = CountrySubdivision(
   alpha2: 'SA',
@@ -480,6 +486,7 @@ const countrySubdivisionSAU07 = CountrySubdivision(
     'uz': 'Tabuk viloyati'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSAU08 = CountrySubdivision(
   alpha2: 'SA',
@@ -536,6 +543,7 @@ const countrySubdivisionSAU08 = CountrySubdivision(
     'ta': 'வடக்கு எல்லைகள் மாகாணம்'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSAU09 = CountrySubdivision(
   alpha2: 'SA',
@@ -594,6 +602,7 @@ const countrySubdivisionSAU09 = CountrySubdivision(
     'uz': 'Jizan viloyati'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSAU10 = CountrySubdivision(
   alpha2: 'SA',
@@ -661,6 +670,7 @@ const countrySubdivisionSAU10 = CountrySubdivision(
     'uz': 'Najron viloyati'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSAU11 = CountrySubdivision(
   alpha2: 'SA',
@@ -730,6 +740,7 @@ const countrySubdivisionSAU11 = CountrySubdivision(
     'uz': 'Al-Baha viloyati'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSAU12 = CountrySubdivision(
   alpha2: 'SA',
@@ -799,6 +810,7 @@ const countrySubdivisionSAU12 = CountrySubdivision(
     'hy': 'Ալ Ջաուֆ'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionSAU14 = CountrySubdivision(
   alpha2: 'SA',
@@ -869,4 +881,5 @@ const countrySubdivisionSAU14 = CountrySubdivision(
     'gl': 'Provincia de Asir'
   },
   type: 'region',
+  comments: null,
 );

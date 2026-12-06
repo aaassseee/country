@@ -84,6 +84,7 @@ const countrySubdivisionESPA = CountrySubdivision(
     'cy': 'Talaith Alicante'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPAB = CountrySubdivision(
   alpha2: 'ES',
@@ -161,6 +162,7 @@ const countrySubdivisionESPAB = CountrySubdivision(
     'sw': 'Mkoa wa Albacete'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPAL = CountrySubdivision(
   alpha2: 'ES',
@@ -241,6 +243,7 @@ const countrySubdivisionESPAL = CountrySubdivision(
     'cy': 'Talaith Almería'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPAN = CountrySubdivision(
   alpha2: 'ES',
@@ -323,6 +326,7 @@ const countrySubdivisionESPAN = CountrySubdivision(
     'sd': 'اندلس'
   },
   type: 'autonomous_community',
+  comments: null,
 );
 const countrySubdivisionESPAR = CountrySubdivision(
   alpha2: 'ES',
@@ -402,6 +406,7 @@ const countrySubdivisionESPAR = CountrySubdivision(
     'sw': 'Aragon'
   },
   type: 'autonomous_community',
+  comments: null,
 );
 const countrySubdivisionESPAS = CountrySubdivision(
   alpha2: 'ES',
@@ -486,6 +491,7 @@ const countrySubdivisionESPAS = CountrySubdivision(
     'sw': 'Asturias'
   },
   type: 'autonomous_community',
+  comments: null,
 );
 const countrySubdivisionESPAV = CountrySubdivision(
   alpha2: 'ES',
@@ -562,6 +568,7 @@ const countrySubdivisionESPAV = CountrySubdivision(
     'hy': 'Ավիլա'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPB = CountrySubdivision(
   alpha2: 'ES',
@@ -643,6 +650,7 @@ const countrySubdivisionESPB = CountrySubdivision(
     'mk': 'Барселона (покраина)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPBA = CountrySubdivision(
   alpha2: 'ES',
@@ -723,6 +731,7 @@ const countrySubdivisionESPBA = CountrySubdivision(
     'cy': 'Talaith Badajoz'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPBI = CountrySubdivision(
   alpha2: 'ES',
@@ -804,6 +813,7 @@ const countrySubdivisionESPBI = CountrySubdivision(
     'sl': 'Biskaja'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPBU = CountrySubdivision(
   alpha2: 'ES',
@@ -881,6 +891,7 @@ const countrySubdivisionESPBU = CountrySubdivision(
     'mk': 'Бургос (покраина)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPC = CountrySubdivision(
   alpha2: 'ES',
@@ -960,6 +971,7 @@ const countrySubdivisionESPC = CountrySubdivision(
     'mk': 'Ла Коруња'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPCA = CountrySubdivision(
   alpha2: 'ES',
@@ -1039,6 +1051,7 @@ const countrySubdivisionESPCA = CountrySubdivision(
     'cy': 'Talaith Cádiz'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPCB = CountrySubdivision(
   alpha2: 'ES',
@@ -1120,6 +1133,7 @@ const countrySubdivisionESPCB = CountrySubdivision(
     'sw': 'Cantabria'
   },
   type: 'autonomous_community',
+  comments: null,
 );
 const countrySubdivisionESPCC = CountrySubdivision(
   alpha2: 'ES',
@@ -1197,6 +1211,7 @@ const countrySubdivisionESPCC = CountrySubdivision(
     'cy': 'Talaith Cáceres'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPCE = CountrySubdivision(
   alpha2: 'ES',
@@ -1291,6 +1306,7 @@ const countrySubdivisionESPCE = CountrySubdivision(
     'uz': 'Seuta'
   },
   type: 'autonomous_city_in_north_africa',
+  comments: null,
 );
 const countrySubdivisionESPCL = CountrySubdivision(
   alpha2: 'ES',
@@ -1367,6 +1383,7 @@ const countrySubdivisionESPCL = CountrySubdivision(
     'sw': 'Castilia na León'
   },
   type: 'autonomous_community',
+  comments: null,
 );
 const countrySubdivisionESPCM = CountrySubdivision(
   alpha2: 'ES',
@@ -1440,6 +1457,7 @@ const countrySubdivisionESPCM = CountrySubdivision(
     'mn': 'Кастили-Ла Манча'
   },
   type: 'autonomous_community',
+  comments: null,
 );
 const countrySubdivisionESPCN = CountrySubdivision(
   alpha2: 'ES',
@@ -1530,6 +1548,7 @@ const countrySubdivisionESPCN = CountrySubdivision(
     'zh': '加那利群岛'
   },
   type: 'autonomous_community',
+  comments: null,
 );
 const countrySubdivisionESPCO = CountrySubdivision(
   alpha2: 'ES',
@@ -1607,6 +1626,7 @@ const countrySubdivisionESPCO = CountrySubdivision(
     'cy': 'Talaith Córdoba'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPCR = CountrySubdivision(
   alpha2: 'ES',
@@ -1682,6 +1702,7 @@ const countrySubdivisionESPCR = CountrySubdivision(
     'hy': 'Սիուդադ Ռեալ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPCS = CountrySubdivision(
   alpha2: 'ES',
@@ -1763,6 +1784,7 @@ const countrySubdivisionESPCS = CountrySubdivision(
     'cy': 'Castellón'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPCT = CountrySubdivision(
   alpha2: 'ES',
@@ -1854,6 +1876,7 @@ const countrySubdivisionESPCT = CountrySubdivision(
     'ps': 'کاتالونیا'
   },
   type: 'autonomous_community',
+  comments: null,
 );
 const countrySubdivisionESPCU = CountrySubdivision(
   alpha2: 'ES',
@@ -1930,6 +1953,7 @@ const countrySubdivisionESPCU = CountrySubdivision(
     'cy': 'Talaith Cuenca'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPEX = CountrySubdivision(
   alpha2: 'ES',
@@ -2008,6 +2032,7 @@ const countrySubdivisionESPEX = CountrySubdivision(
     'sw': 'Extremadura'
   },
   type: 'autonomous_community',
+  comments: null,
 );
 const countrySubdivisionESPGA = CountrySubdivision(
   alpha2: 'ES',
@@ -2090,6 +2115,7 @@ const countrySubdivisionESPGA = CountrySubdivision(
     'sw': 'Galicia (Spain)'
   },
   type: 'autonomous_community',
+  comments: null,
 );
 const countrySubdivisionESPGC = CountrySubdivision(
   alpha2: 'ES',
@@ -2166,6 +2192,7 @@ const countrySubdivisionESPGC = CountrySubdivision(
     'he': 'מחוז לאס פאלמס'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPGI = CountrySubdivision(
   alpha2: 'ES',
@@ -2245,6 +2272,7 @@ const countrySubdivisionESPGI = CountrySubdivision(
     'no': 'Girona'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPGR = CountrySubdivision(
   alpha2: 'ES',
@@ -2325,6 +2353,7 @@ const countrySubdivisionESPGR = CountrySubdivision(
     'hy': 'Գրանադա'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPGU = CountrySubdivision(
   alpha2: 'ES',
@@ -2402,6 +2431,7 @@ const countrySubdivisionESPGU = CountrySubdivision(
     'hy': 'Գվադալախարա'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPH = CountrySubdivision(
   alpha2: 'ES',
@@ -2480,6 +2510,7 @@ const countrySubdivisionESPH = CountrySubdivision(
     'yue_Hans': '维尔华省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPHU = CountrySubdivision(
   alpha2: 'ES',
@@ -2560,6 +2591,7 @@ const countrySubdivisionESPHU = CountrySubdivision(
     'cy': 'Talaith Huesca'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPIB = CountrySubdivision(
   alpha2: 'ES',
@@ -2644,6 +2676,7 @@ const countrySubdivisionESPIB = CountrySubdivision(
     'no': 'Balearene'
   },
   type: 'autonomous_community',
+  comments: null,
 );
 const countrySubdivisionESPJ = CountrySubdivision(
   alpha2: 'ES',
@@ -2724,6 +2757,7 @@ const countrySubdivisionESPJ = CountrySubdivision(
     'yue_Hans': '哈恩省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPL = CountrySubdivision(
   alpha2: 'ES',
@@ -2803,6 +2837,7 @@ const countrySubdivisionESPL = CountrySubdivision(
     'hy': 'Լյեյդա'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPLE = CountrySubdivision(
   alpha2: 'ES',
@@ -2878,6 +2913,7 @@ const countrySubdivisionESPLE = CountrySubdivision(
     'mk': 'Леон (покраина)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPLO = CountrySubdivision(
   alpha2: 'ES',
@@ -2962,6 +2998,7 @@ const countrySubdivisionESPLO = CountrySubdivision(
     'no': 'La Rioja'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPLU = CountrySubdivision(
   alpha2: 'ES',
@@ -3039,6 +3076,7 @@ const countrySubdivisionESPLU = CountrySubdivision(
     'he': 'מחוז לוגו'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPM = CountrySubdivision(
   alpha2: 'ES',
@@ -3076,6 +3114,7 @@ const countrySubdivisionESPM = CountrySubdivision(
     'th': 'จังหวัดมาดริด'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPMA = CountrySubdivision(
   alpha2: 'ES',
@@ -3148,6 +3187,7 @@ const countrySubdivisionESPMA = CountrySubdivision(
     'yue_Hans': '马拉加省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPMC = CountrySubdivision(
   alpha2: 'ES',
@@ -3227,6 +3267,7 @@ const countrySubdivisionESPMC = CountrySubdivision(
     'sw': 'Jimbo la Murcia'
   },
   type: 'autonomous_community',
+  comments: null,
 );
 const countrySubdivisionESPMD = CountrySubdivision(
   alpha2: 'ES',
@@ -3300,6 +3341,7 @@ const countrySubdivisionESPMD = CountrySubdivision(
     'ur': 'میدرد کمیونٹی'
   },
   type: 'autonomous_community',
+  comments: null,
 );
 const countrySubdivisionESPML = CountrySubdivision(
   alpha2: 'ES',
@@ -3392,6 +3434,7 @@ const countrySubdivisionESPML = CountrySubdivision(
     'ps': 'ملیلیه'
   },
   type: 'autonomous_city_in_north_africa',
+  comments: null,
 );
 const countrySubdivisionESPMU = CountrySubdivision(
   alpha2: 'ES',
@@ -3417,6 +3460,7 @@ const countrySubdivisionESPMU = CountrySubdivision(
     'cy': 'Talaith Murcia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPNA = CountrySubdivision(
   alpha2: 'ES',
@@ -3504,6 +3548,7 @@ const countrySubdivisionESPNA = CountrySubdivision(
     'sw': 'Navarra'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPNC = CountrySubdivision(
   alpha2: 'ES',
@@ -3585,6 +3630,7 @@ const countrySubdivisionESPNC = CountrySubdivision(
     'sw': 'Navarra²'
   },
   type: 'autonomous_community',
+  comments: null,
 );
 const countrySubdivisionESPO = CountrySubdivision(
   alpha2: 'ES',
@@ -3616,6 +3662,7 @@ const countrySubdivisionESPO = CountrySubdivision(
     'sv': 'Province of Asturias'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPOR = CountrySubdivision(
   alpha2: 'ES',
@@ -3693,6 +3740,7 @@ const countrySubdivisionESPOR = CountrySubdivision(
     'mk': 'Оренсе (покраина)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPP = CountrySubdivision(
   alpha2: 'ES',
@@ -3770,6 +3818,7 @@ const countrySubdivisionESPP = CountrySubdivision(
     'mk': 'Паленсија (покраина)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPPM = CountrySubdivision(
   alpha2: 'ES',
@@ -3866,6 +3915,7 @@ const countrySubdivisionESPPM = CountrySubdivision(
     'no': 'Balearene²'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPPO = CountrySubdivision(
   alpha2: 'ES',
@@ -3941,6 +3991,7 @@ const countrySubdivisionESPPO = CountrySubdivision(
     'mk': 'Понтеведра (покраина)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPPV = CountrySubdivision(
   alpha2: 'ES',
@@ -4019,6 +4070,7 @@ const countrySubdivisionESPPV = CountrySubdivision(
     'ceb': 'Euskal Autonomia Erkidegoa / Comunidad Autónoma Vasca'
   },
   type: 'autonomous_community',
+  comments: null,
 );
 const countrySubdivisionESPRI = CountrySubdivision(
   alpha2: 'ES',
@@ -4099,6 +4151,7 @@ const countrySubdivisionESPRI = CountrySubdivision(
     'mn': 'Ла Риоха (Испанийн муж)'
   },
   type: 'autonomous_community',
+  comments: null,
 );
 const countrySubdivisionESPS = CountrySubdivision(
   alpha2: 'ES',
@@ -4183,6 +4236,7 @@ const countrySubdivisionESPS = CountrySubdivision(
     'no': 'Cantabria²'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPSA = CountrySubdivision(
   alpha2: 'ES',
@@ -4262,6 +4316,7 @@ const countrySubdivisionESPSA = CountrySubdivision(
     'mk': 'Саламанка (покраина)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPSE = CountrySubdivision(
   alpha2: 'ES',
@@ -4341,6 +4396,7 @@ const countrySubdivisionESPSE = CountrySubdivision(
     'cy': 'Talaith Seville'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPSG = CountrySubdivision(
   alpha2: 'ES',
@@ -4409,6 +4465,7 @@ const countrySubdivisionESPSG = CountrySubdivision(
     'th': 'จังหวัดเซโกเบีย'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPSO = CountrySubdivision(
   alpha2: 'ES',
@@ -4488,6 +4545,7 @@ const countrySubdivisionESPSO = CountrySubdivision(
     'ga': 'Soria (cúige)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPSS = CountrySubdivision(
   alpha2: 'ES',
@@ -4567,6 +4625,7 @@ const countrySubdivisionESPSS = CountrySubdivision(
     'sw': 'Guipúzcoa'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPT = CountrySubdivision(
   alpha2: 'ES',
@@ -4645,6 +4704,7 @@ const countrySubdivisionESPT = CountrySubdivision(
     'mk': 'Тарагона (покраина)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPTE = CountrySubdivision(
   alpha2: 'ES',
@@ -4718,6 +4778,7 @@ const countrySubdivisionESPTE = CountrySubdivision(
     'th': 'จังหวัดเตรูเอล'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPTF = CountrySubdivision(
   alpha2: 'ES',
@@ -4796,6 +4857,7 @@ const countrySubdivisionESPTF = CountrySubdivision(
     'mk': 'Санта Крус де Тенерифе (покраина)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPTO = CountrySubdivision(
   alpha2: 'ES',
@@ -4866,6 +4928,7 @@ const countrySubdivisionESPTO = CountrySubdivision(
     'th': 'จังหวัดโตเลโด'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPV = CountrySubdivision(
   alpha2: 'ES',
@@ -4949,6 +5012,7 @@ const countrySubdivisionESPV = CountrySubdivision(
     'kk': 'Валенсия²'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPVA = CountrySubdivision(
   alpha2: 'ES',
@@ -5026,6 +5090,7 @@ const countrySubdivisionESPVA = CountrySubdivision(
     'cy': 'Talaith Valladolid'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPVC = CountrySubdivision(
   alpha2: 'ES',
@@ -5104,6 +5169,7 @@ const countrySubdivisionESPVC = CountrySubdivision(
     'sw': 'Jimbo la Valencia'
   },
   type: 'autonomous_community',
+  comments: null,
 );
 const countrySubdivisionESPVI = CountrySubdivision(
   alpha2: 'ES',
@@ -5182,6 +5248,7 @@ const countrySubdivisionESPVI = CountrySubdivision(
     'no': 'Álava'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPZ = CountrySubdivision(
   alpha2: 'ES',
@@ -5262,6 +5329,7 @@ const countrySubdivisionESPZ = CountrySubdivision(
     'cy': 'Talaith Zaragoza'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionESPZA = CountrySubdivision(
   alpha2: 'ES',
@@ -5338,4 +5406,5 @@ const countrySubdivisionESPZA = CountrySubdivision(
     'he': 'מחוז זמורה'
   },
   type: 'province',
+  comments: null,
 );

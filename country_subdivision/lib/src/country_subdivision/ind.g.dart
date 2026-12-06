@@ -94,6 +94,7 @@ const countrySubdivisionINDAN = CountrySubdivision(
     'ps': 'اندامان او نیکوبار ټاپو'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDAP = CountrySubdivision(
   alpha2: 'IN',
@@ -193,6 +194,7 @@ const countrySubdivisionINDAP = CountrySubdivision(
     'sd': 'آنڌرا پرديش'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDAR = CountrySubdivision(
   alpha2: 'IN',
@@ -290,6 +292,7 @@ const countrySubdivisionINDAR = CountrySubdivision(
     'sd': 'اروناچل پرديش'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDAS = CountrySubdivision(
   alpha2: 'IN',
@@ -389,6 +392,7 @@ const countrySubdivisionINDAS = CountrySubdivision(
     'ha_NE': 'Assam'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDBR = CountrySubdivision(
   alpha2: 'IN',
@@ -486,6 +490,7 @@ const countrySubdivisionINDBR = CountrySubdivision(
     'sq': 'Bihar'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDCH = CountrySubdivision(
   alpha2: 'IN',
@@ -574,6 +579,7 @@ const countrySubdivisionINDCH = CountrySubdivision(
     'az': 'Çandiqarh'
   },
   type: 'union_territory',
+  comments: null,
 );
 const countrySubdivisionINDCG = CountrySubdivision(
   alpha2: 'IN',
@@ -668,16 +674,17 @@ const countrySubdivisionINDCG = CountrySubdivision(
     'sd': 'ڇتيس ڳڙھ'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDDH = CountrySubdivision(
   alpha2: 'IN',
   alpha3: 'IND',
   code: 'DH',
-  name: 'Dādra and Nagar Haveli and Damān and Diu',
+  name: 'Dadra and Nagar Haveli and Daman and Diu',
   unofficialNames: [],
   geo: null,
   translations: {
-    'en': 'Dādra and Nagar Haveli and Damān and Diu',
+    'en': 'Dadra and Nagar Haveli and Daman and Diu',
     'ar': 'دادرا وناغار هافيلي ودامان وديو',
     'as': 'দাদৰা আৰু নগৰ হাভেলী আৰু দমন আৰু দিউ',
     'be': 'Дадра і Нагархавелі і Даман і Дыу',
@@ -709,6 +716,7 @@ const countrySubdivisionINDDH = CountrySubdivision(
     'vi': 'Dadra và Nagar Haveli và Daman và Diu'
   },
   type: 'union_territory',
+  comments: null,
 );
 const countrySubdivisionINDDL = CountrySubdivision(
   alpha2: 'IN',
@@ -809,6 +817,7 @@ const countrySubdivisionINDDL = CountrySubdivision(
     'sq': 'Delhi'
   },
   type: 'union_territory',
+  comments: null,
 );
 const countrySubdivisionINDGA = CountrySubdivision(
   alpha2: 'IN',
@@ -908,6 +917,7 @@ const countrySubdivisionINDGA = CountrySubdivision(
     'sd': 'گووا'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDGJ = CountrySubdivision(
   alpha2: 'IN',
@@ -1006,6 +1016,7 @@ const countrySubdivisionINDGJ = CountrySubdivision(
     'my': 'ဂုဇရာတ်'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDHP = CountrySubdivision(
   alpha2: 'IN',
@@ -1101,6 +1112,7 @@ const countrySubdivisionINDHP = CountrySubdivision(
     'sd': 'هماچل پرديش'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDHR = CountrySubdivision(
   alpha2: 'IN',
@@ -1196,6 +1208,7 @@ const countrySubdivisionINDHR = CountrySubdivision(
     'sl': 'Harjana'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDJH = CountrySubdivision(
   alpha2: 'IN',
@@ -1288,6 +1301,7 @@ const countrySubdivisionINDJH = CountrySubdivision(
     'sd': 'جھرکنڊ'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDJK = CountrySubdivision(
   alpha2: 'IN',
@@ -1381,6 +1395,7 @@ const countrySubdivisionINDJK = CountrySubdivision(
     'sq': 'Xhamu dhe Kashmiri (territori i bashkimit)'
   },
   type: 'union_territory',
+  comments: null,
 );
 const countrySubdivisionINDKA = CountrySubdivision(
   alpha2: 'IN',
@@ -1476,6 +1491,7 @@ const countrySubdivisionINDKA = CountrySubdivision(
     'sd': 'ڪرناٽڪا'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDKL = CountrySubdivision(
   alpha2: 'IN',
@@ -1573,6 +1589,7 @@ const countrySubdivisionINDKL = CountrySubdivision(
     'sd': 'ڪيرالا'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDLA = CountrySubdivision(
   alpha2: 'IN',
@@ -1643,6 +1660,7 @@ const countrySubdivisionINDLA = CountrySubdivision(
     'yue_Hans': '拉达克'
   },
   type: 'union_territory',
+  comments: null,
 );
 const countrySubdivisionINDLD = CountrySubdivision(
   alpha2: 'IN',
@@ -1728,6 +1746,7 @@ const countrySubdivisionINDLD = CountrySubdivision(
     'ha_NE': 'Lakshadweep'
   },
   type: 'union_territory',
+  comments: null,
 );
 const countrySubdivisionINDMH = CountrySubdivision(
   alpha2: 'IN',
@@ -1825,6 +1844,7 @@ const countrySubdivisionINDMH = CountrySubdivision(
     'sd': 'مھاراشٽر'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDML = CountrySubdivision(
   alpha2: 'IN',
@@ -1917,6 +1937,7 @@ const countrySubdivisionINDML = CountrySubdivision(
     'my': 'မေဃာလယ'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDMN = CountrySubdivision(
   alpha2: 'IN',
@@ -2014,6 +2035,7 @@ const countrySubdivisionINDMN = CountrySubdivision(
     'kk': 'Манипур'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDMP = CountrySubdivision(
   alpha2: 'IN',
@@ -2111,6 +2133,7 @@ const countrySubdivisionINDMP = CountrySubdivision(
     'ha_NE': 'Madhya Pradesh'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDMZ = CountrySubdivision(
   alpha2: 'IN',
@@ -2204,6 +2227,7 @@ const countrySubdivisionINDMZ = CountrySubdivision(
     'uz': 'Mizoram'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDNL = CountrySubdivision(
   alpha2: 'IN',
@@ -2300,6 +2324,7 @@ const countrySubdivisionINDNL = CountrySubdivision(
     'my': 'နာဂလန်ပြည်နယ်'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDOD = CountrySubdivision(
   alpha2: 'IN',
@@ -2398,6 +2423,7 @@ const countrySubdivisionINDOD = CountrySubdivision(
     'sd': 'اوڙيسيا'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDPB = CountrySubdivision(
   alpha2: 'IN',
@@ -2491,12 +2517,13 @@ const countrySubdivisionINDPB = CountrySubdivision(
     'ha_NE': 'Punjab (Indiya)'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDPY = CountrySubdivision(
   alpha2: 'IN',
   alpha3: 'IND',
   code: 'PY',
-  name: 'Pondicherry',
+  name: 'Puducherry',
   unofficialNames: ['Pondicherry'],
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
@@ -2579,6 +2606,7 @@ const countrySubdivisionINDPY = CountrySubdivision(
     'hy': 'Պոնդիչերրի'
   },
   type: 'union_territory',
+  comments: null,
 );
 const countrySubdivisionINDRJ = CountrySubdivision(
   alpha2: 'IN',
@@ -2676,6 +2704,7 @@ const countrySubdivisionINDRJ = CountrySubdivision(
     'jv': 'Rajasthan'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDSK = CountrySubdivision(
   alpha2: 'IN',
@@ -2773,12 +2802,13 @@ const countrySubdivisionINDSK = CountrySubdivision(
     'uz': 'Sekkim'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDTS = CountrySubdivision(
   alpha2: 'IN',
   alpha3: 'IND',
   code: 'TS',
-  name: 'तेलंगाना',
+  name: 'Telangana',
   unofficialNames: [],
   geo: null,
   translations: {
@@ -2851,6 +2881,7 @@ const countrySubdivisionINDTS = CountrySubdivision(
     'sd': 'تلنگانا'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDTN = CountrySubdivision(
   alpha2: 'IN',
@@ -2951,6 +2982,7 @@ const countrySubdivisionINDTN = CountrySubdivision(
     'sd': 'تامل ناڊو'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDTR = CountrySubdivision(
   alpha2: 'IN',
@@ -3046,6 +3078,7 @@ const countrySubdivisionINDTR = CountrySubdivision(
     'ha_NE': 'Tripura'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDUP = CountrySubdivision(
   alpha2: 'IN',
@@ -3145,12 +3178,13 @@ const countrySubdivisionINDUP = CountrySubdivision(
     'sd': 'اتر پرديش'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDUK = CountrySubdivision(
   alpha2: 'IN',
   alpha3: 'IND',
   code: 'UK',
-  name: 'उत्तराखण्ड',
+  name: 'Uttarakhand',
   unofficialNames: [],
   geo: null,
   translations: {
@@ -3233,6 +3267,7 @@ const countrySubdivisionINDUK = CountrySubdivision(
     'sd': 'اتراکنڊ'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionINDWB = CountrySubdivision(
   alpha2: 'IN',
@@ -3333,4 +3368,5 @@ const countrySubdivisionINDWB = CountrySubdivision(
     'ky': 'Батыш Бенгалерт'
   },
   type: 'state',
+  comments: null,
 );

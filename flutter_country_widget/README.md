@@ -14,7 +14,7 @@ dependencies:
   flutter_country_widget: ^latest_version
 ```
 
-[![pub package](https://img.shields.io/pub/v/flutter_country_utility.svg)](https://pub.dartlang.org/packages/flutter_country_utility)
+[![pub package](https://img.shields.io/pub/v/flutter_country_widget.svg)](https://pub.dartlang.org/packages/flutter_country_widget)
 
 ## API
 

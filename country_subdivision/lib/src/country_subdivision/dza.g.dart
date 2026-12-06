@@ -71,6 +71,7 @@ const countrySubdivisionDZA01 = CountrySubdivision(
     'zu': 'Adrar Province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA02 = CountrySubdivision(
   alpha2: 'DZ',
@@ -148,6 +149,7 @@ const countrySubdivisionDZA02 = CountrySubdivision(
     'cy': 'Talaith Chlef'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA03 = CountrySubdivision(
   alpha2: 'DZ',
@@ -214,6 +216,7 @@ const countrySubdivisionDZA03 = CountrySubdivision(
     'cy': 'Talaith Laghouat'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA04 = CountrySubdivision(
   alpha2: 'DZ',
@@ -281,6 +284,7 @@ const countrySubdivisionDZA04 = CountrySubdivision(
     'cy': 'Talaith Oum El Bouaghi'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA05 = CountrySubdivision(
   alpha2: 'DZ',
@@ -350,6 +354,7 @@ const countrySubdivisionDZA05 = CountrySubdivision(
     'cy': 'Talaith Batna'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA06 = CountrySubdivision(
   alpha2: 'DZ',
@@ -418,6 +423,7 @@ const countrySubdivisionDZA06 = CountrySubdivision(
     'cy': 'Talaith Béjaïa'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA07 = CountrySubdivision(
   alpha2: 'DZ',
@@ -486,6 +492,7 @@ const countrySubdivisionDZA07 = CountrySubdivision(
     'cs': 'Biskra'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA08 = CountrySubdivision(
   alpha2: 'DZ',
@@ -555,6 +562,7 @@ const countrySubdivisionDZA08 = CountrySubdivision(
     'cy': 'Talaith Béchar'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA09 = CountrySubdivision(
   alpha2: 'DZ',
@@ -623,6 +631,7 @@ const countrySubdivisionDZA09 = CountrySubdivision(
     'cy': 'Talaith Blida'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA10 = CountrySubdivision(
   alpha2: 'DZ',
@@ -691,6 +700,7 @@ const countrySubdivisionDZA10 = CountrySubdivision(
     'cy': 'Talaith Bouïra'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA11 = CountrySubdivision(
   alpha2: 'DZ',
@@ -760,6 +770,7 @@ const countrySubdivisionDZA11 = CountrySubdivision(
     'hy': 'Թամանրասեթ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA12 = CountrySubdivision(
   alpha2: 'DZ',
@@ -826,6 +837,7 @@ const countrySubdivisionDZA12 = CountrySubdivision(
     'cy': 'Talaith Tébessa'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA13 = CountrySubdivision(
   alpha2: 'DZ',
@@ -895,6 +907,7 @@ const countrySubdivisionDZA13 = CountrySubdivision(
     'sw': 'Wilaya ya Tlemcen'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA14 = CountrySubdivision(
   alpha2: 'DZ',
@@ -964,6 +977,7 @@ const countrySubdivisionDZA14 = CountrySubdivision(
     'ga': 'Cúige Tiaret'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA15 = CountrySubdivision(
   alpha2: 'DZ',
@@ -1032,6 +1046,7 @@ const countrySubdivisionDZA15 = CountrySubdivision(
     'cy': 'Talaith Tizi Ouzou'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA16 = CountrySubdivision(
   alpha2: 'DZ',
@@ -1097,6 +1112,7 @@ const countrySubdivisionDZA16 = CountrySubdivision(
     'hy': 'Ալժիր'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA17 = CountrySubdivision(
   alpha2: 'DZ',
@@ -1164,6 +1180,7 @@ const countrySubdivisionDZA17 = CountrySubdivision(
     'cy': 'Talaith Djelfa'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA18 = CountrySubdivision(
   alpha2: 'DZ',
@@ -1231,6 +1248,7 @@ const countrySubdivisionDZA18 = CountrySubdivision(
     'eu': 'Jijelgo probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA19 = CountrySubdivision(
   alpha2: 'DZ',
@@ -1299,6 +1317,7 @@ const countrySubdivisionDZA19 = CountrySubdivision(
     'eu': 'Setifeko probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA20 = CountrySubdivision(
   alpha2: 'DZ',
@@ -1367,6 +1386,7 @@ const countrySubdivisionDZA20 = CountrySubdivision(
     'eu': 'Saidako probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA21 = CountrySubdivision(
   alpha2: 'DZ',
@@ -1434,6 +1454,7 @@ const countrySubdivisionDZA21 = CountrySubdivision(
     'eu': 'Skikdako probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA22 = CountrySubdivision(
   alpha2: 'DZ',
@@ -1500,6 +1521,7 @@ const countrySubdivisionDZA22 = CountrySubdivision(
     'eu': 'Sidi Bel Abbesko probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA23 = CountrySubdivision(
   alpha2: 'DZ',
@@ -1569,6 +1591,7 @@ const countrySubdivisionDZA23 = CountrySubdivision(
     'uz': 'Annoba viloyati'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA24 = CountrySubdivision(
   alpha2: 'DZ',
@@ -1637,6 +1660,7 @@ const countrySubdivisionDZA24 = CountrySubdivision(
     'eu': 'Guelmako probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA25 = CountrySubdivision(
   alpha2: 'DZ',
@@ -1713,6 +1737,7 @@ const countrySubdivisionDZA25 = CountrySubdivision(
     'uz': 'Qusantina viloyati'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA26 = CountrySubdivision(
   alpha2: 'DZ',
@@ -1781,6 +1806,7 @@ const countrySubdivisionDZA26 = CountrySubdivision(
     'eu': 'Medeako probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA27 = CountrySubdivision(
   alpha2: 'DZ',
@@ -1855,6 +1881,7 @@ const countrySubdivisionDZA27 = CountrySubdivision(
     'eu': 'Mostaganemgo probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA28 = CountrySubdivision(
   alpha2: 'DZ',
@@ -1921,6 +1948,7 @@ const countrySubdivisionDZA28 = CountrySubdivision(
     'he': 'מחוז מסילה'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA29 = CountrySubdivision(
   alpha2: 'DZ',
@@ -1988,6 +2016,7 @@ const countrySubdivisionDZA29 = CountrySubdivision(
     'eu': 'Mascarako probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA30 = CountrySubdivision(
   alpha2: 'DZ',
@@ -2056,6 +2085,7 @@ const countrySubdivisionDZA30 = CountrySubdivision(
     'eu': 'Ouarglako probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA31 = CountrySubdivision(
   alpha2: 'DZ',
@@ -2127,6 +2157,7 @@ const countrySubdivisionDZA31 = CountrySubdivision(
     'uz': 'Vahron viloyati'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA32 = CountrySubdivision(
   alpha2: 'DZ',
@@ -2194,6 +2225,7 @@ const countrySubdivisionDZA32 = CountrySubdivision(
     'eu': 'El Bayadheko probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA33 = CountrySubdivision(
   alpha2: 'DZ',
@@ -2262,6 +2294,7 @@ const countrySubdivisionDZA33 = CountrySubdivision(
     'eu': 'Illiziko probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA34 = CountrySubdivision(
   alpha2: 'DZ',
@@ -2330,6 +2363,7 @@ const countrySubdivisionDZA34 = CountrySubdivision(
     'eu': 'Bordj Bou Arreridjeko probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA35 = CountrySubdivision(
   alpha2: 'DZ',
@@ -2398,6 +2432,7 @@ const countrySubdivisionDZA35 = CountrySubdivision(
     'eu': 'Boumerdesko probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA36 = CountrySubdivision(
   alpha2: 'DZ',
@@ -2467,6 +2502,7 @@ const countrySubdivisionDZA36 = CountrySubdivision(
     'eu': 'El Tarefeko probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA37 = CountrySubdivision(
   alpha2: 'DZ',
@@ -2536,6 +2572,7 @@ const countrySubdivisionDZA37 = CountrySubdivision(
     'eu': 'Tindufeko probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA38 = CountrySubdivision(
   alpha2: 'DZ',
@@ -2604,6 +2641,7 @@ const countrySubdivisionDZA38 = CountrySubdivision(
     'eu': 'Tissemsilteko probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA39 = CountrySubdivision(
   alpha2: 'DZ',
@@ -2671,6 +2709,7 @@ const countrySubdivisionDZA39 = CountrySubdivision(
     'eu': 'El Ouedeko probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA40 = CountrySubdivision(
   alpha2: 'DZ',
@@ -2739,6 +2778,7 @@ const countrySubdivisionDZA40 = CountrySubdivision(
     'eu': 'Khenchelako probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA41 = CountrySubdivision(
   alpha2: 'DZ',
@@ -2806,6 +2846,7 @@ const countrySubdivisionDZA41 = CountrySubdivision(
     'eu': 'Souk Ahrasko probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA42 = CountrySubdivision(
   alpha2: 'DZ',
@@ -2876,6 +2917,7 @@ const countrySubdivisionDZA42 = CountrySubdivision(
     'hy': 'Տիպասա'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA43 = CountrySubdivision(
   alpha2: 'DZ',
@@ -2943,6 +2985,7 @@ const countrySubdivisionDZA43 = CountrySubdivision(
     'eu': 'Milako probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA44 = CountrySubdivision(
   alpha2: 'DZ',
@@ -3011,6 +3054,7 @@ const countrySubdivisionDZA44 = CountrySubdivision(
     'eu': 'Ain Deflako probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA45 = CountrySubdivision(
   alpha2: 'DZ',
@@ -3079,6 +3123,7 @@ const countrySubdivisionDZA45 = CountrySubdivision(
     'eu': 'Naâmako probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA46 = CountrySubdivision(
   alpha2: 'DZ',
@@ -3147,6 +3192,7 @@ const countrySubdivisionDZA46 = CountrySubdivision(
     'eu': 'Ain Temouchenteko probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA47 = CountrySubdivision(
   alpha2: 'DZ',
@@ -3213,6 +3259,7 @@ const countrySubdivisionDZA47 = CountrySubdivision(
     'eu': 'Ghardaiako probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionDZA48 = CountrySubdivision(
   alpha2: 'DZ',
@@ -3280,4 +3327,5 @@ const countrySubdivisionDZA48 = CountrySubdivision(
     'eu': 'Relizaneko probintzia'
   },
   type: 'province',
+  comments: null,
 );

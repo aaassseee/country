@@ -1,6 +1,6 @@
-# flutter_country_example
+# flutter_country_utility_example
 
-Demonstrates how to use flutter_country.
+Demonstrates how to use flutter_country_utility.
 
 ## Getting Started
 

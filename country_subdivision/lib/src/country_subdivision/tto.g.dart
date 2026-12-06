@@ -61,6 +61,7 @@ const countrySubdivisionTTOARI = CountrySubdivision(
     'zh': '阿里马'
   },
   type: 'borough',
+  comments: null,
 );
 const countrySubdivisionTTOCHA = CountrySubdivision(
   alpha2: 'TT',
@@ -129,6 +130,7 @@ const countrySubdivisionTTOCHA = CountrySubdivision(
     'he': 'צ׳אגואנאס'
   },
   type: 'borough',
+  comments: null,
 );
 const countrySubdivisionTTOCTT = CountrySubdivision(
   alpha2: 'TT',
@@ -184,6 +186,7 @@ const countrySubdivisionTTOCTT = CountrySubdivision(
     'no': 'Couva Tabaquite Talparo'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTTODMN = CountrySubdivision(
   alpha2: 'TT',
@@ -239,6 +242,7 @@ const countrySubdivisionTTODMN = CountrySubdivision(
     'no': 'Diego Martin'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTTOMRC = CountrySubdivision(
   alpha2: 'TT',
@@ -288,6 +292,7 @@ const countrySubdivisionTTOMRC = CountrySubdivision(
     'no': 'Rio Claro-Mayaro'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTTOPED = CountrySubdivision(
   alpha2: 'TT',
@@ -344,6 +349,7 @@ const countrySubdivisionTTOPED = CountrySubdivision(
     'no': 'Penal Debe'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTTOPOS = CountrySubdivision(
   alpha2: 'TT',
@@ -438,6 +444,7 @@ const countrySubdivisionTTOPOS = CountrySubdivision(
     'sw': 'Port of Spain'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionTTOPRT = CountrySubdivision(
   alpha2: 'TT',
@@ -494,6 +501,7 @@ const countrySubdivisionTTOPRT = CountrySubdivision(
     'no': 'Princes Tiwn Regional Corpoation'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTTOPTF = CountrySubdivision(
   alpha2: 'TT',
@@ -555,6 +563,7 @@ const countrySubdivisionTTOPTF = CountrySubdivision(
     'hy': 'Փոյնթ Ֆորթին'
   },
   type: 'borough',
+  comments: null,
 );
 const countrySubdivisionTTOSFO = CountrySubdivision(
   alpha2: 'TT',
@@ -621,6 +630,7 @@ const countrySubdivisionTTOSFO = CountrySubdivision(
     'sr_Latn': 'San Fernando (Trinidad i Tobago)'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionTTOSGE = CountrySubdivision(
   alpha2: 'TT',
@@ -676,6 +686,7 @@ const countrySubdivisionTTOSGE = CountrySubdivision(
     'no': 'Sangre Grande regional'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTTOSIP = CountrySubdivision(
   alpha2: 'TT',
@@ -734,6 +745,7 @@ const countrySubdivisionTTOSIP = CountrySubdivision(
     'eu': 'Siparia'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTTOSJL = CountrySubdivision(
   alpha2: 'TT',
@@ -790,6 +802,7 @@ const countrySubdivisionTTOSJL = CountrySubdivision(
     'be': 'Сан-Хуан-Лавентыль'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTTOTOB = CountrySubdivision(
   alpha2: 'TT',
@@ -863,6 +876,7 @@ const countrySubdivisionTTOTOB = CountrySubdivision(
     'uz': 'Tobago'
   },
   type: 'ward',
+  comments: null,
 );
 const countrySubdivisionTTOTUP = CountrySubdivision(
   alpha2: 'TT',
@@ -919,4 +933,5 @@ const countrySubdivisionTTOTUP = CountrySubdivision(
     'no': 'Tunapuna Piarco'
   },
   type: 'region',
+  comments: null,
 );

@@ -70,6 +70,7 @@ const countrySubdivisionMNG035 = CountrySubdivision(
     'yue_Hans': '鄂尔浑'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMNG037 = CountrySubdivision(
   alpha2: 'MN',
@@ -143,6 +144,7 @@ const countrySubdivisionMNG037 = CountrySubdivision(
     'yue_Hans': '达尔汗乌拉'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMNG039 = CountrySubdivision(
   alpha2: 'MN',
@@ -213,6 +215,7 @@ const countrySubdivisionMNG039 = CountrySubdivision(
     'yue_Hans': '肯特'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMNG041 = CountrySubdivision(
   alpha2: 'MN',
@@ -285,6 +288,7 @@ const countrySubdivisionMNG041 = CountrySubdivision(
     'yue_Hans': '库苏古尔'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMNG043 = CountrySubdivision(
   alpha2: 'MN',
@@ -347,6 +351,7 @@ const countrySubdivisionMNG043 = CountrySubdivision(
     'yue_Hans': '科布多盟'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMNG046 = CountrySubdivision(
   alpha2: 'MN',
@@ -421,6 +426,7 @@ const countrySubdivisionMNG046 = CountrySubdivision(
     'yue_Hans': '乌布苏'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMNG047 = CountrySubdivision(
   alpha2: 'MN',
@@ -493,6 +499,7 @@ const countrySubdivisionMNG047 = CountrySubdivision(
     'yue_Hans': '中央盟'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMNG049 = CountrySubdivision(
   alpha2: 'MN',
@@ -564,6 +571,7 @@ const countrySubdivisionMNG049 = CountrySubdivision(
     'yue_Hans': '色楞格'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMNG051 = CountrySubdivision(
   alpha2: 'MN',
@@ -633,6 +641,7 @@ const countrySubdivisionMNG051 = CountrySubdivision(
     'yue_Hans': '苏赫巴托盟'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMNG053 = CountrySubdivision(
   alpha2: 'MN',
@@ -703,6 +712,7 @@ const countrySubdivisionMNG053 = CountrySubdivision(
     'yue_Hans': '南戈壁'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMNG055 = CountrySubdivision(
   alpha2: 'MN',
@@ -775,6 +785,7 @@ const countrySubdivisionMNG055 = CountrySubdivision(
     'yue_Hans': '前杭爱'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMNG057 = CountrySubdivision(
   alpha2: 'MN',
@@ -847,6 +858,7 @@ const countrySubdivisionMNG057 = CountrySubdivision(
     'yue_Hans': '扎布汗'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMNG059 = CountrySubdivision(
   alpha2: 'MN',
@@ -919,6 +931,7 @@ const countrySubdivisionMNG059 = CountrySubdivision(
     'yue_Hans': '中戈壁'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMNG061 = CountrySubdivision(
   alpha2: 'MN',
@@ -995,6 +1008,7 @@ const countrySubdivisionMNG061 = CountrySubdivision(
     'yue_Hans': '东方盟'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMNG063 = CountrySubdivision(
   alpha2: 'MN',
@@ -1067,6 +1081,7 @@ const countrySubdivisionMNG063 = CountrySubdivision(
     'yue_Hans': '东戈壁'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMNG064 = CountrySubdivision(
   alpha2: 'MN',
@@ -1137,6 +1152,7 @@ const countrySubdivisionMNG064 = CountrySubdivision(
     'yue_Hans': '戈壁苏木贝尔'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMNG065 = CountrySubdivision(
   alpha2: 'MN',
@@ -1210,6 +1226,7 @@ const countrySubdivisionMNG065 = CountrySubdivision(
     'yue_Hans': '戈壁阿勒泰'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMNG067 = CountrySubdivision(
   alpha2: 'MN',
@@ -1283,6 +1300,7 @@ const countrySubdivisionMNG067 = CountrySubdivision(
     'yue_Hans': '布尔干盟'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMNG069 = CountrySubdivision(
   alpha2: 'MN',
@@ -1355,6 +1373,7 @@ const countrySubdivisionMNG069 = CountrySubdivision(
     'yue_Hans': '巴彦洪戈尔盟'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMNG071 = CountrySubdivision(
   alpha2: 'MN',
@@ -1432,6 +1451,7 @@ const countrySubdivisionMNG071 = CountrySubdivision(
     'yue_Hans': '巴彦乌列盖'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMNG073 = CountrySubdivision(
   alpha2: 'MN',
@@ -1506,6 +1526,7 @@ const countrySubdivisionMNG073 = CountrySubdivision(
     'yue_Hans': '后杭爱'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMNG1 = CountrySubdivision(
   alpha2: 'MN',
@@ -1608,4 +1629,5 @@ const countrySubdivisionMNG1 = CountrySubdivision(
     'ps': 'اولان باتور'
   },
   type: 'capital_city',
+  comments: null,
 );

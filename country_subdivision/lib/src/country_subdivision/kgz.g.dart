@@ -71,6 +71,7 @@ const countrySubdivisionKGZB = CountrySubdivision(
     'sr_Latn': 'Batkenska oblast'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionKGZC = CountrySubdivision(
   alpha2: 'KG',
@@ -146,6 +147,7 @@ const countrySubdivisionKGZC = CountrySubdivision(
     'sr_Latn': 'Čujska oblast'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionKGZGB = CountrySubdivision(
   alpha2: 'KG',
@@ -246,6 +248,7 @@ const countrySubdivisionKGZGB = CountrySubdivision(
     'ha_NE': 'Bishkek'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionKGZGO = CountrySubdivision(
   alpha2: 'KG',
@@ -323,6 +326,7 @@ const countrySubdivisionKGZGO = CountrySubdivision(
     'ga': 'Osh'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionKGZJ = CountrySubdivision(
   alpha2: 'KG',
@@ -398,6 +402,7 @@ const countrySubdivisionKGZJ = CountrySubdivision(
     'sr_Latn': 'Džalal-Abadska oblast'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionKGZN = CountrySubdivision(
   alpha2: 'KG',
@@ -473,6 +478,7 @@ const countrySubdivisionKGZN = CountrySubdivision(
     'sr_Latn': 'Narinska oblast'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionKGZO = CountrySubdivision(
   alpha2: 'KG',
@@ -550,6 +556,7 @@ const countrySubdivisionKGZO = CountrySubdivision(
     'ro': 'Regiunea Oș'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionKGZT = CountrySubdivision(
   alpha2: 'KG',
@@ -622,6 +629,7 @@ const countrySubdivisionKGZT = CountrySubdivision(
     'sr_Latn': 'Talaska oblast'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionKGZY = CountrySubdivision(
   alpha2: 'KG',
@@ -696,4 +704,5 @@ const countrySubdivisionKGZY = CountrySubdivision(
     'sr_Latn': 'Isik-Kulska oblast'
   },
   type: 'region',
+  comments: null,
 );

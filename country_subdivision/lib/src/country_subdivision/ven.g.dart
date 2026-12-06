@@ -62,6 +62,7 @@ const countrySubdivisionVENA = CountrySubdivision(
     'hr': 'Caracas'
   },
   type: 'capital_district',
+  comments: null,
 );
 const countrySubdivisionVENB = CountrySubdivision(
   alpha2: 'VE',
@@ -135,6 +136,7 @@ const countrySubdivisionVENB = CountrySubdivision(
     'ps': 'آنسوآتګی'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionVENC = CountrySubdivision(
   alpha2: 'VE',
@@ -207,6 +209,7 @@ const countrySubdivisionVENC = CountrySubdivision(
     'hr': 'Apure (država u Venezueli)'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionVEND = CountrySubdivision(
   alpha2: 'VE',
@@ -279,6 +282,7 @@ const countrySubdivisionVEND = CountrySubdivision(
     'ps': 'آراګوآ آیالات'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionVENE = CountrySubdivision(
   alpha2: 'VE',
@@ -350,6 +354,7 @@ const countrySubdivisionVENE = CountrySubdivision(
     'hr': 'Barinas'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionVENF = CountrySubdivision(
   alpha2: 'VE',
@@ -421,6 +426,7 @@ const countrySubdivisionVENF = CountrySubdivision(
     'az': 'Bolivar'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionVENG = CountrySubdivision(
   alpha2: 'VE',
@@ -492,6 +498,7 @@ const countrySubdivisionVENG = CountrySubdivision(
     'hr': 'Carabobo'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionVENH = CountrySubdivision(
   alpha2: 'VE',
@@ -560,6 +567,7 @@ const countrySubdivisionVENH = CountrySubdivision(
     'hr': 'Cojedes'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionVENI = CountrySubdivision(
   alpha2: 'VE',
@@ -630,6 +638,7 @@ const countrySubdivisionVENI = CountrySubdivision(
     'hy': 'Ֆալկոն'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionVENJ = CountrySubdivision(
   alpha2: 'VE',
@@ -699,6 +708,7 @@ const countrySubdivisionVENJ = CountrySubdivision(
     'hy': 'Գուարիկո'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionVENK = CountrySubdivision(
   alpha2: 'VE',
@@ -769,6 +779,7 @@ const countrySubdivisionVENK = CountrySubdivision(
     'hr': 'Lara'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionVENL = CountrySubdivision(
   alpha2: 'VE',
@@ -837,6 +848,7 @@ const countrySubdivisionVENL = CountrySubdivision(
     'hr': 'Mérida'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionVENM = CountrySubdivision(
   alpha2: 'VE',
@@ -908,6 +920,7 @@ const countrySubdivisionVENM = CountrySubdivision(
     'hr': 'Miranda'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionVENN = CountrySubdivision(
   alpha2: 'VE',
@@ -977,6 +990,7 @@ const countrySubdivisionVENN = CountrySubdivision(
     'hr': 'Monagas'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionVENO = CountrySubdivision(
   alpha2: 'VE',
@@ -1047,6 +1061,7 @@ const countrySubdivisionVENO = CountrySubdivision(
     'hr': 'Nueva Esparta'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionVENP = CountrySubdivision(
   alpha2: 'VE',
@@ -1116,6 +1131,7 @@ const countrySubdivisionVENP = CountrySubdivision(
     'ps': 'پورتوګسا آیالات'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionVENR = CountrySubdivision(
   alpha2: 'VE',
@@ -1183,6 +1199,7 @@ const countrySubdivisionVENR = CountrySubdivision(
     'no': 'Sucre'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionVENS = CountrySubdivision(
   alpha2: 'VE',
@@ -1253,6 +1270,7 @@ const countrySubdivisionVENS = CountrySubdivision(
     'ps': 'تاچیرا آیالات'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionVENT = CountrySubdivision(
   alpha2: 'VE',
@@ -1321,6 +1339,7 @@ const countrySubdivisionVENT = CountrySubdivision(
     'no': 'Trujillo'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionVENU = CountrySubdivision(
   alpha2: 'VE',
@@ -1389,6 +1408,7 @@ const countrySubdivisionVENU = CountrySubdivision(
     'no': 'Yaracuy'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionVENV = CountrySubdivision(
   alpha2: 'VE',
@@ -1459,6 +1479,7 @@ const countrySubdivisionVENV = CountrySubdivision(
     'no': 'Zulia'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionVENW = CountrySubdivision(
   alpha2: 'VE',
@@ -1527,6 +1548,7 @@ const countrySubdivisionVENW = CountrySubdivision(
     'mk': 'Федерални Владенија'
   },
   type: 'federal_dependency',
+  comments: null,
 );
 const countrySubdivisionVENX = CountrySubdivision(
   alpha2: 'VE',
@@ -1595,6 +1617,7 @@ const countrySubdivisionVENX = CountrySubdivision(
     'hr': 'Vargas'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionVENY = CountrySubdivision(
   alpha2: 'VE',
@@ -1665,6 +1688,7 @@ const countrySubdivisionVENY = CountrySubdivision(
     'cs': 'Delta Amacuro'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionVENZ = CountrySubdivision(
   alpha2: 'VE',
@@ -1740,4 +1764,5 @@ const countrySubdivisionVENZ = CountrySubdivision(
     'no': 'Amazonas'
   },
   type: 'state',
+  comments: null,
 );

@@ -41,6 +41,7 @@ const countrySubdivisionBGD01 = CountrySubdivision(
     'ccp': '𑄝𑄚𑄴𑄘𑄧𑄢𑄴𑄝𑄚𑄴'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD02 = CountrySubdivision(
   alpha2: 'BD',
@@ -85,6 +86,7 @@ const countrySubdivisionBGD02 = CountrySubdivision(
     'ne': 'बरगुना जिल्ला'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD03 = CountrySubdivision(
   alpha2: 'BD',
@@ -127,6 +129,7 @@ const countrySubdivisionBGD03 = CountrySubdivision(
     'fi': 'Bogra'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD04 = CountrySubdivision(
   alpha2: 'BD',
@@ -168,6 +171,7 @@ const countrySubdivisionBGD04 = CountrySubdivision(
     'ne': 'ब्राह्मणबाडिया उपजिल्ला'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD05 = CountrySubdivision(
   alpha2: 'BD',
@@ -216,6 +220,7 @@ const countrySubdivisionBGD05 = CountrySubdivision(
     'ko': '바게르하트구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD06 = CountrySubdivision(
   alpha2: 'BD',
@@ -277,6 +282,7 @@ const countrySubdivisionBGD06 = CountrySubdivision(
     'ne': 'बरिशाल जिल्ला'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD07 = CountrySubdivision(
   alpha2: 'BD',
@@ -320,6 +326,7 @@ const countrySubdivisionBGD07 = CountrySubdivision(
     'uk': 'Бхола (округ)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD08 = CountrySubdivision(
   alpha2: 'BD',
@@ -362,6 +369,7 @@ const countrySubdivisionBGD08 = CountrySubdivision(
     'ar': 'ناحية كوميلا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD09 = CountrySubdivision(
   alpha2: 'BD',
@@ -401,6 +409,7 @@ const countrySubdivisionBGD09 = CountrySubdivision(
     'fi': 'Chāndpur'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD10 = CountrySubdivision(
   alpha2: 'BD',
@@ -448,6 +457,7 @@ const countrySubdivisionBGD10 = CountrySubdivision(
     'pa': 'ਚਿਟਾਗਾਂਗ ਜ਼ਿਲ੍ਹਾ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD11 = CountrySubdivision(
   alpha2: 'BD',
@@ -488,6 +498,7 @@ const countrySubdivisionBGD11 = CountrySubdivision(
     'ne': 'कक्सबाजार जिल्ला'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD12 = CountrySubdivision(
   alpha2: 'BD',
@@ -527,6 +538,7 @@ const countrySubdivisionBGD12 = CountrySubdivision(
     'ne': 'चुयाडाङ्गा जिल्ला'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD13 = CountrySubdivision(
   alpha2: 'BD',
@@ -573,6 +585,7 @@ const countrySubdivisionBGD13 = CountrySubdivision(
     'ro': 'Districtul Dacca'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD14 = CountrySubdivision(
   alpha2: 'BD',
@@ -616,6 +629,7 @@ const countrySubdivisionBGD14 = CountrySubdivision(
     'de': 'Dinajpur'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD15 = CountrySubdivision(
   alpha2: 'BD',
@@ -658,6 +672,7 @@ const countrySubdivisionBGD15 = CountrySubdivision(
     'ne': 'फरिदपुर जिल्ला'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD16 = CountrySubdivision(
   alpha2: 'BD',
@@ -698,6 +713,7 @@ const countrySubdivisionBGD16 = CountrySubdivision(
     'ml': 'ഫെനി ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD17 = CountrySubdivision(
   alpha2: 'BD',
@@ -731,6 +747,7 @@ const countrySubdivisionBGD17 = CountrySubdivision(
     'vi': 'Gopalganj'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD18 = CountrySubdivision(
   alpha2: 'BD',
@@ -771,6 +788,7 @@ const countrySubdivisionBGD18 = CountrySubdivision(
     'de': 'Gazipur'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD19 = CountrySubdivision(
   alpha2: 'BD',
@@ -818,6 +836,7 @@ const countrySubdivisionBGD19 = CountrySubdivision(
     'de': 'Gaibandha'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD20 = CountrySubdivision(
   alpha2: 'BD',
@@ -861,6 +880,7 @@ const countrySubdivisionBGD20 = CountrySubdivision(
     'ne': 'हबिगञ्ज जिल्ला'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD21 = CountrySubdivision(
   alpha2: 'BD',
@@ -904,6 +924,7 @@ const countrySubdivisionBGD21 = CountrySubdivision(
     'ne': 'जामालपुर जिल्ला'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD22 = CountrySubdivision(
   alpha2: 'BD',
@@ -947,6 +968,7 @@ const countrySubdivisionBGD22 = CountrySubdivision(
     'kn': 'ಜೆಸ್ಸೋರ್'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD23 = CountrySubdivision(
   alpha2: 'BD',
@@ -987,6 +1009,7 @@ const countrySubdivisionBGD23 = CountrySubdivision(
     'de': 'Jhinaidah'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD24 = CountrySubdivision(
   alpha2: 'BD',
@@ -1027,6 +1050,7 @@ const countrySubdivisionBGD24 = CountrySubdivision(
     'ne': 'जयपुरहाट जिल्ला'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD25 = CountrySubdivision(
   alpha2: 'BD',
@@ -1066,6 +1090,7 @@ const countrySubdivisionBGD25 = CountrySubdivision(
     'de': 'Jhalokathi'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD26 = CountrySubdivision(
   alpha2: 'BD',
@@ -1107,6 +1132,7 @@ const countrySubdivisionBGD26 = CountrySubdivision(
     'sv': 'Kishoregonj'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD27 = CountrySubdivision(
   alpha2: 'BD',
@@ -1147,6 +1173,7 @@ const countrySubdivisionBGD27 = CountrySubdivision(
     'ko': '쿨나구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD28 = CountrySubdivision(
   alpha2: 'BD',
@@ -1188,6 +1215,7 @@ const countrySubdivisionBGD28 = CountrySubdivision(
     'de': 'Kurigram'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD29 = CountrySubdivision(
   alpha2: 'BD',
@@ -1231,6 +1259,7 @@ const countrySubdivisionBGD29 = CountrySubdivision(
     'ml': 'ഖഘ്രചാരി ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD30 = CountrySubdivision(
   alpha2: 'BD',
@@ -1276,6 +1305,7 @@ const countrySubdivisionBGD30 = CountrySubdivision(
     'ko': '쿠슈티아구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD31 = CountrySubdivision(
   alpha2: 'BD',
@@ -1316,6 +1346,7 @@ const countrySubdivisionBGD31 = CountrySubdivision(
     'ml': 'ലക്ഷ്മിപൂർ ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD32 = CountrySubdivision(
   alpha2: 'BD',
@@ -1357,6 +1388,7 @@ const countrySubdivisionBGD32 = CountrySubdivision(
     'de': 'Lalmonirhat'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD33 = CountrySubdivision(
   alpha2: 'BD',
@@ -1398,6 +1430,7 @@ const countrySubdivisionBGD33 = CountrySubdivision(
     'ne': 'मानिकगञ्ज जिल्ला'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD34 = CountrySubdivision(
   alpha2: 'BD',
@@ -1441,6 +1474,7 @@ const countrySubdivisionBGD34 = CountrySubdivision(
     'pa': 'ਮੈਮਨਸਿੰਘ ਜ਼ਿਲ੍ਹਾ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD35 = CountrySubdivision(
   alpha2: 'BD',
@@ -1487,6 +1521,7 @@ const countrySubdivisionBGD35 = CountrySubdivision(
     'ne': 'मुन्सिगञ्ज जिल्ला'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD36 = CountrySubdivision(
   alpha2: 'BD',
@@ -1529,6 +1564,7 @@ const countrySubdivisionBGD36 = CountrySubdivision(
     'ne': 'मादारिपुर जिल्ला'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD37 = CountrySubdivision(
   alpha2: 'BD',
@@ -1565,6 +1601,7 @@ const countrySubdivisionBGD37 = CountrySubdivision(
     'de': 'Magura'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD38 = CountrySubdivision(
   alpha2: 'BD',
@@ -1609,6 +1646,7 @@ const countrySubdivisionBGD38 = CountrySubdivision(
     'ne': 'मौलभीबाजार जिल्ला'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD39 = CountrySubdivision(
   alpha2: 'BD',
@@ -1651,6 +1689,7 @@ const countrySubdivisionBGD39 = CountrySubdivision(
     'ar': 'مهربور'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD40 = CountrySubdivision(
   alpha2: 'BD',
@@ -1691,6 +1730,7 @@ const countrySubdivisionBGD40 = CountrySubdivision(
     'ro': 'Districtul Narayanganj'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD41 = CountrySubdivision(
   alpha2: 'BD',
@@ -1731,6 +1771,7 @@ const countrySubdivisionBGD41 = CountrySubdivision(
     'ne': 'नेत्रकोना जिल्ला'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD42 = CountrySubdivision(
   alpha2: 'BD',
@@ -1772,6 +1813,7 @@ const countrySubdivisionBGD42 = CountrySubdivision(
     'sv': 'Narsingdi'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD43 = CountrySubdivision(
   alpha2: 'BD',
@@ -1813,6 +1855,7 @@ const countrySubdivisionBGD43 = CountrySubdivision(
     'ne': 'नडाइल जिल्ला'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD44 = CountrySubdivision(
   alpha2: 'BD',
@@ -1854,6 +1897,7 @@ const countrySubdivisionBGD44 = CountrySubdivision(
     'de': 'Natore'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD45 = CountrySubdivision(
   alpha2: 'BD',
@@ -1894,6 +1938,7 @@ const countrySubdivisionBGD45 = CountrySubdivision(
     'pa': 'ਨਵਾਬਗੰਜ ਜ਼ਿਲ੍ਹਾ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD46 = CountrySubdivision(
   alpha2: 'BD',
@@ -1936,6 +1981,7 @@ const countrySubdivisionBGD46 = CountrySubdivision(
     'de': 'Nilphamari'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD47 = CountrySubdivision(
   alpha2: 'BD',
@@ -1981,6 +2027,7 @@ const countrySubdivisionBGD47 = CountrySubdivision(
     'sv': 'Noakhali'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD48 = CountrySubdivision(
   alpha2: 'BD',
@@ -2022,6 +2069,7 @@ const countrySubdivisionBGD48 = CountrySubdivision(
     'de': 'Naogaon'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD49 = CountrySubdivision(
   alpha2: 'BD',
@@ -2063,6 +2111,7 @@ const countrySubdivisionBGD49 = CountrySubdivision(
     'de': 'Pabna'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD50 = CountrySubdivision(
   alpha2: 'BD',
@@ -2103,6 +2152,7 @@ const countrySubdivisionBGD50 = CountrySubdivision(
     'ml': 'പിരോജ്പൂർ ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD51 = CountrySubdivision(
   alpha2: 'BD',
@@ -2142,6 +2192,7 @@ const countrySubdivisionBGD51 = CountrySubdivision(
     'ml': 'പറ്റുഖലി ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD52 = CountrySubdivision(
   alpha2: 'BD',
@@ -2183,6 +2234,7 @@ const countrySubdivisionBGD52 = CountrySubdivision(
     'de': 'Panchagarh'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD53 = CountrySubdivision(
   alpha2: 'BD',
@@ -2224,6 +2276,7 @@ const countrySubdivisionBGD53 = CountrySubdivision(
     'ne': 'राजबाडी जिल्ला'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD54 = CountrySubdivision(
   alpha2: 'BD',
@@ -2285,6 +2338,7 @@ const countrySubdivisionBGD54 = CountrySubdivision(
     'ne': 'राजशाही जिल्ला'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD55 = CountrySubdivision(
   alpha2: 'BD',
@@ -2348,6 +2402,7 @@ const countrySubdivisionBGD55 = CountrySubdivision(
     'ro': 'Districtul Rangpur'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD56 = CountrySubdivision(
   alpha2: 'BD',
@@ -2387,6 +2442,7 @@ const countrySubdivisionBGD56 = CountrySubdivision(
     'ml': 'രംഗമതി ഹിൽ ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD57 = CountrySubdivision(
   alpha2: 'BD',
@@ -2430,6 +2486,7 @@ const countrySubdivisionBGD57 = CountrySubdivision(
     'ne': 'शेरपुर जिल्ला'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD58 = CountrySubdivision(
   alpha2: 'BD',
@@ -2473,6 +2530,7 @@ const countrySubdivisionBGD58 = CountrySubdivision(
     'ar': 'شات خيرا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD59 = CountrySubdivision(
   alpha2: 'BD',
@@ -2506,6 +2564,7 @@ const countrySubdivisionBGD59 = CountrySubdivision(
     'ne': 'सिराजगञ्ज जिल्ला'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD60 = CountrySubdivision(
   alpha2: 'BD',
@@ -2566,6 +2625,7 @@ const countrySubdivisionBGD60 = CountrySubdivision(
     'ne': 'सिलेट जिल्ला'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD61 = CountrySubdivision(
   alpha2: 'BD',
@@ -2608,6 +2668,7 @@ const countrySubdivisionBGD61 = CountrySubdivision(
     'ne': 'सुनामगञ्ज जिल्ला'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD62 = CountrySubdivision(
   alpha2: 'BD',
@@ -2648,6 +2709,7 @@ const countrySubdivisionBGD62 = CountrySubdivision(
     'ne': 'शरियतपुर जिल्ला'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD63 = CountrySubdivision(
   alpha2: 'BD',
@@ -2692,6 +2754,7 @@ const countrySubdivisionBGD63 = CountrySubdivision(
     'ne': 'टाङ्गाइल जिल्ला'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGD64 = CountrySubdivision(
   alpha2: 'BD',
@@ -2734,6 +2797,7 @@ const countrySubdivisionBGD64 = CountrySubdivision(
     'ko': '타쿠르가온구'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBGDA = CountrySubdivision(
   alpha2: 'BD',
@@ -2786,6 +2850,7 @@ const countrySubdivisionBGDA = CountrySubdivision(
     'ne': 'बरिशाल विभाग'
   },
   type: 'division',
+  comments: null,
 );
 const countrySubdivisionBGDB = CountrySubdivision(
   alpha2: 'BD',
@@ -2841,6 +2906,7 @@ const countrySubdivisionBGDB = CountrySubdivision(
     'yue_Hans': '吉大港专区'
   },
   type: 'division',
+  comments: null,
 );
 const countrySubdivisionBGDC = CountrySubdivision(
   alpha2: 'BD',
@@ -2904,6 +2970,7 @@ const countrySubdivisionBGDC = CountrySubdivision(
     'ro': 'Divizia Dacca'
   },
   type: 'division',
+  comments: null,
 );
 const countrySubdivisionBGDD = CountrySubdivision(
   alpha2: 'BD',
@@ -2962,6 +3029,7 @@ const countrySubdivisionBGDD = CountrySubdivision(
     'ne': 'खुलना विभाग'
   },
   type: 'division',
+  comments: null,
 );
 const countrySubdivisionBGDE = CountrySubdivision(
   alpha2: 'BD',
@@ -3010,6 +3078,7 @@ const countrySubdivisionBGDE = CountrySubdivision(
     'ne': 'राजशाही विभाग'
   },
   type: 'division',
+  comments: null,
 );
 const countrySubdivisionBGDF = CountrySubdivision(
   alpha2: 'BD',
@@ -3060,6 +3129,7 @@ const countrySubdivisionBGDF = CountrySubdivision(
     'ro': 'Divizia Rangpur'
   },
   type: 'division',
+  comments: null,
 );
 const countrySubdivisionBGDG = CountrySubdivision(
   alpha2: 'BD',
@@ -3108,6 +3178,7 @@ const countrySubdivisionBGDG = CountrySubdivision(
     'ne': 'सिलेट विभाग'
   },
   type: 'division',
+  comments: null,
 );
 const countrySubdivisionBGDH = CountrySubdivision(
   alpha2: 'BD',
@@ -3146,4 +3217,5 @@ const countrySubdivisionBGDH = CountrySubdivision(
     'nl': 'Mymensingh (divisie)'
   },
   type: 'division',
+  comments: null,
 );
