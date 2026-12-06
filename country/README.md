@@ -3,6 +3,20 @@
 Generated country class with country_generator using countries. This plugin is
 using [countries](https://github.com/countries/countries) to generate dart class.
 
+## Which package should I use?
+
+This package only ships the generated country data. Companion packages of the
+same [repository](https://github.com/aaassseee/country) build on top of it - add
+only the ones you actually need.
+
+| Package                                                                              | Pub                                                                                                                                   | Use it when                                                                     |
+| ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| **country** (this package)                                                           | [![pub package](https://img.shields.io/pub/v/country.svg)](https://pub.dartlang.org/packages/country)                                 | You need country data in a Dart or Flutter app                                  |
+| [country_subdivision](https://pub.dartlang.org/packages/country_subdivision)         | [![pub package](https://img.shields.io/pub/v/country_subdivision.svg)](https://pub.dartlang.org/packages/country_subdivision)         | You also need ISO 3166-2 subdivisions (states, provinces, ...)                  |
+| [flutter_country_utility](https://pub.dartlang.org/packages/flutter_country_utility) | [![pub package](https://img.shields.io/pub/v/flutter_country_utility.svg)](https://pub.dartlang.org/packages/flutter_country_utility) | You are in Flutter and need helpers, such as `isoLocalizedShortName`            |
+| [flutter_country_widget](https://pub.dartlang.org/packages/flutter_country_widget)   | [![pub package](https://img.shields.io/pub/v/flutter_country_widget.svg)](https://pub.dartlang.org/packages/flutter_country_widget)   | You are in Flutter and want ready-made widgets, such as `CountryDropdownButton` |
+| [country_generator](https://pub.dartlang.org/packages/country_generator)             | [![pub package](https://img.shields.io/pub/v/country_generator.svg)](https://pub.dartlang.org/packages/country_generator)             | You want to generate these classes yourself (`dev_dependencies` only)           |
+
 ## Getting Started
 
 ### Install
@@ -20,9 +34,21 @@ dependencies:
 
 ### API
 
-##### Short name by locale (flutter_country_utility depend on Flutter)
+#### Which package provides what
 
-###### Install
+- `Country` fields such as `flagEmoji`, and the `Countries` list, ship with this
+  package.
+- `isoLocalizedShortName`, `isoLocalizedShortNameOrNull` and `Locale.toCountry`
+  come from [flutter_country_utility](https://pub.dartlang.org/packages/flutter_country_utility).
+- ISO 3166-2 subdivision data comes from
+  [country_subdivision](https://pub.dartlang.org/packages/country_subdivision).
+
+#### Short name by locale
+
+Provided by [flutter_country_utility](https://pub.dartlang.org/packages/flutter_country_utility),
+which depends on Flutter, so add it instead of, or on top of, `country`.
+
+##### Install
 
 Replace country by installing the following lines in your pubspec.yaml file
 
@@ -30,7 +56,7 @@ Replace country by installing the following lines in your pubspec.yaml file
 flutter_country_utility: ^latest_version
 ```
 
-##### latest version
+###### latest version
 
 [![pub package](https://img.shields.io/pub/v/flutter_country_utility.svg)](https://pub.dartlang.org/packages/flutter_country_utility)
 
@@ -38,7 +64,7 @@ e.g
 
 ```dart
 String getShortNameByLocale(Country country) {
-  return country.getIsoShortNameByLocale(const Locale('zh', 'HK'));
+  return country.isoLocalizedShortName(const Locale('zh', 'HK'));
 }
 ```
 
@@ -69,7 +95,7 @@ void printAllCountry() {
 #### Country
 
 | Parameter                      | Nullable | Description                                                                                      |
-|--------------------------------|:--------:|--------------------------------------------------------------------------------------------------|
+| ------------------------------ | :------: | ------------------------------------------------------------------------------------------------ |
 | alpha2                         | &cross;  | two-letter country codes                                                                         |
 | alpha3                         | &cross;  | three-letter country codes                                                                       |
 | continent                      | &cross;  | country belongs                                                                                  |
@@ -105,7 +131,7 @@ void printAllCountry() {
 | eeaMember                      | &check;  | is a member of the European Economic Area                                                        |
 | euMember                       | &check;  | is a member of the European Union                                                                |
 | esmMember                      | &check;  | is a member of the European Single Market                                                        |
-| euvatMember                    | &check;  | is a member of the European Union VAT area (falls back to `euMember` when unset)                  |
+| euvatMember                    | &check;  | is a member of the European Union VAT area (falls back to `euMember` when unset)                 |
 | altCurrency                    | &check;  | complementary currency                                                                           |
 | isoShortNameByLanguage         | &cross;  | Map for storing country short name by locale                                                     |
 
@@ -114,13 +140,13 @@ void printAllCountry() {
 #### DistanceUnit(enum class)
 
 | Parameter | Nullable | Description            |
-|-----------|:--------:|------------------------|
+| --------- | :------: | ---------------------- |
 | wireName  | &cross;  | Actual value from json |
 
 #### GeoData
 
 | Parameter     | Nullable | Description                               |
-|---------------|:--------:|-------------------------------------------|
+| ------------- | :------: | ----------------------------------------- |
 | coordinate    | &cross;  | center point of this country              |
 | maxCoordinate | &cross;  | the most northeast point of this country  |
 | minCoordinate | &cross;  | the most southwest point of this country  |
@@ -129,21 +155,21 @@ void printAllCountry() {
 #### BoundingBox
 
 | Parameter | Nullable | Description                              |
-|-----------|:--------:|------------------------------------------|
+| --------- | :------: | ---------------------------------------- |
 | northeast | &cross;  | the most northeast point of this country |
 | southwest | &cross;  | the most southwest point of this country |
 
 #### Coordinate
 
 | Parameter | Nullable | Description                                                                                                   |
-|-----------|:--------:|---------------------------------------------------------------------------------------------------------------|
+| --------- | :------: | ------------------------------------------------------------------------------------------------------------- |
 | latitude  | &cross;  | latitude is a geographic coordinate that specifies the north–south position of a point on the Earth's surface |
 | longitude | &cross;  | longitude is a geographic coordinate that specifies the east–west position of a point on the Earth's surface  |
 
 #### VatRates
 
 | Parameter    | Nullable | Description        |
-|--------------|:--------:|--------------------|
+| ------------ | :------: | ------------------ |
 | standard     | &cross;  | standard rate      |
 | reduced      | &cross;  | reduced rates      |
 | superReduced | &check;  | super-reduced rate |
@@ -152,25 +178,25 @@ void printAllCountry() {
 #### Continent(enum class)
 
 | Parameter | Nullable | Description            |
-|-----------|:--------:|------------------------|
+| --------- | :------: | ---------------------- |
 | wireName  | &cross;  | Actual value from json |
 
 #### Region(enum class)
 
 | Parameter | Nullable | Description            |
-|-----------|:--------:|------------------------|
+| --------- | :------: | ---------------------- |
 | wireName  | &cross;  | Actual value from json |
 
 #### Week(enum class)
 
 | Parameter | Nullable | Description            |
-|-----------|:--------:|------------------------|
+| --------- | :------: | ---------------------- |
 | wireName  | &cross;  | Actual value from json |
 
 #### WorldRegion(enum class)
 
 | Parameter | Nullable | Description            |
-|-----------|:--------:|------------------------|
+| --------- | :------: | ---------------------- |
 | wireName  | &cross;  | Actual value from json |
 
 ## Maintainer

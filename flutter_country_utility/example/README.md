@@ -1,16 +1,10 @@
 # flutter_country_utility_example
 
-Demonstrates how to use flutter_country_utility.
+Demonstrates how to use
+[flutter_country_utility](https://pub.dartlang.org/packages/flutter_country_utility).
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
-
-For help getting started with Flutter, view our
-[online documentation](https://flutter.dev/docs), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Run it with `flutter run`. The page shows a country dropdown built with
+`DropdownButtonFormField`; every entry is rendered with
+`isoLocalizedShortName` for the current locale, and the flag emoji of the
+selected country is displayed below it. That is the only package this example
+depends on, since `flutter_country_utility` re-exports `country`.
