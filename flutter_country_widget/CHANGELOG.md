@@ -1,3 +1,8 @@
+## 4.1.0
+
+* update dependencies
+* exclude build output and platform folders from analysis
+
 ## 4.0.0
 
 ### Internal
