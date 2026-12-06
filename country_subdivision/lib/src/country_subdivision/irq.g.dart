@@ -71,6 +71,7 @@ const countrySubdivisionIRQAN = CountrySubdivision(
     'yue_Hans': '安巴省'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionIRQAR = CountrySubdivision(
   alpha2: 'IQ',
@@ -143,6 +144,7 @@ const countrySubdivisionIRQAR = CountrySubdivision(
     'yue_Hans': '艾比尔省'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionIRQBA = CountrySubdivision(
   alpha2: 'IQ',
@@ -215,6 +217,7 @@ const countrySubdivisionIRQBA = CountrySubdivision(
     'yue_Hans': '巴士拉省'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionIRQBB = CountrySubdivision(
   alpha2: 'IQ',
@@ -284,6 +287,7 @@ const countrySubdivisionIRQBB = CountrySubdivision(
     'yue_Hans': '巴比伦省'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionIRQBG = CountrySubdivision(
   alpha2: 'IQ',
@@ -347,6 +351,7 @@ const countrySubdivisionIRQBG = CountrySubdivision(
     'yue_Hans': '巴格达省'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionIRQDA = CountrySubdivision(
   alpha2: 'IQ',
@@ -419,6 +424,7 @@ const countrySubdivisionIRQDA = CountrySubdivision(
     'yue_Hans': '杜酷省'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionIRQDI = CountrySubdivision(
   alpha2: 'IQ',
@@ -490,6 +496,7 @@ const countrySubdivisionIRQDI = CountrySubdivision(
     'yue_Hans': '地亚拿省'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionIRQDQ = CountrySubdivision(
   alpha2: 'IQ',
@@ -558,6 +565,7 @@ const countrySubdivisionIRQDQ = CountrySubdivision(
     'yue_Hans': '地加省'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionIRQKA = CountrySubdivision(
   alpha2: 'IQ',
@@ -625,6 +633,7 @@ const countrySubdivisionIRQKA = CountrySubdivision(
     'yue_Hans': '卡巴拉省'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionIRQKI = CountrySubdivision(
   alpha2: 'IQ',
@@ -686,6 +695,7 @@ const countrySubdivisionIRQKI = CountrySubdivision(
     'yue_Hans': '基却省'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionIRQKR = CountrySubdivision(
   alpha2: 'IQ',
@@ -701,6 +711,7 @@ const countrySubdivisionIRQKR = CountrySubdivision(
     'ku': 'ھەرێمی کوردستان'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionIRQMA = CountrySubdivision(
   alpha2: 'IQ',
@@ -770,6 +781,7 @@ const countrySubdivisionIRQMA = CountrySubdivision(
     'yue_Hans': '美山省'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionIRQMU = CountrySubdivision(
   alpha2: 'IQ',
@@ -837,6 +849,7 @@ const countrySubdivisionIRQMU = CountrySubdivision(
     'yue_Hans': '穆萨拿省'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionIRQNA = CountrySubdivision(
   alpha2: 'IQ',
@@ -907,6 +920,7 @@ const countrySubdivisionIRQNA = CountrySubdivision(
     'yue_Hans': '拿谢夫省'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionIRQNI = CountrySubdivision(
   alpha2: 'IQ',
@@ -980,6 +994,7 @@ const countrySubdivisionIRQNI = CountrySubdivision(
     'yue_Hans': '尼尼微省'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionIRQQA = CountrySubdivision(
   alpha2: 'IQ',
@@ -1047,6 +1062,7 @@ const countrySubdivisionIRQQA = CountrySubdivision(
     'yue_Hans': '卡迪西亚省'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionIRQSD = CountrySubdivision(
   alpha2: 'IQ',
@@ -1122,6 +1138,7 @@ const countrySubdivisionIRQSD = CountrySubdivision(
     'yue_Hans': '萨拉甸省'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionIRQSU = CountrySubdivision(
   alpha2: 'IQ',
@@ -1193,6 +1210,7 @@ const countrySubdivisionIRQSU = CountrySubdivision(
     'yue_Hans': '苏利曼尼亚省'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionIRQWA = CountrySubdivision(
   alpha2: 'IQ',
@@ -1264,4 +1282,5 @@ const countrySubdivisionIRQWA = CountrySubdivision(
     'yue_Hans': '华薛省'
   },
   type: 'governorate',
+  comments: null,
 );

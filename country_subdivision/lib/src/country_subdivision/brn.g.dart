@@ -61,6 +61,7 @@ const countrySubdivisionBRNBE = CountrySubdivision(
     'yue_Hans': '马来奕县'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBRNBM = CountrySubdivision(
   alpha2: 'BN',
@@ -125,6 +126,7 @@ const countrySubdivisionBRNBM = CountrySubdivision(
     'yue_Hans': '摩拉县'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBRNTE = CountrySubdivision(
   alpha2: 'BN',
@@ -191,6 +193,7 @@ const countrySubdivisionBRNTE = CountrySubdivision(
     'yue_Hans': '淡布隆县'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionBRNTU = CountrySubdivision(
   alpha2: 'BN',
@@ -255,4 +258,5 @@ const countrySubdivisionBRNTU = CountrySubdivision(
     'yue_Hans': '都东县'
   },
   type: 'district',
+  comments: null,
 );

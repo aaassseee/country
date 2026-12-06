@@ -57,6 +57,7 @@ const countrySubdivisionVCT01 = CountrySubdivision(
     'eu': 'Charlotte parrokia'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionVCT02 = CountrySubdivision(
   alpha2: 'VC',
@@ -115,6 +116,7 @@ const countrySubdivisionVCT02 = CountrySubdivision(
     'no': 'Saint Andrew prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionVCT03 = CountrySubdivision(
   alpha2: 'VC',
@@ -173,6 +175,7 @@ const countrySubdivisionVCT03 = CountrySubdivision(
     'eu': 'Saint David parrokia (Saint Vincent eta Grenadinak)'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionVCT04 = CountrySubdivision(
   alpha2: 'VC',
@@ -231,6 +234,7 @@ const countrySubdivisionVCT04 = CountrySubdivision(
     'eu': 'Saint George parrokia (Saint Vincent eta Grenadinak)'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionVCT05 = CountrySubdivision(
   alpha2: 'VC',
@@ -289,6 +293,7 @@ const countrySubdivisionVCT05 = CountrySubdivision(
     'eu': 'Saint Patrick parrokia (Saint Vincent eta Grenadinak)'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionVCT06 = CountrySubdivision(
   alpha2: 'VC',
@@ -329,4 +334,5 @@ const countrySubdivisionVCT06 = CountrySubdivision(
     'mk': 'Гренадини (парохија)'
   },
   type: 'parish',
+  comments: null,
 );

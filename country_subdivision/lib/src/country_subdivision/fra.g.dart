@@ -83,6 +83,7 @@ const countrySubdivisionFRA01 = CountrySubdivision(
     'mk': 'Ен'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA02 = CountrySubdivision(
   alpha2: 'FR',
@@ -167,6 +168,7 @@ const countrySubdivisionFRA02 = CountrySubdivision(
     'ml': 'അൽസ്നെ'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA03 = CountrySubdivision(
   alpha2: 'FR',
@@ -250,6 +252,7 @@ const countrySubdivisionFRA03 = CountrySubdivision(
     'mk': 'Алје'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA04 = CountrySubdivision(
   alpha2: 'FR',
@@ -331,6 +334,7 @@ const countrySubdivisionFRA04 = CountrySubdivision(
     'no': 'Alpes-de-Haute-Provence'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA05 = CountrySubdivision(
   alpha2: 'FR',
@@ -412,6 +416,7 @@ const countrySubdivisionFRA05 = CountrySubdivision(
     'mk': 'Горни Алпи'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA06 = CountrySubdivision(
   alpha2: 'FR',
@@ -494,6 +499,7 @@ const countrySubdivisionFRA06 = CountrySubdivision(
     'no': 'Alpes-Maritimes'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA07 = CountrySubdivision(
   alpha2: 'FR',
@@ -575,6 +581,7 @@ const countrySubdivisionFRA07 = CountrySubdivision(
     'no': 'Ardèche'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA08 = CountrySubdivision(
   alpha2: 'FR',
@@ -657,6 +664,7 @@ const countrySubdivisionFRA08 = CountrySubdivision(
     'no': 'Ardennes'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA09 = CountrySubdivision(
   alpha2: 'FR',
@@ -737,6 +745,7 @@ const countrySubdivisionFRA09 = CountrySubdivision(
     'mk': 'Арјеж'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA10 = CountrySubdivision(
   alpha2: 'FR',
@@ -819,6 +828,7 @@ const countrySubdivisionFRA10 = CountrySubdivision(
     'no': 'Aube'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA11 = CountrySubdivision(
   alpha2: 'FR',
@@ -901,6 +911,7 @@ const countrySubdivisionFRA11 = CountrySubdivision(
     'mk': 'Од'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA12 = CountrySubdivision(
   alpha2: 'FR',
@@ -982,6 +993,7 @@ const countrySubdivisionFRA12 = CountrySubdivision(
     'no': 'Aveyron'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA13 = CountrySubdivision(
   alpha2: 'FR',
@@ -1063,6 +1075,7 @@ const countrySubdivisionFRA13 = CountrySubdivision(
     'mk': 'Устие на Рона'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA14 = CountrySubdivision(
   alpha2: 'FR',
@@ -1147,6 +1160,7 @@ const countrySubdivisionFRA14 = CountrySubdivision(
     'ml': 'കാൽവഡോസ്'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA15 = CountrySubdivision(
   alpha2: 'FR',
@@ -1228,6 +1242,7 @@ const countrySubdivisionFRA15 = CountrySubdivision(
     'mk': 'Кантал'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA16 = CountrySubdivision(
   alpha2: 'FR',
@@ -1309,6 +1324,7 @@ const countrySubdivisionFRA16 = CountrySubdivision(
     'mk': 'Шаранта'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA17 = CountrySubdivision(
   alpha2: 'FR',
@@ -1390,6 +1406,7 @@ const countrySubdivisionFRA17 = CountrySubdivision(
     'no': 'Charente-Maritime'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA18 = CountrySubdivision(
   alpha2: 'FR',
@@ -1472,6 +1489,7 @@ const countrySubdivisionFRA18 = CountrySubdivision(
     'mk': 'Шер'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA19 = CountrySubdivision(
   alpha2: 'FR',
@@ -1553,6 +1571,7 @@ const countrySubdivisionFRA19 = CountrySubdivision(
     'mk': 'Корез'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA20R = CountrySubdivision(
   alpha2: 'FR',
@@ -1643,6 +1662,7 @@ const countrySubdivisionFRA20R = CountrySubdivision(
     'my': 'ကော်စီကာ'
   },
   type: 'metropolitan_collectivity_with_special_status',
+  comments: null,
 );
 const countrySubdivisionFRA21 = CountrySubdivision(
   alpha2: 'FR',
@@ -1721,6 +1741,7 @@ const countrySubdivisionFRA21 = CountrySubdivision(
     'no': 'Côte-d’Or'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA22 = CountrySubdivision(
   alpha2: 'FR',
@@ -1797,6 +1818,7 @@ const countrySubdivisionFRA22 = CountrySubdivision(
     'mk': 'Арморски Брег'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA23 = CountrySubdivision(
   alpha2: 'FR',
@@ -1878,6 +1900,7 @@ const countrySubdivisionFRA23 = CountrySubdivision(
     'mk': 'Крез'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA24 = CountrySubdivision(
   alpha2: 'FR',
@@ -1961,6 +1984,7 @@ const countrySubdivisionFRA24 = CountrySubdivision(
     'ml': 'ഡോർഡോഗ്നെ'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA25 = CountrySubdivision(
   alpha2: 'FR',
@@ -2043,6 +2067,7 @@ const countrySubdivisionFRA25 = CountrySubdivision(
     'mk': 'Ду'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA26 = CountrySubdivision(
   alpha2: 'FR',
@@ -2124,6 +2149,7 @@ const countrySubdivisionFRA26 = CountrySubdivision(
     'mk': 'Дром'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA27 = CountrySubdivision(
   alpha2: 'FR',
@@ -2205,6 +2231,7 @@ const countrySubdivisionFRA27 = CountrySubdivision(
     'ga': 'Eure'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA28 = CountrySubdivision(
   alpha2: 'FR',
@@ -2286,6 +2313,7 @@ const countrySubdivisionFRA28 = CountrySubdivision(
     'no': 'Eure-et-Loir'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA29 = CountrySubdivision(
   alpha2: 'FR',
@@ -2370,6 +2398,7 @@ const countrySubdivisionFRA29 = CountrySubdivision(
     'mn': 'Финистер (департамент)'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA2A = CountrySubdivision(
   alpha2: 'FR',
@@ -2453,6 +2482,7 @@ const countrySubdivisionFRA2A = CountrySubdivision(
     'mk': 'Јужна Корзика'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA2B = CountrySubdivision(
   alpha2: 'FR',
@@ -2536,6 +2566,7 @@ const countrySubdivisionFRA2B = CountrySubdivision(
     'mk': 'Горна Корзика'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA30 = CountrySubdivision(
   alpha2: 'FR',
@@ -2617,6 +2648,7 @@ const countrySubdivisionFRA30 = CountrySubdivision(
     'mk': 'Гар'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA31 = CountrySubdivision(
   alpha2: 'FR',
@@ -2699,6 +2731,7 @@ const countrySubdivisionFRA31 = CountrySubdivision(
     'mk': 'Горна Гарона'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA32 = CountrySubdivision(
   alpha2: 'FR',
@@ -2782,6 +2815,7 @@ const countrySubdivisionFRA32 = CountrySubdivision(
     'mk': 'Жер'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA33 = CountrySubdivision(
   alpha2: 'FR',
@@ -2864,6 +2898,7 @@ const countrySubdivisionFRA33 = CountrySubdivision(
     'no': 'Gironde'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA34 = CountrySubdivision(
   alpha2: 'FR',
@@ -2948,6 +2983,7 @@ const countrySubdivisionFRA34 = CountrySubdivision(
     'ga': 'Hérault'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA35 = CountrySubdivision(
   alpha2: 'FR',
@@ -3031,6 +3067,7 @@ const countrySubdivisionFRA35 = CountrySubdivision(
     'mk': 'Ил и Вилен'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA36 = CountrySubdivision(
   alpha2: 'FR',
@@ -3113,6 +3150,7 @@ const countrySubdivisionFRA36 = CountrySubdivision(
     'mk': 'Ендр'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA37 = CountrySubdivision(
   alpha2: 'FR',
@@ -3195,6 +3233,7 @@ const countrySubdivisionFRA37 = CountrySubdivision(
     'az': 'Endr və Luara'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA38 = CountrySubdivision(
   alpha2: 'FR',
@@ -3277,6 +3316,7 @@ const countrySubdivisionFRA38 = CountrySubdivision(
     'mk': 'Изер'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA39 = CountrySubdivision(
   alpha2: 'FR',
@@ -3358,6 +3398,7 @@ const countrySubdivisionFRA39 = CountrySubdivision(
     'mk': 'Јура'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA40 = CountrySubdivision(
   alpha2: 'FR',
@@ -3439,6 +3480,7 @@ const countrySubdivisionFRA40 = CountrySubdivision(
     'mn': 'Ланд аймаг'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA41 = CountrySubdivision(
   alpha2: 'FR',
@@ -3521,6 +3563,7 @@ const countrySubdivisionFRA41 = CountrySubdivision(
     'az': 'Luar və Şer'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA42 = CountrySubdivision(
   alpha2: 'FR',
@@ -3603,6 +3646,7 @@ const countrySubdivisionFRA42 = CountrySubdivision(
     'sq': 'Loire'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA43 = CountrySubdivision(
   alpha2: 'FR',
@@ -3685,6 +3729,7 @@ const countrySubdivisionFRA43 = CountrySubdivision(
     'mk': 'Горна Лоара'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA44 = CountrySubdivision(
   alpha2: 'FR',
@@ -3767,6 +3812,7 @@ const countrySubdivisionFRA44 = CountrySubdivision(
     'mn': 'Атлантын Луар (департамент)'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA45 = CountrySubdivision(
   alpha2: 'FR',
@@ -3849,6 +3895,7 @@ const countrySubdivisionFRA45 = CountrySubdivision(
     'mk': 'Лоаре'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA46 = CountrySubdivision(
   alpha2: 'FR',
@@ -3929,6 +3976,7 @@ const countrySubdivisionFRA46 = CountrySubdivision(
     'no': 'Lot'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA47 = CountrySubdivision(
   alpha2: 'FR',
@@ -4011,6 +4059,7 @@ const countrySubdivisionFRA47 = CountrySubdivision(
     'mn': 'Ло – Гаронна'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA48 = CountrySubdivision(
   alpha2: 'FR',
@@ -4093,6 +4142,7 @@ const countrySubdivisionFRA48 = CountrySubdivision(
     'mn': 'Лозер'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA49 = CountrySubdivision(
   alpha2: 'FR',
@@ -4175,6 +4225,7 @@ const countrySubdivisionFRA49 = CountrySubdivision(
     'mk': 'Мен и Лоара'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA50 = CountrySubdivision(
   alpha2: 'FR',
@@ -4257,6 +4308,7 @@ const countrySubdivisionFRA50 = CountrySubdivision(
     'mk': 'Манш'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA51 = CountrySubdivision(
   alpha2: 'FR',
@@ -4339,6 +4391,7 @@ const countrySubdivisionFRA51 = CountrySubdivision(
     'mk': 'Марна'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA52 = CountrySubdivision(
   alpha2: 'FR',
@@ -4422,6 +4475,7 @@ const countrySubdivisionFRA52 = CountrySubdivision(
     'mk': 'Горна Марна'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA53 = CountrySubdivision(
   alpha2: 'FR',
@@ -4503,6 +4557,7 @@ const countrySubdivisionFRA53 = CountrySubdivision(
     'mk': 'Мајен'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA54 = CountrySubdivision(
   alpha2: 'FR',
@@ -4585,6 +4640,7 @@ const countrySubdivisionFRA54 = CountrySubdivision(
     'ga': 'Meurthe-et-Moselle'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA55 = CountrySubdivision(
   alpha2: 'FR',
@@ -4665,6 +4721,7 @@ const countrySubdivisionFRA55 = CountrySubdivision(
     'no': 'Meuse'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA56 = CountrySubdivision(
   alpha2: 'FR',
@@ -4747,6 +4804,7 @@ const countrySubdivisionFRA56 = CountrySubdivision(
     'no': 'Morbihan'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA57 = CountrySubdivision(
   alpha2: 'FR',
@@ -4830,6 +4888,7 @@ const countrySubdivisionFRA57 = CountrySubdivision(
     'ga': 'Moselle'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA58 = CountrySubdivision(
   alpha2: 'FR',
@@ -4911,6 +4970,7 @@ const countrySubdivisionFRA58 = CountrySubdivision(
     'mk': 'Њевр'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA59 = CountrySubdivision(
   alpha2: 'FR',
@@ -4991,6 +5051,7 @@ const countrySubdivisionFRA59 = CountrySubdivision(
     'no': 'Nord'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA60 = CountrySubdivision(
   alpha2: 'FR',
@@ -5073,6 +5134,7 @@ const countrySubdivisionFRA60 = CountrySubdivision(
     'hr': 'Oise'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA61 = CountrySubdivision(
   alpha2: 'FR',
@@ -5156,6 +5218,7 @@ const countrySubdivisionFRA61 = CountrySubdivision(
     'ml': 'ഓർനെ'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA62 = CountrySubdivision(
   alpha2: 'FR',
@@ -5236,6 +5299,7 @@ const countrySubdivisionFRA62 = CountrySubdivision(
     'no': 'Pas-de-Calais'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA63 = CountrySubdivision(
   alpha2: 'FR',
@@ -5315,6 +5379,7 @@ const countrySubdivisionFRA63 = CountrySubdivision(
     'mk': 'Пиј де Дом'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA64 = CountrySubdivision(
   alpha2: 'FR',
@@ -5398,6 +5463,7 @@ const countrySubdivisionFRA64 = CountrySubdivision(
     'mk': 'Атлантски Пиринеи'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA65 = CountrySubdivision(
   alpha2: 'FR',
@@ -5480,6 +5546,7 @@ const countrySubdivisionFRA65 = CountrySubdivision(
     'ga': 'Hautes-Pyrénées'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA66 = CountrySubdivision(
   alpha2: 'FR',
@@ -5562,6 +5629,7 @@ const countrySubdivisionFRA66 = CountrySubdivision(
     'mk': 'Источни Пиринеи'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA67 = CountrySubdivision(
   alpha2: 'FR',
@@ -5646,6 +5714,7 @@ const countrySubdivisionFRA67 = CountrySubdivision(
     'ml': 'ബാസ്-റിൻ'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA68 = CountrySubdivision(
   alpha2: 'FR',
@@ -5730,6 +5799,7 @@ const countrySubdivisionFRA68 = CountrySubdivision(
     'ga': 'Haut-Rhin'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA69 = CountrySubdivision(
   alpha2: 'FR',
@@ -5811,6 +5881,7 @@ const countrySubdivisionFRA69 = CountrySubdivision(
     'no': 'Rhône'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA69M = CountrySubdivision(
   alpha2: 'FR',
@@ -5831,6 +5902,7 @@ const countrySubdivisionFRA69M = CountrySubdivision(
     'ja': 'メトロポール・ド・リヨン'
   },
   type: 'metropolitan_collectivity_with_special_status',
+  comments: null,
 );
 const countrySubdivisionFRA6AE = CountrySubdivision(
   alpha2: 'FR',
@@ -5854,6 +5926,7 @@ const countrySubdivisionFRA6AE = CountrySubdivision(
     'zh': '阿尔萨斯欧洲集体'
   },
   type: 'european_collectivity',
+  comments: null,
 );
 const countrySubdivisionFRA70 = CountrySubdivision(
   alpha2: 'FR',
@@ -5936,6 +6009,7 @@ const countrySubdivisionFRA70 = CountrySubdivision(
     'no': 'Haute-Saône'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA71 = CountrySubdivision(
   alpha2: 'FR',
@@ -6018,6 +6092,7 @@ const countrySubdivisionFRA71 = CountrySubdivision(
     'mk': 'Сона и Лоара'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA72 = CountrySubdivision(
   alpha2: 'FR',
@@ -6099,6 +6174,7 @@ const countrySubdivisionFRA72 = CountrySubdivision(
     'mk': 'Сарта'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA73 = CountrySubdivision(
   alpha2: 'FR',
@@ -6180,6 +6256,7 @@ const countrySubdivisionFRA73 = CountrySubdivision(
     'ga': 'Savoie'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA74 = CountrySubdivision(
   alpha2: 'FR',
@@ -6263,6 +6340,7 @@ const countrySubdivisionFRA74 = CountrySubdivision(
     'mk': 'Горна Савоја'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA75C = CountrySubdivision(
   alpha2: 'FR',
@@ -6370,6 +6448,7 @@ const countrySubdivisionFRA75C = CountrySubdivision(
     'as': 'পেৰিছ'
   },
   type: 'metropolitan_collectivity_with_special_status',
+  comments: null,
 );
 const countrySubdivisionFRA76 = CountrySubdivision(
   alpha2: 'FR',
@@ -6451,6 +6530,7 @@ const countrySubdivisionFRA76 = CountrySubdivision(
     'mk': 'Приморска Сена'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA77 = CountrySubdivision(
   alpha2: 'FR',
@@ -6533,6 +6613,7 @@ const countrySubdivisionFRA77 = CountrySubdivision(
     'mk': 'Сена и Марна'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA78 = CountrySubdivision(
   alpha2: 'FR',
@@ -6614,6 +6695,7 @@ const countrySubdivisionFRA78 = CountrySubdivision(
     'no': 'Yvelines'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA79 = CountrySubdivision(
   alpha2: 'FR',
@@ -6695,6 +6777,7 @@ const countrySubdivisionFRA79 = CountrySubdivision(
     'mk': 'Де Севр'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA80 = CountrySubdivision(
   alpha2: 'FR',
@@ -6777,6 +6860,7 @@ const countrySubdivisionFRA80 = CountrySubdivision(
     'ga': 'Somme'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA81 = CountrySubdivision(
   alpha2: 'FR',
@@ -6859,6 +6943,7 @@ const countrySubdivisionFRA81 = CountrySubdivision(
     'mk': 'Тарн'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA82 = CountrySubdivision(
   alpha2: 'FR',
@@ -6940,6 +7025,7 @@ const countrySubdivisionFRA82 = CountrySubdivision(
     'mk': 'Тарн и Гарона'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA83 = CountrySubdivision(
   alpha2: 'FR',
@@ -7021,6 +7107,7 @@ const countrySubdivisionFRA83 = CountrySubdivision(
     'mk': 'Вар'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA84 = CountrySubdivision(
   alpha2: 'FR',
@@ -7102,6 +7189,7 @@ const countrySubdivisionFRA84 = CountrySubdivision(
     'mk': 'Воклиз'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA85 = CountrySubdivision(
   alpha2: 'FR',
@@ -7185,6 +7273,7 @@ const countrySubdivisionFRA85 = CountrySubdivision(
     'no': 'Vendée'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA86 = CountrySubdivision(
   alpha2: 'FR',
@@ -7268,6 +7357,7 @@ const countrySubdivisionFRA86 = CountrySubdivision(
     'is': 'Vienne'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA87 = CountrySubdivision(
   alpha2: 'FR',
@@ -7348,6 +7438,7 @@ const countrySubdivisionFRA87 = CountrySubdivision(
     'no': 'Haute-Vienne'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA88 = CountrySubdivision(
   alpha2: 'FR',
@@ -7431,6 +7522,7 @@ const countrySubdivisionFRA88 = CountrySubdivision(
     'ml': 'വോസ്ഗെസ്'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA89 = CountrySubdivision(
   alpha2: 'FR',
@@ -7514,6 +7606,7 @@ const countrySubdivisionFRA89 = CountrySubdivision(
     'ml': 'യോന്നെ'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA90 = CountrySubdivision(
   alpha2: 'FR',
@@ -7596,6 +7689,7 @@ const countrySubdivisionFRA90 = CountrySubdivision(
     'ga': 'Territoire de Belfort'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA91 = CountrySubdivision(
   alpha2: 'FR',
@@ -7678,6 +7772,7 @@ const countrySubdivisionFRA91 = CountrySubdivision(
     'no': 'Essonne'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA92 = CountrySubdivision(
   alpha2: 'FR',
@@ -7760,6 +7855,7 @@ const countrySubdivisionFRA92 = CountrySubdivision(
     'no': 'Hauts-de-Seine'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA93 = CountrySubdivision(
   alpha2: 'FR',
@@ -7841,6 +7937,7 @@ const countrySubdivisionFRA93 = CountrySubdivision(
     'no': 'Seine-Saint-Denis'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA94 = CountrySubdivision(
   alpha2: 'FR',
@@ -7922,6 +8019,7 @@ const countrySubdivisionFRA94 = CountrySubdivision(
     'mk': 'Долина на Марна'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA95 = CountrySubdivision(
   alpha2: 'FR',
@@ -7999,6 +8097,7 @@ const countrySubdivisionFRA95 = CountrySubdivision(
     'mk': 'Долина на Оаза'
   },
   type: 'metropolitan_department',
+  comments: null,
 );
 const countrySubdivisionFRA971 = CountrySubdivision(
   alpha2: 'FR',
@@ -8090,6 +8189,7 @@ const countrySubdivisionFRA971 = CountrySubdivision(
     'zh': '瓜德羅普'
   },
   type: 'overseas_departmental_collectivity',
+  comments: null,
 );
 const countrySubdivisionFRA972 = CountrySubdivision(
   alpha2: 'FR',
@@ -8104,6 +8204,7 @@ const countrySubdivisionFRA972 = CountrySubdivision(
     'ja': 'マルティニーク'
   },
   type: 'overseas_unique_territorial_collectivity',
+  comments: null,
 );
 const countrySubdivisionFRA973 = CountrySubdivision(
   alpha2: 'FR',
@@ -8119,6 +8220,7 @@ const countrySubdivisionFRA973 = CountrySubdivision(
     'ja': 'フランス領ギアナ'
   },
   type: 'overseas_unique_territorial_collectivity',
+  comments: null,
 );
 const countrySubdivisionFRA974 = CountrySubdivision(
   alpha2: 'FR',
@@ -8137,6 +8239,7 @@ const countrySubdivisionFRA974 = CountrySubdivision(
     'ja': 'レユニオン'
   },
   type: 'overseas_departmental_collectivity',
+  comments: null,
 );
 const countrySubdivisionFRA976 = CountrySubdivision(
   alpha2: 'FR',
@@ -8156,6 +8259,7 @@ const countrySubdivisionFRA976 = CountrySubdivision(
     'ja': 'マヨット'
   },
   type: 'overseas_departmental_collectivity',
+  comments: null,
 );
 const countrySubdivisionFRAARA = CountrySubdivision(
   alpha2: 'FR',
@@ -8234,6 +8338,7 @@ const countrySubdivisionFRAARA = CountrySubdivision(
     'sl': 'Auvergne-Rona-Alpe'
   },
   type: 'metropolitan_region',
+  comments: null,
 );
 const countrySubdivisionFRABFC = CountrySubdivision(
   alpha2: 'FR',
@@ -8302,6 +8407,7 @@ const countrySubdivisionFRABFC = CountrySubdivision(
     'tr': 'Bourgogne-Franche-Comté'
   },
   type: 'metropolitan_region',
+  comments: null,
 );
 const countrySubdivisionFRABL = CountrySubdivision(
   alpha2: 'FR',
@@ -8321,6 +8427,7 @@ const countrySubdivisionFRABL = CountrySubdivision(
     'ja': 'サン・バルテルミー島'
   },
   type: 'metropolitan_region',
+  comments: null,
 );
 const countrySubdivisionFRABRE = CountrySubdivision(
   alpha2: 'FR',
@@ -8403,6 +8510,7 @@ const countrySubdivisionFRABRE = CountrySubdivision(
     'ky': 'Бретан'
   },
   type: 'metropolitan_region',
+  comments: null,
 );
 const countrySubdivisionFRACP = CountrySubdivision(
   alpha2: 'FR',
@@ -8417,6 +8525,7 @@ const countrySubdivisionFRACP = CountrySubdivision(
     'ja': 'クリッパートン島'
   },
   type: 'metropolitan_region',
+  comments: null,
 );
 const countrySubdivisionFRACVL = CountrySubdivision(
   alpha2: 'FR',
@@ -8499,6 +8608,7 @@ const countrySubdivisionFRACVL = CountrySubdivision(
     'mn': 'Төв-Вал де Луар'
   },
   type: 'metropolitan_region',
+  comments: null,
 );
 const countrySubdivisionFRAGES = CountrySubdivision(
   alpha2: 'FR',
@@ -8573,6 +8683,7 @@ const countrySubdivisionFRAGES = CountrySubdivision(
     'sl': 'Grand Est'
   },
   type: 'metropolitan_region',
+  comments: null,
 );
 const countrySubdivisionFRAHDF = CountrySubdivision(
   alpha2: 'FR',
@@ -8580,7 +8691,11 @@ const countrySubdivisionFRAHDF = CountrySubdivision(
   code: 'HDF',
   name: 'Hauts-de-France',
   unofficialNames: ['Hauts-de-France'],
-  geo: null,
+  geo: CountrySubdivisionGeoData(
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: null, longitude: 2.81877),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'af': 'Hauts-de-France',
     'bg': 'О дьо Франс',
@@ -8640,6 +8755,7 @@ const countrySubdivisionFRAHDF = CountrySubdivision(
     'ro': 'Hauts-de-France'
   },
   type: 'metropolitan_region',
+  comments: null,
 );
 const countrySubdivisionFRAIDF = CountrySubdivision(
   alpha2: 'FR',
@@ -8718,6 +8834,7 @@ const countrySubdivisionFRAIDF = CountrySubdivision(
     'no': 'Île-de-France'
   },
   type: 'metropolitan_region',
+  comments: null,
 );
 const countrySubdivisionFRAMF = CountrySubdivision(
   alpha2: 'FR',
@@ -8733,6 +8850,7 @@ const countrySubdivisionFRAMF = CountrySubdivision(
     'ja': 'サン・マルタン'
   },
   type: 'metropolitan_region',
+  comments: null,
 );
 const countrySubdivisionFRANAQ = CountrySubdivision(
   alpha2: 'FR',
@@ -8809,6 +8927,7 @@ const countrySubdivisionFRANAQ = CountrySubdivision(
     'sl': 'Nova Akvitanija'
   },
   type: 'metropolitan_region',
+  comments: null,
 );
 const countrySubdivisionFRANC = CountrySubdivision(
   alpha2: 'FR',
@@ -8830,6 +8949,7 @@ const countrySubdivisionFRANC = CountrySubdivision(
     'ja': 'ニューカレドニア'
   },
   type: 'metropolitan_region',
+  comments: null,
 );
 const countrySubdivisionFRANOR = CountrySubdivision(
   alpha2: 'FR',
@@ -8896,6 +9016,7 @@ const countrySubdivisionFRANOR = CountrySubdivision(
     'ta': 'நார்மாண்டி'
   },
   type: 'metropolitan_region',
+  comments: null,
 );
 const countrySubdivisionFRAOCC = CountrySubdivision(
   alpha2: 'FR',
@@ -8971,6 +9092,7 @@ const countrySubdivisionFRAOCC = CountrySubdivision(
     'sl': 'Oksitanija'
   },
   type: 'metropolitan_region',
+  comments: null,
 );
 const countrySubdivisionFRAPAC = CountrySubdivision(
   alpha2: 'FR',
@@ -9051,6 +9173,7 @@ const countrySubdivisionFRAPAC = CountrySubdivision(
     'mn': 'Прованс-Альп-Номин эрэг'
   },
   type: 'metropolitan_region',
+  comments: null,
 );
 const countrySubdivisionFRAPDL = CountrySubdivision(
   alpha2: 'FR',
@@ -9128,6 +9251,7 @@ const countrySubdivisionFRAPDL = CountrySubdivision(
     'mn': 'Пеи де ла Луар'
   },
   type: 'metropolitan_region',
+  comments: null,
 );
 const countrySubdivisionFRAPF = CountrySubdivision(
   alpha2: 'FR',
@@ -9143,6 +9267,7 @@ const countrySubdivisionFRAPF = CountrySubdivision(
     'ja': 'フランス領ポリネシア'
   },
   type: 'overseas_collectivity',
+  comments: null,
 );
 const countrySubdivisionFRAPM = CountrySubdivision(
   alpha2: 'FR',
@@ -9158,6 +9283,7 @@ const countrySubdivisionFRAPM = CountrySubdivision(
     'ja': 'サンピエール島・ミクロン島'
   },
   type: 'overseas_collectivity',
+  comments: null,
 );
 const countrySubdivisionFRATF = CountrySubdivision(
   alpha2: 'FR',
@@ -9173,6 +9299,7 @@ const countrySubdivisionFRATF = CountrySubdivision(
     'ja': 'フランス領南方・南極地域'
   },
   type: 'overseas_collectivity',
+  comments: null,
 );
 const countrySubdivisionFRAWF = CountrySubdivision(
   alpha2: 'FR',
@@ -9187,4 +9314,5 @@ const countrySubdivisionFRAWF = CountrySubdivision(
     'ja': 'ウォリス・フツナ'
   },
   type: 'overseas_collectivity',
+  comments: null,
 );

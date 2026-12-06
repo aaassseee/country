@@ -105,6 +105,7 @@ const countrySubdivisionTHA10 = CountrySubdivision(
     'sd': 'بينڪاڪ'
   },
   type: 'metropolitan_administration',
+  comments: null,
 );
 const countrySubdivisionTHA11 = CountrySubdivision(
   alpha2: 'TH',
@@ -170,6 +171,7 @@ const countrySubdivisionTHA11 = CountrySubdivision(
     'km': 'ខេត្តសមុទ្រប្រាការ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA12 = CountrySubdivision(
   alpha2: 'TH',
@@ -241,6 +243,7 @@ const countrySubdivisionTHA12 = CountrySubdivision(
     'my': 'နွန်ထဘူရီပြည်နယ်'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA13 = CountrySubdivision(
   alpha2: 'TH',
@@ -305,6 +308,7 @@ const countrySubdivisionTHA13 = CountrySubdivision(
     'km': 'ខេត្តបទុមធានី'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA14 = CountrySubdivision(
   alpha2: 'TH',
@@ -373,6 +377,7 @@ const countrySubdivisionTHA14 = CountrySubdivision(
     'my': 'ဘုရာ့နခွန်စီအယုဓယပြည်နယ်'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA15 = CountrySubdivision(
   alpha2: 'TH',
@@ -439,6 +444,7 @@ const countrySubdivisionTHA15 = CountrySubdivision(
     'km': 'ខេត្តអាងថង'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA16 = CountrySubdivision(
   alpha2: 'TH',
@@ -506,6 +512,7 @@ const countrySubdivisionTHA16 = CountrySubdivision(
     'km': 'ខេត្តលពបុរី'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA17 = CountrySubdivision(
   alpha2: 'TH',
@@ -571,6 +578,7 @@ const countrySubdivisionTHA17 = CountrySubdivision(
     'km': 'ខេត្តសិង្ហបុរី'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA18 = CountrySubdivision(
   alpha2: 'TH',
@@ -636,6 +644,7 @@ const countrySubdivisionTHA18 = CountrySubdivision(
     'km': 'ខេត្តជ័យនាថ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA19 = CountrySubdivision(
   alpha2: 'TH',
@@ -702,6 +711,7 @@ const countrySubdivisionTHA19 = CountrySubdivision(
     'km': 'ខេត្តស្រៈបុរី'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA20 = CountrySubdivision(
   alpha2: 'TH',
@@ -770,6 +780,7 @@ const countrySubdivisionTHA20 = CountrySubdivision(
     'he': 'מחוז צ׳ונבורי'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA21 = CountrySubdivision(
   alpha2: 'TH',
@@ -850,6 +861,7 @@ const countrySubdivisionTHA21 = CountrySubdivision(
     'km': 'ខេត្តរយ៉ង'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA22 = CountrySubdivision(
   alpha2: 'TH',
@@ -917,6 +929,7 @@ const countrySubdivisionTHA22 = CountrySubdivision(
     'ca': 'Chanthaburi'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA23 = CountrySubdivision(
   alpha2: 'TH',
@@ -982,6 +995,7 @@ const countrySubdivisionTHA23 = CountrySubdivision(
     'km': 'ខេត្តត្រាច'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA24 = CountrySubdivision(
   alpha2: 'TH',
@@ -1047,6 +1061,7 @@ const countrySubdivisionTHA24 = CountrySubdivision(
     'km': 'ខេត្តស្ទឹងជ្រៅ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA25 = CountrySubdivision(
   alpha2: 'TH',
@@ -1112,6 +1127,7 @@ const countrySubdivisionTHA25 = CountrySubdivision(
     'km': 'ខេត្តប្រាចិនបុរី'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA26 = CountrySubdivision(
   alpha2: 'TH',
@@ -1177,6 +1193,7 @@ const countrySubdivisionTHA26 = CountrySubdivision(
     'km': 'ខេត្តនគរនាយក'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA27 = CountrySubdivision(
   alpha2: 'TH',
@@ -1242,6 +1259,7 @@ const countrySubdivisionTHA27 = CountrySubdivision(
     'km': 'ខេត្តស្រះកែវ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA30 = CountrySubdivision(
   alpha2: 'TH',
@@ -1307,6 +1325,7 @@ const countrySubdivisionTHA30 = CountrySubdivision(
     'km': 'ខេត្តនគររាជ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA31 = CountrySubdivision(
   alpha2: 'TH',
@@ -1373,6 +1392,7 @@ const countrySubdivisionTHA31 = CountrySubdivision(
     'ka': 'ბურირამის პროვინცია'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA32 = CountrySubdivision(
   alpha2: 'TH',
@@ -1439,6 +1459,7 @@ const countrySubdivisionTHA32 = CountrySubdivision(
     'uz': 'Surin provinsiyasi'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA33 = CountrySubdivision(
   alpha2: 'TH',
@@ -1504,6 +1525,7 @@ const countrySubdivisionTHA33 = CountrySubdivision(
     'km': 'ខេត្តសិរីសាកេត'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA34 = CountrySubdivision(
   alpha2: 'TH',
@@ -1570,6 +1592,7 @@ const countrySubdivisionTHA34 = CountrySubdivision(
     'ca': 'Ubon Ratchathani'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA35 = CountrySubdivision(
   alpha2: 'TH',
@@ -1634,6 +1657,7 @@ const countrySubdivisionTHA35 = CountrySubdivision(
     'km': 'ខេត្តយសោធរ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA36 = CountrySubdivision(
   alpha2: 'TH',
@@ -1699,6 +1723,7 @@ const countrySubdivisionTHA36 = CountrySubdivision(
     'km': 'ខេត្តជ័យភូមិ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA37 = CountrySubdivision(
   alpha2: 'TH',
@@ -1763,6 +1788,7 @@ const countrySubdivisionTHA37 = CountrySubdivision(
     'km': 'ខេត្តអំណាចច្រើន'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA38 = CountrySubdivision(
   alpha2: 'TH',
@@ -1821,6 +1847,7 @@ const countrySubdivisionTHA38 = CountrySubdivision(
     'km': 'ខេត្តបឹងកាល'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA39 = CountrySubdivision(
   alpha2: 'TH',
@@ -1885,6 +1912,7 @@ const countrySubdivisionTHA39 = CountrySubdivision(
     'km': 'ខេត្តហ្នងបួលំភូ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA40 = CountrySubdivision(
   alpha2: 'TH',
@@ -1951,6 +1979,7 @@ const countrySubdivisionTHA40 = CountrySubdivision(
     'ne': 'खोन केन प्रान्त'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA41 = CountrySubdivision(
   alpha2: 'TH',
@@ -2018,6 +2047,7 @@ const countrySubdivisionTHA41 = CountrySubdivision(
     'km': 'ខេត្តឧត្តរធានី'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA42 = CountrySubdivision(
   alpha2: 'TH',
@@ -2084,6 +2114,7 @@ const countrySubdivisionTHA42 = CountrySubdivision(
     'km': 'ខេត្តលើយ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA43 = CountrySubdivision(
   alpha2: 'TH',
@@ -2150,6 +2181,7 @@ const countrySubdivisionTHA43 = CountrySubdivision(
     'km': 'ខេត្តហ្នងគាយ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA44 = CountrySubdivision(
   alpha2: 'TH',
@@ -2213,6 +2245,7 @@ const countrySubdivisionTHA44 = CountrySubdivision(
     'no': 'Maha Sarakham'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA45 = CountrySubdivision(
   alpha2: 'TH',
@@ -2277,6 +2310,7 @@ const countrySubdivisionTHA45 = CountrySubdivision(
     'ne': 'रोइएत प्रान्त'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA46 = CountrySubdivision(
   alpha2: 'TH',
@@ -2344,6 +2378,7 @@ const countrySubdivisionTHA46 = CountrySubdivision(
     'km': 'ខេត្តកាលសិន្ធុ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA47 = CountrySubdivision(
   alpha2: 'TH',
@@ -2410,6 +2445,7 @@ const countrySubdivisionTHA47 = CountrySubdivision(
     'km': 'ខេត្តសកលនគរ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA48 = CountrySubdivision(
   alpha2: 'TH',
@@ -2473,6 +2509,7 @@ const countrySubdivisionTHA48 = CountrySubdivision(
     'km': 'ខេត្តនគរភ្នំ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA49 = CountrySubdivision(
   alpha2: 'TH',
@@ -2539,6 +2576,7 @@ const countrySubdivisionTHA49 = CountrySubdivision(
     'km': 'ខេត្តមុក្តាហារ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA50 = CountrySubdivision(
   alpha2: 'TH',
@@ -2610,6 +2648,7 @@ const countrySubdivisionTHA50 = CountrySubdivision(
     'mk': 'Чијанг Мај (покраина)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA51 = CountrySubdivision(
   alpha2: 'TH',
@@ -2675,6 +2714,7 @@ const countrySubdivisionTHA51 = CountrySubdivision(
     'km': 'ខេត្តលំពូន'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA52 = CountrySubdivision(
   alpha2: 'TH',
@@ -2743,6 +2783,7 @@ const countrySubdivisionTHA52 = CountrySubdivision(
     'mk': 'Лампанг (покраина)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA53 = CountrySubdivision(
   alpha2: 'TH',
@@ -2808,6 +2849,7 @@ const countrySubdivisionTHA53 = CountrySubdivision(
     'km': 'ខេត្តឧត្តរឌិត្ថ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA54 = CountrySubdivision(
   alpha2: 'TH',
@@ -2873,6 +2915,7 @@ const countrySubdivisionTHA54 = CountrySubdivision(
     'km': 'ខេត្តព្រែ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA55 = CountrySubdivision(
   alpha2: 'TH',
@@ -2941,6 +2984,7 @@ const countrySubdivisionTHA55 = CountrySubdivision(
     'my': 'နန်းပြည်နယ်'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA56 = CountrySubdivision(
   alpha2: 'TH',
@@ -3006,6 +3050,7 @@ const countrySubdivisionTHA56 = CountrySubdivision(
     'km': 'ខេត្តព្យៅ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA57 = CountrySubdivision(
   alpha2: 'TH',
@@ -3075,6 +3120,7 @@ const countrySubdivisionTHA57 = CountrySubdivision(
     'km': 'ខេត្តឈៀងរ៉ាយ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA58 = CountrySubdivision(
   alpha2: 'TH',
@@ -3140,6 +3186,7 @@ const countrySubdivisionTHA58 = CountrySubdivision(
     'km': 'ខេត្តម៉ែហងសន'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA60 = CountrySubdivision(
   alpha2: 'TH',
@@ -3206,6 +3253,7 @@ const countrySubdivisionTHA60 = CountrySubdivision(
     'km': 'ខេត្តនគរសួគ៌'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA61 = CountrySubdivision(
   alpha2: 'TH',
@@ -3271,6 +3319,7 @@ const countrySubdivisionTHA61 = CountrySubdivision(
     'my': 'ဥဒယဌာနီပြည်နယ်'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA62 = CountrySubdivision(
   alpha2: 'TH',
@@ -3334,6 +3383,7 @@ const countrySubdivisionTHA62 = CountrySubdivision(
     'km': 'ខេត្តកំពែងពេជ្រ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA63 = CountrySubdivision(
   alpha2: 'TH',
@@ -3404,6 +3454,7 @@ const countrySubdivisionTHA63 = CountrySubdivision(
     'my': 'တာ့ခ်ခရိုင်'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA64 = CountrySubdivision(
   alpha2: 'TH',
@@ -3468,6 +3519,7 @@ const countrySubdivisionTHA64 = CountrySubdivision(
     'ka': 'სუქოტაის პროვინცია'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA65 = CountrySubdivision(
   alpha2: 'TH',
@@ -3538,6 +3590,7 @@ const countrySubdivisionTHA65 = CountrySubdivision(
     'sk': 'Phitsanulok'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA66 = CountrySubdivision(
   alpha2: 'TH',
@@ -3603,6 +3656,7 @@ const countrySubdivisionTHA66 = CountrySubdivision(
     'km': 'ខេត្តពិចិត្រ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA67 = CountrySubdivision(
   alpha2: 'TH',
@@ -3668,6 +3722,7 @@ const countrySubdivisionTHA67 = CountrySubdivision(
     'km': 'ខេត្តពេជ្របូរណ៍'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA70 = CountrySubdivision(
   alpha2: 'TH',
@@ -3734,6 +3789,7 @@ const countrySubdivisionTHA70 = CountrySubdivision(
     'km': 'ខេត្តរាជបុរី'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA71 = CountrySubdivision(
   alpha2: 'TH',
@@ -3801,6 +3857,7 @@ const countrySubdivisionTHA71 = CountrySubdivision(
     'my': 'ကန်ချနဘူရီ ခရိုင်'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA72 = CountrySubdivision(
   alpha2: 'TH',
@@ -3867,6 +3924,7 @@ const countrySubdivisionTHA72 = CountrySubdivision(
     'km': 'ខេត្តសុពណ៌បុរី'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA73 = CountrySubdivision(
   alpha2: 'TH',
@@ -3933,6 +3991,7 @@ const countrySubdivisionTHA73 = CountrySubdivision(
     'km': 'ខេត្តនគរបឋម'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA74 = CountrySubdivision(
   alpha2: 'TH',
@@ -3999,6 +4058,7 @@ const countrySubdivisionTHA74 = CountrySubdivision(
     'km': 'ខេត្តសមុទ្រសាគរ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA75 = CountrySubdivision(
   alpha2: 'TH',
@@ -4066,6 +4126,7 @@ const countrySubdivisionTHA75 = CountrySubdivision(
     'km': 'ខេត្តសមុទ្រសង្គ្រាម'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA76 = CountrySubdivision(
   alpha2: 'TH',
@@ -4133,6 +4194,7 @@ const countrySubdivisionTHA76 = CountrySubdivision(
     'km': 'ខេត្តពេជ្របុរី'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA77 = CountrySubdivision(
   alpha2: 'TH',
@@ -4201,6 +4263,7 @@ const countrySubdivisionTHA77 = CountrySubdivision(
     'my': 'ပရာချုပ်ဂီရီခဏ္ဍပြည်နယ်'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA80 = CountrySubdivision(
   alpha2: 'TH',
@@ -4266,6 +4329,7 @@ const countrySubdivisionTHA80 = CountrySubdivision(
     'km': 'ខេត្តនគរស្រីធម្មរាជ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA81 = CountrySubdivision(
   alpha2: 'TH',
@@ -4335,6 +4399,7 @@ const countrySubdivisionTHA81 = CountrySubdivision(
     'km': 'ខេត្តក្របី'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA82 = CountrySubdivision(
   alpha2: 'TH',
@@ -4400,6 +4465,7 @@ const countrySubdivisionTHA82 = CountrySubdivision(
     'cs': 'Provincie Phang Nga'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA83 = CountrySubdivision(
   alpha2: 'TH',
@@ -4477,6 +4543,7 @@ const countrySubdivisionTHA83 = CountrySubdivision(
     'uz': 'Phuket province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA84 = CountrySubdivision(
   alpha2: 'TH',
@@ -4547,6 +4614,7 @@ const countrySubdivisionTHA84 = CountrySubdivision(
     'km': 'ខេត្តសុរាស្ត្រធានី'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA85 = CountrySubdivision(
   alpha2: 'TH',
@@ -4613,6 +4681,7 @@ const countrySubdivisionTHA85 = CountrySubdivision(
     'km': 'ខេត្តរនង'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA86 = CountrySubdivision(
   alpha2: 'TH',
@@ -4679,6 +4748,7 @@ const countrySubdivisionTHA86 = CountrySubdivision(
     'km': 'ខេត្តជុម្ពរ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA90 = CountrySubdivision(
   alpha2: 'TH',
@@ -4745,6 +4815,7 @@ const countrySubdivisionTHA90 = CountrySubdivision(
     'km': 'ខេត្តសង្ខលា'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA91 = CountrySubdivision(
   alpha2: 'TH',
@@ -4810,6 +4881,7 @@ const countrySubdivisionTHA91 = CountrySubdivision(
     'km': 'ខេត្តស្តូល'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA92 = CountrySubdivision(
   alpha2: 'TH',
@@ -4876,6 +4948,7 @@ const countrySubdivisionTHA92 = CountrySubdivision(
     'km': 'ខេត្តត្រាំង'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA93 = CountrySubdivision(
   alpha2: 'TH',
@@ -4941,6 +5014,7 @@ const countrySubdivisionTHA93 = CountrySubdivision(
     'km': 'ខេត្តព័ទ្ទលុង'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA94 = CountrySubdivision(
   alpha2: 'TH',
@@ -5007,6 +5081,7 @@ const countrySubdivisionTHA94 = CountrySubdivision(
     'km': 'ខេត្តប៉ាត់តានី'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA95 = CountrySubdivision(
   alpha2: 'TH',
@@ -5072,6 +5147,7 @@ const countrySubdivisionTHA95 = CountrySubdivision(
     'km': 'ខេត្តយលា'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHA96 = CountrySubdivision(
   alpha2: 'TH',
@@ -5140,6 +5216,7 @@ const countrySubdivisionTHA96 = CountrySubdivision(
     'km': 'ខេត្តនរាធិវាស'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionTHAS = CountrySubdivision(
   alpha2: 'TH',
@@ -5221,4 +5298,5 @@ const countrySubdivisionTHAS = CountrySubdivision(
     'uz': 'Pattaya'
   },
   type: 'special_administrative_city',
+  comments: null,
 );

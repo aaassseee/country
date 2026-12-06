@@ -72,6 +72,7 @@ const countrySubdivisionMUSAG = CountrySubdivision(
     'ps': 'آګالګا ټاپوګان'
   },
   type: 'dependency',
+  comments: null,
 );
 const countrySubdivisionMUSBL = CountrySubdivision(
   alpha2: 'MU',
@@ -137,6 +138,7 @@ const countrySubdivisionMUSBL = CountrySubdivision(
     'fa': 'ناحیه ریویر نوآیر'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMUSCC = CountrySubdivision(
   alpha2: 'MU',
@@ -204,6 +206,7 @@ const countrySubdivisionMUSCC = CountrySubdivision(
     'eu': 'Cargados Carajos'
   },
   type: 'dependency',
+  comments: null,
 );
 const countrySubdivisionMUSFL = CountrySubdivision(
   alpha2: 'MU',
@@ -268,6 +271,7 @@ const countrySubdivisionMUSFL = CountrySubdivision(
     'no': 'Flacq'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMUSGP = CountrySubdivision(
   alpha2: 'MU',
@@ -332,6 +336,7 @@ const countrySubdivisionMUSGP = CountrySubdivision(
     'gl': 'Grand Port'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMUSMO = CountrySubdivision(
   alpha2: 'MU',
@@ -395,6 +400,7 @@ const countrySubdivisionMUSMO = CountrySubdivision(
     'no': 'Moka'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMUSPA = CountrySubdivision(
   alpha2: 'MU',
@@ -458,6 +464,7 @@ const countrySubdivisionMUSPA = CountrySubdivision(
     'af': 'Pamplemousses-distrik'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMUSPL = CountrySubdivision(
   alpha2: 'MU',
@@ -505,6 +512,7 @@ const countrySubdivisionMUSPL = CountrySubdivision(
     'ca': 'Districte de Port Louis'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMUSPW = CountrySubdivision(
   alpha2: 'MU',
@@ -568,6 +576,7 @@ const countrySubdivisionMUSPW = CountrySubdivision(
     'he': 'מחוז פליינס וילהלמס'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMUSRO = CountrySubdivision(
   alpha2: 'MU',
@@ -645,6 +654,7 @@ const countrySubdivisionMUSRO = CountrySubdivision(
     'sk': 'Rodrigues'
   },
   type: 'dependency',
+  comments: null,
 );
 const countrySubdivisionMUSRR = CountrySubdivision(
   alpha2: 'MU',
@@ -707,6 +717,7 @@ const countrySubdivisionMUSRR = CountrySubdivision(
     'he': 'מחוז ריבייר דו רמפאר'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMUSSA = CountrySubdivision(
   alpha2: 'MU',
@@ -769,4 +780,5 @@ const countrySubdivisionMUSSA = CountrySubdivision(
     'ml': 'സവന്നെ ജില്ല'
   },
   type: 'district',
+  comments: null,
 );

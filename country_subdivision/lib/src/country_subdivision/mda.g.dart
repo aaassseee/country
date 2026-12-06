@@ -58,6 +58,7 @@ const countrySubdivisionMDAAN = CountrySubdivision(
     'mk': 'Нови Анени (реон)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDABA = CountrySubdivision(
   alpha2: 'MD',
@@ -143,6 +144,7 @@ const countrySubdivisionMDABA = CountrySubdivision(
     'no': 'Bălți'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionMDABD = CountrySubdivision(
   alpha2: 'MD',
@@ -227,6 +229,7 @@ const countrySubdivisionMDABD = CountrySubdivision(
     'yo_BJ': 'Bender'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionMDABR = CountrySubdivision(
   alpha2: 'MD',
@@ -288,6 +291,7 @@ const countrySubdivisionMDABR = CountrySubdivision(
     'mk': 'Бричени (реон)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDABS = CountrySubdivision(
   alpha2: 'MD',
@@ -347,6 +351,7 @@ const countrySubdivisionMDABS = CountrySubdivision(
     'mk': 'Бесарабјаска (реон)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDACA = CountrySubdivision(
   alpha2: 'MD',
@@ -410,6 +415,7 @@ const countrySubdivisionMDACA = CountrySubdivision(
     'no': 'Cahul'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDACL = CountrySubdivision(
   alpha2: 'MD',
@@ -469,6 +475,7 @@ const countrySubdivisionMDACL = CountrySubdivision(
     'he': 'קלראש (נפה)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDACM = CountrySubdivision(
   alpha2: 'MD',
@@ -525,6 +532,7 @@ const countrySubdivisionMDACM = CountrySubdivision(
     'no': 'Cimișlia'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDACR = CountrySubdivision(
   alpha2: 'MD',
@@ -581,6 +589,7 @@ const countrySubdivisionMDACR = CountrySubdivision(
     'fa': 'ناحیه کریولنی'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDACS = CountrySubdivision(
   alpha2: 'MD',
@@ -639,6 +648,7 @@ const countrySubdivisionMDACS = CountrySubdivision(
     'gl': 'Distrito de Căușeni'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDACT = CountrySubdivision(
   alpha2: 'MD',
@@ -698,6 +708,7 @@ const countrySubdivisionMDACT = CountrySubdivision(
     'fa': 'ناحیه کانتمیر'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDACU = CountrySubdivision(
   alpha2: 'MD',
@@ -790,6 +801,7 @@ const countrySubdivisionMDACU = CountrySubdivision(
     'yo_BJ': 'Chişinău'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionMDADO = CountrySubdivision(
   alpha2: 'MD',
@@ -846,6 +858,7 @@ const countrySubdivisionMDADO = CountrySubdivision(
     'be': 'Дандзюшанскі раён'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDADR = CountrySubdivision(
   alpha2: 'MD',
@@ -904,6 +917,7 @@ const countrySubdivisionMDADR = CountrySubdivision(
     'fa': 'ناحیه دروچیا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDADU = CountrySubdivision(
   alpha2: 'MD',
@@ -962,6 +976,7 @@ const countrySubdivisionMDADU = CountrySubdivision(
     'fa': 'ناحیه دوبوساری'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDAED = CountrySubdivision(
   alpha2: 'MD',
@@ -1024,6 +1039,7 @@ const countrySubdivisionMDAED = CountrySubdivision(
     'be': 'Едзінецкі раён'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDAFA = CountrySubdivision(
   alpha2: 'MD',
@@ -1081,6 +1097,7 @@ const countrySubdivisionMDAFA = CountrySubdivision(
     'az': 'Faleşt rayonu'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDAFL = CountrySubdivision(
   alpha2: 'MD',
@@ -1139,6 +1156,7 @@ const countrySubdivisionMDAFL = CountrySubdivision(
     'fa': 'ناحیه فلورشتی'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDAGA = CountrySubdivision(
   alpha2: 'MD',
@@ -1214,6 +1232,7 @@ const countrySubdivisionMDAGA = CountrySubdivision(
     'no': 'Gagaus'
   },
   type: 'autonomous_territorial_unit',
+  comments: null,
 );
 const countrySubdivisionMDAGL = CountrySubdivision(
   alpha2: 'MD',
@@ -1271,6 +1290,7 @@ const countrySubdivisionMDAGL = CountrySubdivision(
     'fa': 'ناحیه گلودنی'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDAHI = CountrySubdivision(
   alpha2: 'MD',
@@ -1329,6 +1349,7 @@ const countrySubdivisionMDAHI = CountrySubdivision(
     'be': 'Хынчэшцкі раён'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDAIA = CountrySubdivision(
   alpha2: 'MD',
@@ -1386,6 +1407,7 @@ const countrySubdivisionMDAIA = CountrySubdivision(
     'fa': 'ناحیه ایالوونی'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDALE = CountrySubdivision(
   alpha2: 'MD',
@@ -1442,6 +1464,7 @@ const countrySubdivisionMDALE = CountrySubdivision(
     'no': 'Leova'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDANI = CountrySubdivision(
   alpha2: 'MD',
@@ -1498,6 +1521,7 @@ const countrySubdivisionMDANI = CountrySubdivision(
     'fa': 'ناحیه نیسپورنی'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDAOC = CountrySubdivision(
   alpha2: 'MD',
@@ -1555,6 +1579,7 @@ const countrySubdivisionMDAOC = CountrySubdivision(
     'be': 'Окніцкі раён'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDAOR = CountrySubdivision(
   alpha2: 'MD',
@@ -1618,6 +1643,7 @@ const countrySubdivisionMDAOR = CountrySubdivision(
     'fa': 'ناحیه اورهئی'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDARE = CountrySubdivision(
   alpha2: 'MD',
@@ -1674,6 +1700,7 @@ const countrySubdivisionMDARE = CountrySubdivision(
     'fa': 'ناحیه رزینا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDARI = CountrySubdivision(
   alpha2: 'MD',
@@ -1731,6 +1758,7 @@ const countrySubdivisionMDARI = CountrySubdivision(
     'fa': 'ناحیه ریچانی'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDASD = CountrySubdivision(
   alpha2: 'MD',
@@ -1789,6 +1817,7 @@ const countrySubdivisionMDASD = CountrySubdivision(
     'hu': 'Șoldănești járás'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDASI = CountrySubdivision(
   alpha2: 'MD',
@@ -1845,6 +1874,7 @@ const countrySubdivisionMDASI = CountrySubdivision(
     'be': 'Сынжарэйскі раён'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDASN = CountrySubdivision(
   alpha2: 'MD',
@@ -1878,6 +1908,7 @@ const countrySubdivisionMDASN = CountrySubdivision(
     'fa': 'واحدهای اداری-سرزمینی کرانه چپ دنیستر'
   },
   type: 'territorial_unit',
+  comments: null,
 );
 const countrySubdivisionMDASO = CountrySubdivision(
   alpha2: 'MD',
@@ -1943,6 +1974,7 @@ const countrySubdivisionMDASO = CountrySubdivision(
     'mk': 'Сорока (реон)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDAST = CountrySubdivision(
   alpha2: 'MD',
@@ -1999,6 +2031,7 @@ const countrySubdivisionMDAST = CountrySubdivision(
     'no': 'Strășeni'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDASV = CountrySubdivision(
   alpha2: 'MD',
@@ -2056,6 +2089,7 @@ const countrySubdivisionMDASV = CountrySubdivision(
     'mk': 'Штефан Вода (реон)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDATA = CountrySubdivision(
   alpha2: 'MD',
@@ -2120,6 +2154,7 @@ const countrySubdivisionMDATA = CountrySubdivision(
     'fa': 'ناحیه تاراکلیا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDATE = CountrySubdivision(
   alpha2: 'MD',
@@ -2176,6 +2211,7 @@ const countrySubdivisionMDATE = CountrySubdivision(
     'no': 'Telenești'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionMDAUN = CountrySubdivision(
   alpha2: 'MD',
@@ -2239,4 +2275,5 @@ const countrySubdivisionMDAUN = CountrySubdivision(
     'no': 'Ungheni'
   },
   type: 'district',
+  comments: null,
 );

@@ -83,6 +83,7 @@ const countrySubdivisionGEOAB = CountrySubdivision(
     'cy': 'Gweriniaeth Ymreolaethol Abchasia'
   },
   type: 'autonomous_republic',
+  comments: null,
 );
 const countrySubdivisionGEOAJ = CountrySubdivision(
   alpha2: 'GE',
@@ -171,6 +172,7 @@ const countrySubdivisionGEOAJ = CountrySubdivision(
     'ha_NE': 'Adjara'
   },
   type: 'autonomous_republic',
+  comments: null,
 );
 const countrySubdivisionGEOGU = CountrySubdivision(
   alpha2: 'GE',
@@ -246,6 +248,7 @@ const countrySubdivisionGEOGU = CountrySubdivision(
     'uz': 'Guria'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGEOIM = CountrySubdivision(
   alpha2: 'GE',
@@ -324,6 +327,7 @@ const countrySubdivisionGEOIM = CountrySubdivision(
     'ro': 'Imeresia'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGEOKA = CountrySubdivision(
   alpha2: 'GE',
@@ -400,6 +404,7 @@ const countrySubdivisionGEOKA = CountrySubdivision(
     'uz': 'Kaxeti'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGEOKK = CountrySubdivision(
   alpha2: 'GE',
@@ -473,6 +478,7 @@ const countrySubdivisionGEOKK = CountrySubdivision(
     'ro': 'Kartli Inferior'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGEOMM = CountrySubdivision(
   alpha2: 'GE',
@@ -547,6 +553,7 @@ const countrySubdivisionGEOMM = CountrySubdivision(
     'ro': 'Mtskheta-Mtianeti'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGEORL = CountrySubdivision(
   alpha2: 'GE',
@@ -619,6 +626,7 @@ const countrySubdivisionGEORL = CountrySubdivision(
     'ro': 'Racia-Lecihumi și Svanesia Inferioară'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGEOSJ = CountrySubdivision(
   alpha2: 'GE',
@@ -691,6 +699,7 @@ const countrySubdivisionGEOSJ = CountrySubdivision(
     'ro': 'Samtskhe-Javakheti'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGEOSK = CountrySubdivision(
   alpha2: 'GE',
@@ -764,6 +773,7 @@ const countrySubdivisionGEOSK = CountrySubdivision(
     'ro': 'Kartli Interior'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGEOSZ = CountrySubdivision(
   alpha2: 'GE',
@@ -836,6 +846,7 @@ const countrySubdivisionGEOSZ = CountrySubdivision(
     'ro': 'Megrelia-Svanesia Superioară'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGEOTB = CountrySubdivision(
   alpha2: 'GE',
@@ -935,4 +946,5 @@ const countrySubdivisionGEOTB = CountrySubdivision(
     'ps': 'تفلیس'
   },
   type: 'city',
+  comments: null,
 );

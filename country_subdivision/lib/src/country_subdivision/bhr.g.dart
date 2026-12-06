@@ -48,6 +48,7 @@ const countrySubdivisionBHR13 = CountrySubdivision(
     'tr': 'Başkent (il, Bahreyn)'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionBHR14 = CountrySubdivision(
   alpha2: 'BH',
@@ -105,6 +106,7 @@ const countrySubdivisionBHR14 = CountrySubdivision(
     'ta': 'தெற்கு ஆளுநரகம்'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionBHR15 = CountrySubdivision(
   alpha2: 'BH',
@@ -164,6 +166,7 @@ const countrySubdivisionBHR15 = CountrySubdivision(
     'no': 'Muharraq guvernement'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionBHR17 = CountrySubdivision(
   alpha2: 'BH',
@@ -212,4 +215,5 @@ const countrySubdivisionBHR17 = CountrySubdivision(
     'ta': 'வடக்கு ஆளுநரகம்'
   },
   type: 'governorate',
+  comments: null,
 );

@@ -36,6 +36,7 @@ const countrySubdivisionKEN01 = CountrySubdivision(
     'zu': 'Baringo County'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN02 = CountrySubdivision(
   alpha2: 'KE',
@@ -70,6 +71,7 @@ const countrySubdivisionKEN02 = CountrySubdivision(
     'uk': 'Бомет (графство)'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN03 = CountrySubdivision(
   alpha2: 'KE',
@@ -104,6 +106,7 @@ const countrySubdivisionKEN03 = CountrySubdivision(
     'uk': 'Бунгома (графство)'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN04 = CountrySubdivision(
   alpha2: 'KE',
@@ -139,6 +142,7 @@ const countrySubdivisionKEN04 = CountrySubdivision(
     'uk': 'Бусія (графство)'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN05 = CountrySubdivision(
   alpha2: 'KE',
@@ -170,6 +174,7 @@ const countrySubdivisionKEN05 = CountrySubdivision(
     'sw': 'Kaunti ya Elgeyo-Marakwet'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN06 = CountrySubdivision(
   alpha2: 'KE',
@@ -205,6 +210,7 @@ const countrySubdivisionKEN06 = CountrySubdivision(
     'ru': 'Эмбу'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN07 = CountrySubdivision(
   alpha2: 'KE',
@@ -241,6 +247,7 @@ const countrySubdivisionKEN07 = CountrySubdivision(
     'uk': 'Округ Гарісса'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN08 = CountrySubdivision(
   alpha2: 'KE',
@@ -274,6 +281,7 @@ const countrySubdivisionKEN08 = CountrySubdivision(
     'ru': 'Хома-Бей'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN09 = CountrySubdivision(
   alpha2: 'KE',
@@ -308,6 +316,7 @@ const countrySubdivisionKEN09 = CountrySubdivision(
     'uk': 'Графство Ізіоло'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN10 = CountrySubdivision(
   alpha2: 'KE',
@@ -346,6 +355,7 @@ const countrySubdivisionKEN10 = CountrySubdivision(
     'uk': 'Каджіадо (округ)'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN11 = CountrySubdivision(
   alpha2: 'KE',
@@ -380,6 +390,7 @@ const countrySubdivisionKEN11 = CountrySubdivision(
     'ru': 'Какамега'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN12 = CountrySubdivision(
   alpha2: 'KE',
@@ -413,6 +424,7 @@ const countrySubdivisionKEN12 = CountrySubdivision(
     'ru': 'Керичо'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN13 = CountrySubdivision(
   alpha2: 'KE',
@@ -448,6 +460,7 @@ const countrySubdivisionKEN13 = CountrySubdivision(
     'ru': 'Киямбу'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN14 = CountrySubdivision(
   alpha2: 'KE',
@@ -482,6 +495,7 @@ const countrySubdivisionKEN14 = CountrySubdivision(
     'ru': 'Килифи'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN15 = CountrySubdivision(
   alpha2: 'KE',
@@ -518,6 +532,7 @@ const countrySubdivisionKEN15 = CountrySubdivision(
     'vi': 'Kirinyaga'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN16 = CountrySubdivision(
   alpha2: 'KE',
@@ -554,6 +569,7 @@ const countrySubdivisionKEN16 = CountrySubdivision(
     'vi': 'Kisii Central'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN17 = CountrySubdivision(
   alpha2: 'KE',
@@ -590,6 +606,7 @@ const countrySubdivisionKEN17 = CountrySubdivision(
     'ru': 'Кисуму'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN18 = CountrySubdivision(
   alpha2: 'KE',
@@ -625,6 +642,7 @@ const countrySubdivisionKEN18 = CountrySubdivision(
     'ru': 'Китуи'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN19 = CountrySubdivision(
   alpha2: 'KE',
@@ -658,6 +676,7 @@ const countrySubdivisionKEN19 = CountrySubdivision(
     'ru': 'Квале'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN20 = CountrySubdivision(
   alpha2: 'KE',
@@ -695,6 +714,7 @@ const countrySubdivisionKEN20 = CountrySubdivision(
     'uk': 'Лайкіпія'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN21 = CountrySubdivision(
   alpha2: 'KE',
@@ -731,6 +751,7 @@ const countrySubdivisionKEN21 = CountrySubdivision(
     'ru': 'Ламу'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN22 = CountrySubdivision(
   alpha2: 'KE',
@@ -767,6 +788,7 @@ const countrySubdivisionKEN22 = CountrySubdivision(
     'tr': 'Machakos ili'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN23 = CountrySubdivision(
   alpha2: 'KE',
@@ -800,6 +822,7 @@ const countrySubdivisionKEN23 = CountrySubdivision(
     'ru': 'Макуени'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN24 = CountrySubdivision(
   alpha2: 'KE',
@@ -833,6 +856,7 @@ const countrySubdivisionKEN24 = CountrySubdivision(
     'ru': 'Мандера'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN25 = CountrySubdivision(
   alpha2: 'KE',
@@ -867,6 +891,7 @@ const countrySubdivisionKEN25 = CountrySubdivision(
     'ru': 'Марсабит'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN26 = CountrySubdivision(
   alpha2: 'KE',
@@ -901,6 +926,7 @@ const countrySubdivisionKEN26 = CountrySubdivision(
     'vi': 'Meru (hạt)'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN27 = CountrySubdivision(
   alpha2: 'KE',
@@ -937,6 +963,7 @@ const countrySubdivisionKEN27 = CountrySubdivision(
     'ru': 'Мигори'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN28 = CountrySubdivision(
   alpha2: 'KE',
@@ -974,6 +1001,7 @@ const countrySubdivisionKEN28 = CountrySubdivision(
     'uk': 'Момбаса'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN29 = CountrySubdivision(
   alpha2: 'KE',
@@ -1007,6 +1035,7 @@ const countrySubdivisionKEN29 = CountrySubdivision(
     'pt': 'Muranga (condado)'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN30 = CountrySubdivision(
   alpha2: 'KE',
@@ -1067,6 +1096,7 @@ const countrySubdivisionKEN30 = CountrySubdivision(
     'sw': 'Kaunti ya Nairobi'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN31 = CountrySubdivision(
   alpha2: 'KE',
@@ -1105,6 +1135,7 @@ const countrySubdivisionKEN31 = CountrySubdivision(
     'ru': 'Накуру'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN32 = CountrySubdivision(
   alpha2: 'KE',
@@ -1144,6 +1175,7 @@ const countrySubdivisionKEN32 = CountrySubdivision(
     'pl': 'Nandi (hrabstwo)'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN33 = CountrySubdivision(
   alpha2: 'KE',
@@ -1177,6 +1209,7 @@ const countrySubdivisionKEN33 = CountrySubdivision(
     'ru': 'Нарок (округ)'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN34 = CountrySubdivision(
   alpha2: 'KE',
@@ -1210,6 +1243,7 @@ const countrySubdivisionKEN34 = CountrySubdivision(
     'ru': 'Нямира'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN35 = CountrySubdivision(
   alpha2: 'KE',
@@ -1244,6 +1278,7 @@ const countrySubdivisionKEN35 = CountrySubdivision(
     'ru': 'Ньяндаруа'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN36 = CountrySubdivision(
   alpha2: 'KE',
@@ -1280,6 +1315,7 @@ const countrySubdivisionKEN36 = CountrySubdivision(
     'ru': 'Ньери'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN37 = CountrySubdivision(
   alpha2: 'KE',
@@ -1314,6 +1350,7 @@ const countrySubdivisionKEN37 = CountrySubdivision(
     'ru': 'Самбуру'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN38 = CountrySubdivision(
   alpha2: 'KE',
@@ -1349,6 +1386,7 @@ const countrySubdivisionKEN38 = CountrySubdivision(
     'uk': 'Сіайя'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN39 = CountrySubdivision(
   alpha2: 'KE',
@@ -1381,6 +1419,7 @@ const countrySubdivisionKEN39 = CountrySubdivision(
     'vi': 'Taita Taveta'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN40 = CountrySubdivision(
   alpha2: 'KE',
@@ -1415,6 +1454,7 @@ const countrySubdivisionKEN40 = CountrySubdivision(
     'ru': 'Река Тана (округ)'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN41 = CountrySubdivision(
   alpha2: 'KE',
@@ -1448,6 +1488,7 @@ const countrySubdivisionKEN41 = CountrySubdivision(
     'ru': 'Тарака'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN42 = CountrySubdivision(
   alpha2: 'KE',
@@ -1481,6 +1522,7 @@ const countrySubdivisionKEN42 = CountrySubdivision(
     'ru': 'Занзойский округ'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN43 = CountrySubdivision(
   alpha2: 'KE',
@@ -1518,6 +1560,7 @@ const countrySubdivisionKEN43 = CountrySubdivision(
     'ru': 'Туркана'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN44 = CountrySubdivision(
   alpha2: 'KE',
@@ -1553,6 +1596,7 @@ const countrySubdivisionKEN44 = CountrySubdivision(
     'ru': 'Уазин-Гишу'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN45 = CountrySubdivision(
   alpha2: 'KE',
@@ -1588,6 +1632,7 @@ const countrySubdivisionKEN45 = CountrySubdivision(
     'uk': 'Округ Віхіга'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN46 = CountrySubdivision(
   alpha2: 'KE',
@@ -1623,6 +1668,7 @@ const countrySubdivisionKEN46 = CountrySubdivision(
     'ru': 'Ваджир'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionKEN47 = CountrySubdivision(
   alpha2: 'KE',
@@ -1656,4 +1702,5 @@ const countrySubdivisionKEN47 = CountrySubdivision(
     'ru': 'Западный покотский округ'
   },
   type: 'county',
+  comments: null,
 );

@@ -38,6 +38,7 @@ const countrySubdivisionGRLAV = CountrySubdivision(
     'zh': '阿万纳塔'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionGRLKU = CountrySubdivision(
   alpha2: 'GL',
@@ -100,6 +101,7 @@ const countrySubdivisionGRLKU = CountrySubdivision(
     'he': 'מחוז כויאשק'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionGRLQE = CountrySubdivision(
   alpha2: 'GL',
@@ -162,6 +164,7 @@ const countrySubdivisionGRLQE = CountrySubdivision(
     'he': 'מחוז קקאטה'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionGRLQT = CountrySubdivision(
   alpha2: 'GL',
@@ -197,6 +200,7 @@ const countrySubdivisionGRLQT = CountrySubdivision(
     'ur': 'قیقیرتالیک'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionGRLSM = CountrySubdivision(
   alpha2: 'GL',
@@ -260,4 +264,5 @@ const countrySubdivisionGRLSM = CountrySubdivision(
     'he': 'מחוז סרמרסוק'
   },
   type: 'municipality',
+  comments: null,
 );

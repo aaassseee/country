@@ -68,6 +68,7 @@ const countrySubdivisionSMR01 = CountrySubdivision(
     'ky': 'Аккуавива'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSMR02 = CountrySubdivision(
   alpha2: 'SM',
@@ -136,6 +137,7 @@ const countrySubdivisionSMR02 = CountrySubdivision(
     'et': 'Chiesanuova (San Marino)'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSMR03 = CountrySubdivision(
   alpha2: 'SM',
@@ -206,6 +208,7 @@ const countrySubdivisionSMR03 = CountrySubdivision(
     'ps': 'دومانیانو'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSMR04 = CountrySubdivision(
   alpha2: 'SM',
@@ -277,6 +280,7 @@ const countrySubdivisionSMR04 = CountrySubdivision(
     'ps': 'فایتانو'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSMR05 = CountrySubdivision(
   alpha2: 'SM',
@@ -346,6 +350,7 @@ const countrySubdivisionSMR05 = CountrySubdivision(
     'et': 'Fiorentino'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSMR06 = CountrySubdivision(
   alpha2: 'SM',
@@ -415,6 +420,7 @@ const countrySubdivisionSMR06 = CountrySubdivision(
     'et': 'Borgo Maggiore'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSMR07 = CountrySubdivision(
   alpha2: 'SM',
@@ -507,6 +513,7 @@ const countrySubdivisionSMR07 = CountrySubdivision(
     'yo_BJ': 'Ìlú San Màrínò'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSMR08 = CountrySubdivision(
   alpha2: 'SM',
@@ -576,6 +583,7 @@ const countrySubdivisionSMR08 = CountrySubdivision(
     'et': 'Montegiardino'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionSMR09 = CountrySubdivision(
   alpha2: 'SM',
@@ -647,4 +655,5 @@ const countrySubdivisionSMR09 = CountrySubdivision(
     'et': 'Serravalle'
   },
   type: 'municipality',
+  comments: null,
 );

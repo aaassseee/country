@@ -70,6 +70,7 @@ const countryPSE = Country(
   eeaMember: false,
   euMember: false,
   esmMember: false,
+  euvatMember: false,
   altCurrency: 'EGP',
   g7Member: false,
   g20Member: false,

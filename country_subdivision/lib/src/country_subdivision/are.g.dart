@@ -80,6 +80,7 @@ const countrySubdivisionAREAJ = CountrySubdivision(
     'bs': 'Ajman (emirat)'
   },
   type: 'emirate',
+  comments: null,
 );
 const countrySubdivisionAREAZ = CountrySubdivision(
   alpha2: 'AE',
@@ -172,6 +173,7 @@ const countrySubdivisionAREAZ = CountrySubdivision(
     'ha_NE': 'Abu Dhabi (Masarauta)'
   },
   type: 'emirate',
+  comments: null,
 );
 const countrySubdivisionAREDU = CountrySubdivision(
   alpha2: 'AE',
@@ -253,6 +255,7 @@ const countrySubdivisionAREDU = CountrySubdivision(
     'ms': 'Amiriah Dubai'
   },
   type: 'emirate',
+  comments: null,
 );
 const countrySubdivisionAREFU = CountrySubdivision(
   alpha2: 'AE',
@@ -335,6 +338,7 @@ const countrySubdivisionAREFU = CountrySubdivision(
     'ka': 'ალ-ფუჯაირას საამირო'
   },
   type: 'emirate',
+  comments: null,
 );
 const countrySubdivisionARERK = CountrySubdivision(
   alpha2: 'AE',
@@ -418,6 +422,7 @@ const countrySubdivisionARERK = CountrySubdivision(
     'is': 'Ras al-Kaíma'
   },
   type: 'emirate',
+  comments: null,
 );
 const countrySubdivisionARESH = CountrySubdivision(
   alpha2: 'AE',
@@ -499,6 +504,7 @@ const countrySubdivisionARESH = CountrySubdivision(
     'bs': 'Sharjah (emirat)'
   },
   type: 'emirate',
+  comments: null,
 );
 const countrySubdivisionAREUQ = CountrySubdivision(
   alpha2: 'AE',
@@ -579,4 +585,5 @@ const countrySubdivisionAREUQ = CountrySubdivision(
     'bs': 'Umm al-Quwain (emirat)'
   },
   type: 'emirate',
+  comments: null,
 );

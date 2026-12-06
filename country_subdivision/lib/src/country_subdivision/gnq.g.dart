@@ -66,6 +66,7 @@ const countrySubdivisionGNQAN = CountrySubdivision(
     'zu': 'Annobón'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionGNQBN = CountrySubdivision(
   alpha2: 'GQ',
@@ -131,6 +132,7 @@ const countrySubdivisionGNQBN = CountrySubdivision(
     'gl': 'Bioko Norte'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionGNQBS = CountrySubdivision(
   alpha2: 'GQ',
@@ -195,6 +197,7 @@ const countrySubdivisionGNQBS = CountrySubdivision(
     'gl': 'Bioko Sur'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionGNQC = CountrySubdivision(
   alpha2: 'GQ',
@@ -246,6 +249,7 @@ const countrySubdivisionGNQC = CountrySubdivision(
     'ur': 'ریو مونی'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGNQCS = CountrySubdivision(
   alpha2: 'GQ',
@@ -309,6 +313,7 @@ const countrySubdivisionGNQCS = CountrySubdivision(
     'cy': 'Talaith Centro Sur'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionGNQDJ = CountrySubdivision(
   alpha2: 'GQ',
@@ -333,6 +338,7 @@ const countrySubdivisionGNQDJ = CountrySubdivision(
     'zh': '吉布劳'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionGNQI = CountrySubdivision(
   alpha2: 'GQ',
@@ -365,6 +371,7 @@ const countrySubdivisionGNQI = CountrySubdivision(
     'ur': 'جزیراتی علاقہ'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGNQKN = CountrySubdivision(
   alpha2: 'GQ',
@@ -428,6 +435,7 @@ const countrySubdivisionGNQKN = CountrySubdivision(
     'fa': 'کاینتم'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionGNQLI = CountrySubdivision(
   alpha2: 'GQ',
@@ -490,6 +498,7 @@ const countrySubdivisionGNQLI = CountrySubdivision(
     'cy': 'Litoral'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionGNQWN = CountrySubdivision(
   alpha2: 'GQ',
@@ -553,4 +562,5 @@ const countrySubdivisionGNQWN = CountrySubdivision(
     'hy': 'Վելե-Նզաս'
   },
   type: 'province',
+  comments: null,
 );

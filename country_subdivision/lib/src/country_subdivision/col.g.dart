@@ -73,6 +73,7 @@ const countrySubdivisionCOLAMA = CountrySubdivision(
     'af': 'Amazonas (Colombia)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLANT = CountrySubdivision(
   alpha2: 'CO',
@@ -153,6 +154,7 @@ const countrySubdivisionCOLANT = CountrySubdivision(
     'uz': 'Antyokiya'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLARA = CountrySubdivision(
   alpha2: 'CO',
@@ -225,6 +227,7 @@ const countrySubdivisionCOLARA = CountrySubdivision(
     'af': 'Arauca (departement)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLATL = CountrySubdivision(
   alpha2: 'CO',
@@ -299,6 +302,7 @@ const countrySubdivisionCOLATL = CountrySubdivision(
     'hy': 'Անտլանտիկո'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLBOL = CountrySubdivision(
   alpha2: 'CO',
@@ -370,6 +374,7 @@ const countrySubdivisionCOLBOL = CountrySubdivision(
     'af': 'Bolívar (Colombia)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLBOY = CountrySubdivision(
   alpha2: 'CO',
@@ -443,6 +448,7 @@ const countrySubdivisionCOLBOY = CountrySubdivision(
     'sr_Latn': 'Departman Bojaka'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLCAL = CountrySubdivision(
   alpha2: 'CO',
@@ -513,6 +519,7 @@ const countrySubdivisionCOLCAL = CountrySubdivision(
     'af': 'Caldas'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLCAQ = CountrySubdivision(
   alpha2: 'CO',
@@ -585,6 +592,7 @@ const countrySubdivisionCOLCAQ = CountrySubdivision(
     'mk': 'Департман Какета'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLCAS = CountrySubdivision(
   alpha2: 'CO',
@@ -654,6 +662,7 @@ const countrySubdivisionCOLCAS = CountrySubdivision(
     'az': 'Kasanare'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLCAU = CountrySubdivision(
   alpha2: 'CO',
@@ -726,6 +735,7 @@ const countrySubdivisionCOLCAU = CountrySubdivision(
     'az': 'Kauka'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLCES = CountrySubdivision(
   alpha2: 'CO',
@@ -795,6 +805,7 @@ const countrySubdivisionCOLCES = CountrySubdivision(
     'af': 'Cesar (departement)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLCHO = CountrySubdivision(
   alpha2: 'CO',
@@ -867,6 +878,7 @@ const countrySubdivisionCOLCHO = CountrySubdivision(
     'az': 'Çoko departamenti'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLCOR = CountrySubdivision(
   alpha2: 'CO',
@@ -937,6 +949,7 @@ const countrySubdivisionCOLCOR = CountrySubdivision(
     'az': 'Kordova departamenti'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLCUN = CountrySubdivision(
   alpha2: 'CO',
@@ -1011,6 +1024,7 @@ const countrySubdivisionCOLCUN = CountrySubdivision(
     'sl': 'Departma Cundinamarca'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLDC = CountrySubdivision(
   alpha2: 'CO',
@@ -1116,6 +1130,7 @@ const countrySubdivisionCOLDC = CountrySubdivision(
     'sd': 'بگوٽا'
   },
   type: 'capital_district',
+  comments: null,
 );
 const countrySubdivisionCOLGUA = CountrySubdivision(
   alpha2: 'CO',
@@ -1185,6 +1200,7 @@ const countrySubdivisionCOLGUA = CountrySubdivision(
     'mk': 'Гвајнија'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLGUV = CountrySubdivision(
   alpha2: 'CO',
@@ -1253,6 +1269,7 @@ const countrySubdivisionCOLGUV = CountrySubdivision(
     'af': 'Guaviare (departement)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLHUI = CountrySubdivision(
   alpha2: 'CO',
@@ -1322,6 +1339,7 @@ const countrySubdivisionCOLHUI = CountrySubdivision(
     'ga': 'Huila'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLLAG = CountrySubdivision(
   alpha2: 'CO',
@@ -1389,6 +1407,7 @@ const countrySubdivisionCOLLAG = CountrySubdivision(
     'af': 'Guajira (departement)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLMAG = CountrySubdivision(
   alpha2: 'CO',
@@ -1464,6 +1483,7 @@ const countrySubdivisionCOLMAG = CountrySubdivision(
     'sl': 'Departma Magdalena'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLMET = CountrySubdivision(
   alpha2: 'CO',
@@ -1533,6 +1553,7 @@ const countrySubdivisionCOLMET = CountrySubdivision(
     'cy': 'Meta'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLNAR = CountrySubdivision(
   alpha2: 'CO',
@@ -1607,6 +1628,7 @@ const countrySubdivisionCOLNAR = CountrySubdivision(
     'hy': 'Նարինյո'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLNSA = CountrySubdivision(
   alpha2: 'CO',
@@ -1676,6 +1698,7 @@ const countrySubdivisionCOLNSA = CountrySubdivision(
     'af': 'Norte de Santander'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLPUT = CountrySubdivision(
   alpha2: 'CO',
@@ -1746,6 +1769,7 @@ const countrySubdivisionCOLPUT = CountrySubdivision(
     'cs': 'Putumayo'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLQUI = CountrySubdivision(
   alpha2: 'CO',
@@ -1814,6 +1838,7 @@ const countrySubdivisionCOLQUI = CountrySubdivision(
     'af': 'Quindío'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLRIS = CountrySubdivision(
   alpha2: 'CO',
@@ -1882,6 +1907,7 @@ const countrySubdivisionCOLRIS = CountrySubdivision(
     'af': 'Risaralda (departement)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLSAN = CountrySubdivision(
   alpha2: 'CO',
@@ -1949,6 +1975,7 @@ const countrySubdivisionCOLSAN = CountrySubdivision(
     'af': 'Santander (departement, Kolombië)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLSAP = CountrySubdivision(
   alpha2: 'CO',
@@ -2021,6 +2048,7 @@ const countrySubdivisionCOLSAP = CountrySubdivision(
     'af': 'San Andrés en Providencia'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLSUC = CountrySubdivision(
   alpha2: 'CO',
@@ -2088,6 +2116,7 @@ const countrySubdivisionCOLSUC = CountrySubdivision(
     'af': 'Sucre (departement, Colombia)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLTOL = CountrySubdivision(
   alpha2: 'CO',
@@ -2156,6 +2185,7 @@ const countrySubdivisionCOLTOL = CountrySubdivision(
     'af': 'Tolima (departement)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLVAC = CountrySubdivision(
   alpha2: 'CO',
@@ -2227,6 +2257,7 @@ const countrySubdivisionCOLVAC = CountrySubdivision(
     'ro': 'Valle del Cauca'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLVAU = CountrySubdivision(
   alpha2: 'CO',
@@ -2295,6 +2326,7 @@ const countrySubdivisionCOLVAU = CountrySubdivision(
     'af': 'Vaupés (departement)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOLVID = CountrySubdivision(
   alpha2: 'CO',
@@ -2364,4 +2396,5 @@ const countrySubdivisionCOLVID = CountrySubdivision(
     'hy': 'Վիչադա'
   },
   type: 'department',
+  comments: null,
 );

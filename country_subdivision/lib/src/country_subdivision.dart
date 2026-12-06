@@ -12,6 +12,7 @@ class CountrySubdivision {
     this.geo,
     required this.translations,
     this.type,
+    this.comments,
   });
 
   /// Creates a country subdivision with a decoded json object from
@@ -33,6 +34,7 @@ class CountrySubdivision {
             : CountrySubdivisionGeoData.fromJson(json['geo']),
         translations: Map<String, String>.from(json['translations'] ?? {}),
         type: json['type'],
+        comments: json['comments'],
       );
 
   /// ISO 3166-1 alpha-2 country code.
@@ -62,9 +64,13 @@ class CountrySubdivision {
   /// Subdivision type, such as state, province, parish, or district.
   final String? type;
 
+  /// Additional comments about this subdivision, such as a reference to a
+  /// separate entry for the same area.
+  final String? comments;
+
   @override
   String toString() {
-    return 'CountrySubdivision{alpha2: $alpha2, alpha3: $alpha3, code: $code, name: $name, unofficialNames: $unofficialNames, geo: $geo, translations: $translations, type: $type}';
+    return 'CountrySubdivision{alpha2: $alpha2, alpha3: $alpha3, code: $code, name: $name, unofficialNames: $unofficialNames, geo: $geo, translations: $translations, type: $type, comments: $comments}';
   }
 
   @override
@@ -81,7 +87,8 @@ class CountrySubdivision {
           geo == other.geo &&
           const MapEquality<String, String>()
               .equals(translations, other.translations) &&
-          type == other.type;
+          type == other.type &&
+          comments == other.comments;
 
   @override
   int get hashCode => Object.hash(
@@ -93,6 +100,7 @@ class CountrySubdivision {
         geo,
         const MapEquality<String, String>().hash(translations),
         type,
+        comments,
       );
 }
 
@@ -110,8 +118,8 @@ class CountrySubdivisionGeoData {
   factory CountrySubdivisionGeoData.fromJson(Map<String, dynamic> json) =>
       CountrySubdivisionGeoData(
         coordinate: CountrySubdivisionCoordinate(
-          latitude: json['latitude'].toDouble(),
-          longitude: json['longitude'].toDouble(),
+          latitude: json['latitude']?.toDouble(),
+          longitude: json['longitude']?.toDouble(),
         ),
         maxCoordinate:
             json['max_latitude'] == null || json['max_longitude'] == null
@@ -130,6 +138,10 @@ class CountrySubdivisionGeoData {
       );
 
   /// The coordinate represented as the center point of this subdivision.
+  ///
+  /// [CountrySubdivisionCoordinate.latitude] or
+  /// [CountrySubdivisionCoordinate.longitude] is `null` when the source data
+  /// does not provide that value.
   final CountrySubdivisionCoordinate coordinate;
 
   /// The coordinate represented as the most northeast point of this subdivision.
@@ -160,18 +172,21 @@ class CountrySubdivisionGeoData {
 /// A class for storing latitude and longitude.
 class CountrySubdivisionCoordinate {
   /// Creates coordinate.
+  ///
+  /// [latitude] or [longitude] is `null` when the source data does not provide
+  /// that value for the subdivision.
   const CountrySubdivisionCoordinate({
-    required this.latitude,
-    required this.longitude,
+    this.latitude,
+    this.longitude,
   });
 
   /// Latitude is a geographic coordinate that specifies the north-south
   /// position of a point on the Earth's surface.
-  final double latitude;
+  final double? latitude;
 
   /// Longitude is a geographic coordinate that specifies the east-west position
   /// of a point on the Earth's surface.
-  final double longitude;
+  final double? longitude;
 
   @override
   String toString() {

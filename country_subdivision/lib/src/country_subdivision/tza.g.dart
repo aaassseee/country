@@ -70,6 +70,7 @@ const countrySubdivisionTZA01 = CountrySubdivision(
     'zu': 'Arusha Region'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA02 = CountrySubdivision(
   alpha2: 'TZ',
@@ -141,6 +142,7 @@ const countrySubdivisionTZA02 = CountrySubdivision(
     'ga': 'Réigiún Dárasalám'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA03 = CountrySubdivision(
   alpha2: 'TZ',
@@ -201,6 +203,7 @@ const countrySubdivisionTZA03 = CountrySubdivision(
     'ur': 'دودوما علاقہ'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA04 = CountrySubdivision(
   alpha2: 'TZ',
@@ -271,6 +274,7 @@ const countrySubdivisionTZA04 = CountrySubdivision(
     'yo_BJ': 'Agbègbè Iringa'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA05 = CountrySubdivision(
   alpha2: 'TZ',
@@ -341,6 +345,7 @@ const countrySubdivisionTZA05 = CountrySubdivision(
     'yo_BJ': 'Agbègbè Kagera'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA06 = CountrySubdivision(
   alpha2: 'TZ',
@@ -410,6 +415,7 @@ const countrySubdivisionTZA06 = CountrySubdivision(
     'yo_BJ': 'Agbègbè Pemba Àríwá'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA07 = CountrySubdivision(
   alpha2: 'TZ',
@@ -480,6 +486,7 @@ const countrySubdivisionTZA07 = CountrySubdivision(
     'yo_BJ': 'Agbègbè Zanzibar Àríwá'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA08 = CountrySubdivision(
   alpha2: 'TZ',
@@ -551,6 +558,7 @@ const countrySubdivisionTZA08 = CountrySubdivision(
     'yo_BJ': 'Agbègbè Kigoma'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA09 = CountrySubdivision(
   alpha2: 'TZ',
@@ -622,6 +630,7 @@ const countrySubdivisionTZA09 = CountrySubdivision(
     'hy': 'Կիլիմանջարո շրջան'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA10 = CountrySubdivision(
   alpha2: 'TZ',
@@ -691,6 +700,7 @@ const countrySubdivisionTZA10 = CountrySubdivision(
     'yo_BJ': 'Agbègbè Pemba Gúúsù'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA11 = CountrySubdivision(
   alpha2: 'TZ',
@@ -741,6 +751,7 @@ const countrySubdivisionTZA11 = CountrySubdivision(
     'ur': 'انگوجا جنوبی علاقہ'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA12 = CountrySubdivision(
   alpha2: 'TZ',
@@ -812,6 +823,7 @@ const countrySubdivisionTZA12 = CountrySubdivision(
     'yo_BJ': 'Agbègbè Lindi'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA13 = CountrySubdivision(
   alpha2: 'TZ',
@@ -884,6 +896,7 @@ const countrySubdivisionTZA13 = CountrySubdivision(
     'he': 'מחוז מארה'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA14 = CountrySubdivision(
   alpha2: 'TZ',
@@ -955,6 +968,7 @@ const countrySubdivisionTZA14 = CountrySubdivision(
     'he': 'מביה'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA15 = CountrySubdivision(
   alpha2: 'TZ',
@@ -1021,6 +1035,7 @@ const countrySubdivisionTZA15 = CountrySubdivision(
     'hi': 'जंजीबार शहरी/पश्चिमी क्षेत्र'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA16 = CountrySubdivision(
   alpha2: 'TZ',
@@ -1093,6 +1108,7 @@ const countrySubdivisionTZA16 = CountrySubdivision(
     'ig': 'Morogoro Region'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA17 = CountrySubdivision(
   alpha2: 'TZ',
@@ -1164,6 +1180,7 @@ const countrySubdivisionTZA17 = CountrySubdivision(
     'et': 'Mtwara piirkond'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA18 = CountrySubdivision(
   alpha2: 'TZ',
@@ -1235,6 +1252,7 @@ const countrySubdivisionTZA18 = CountrySubdivision(
     'he': 'מוואנזה'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA19 = CountrySubdivision(
   alpha2: 'TZ',
@@ -1306,6 +1324,7 @@ const countrySubdivisionTZA19 = CountrySubdivision(
     'et': 'Pwani piirkond'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA20 = CountrySubdivision(
   alpha2: 'TZ',
@@ -1376,6 +1395,7 @@ const countrySubdivisionTZA20 = CountrySubdivision(
     'et': 'Rukwa piirkond'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA21 = CountrySubdivision(
   alpha2: 'TZ',
@@ -1447,6 +1467,7 @@ const countrySubdivisionTZA21 = CountrySubdivision(
     'et': 'Ruvuma piirkond'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA22 = CountrySubdivision(
   alpha2: 'TZ',
@@ -1517,6 +1538,7 @@ const countrySubdivisionTZA22 = CountrySubdivision(
     'et': 'Shinyanga piirkond'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA23 = CountrySubdivision(
   alpha2: 'TZ',
@@ -1587,6 +1609,7 @@ const countrySubdivisionTZA23 = CountrySubdivision(
     'et': 'Singida piirkond'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA24 = CountrySubdivision(
   alpha2: 'TZ',
@@ -1657,6 +1680,7 @@ const countrySubdivisionTZA24 = CountrySubdivision(
     'yo_BJ': 'Agbègbè Tabora'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA25 = CountrySubdivision(
   alpha2: 'TZ',
@@ -1731,6 +1755,7 @@ const countrySubdivisionTZA25 = CountrySubdivision(
     'ig': 'Tanga'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA26 = CountrySubdivision(
   alpha2: 'TZ',
@@ -1802,6 +1827,7 @@ const countrySubdivisionTZA26 = CountrySubdivision(
     'he': 'מניארה'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA27 = CountrySubdivision(
   alpha2: 'TZ',
@@ -1860,6 +1886,7 @@ const countrySubdivisionTZA27 = CountrySubdivision(
     'zh': '盖塔区'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA28 = CountrySubdivision(
   alpha2: 'TZ',
@@ -1917,6 +1944,7 @@ const countrySubdivisionTZA28 = CountrySubdivision(
     'zh': '卡塔维区'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA29 = CountrySubdivision(
   alpha2: 'TZ',
@@ -1974,6 +2002,7 @@ const countrySubdivisionTZA29 = CountrySubdivision(
     'fa': 'استان انجومبه'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA30 = CountrySubdivision(
   alpha2: 'TZ',
@@ -2032,6 +2061,7 @@ const countrySubdivisionTZA30 = CountrySubdivision(
     'zh': '锡米尤区'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTZA31 = CountrySubdivision(
   alpha2: 'TZ',
@@ -2048,4 +2078,5 @@ const countrySubdivisionTZA31 = CountrySubdivision(
           latitude: -11.7612539, longitude: 29.34)),
   translations: {'en': 'Songwe'},
   type: 'region',
+  comments: null,
 );

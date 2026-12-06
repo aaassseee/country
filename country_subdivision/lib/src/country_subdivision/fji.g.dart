@@ -34,6 +34,7 @@ const countrySubdivisionFJI01 = CountrySubdivision(
     'es': 'Ba'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionFJI02 = CountrySubdivision(
   alpha2: 'FJ',
@@ -66,6 +67,7 @@ const countrySubdivisionFJI02 = CountrySubdivision(
     'pl': 'Bua'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionFJI03 = CountrySubdivision(
   alpha2: 'FJ',
@@ -98,6 +100,7 @@ const countrySubdivisionFJI03 = CountrySubdivision(
     'pl': 'Cakaudrove'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionFJI04 = CountrySubdivision(
   alpha2: 'FJ',
@@ -129,6 +132,7 @@ const countrySubdivisionFJI04 = CountrySubdivision(
     'pl': 'Kadavu (prowincja)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionFJI05 = CountrySubdivision(
   alpha2: 'FJ',
@@ -158,6 +162,7 @@ const countrySubdivisionFJI05 = CountrySubdivision(
     'pl': 'Lau (prowincja)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionFJI06 = CountrySubdivision(
   alpha2: 'FJ',
@@ -189,6 +194,7 @@ const countrySubdivisionFJI06 = CountrySubdivision(
     'pl': 'Lomaiviti'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionFJI07 = CountrySubdivision(
   alpha2: 'FJ',
@@ -220,6 +226,7 @@ const countrySubdivisionFJI07 = CountrySubdivision(
     'pl': 'Macuata'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionFJI08 = CountrySubdivision(
   alpha2: 'FJ',
@@ -251,6 +258,7 @@ const countrySubdivisionFJI08 = CountrySubdivision(
     'de': 'Nadroga-Navosa'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionFJI09 = CountrySubdivision(
   alpha2: 'FJ',
@@ -283,6 +291,7 @@ const countrySubdivisionFJI09 = CountrySubdivision(
     'pl': 'Naitasiri'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionFJI10 = CountrySubdivision(
   alpha2: 'FJ',
@@ -314,6 +323,7 @@ const countrySubdivisionFJI10 = CountrySubdivision(
     'pl': 'Namosi'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionFJI11 = CountrySubdivision(
   alpha2: 'FJ',
@@ -346,6 +356,7 @@ const countrySubdivisionFJI11 = CountrySubdivision(
     'de': 'Ra (Provinz)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionFJI12 = CountrySubdivision(
   alpha2: 'FJ',
@@ -378,6 +389,7 @@ const countrySubdivisionFJI12 = CountrySubdivision(
     'pl': 'Rewa (prowincja)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionFJI13 = CountrySubdivision(
   alpha2: 'FJ',
@@ -411,6 +423,7 @@ const countrySubdivisionFJI13 = CountrySubdivision(
     'pl': 'Serua'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionFJI14 = CountrySubdivision(
   alpha2: 'FJ',
@@ -443,6 +456,7 @@ const countrySubdivisionFJI14 = CountrySubdivision(
     'pl': 'Tailevu'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionFJIC = CountrySubdivision(
   alpha2: 'FJ',
@@ -502,6 +516,7 @@ const countrySubdivisionFJIC = CountrySubdivision(
     'no': 'Central'
   },
   type: 'division',
+  comments: null,
 );
 const countrySubdivisionFJIE = CountrySubdivision(
   alpha2: 'FJ',
@@ -561,6 +576,7 @@ const countrySubdivisionFJIE = CountrySubdivision(
     'ro': 'Diviziunea Orientală'
   },
   type: 'division',
+  comments: null,
 );
 const countrySubdivisionFJIN = CountrySubdivision(
   alpha2: 'FJ',
@@ -620,6 +636,7 @@ const countrySubdivisionFJIN = CountrySubdivision(
     'ro': 'Diviziunea de Nord'
   },
   type: 'division',
+  comments: null,
 );
 const countrySubdivisionFJIR = CountrySubdivision(
   alpha2: 'FJ',
@@ -692,6 +709,7 @@ const countrySubdivisionFJIR = CountrySubdivision(
     'az': 'Rotuma'
   },
   type: 'dependency',
+  comments: null,
 );
 const countrySubdivisionFJIW = CountrySubdivision(
   alpha2: 'FJ',
@@ -751,4 +769,5 @@ const countrySubdivisionFJIW = CountrySubdivision(
     'ro': 'Diviziunea Occidentală'
   },
   type: 'division',
+  comments: null,
 );

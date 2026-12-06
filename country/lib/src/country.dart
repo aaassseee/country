@@ -38,6 +38,7 @@ class Country {
     required this.eeaMember,
     required this.euMember,
     required this.esmMember,
+    required this.euvatMember,
     this.altCurrency,
     required this.g7Member,
     required this.g20Member,
@@ -87,6 +88,7 @@ class Country {
         eeaMember: json['eea_member'] ?? false,
         euMember: json['eu_member'] ?? false,
         esmMember: json['esm_member'] ?? false,
+        euvatMember: json['euvat_member'] ?? json['eu_member'] ?? false,
         altCurrency: json['alt_currency'],
         g7Member: json['g7_member'] ?? false,
         g20Member: json['g20_member'] ?? false,
@@ -282,6 +284,14 @@ class Country {
   /// If this country is a member of the European Single Market.
   final bool esmMember;
 
+  /// If this country participates in the European Union value added tax area.
+  ///
+  /// The flag is `true` when the [countries](https://github.com/countries/countries)
+  /// data marks the country as an `euvat_member`. Countries without an explicit
+  /// `euvat_member` flag fall back to [euMember], matching the `in_eu_vat?`
+  /// behaviour of the upstream gem.
+  final bool euvatMember;
+
   /// A complementary currency is a currency or medium of exchange that is not
   /// necessarily a national currency, but that is thought of as supplementing
   /// or complementing national currencies.
@@ -301,7 +311,7 @@ class Country {
 
   @override
   String toString() {
-    return 'Country{alpha2: $alpha2, alpha3: $alpha3, continent: $continent, countryCode: $countryCode, currencyCode: $currencyCode, distanceUnit: $distanceUnit, gec: $gec, geo: $geo, internationalPrefix: $internationalPrefix, ioc: $ioc, isoLongName: $isoLongName, isoShortName: $isoShortName, isoShortNameLowerCase: $isoShortNameLowerCase, languagesOfficial: $languagesOfficial, languagesSpoken: $languagesSpoken, nationalDestinationCodeLengths: $nationalDestinationCodeLengths, nationalNumberLengths: $nationalNumberLengths, nationalPrefix: $nationalPrefix, nationality: $nationality, number: $number, postalCode: $postalCode, postalCodeFormat: $postalCodeFormat, region: $region, startOfWeek: $startOfWeek, subregion: $subregion, unLocode: $unLocode, unMember: $unMember, unofficialNames: $unofficialNames, vehicleRegistrationCode: $vehicleRegistrationCode, worldRegion: $worldRegion, addressFormat: $addressFormat, vatRates: $vatRates, nanpPrefix: $nanpPrefix, eeaMember: $eeaMember, euMember: $euMember, esmMember: $esmMember, altCurrency: $altCurrency, g7Member: $g7Member, g20Member: $g20Member, isoShortNameByLocale: $isoShortNameByLocale}';
+    return 'Country{alpha2: $alpha2, alpha3: $alpha3, continent: $continent, countryCode: $countryCode, currencyCode: $currencyCode, distanceUnit: $distanceUnit, gec: $gec, geo: $geo, internationalPrefix: $internationalPrefix, ioc: $ioc, isoLongName: $isoLongName, isoShortName: $isoShortName, isoShortNameLowerCase: $isoShortNameLowerCase, languagesOfficial: $languagesOfficial, languagesSpoken: $languagesSpoken, nationalDestinationCodeLengths: $nationalDestinationCodeLengths, nationalNumberLengths: $nationalNumberLengths, nationalPrefix: $nationalPrefix, nationality: $nationality, number: $number, postalCode: $postalCode, postalCodeFormat: $postalCodeFormat, region: $region, startOfWeek: $startOfWeek, subregion: $subregion, unLocode: $unLocode, unMember: $unMember, unofficialNames: $unofficialNames, vehicleRegistrationCode: $vehicleRegistrationCode, worldRegion: $worldRegion, addressFormat: $addressFormat, vatRates: $vatRates, nanpPrefix: $nanpPrefix, eeaMember: $eeaMember, euMember: $euMember, esmMember: $esmMember, euvatMember: $euvatMember, altCurrency: $altCurrency, g7Member: $g7Member, g20Member: $g20Member, isoShortNameByLocale: $isoShortNameByLocale}';
   }
 
   @override
@@ -346,6 +356,7 @@ class Country {
           eeaMember == other.eeaMember &&
           euMember == other.euMember &&
           esmMember == other.esmMember &&
+          euvatMember == other.euvatMember &&
           altCurrency == other.altCurrency &&
           g7Member == other.g7Member &&
           g20Member == other.g20Member &&
@@ -389,6 +400,7 @@ class Country {
       eeaMember.hashCode ^
       euMember.hashCode ^
       esmMember.hashCode ^
+      euvatMember.hashCode ^
       altCurrency.hashCode ^
       g7Member.hashCode ^
       g20Member.hashCode ^

@@ -70,6 +70,7 @@ const countrySubdivisionNGAAB = CountrySubdivision(
     'no': 'Abia'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGAAD = CountrySubdivision(
   alpha2: 'NG',
@@ -142,6 +143,7 @@ const countrySubdivisionNGAAD = CountrySubdivision(
     'he': 'אדמאווה'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGAAK = CountrySubdivision(
   alpha2: 'NG',
@@ -214,6 +216,7 @@ const countrySubdivisionNGAAK = CountrySubdivision(
     'he': 'אקווה איבום סטייט'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGAAN = CountrySubdivision(
   alpha2: 'NG',
@@ -291,6 +294,7 @@ const countrySubdivisionNGAAN = CountrySubdivision(
     'hy': 'Անամբրա'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGABA = CountrySubdivision(
   alpha2: 'NG',
@@ -365,6 +369,7 @@ const countrySubdivisionNGABA = CountrySubdivision(
     'hy': 'Բաուչի նահանգ'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGABE = CountrySubdivision(
   alpha2: 'NG',
@@ -437,6 +442,7 @@ const countrySubdivisionNGABE = CountrySubdivision(
     'he': 'בנו'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGABO = CountrySubdivision(
   alpha2: 'NG',
@@ -515,6 +521,7 @@ const countrySubdivisionNGABO = CountrySubdivision(
     'ne': 'बोर्नो राज्य'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGABY = CountrySubdivision(
   alpha2: 'NG',
@@ -587,6 +594,7 @@ const countrySubdivisionNGABY = CountrySubdivision(
     'he': 'ביילסה'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGACR = CountrySubdivision(
   alpha2: 'NG',
@@ -658,6 +666,7 @@ const countrySubdivisionNGACR = CountrySubdivision(
     'az': 'Kross River ştatı'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGADE = CountrySubdivision(
   alpha2: 'NG',
@@ -732,6 +741,7 @@ const countrySubdivisionNGADE = CountrySubdivision(
     'az': 'Delta ştatı'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGAEB = CountrySubdivision(
   alpha2: 'NG',
@@ -804,6 +814,7 @@ const countrySubdivisionNGAEB = CountrySubdivision(
     'yo_BJ': 'Ebonyi State'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGAED = CountrySubdivision(
   alpha2: 'NG',
@@ -883,6 +894,7 @@ const countrySubdivisionNGAED = CountrySubdivision(
     'mk': 'Едо (сојузна држава)'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGAEK = CountrySubdivision(
   alpha2: 'NG',
@@ -955,6 +967,7 @@ const countrySubdivisionNGAEK = CountrySubdivision(
     'he': 'אקיטי'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGAEN = CountrySubdivision(
   alpha2: 'NG',
@@ -1029,6 +1042,7 @@ const countrySubdivisionNGAEN = CountrySubdivision(
     'hy': 'Էնուգու'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGAFC = CountrySubdivision(
   alpha2: 'NG',
@@ -1098,6 +1112,7 @@ const countrySubdivisionNGAFC = CountrySubdivision(
     'ig': 'Federal Capital Territory (Nigeria)'
   },
   type: 'capital_territory',
+  comments: null,
 );
 const countrySubdivisionNGAGO = CountrySubdivision(
   alpha2: 'NG',
@@ -1170,6 +1185,7 @@ const countrySubdivisionNGAGO = CountrySubdivision(
     'az': 'Qombe ştatı'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGAIM = CountrySubdivision(
   alpha2: 'NG',
@@ -1244,6 +1260,7 @@ const countrySubdivisionNGAIM = CountrySubdivision(
     'hu': 'Imo állam'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGAJI = CountrySubdivision(
   alpha2: 'NG',
@@ -1316,6 +1333,7 @@ const countrySubdivisionNGAJI = CountrySubdivision(
     'he': 'ג׳יגבה'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGAKD = CountrySubdivision(
   alpha2: 'NG',
@@ -1388,6 +1406,7 @@ const countrySubdivisionNGAKD = CountrySubdivision(
     'hy': 'Կադունա նահանգ'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGAKE = CountrySubdivision(
   alpha2: 'NG',
@@ -1459,6 +1478,7 @@ const countrySubdivisionNGAKE = CountrySubdivision(
     'az': 'Kebbi ştatı'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGAKN = CountrySubdivision(
   alpha2: 'NG',
@@ -1532,6 +1552,7 @@ const countrySubdivisionNGAKN = CountrySubdivision(
     'be': 'штат Кано'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGAKO = CountrySubdivision(
   alpha2: 'NG',
@@ -1604,6 +1625,7 @@ const countrySubdivisionNGAKO = CountrySubdivision(
     'he': 'מדינת קוגי'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGAKT = CountrySubdivision(
   alpha2: 'NG',
@@ -1676,6 +1698,7 @@ const countrySubdivisionNGAKT = CountrySubdivision(
     'az': 'Katsina ştatı'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGAKW = CountrySubdivision(
   alpha2: 'NG',
@@ -1750,6 +1773,7 @@ const countrySubdivisionNGAKW = CountrySubdivision(
     'sk': 'Kwara'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGALA = CountrySubdivision(
   alpha2: 'NG',
@@ -1817,6 +1841,7 @@ const countrySubdivisionNGALA = CountrySubdivision(
     'mk': 'Лагос (сојузна држава)'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGANA = CountrySubdivision(
   alpha2: 'NG',
@@ -1890,6 +1915,7 @@ const countrySubdivisionNGANA = CountrySubdivision(
     'hy': 'Նասարավա նահանգ'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGANI = CountrySubdivision(
   alpha2: 'NG',
@@ -1962,6 +1988,7 @@ const countrySubdivisionNGANI = CountrySubdivision(
     'hy': 'Նիգեր նահանգ'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGAOG = CountrySubdivision(
   alpha2: 'NG',
@@ -2035,6 +2062,7 @@ const countrySubdivisionNGAOG = CountrySubdivision(
     'az': 'Oqun ştatı'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGAON = CountrySubdivision(
   alpha2: 'NG',
@@ -2108,6 +2136,7 @@ const countrySubdivisionNGAON = CountrySubdivision(
     'mk': 'Ондо (сојузна држава)'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGAOS = CountrySubdivision(
   alpha2: 'NG',
@@ -2180,6 +2209,7 @@ const countrySubdivisionNGAOS = CountrySubdivision(
     'yo_BJ': 'Osun State'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGAOY = CountrySubdivision(
   alpha2: 'NG',
@@ -2242,6 +2272,7 @@ const countrySubdivisionNGAOY = CountrySubdivision(
     'yo_BJ': 'Oyo State'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGAPL = CountrySubdivision(
   alpha2: 'NG',
@@ -2314,6 +2345,7 @@ const countrySubdivisionNGAPL = CountrySubdivision(
     'az': 'Plato ştatı'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGARI = CountrySubdivision(
   alpha2: 'NG',
@@ -2388,6 +2420,7 @@ const countrySubdivisionNGARI = CountrySubdivision(
     'az': 'Rivers ştatı'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGASO = CountrySubdivision(
   alpha2: 'NG',
@@ -2460,6 +2493,7 @@ const countrySubdivisionNGASO = CountrySubdivision(
     'az': 'Sokoto ştatı'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGATA = CountrySubdivision(
   alpha2: 'NG',
@@ -2534,6 +2568,7 @@ const countrySubdivisionNGATA = CountrySubdivision(
     'hy': 'Տարաբա նահանգ'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGAYO = CountrySubdivision(
   alpha2: 'NG',
@@ -2607,6 +2642,7 @@ const countrySubdivisionNGAYO = CountrySubdivision(
     'ne': 'योबे राज्य'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionNGAZA = CountrySubdivision(
   alpha2: 'NG',
@@ -2679,4 +2715,5 @@ const countrySubdivisionNGAZA = CountrySubdivision(
     'he': 'זמפרה'
   },
   type: 'state',
+  comments: null,
 );

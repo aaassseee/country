@@ -9,6 +9,7 @@ const countrySubdivisionNLDAW = CountrySubdivision(
   geo: null,
   translations: {'en': 'Aruba', 'ccp': '𑄃𑄢𑄪𑄝', 'ja': 'アルバ'},
   type: 'country',
+  comments: null,
 );
 const countrySubdivisionNLDBQ1 = CountrySubdivision(
   alpha2: 'NL',
@@ -87,6 +88,7 @@ const countrySubdivisionNLDBQ1 = CountrySubdivision(
     'uz': 'Bonayre'
   },
   type: 'special_municipality',
+  comments: null,
 );
 const countrySubdivisionNLDBQ2 = CountrySubdivision(
   alpha2: 'NL',
@@ -156,6 +158,7 @@ const countrySubdivisionNLDBQ2 = CountrySubdivision(
     'hi': 'साबा'
   },
   type: 'special_municipality',
+  comments: null,
 );
 const countrySubdivisionNLDBQ3 = CountrySubdivision(
   alpha2: 'NL',
@@ -230,6 +233,7 @@ const countrySubdivisionNLDBQ3 = CountrySubdivision(
     'sl': 'Sveti Evstahij (otok)'
   },
   type: 'special_municipality',
+  comments: null,
 );
 const countrySubdivisionNLDCW = CountrySubdivision(
   alpha2: 'NL',
@@ -240,6 +244,7 @@ const countrySubdivisionNLDCW = CountrySubdivision(
   geo: null,
   translations: {'en': 'Curaçao', 'ccp': '𑄇𑄨𑄅𑄪𑄢𑄇𑄃𑄮', 'ja': 'キュラソー島'},
   type: 'country',
+  comments: null,
 );
 const countrySubdivisionNLDDR = CountrySubdivision(
   alpha2: 'NL',
@@ -325,6 +330,7 @@ const countrySubdivisionNLDDR = CountrySubdivision(
     'sl': 'Drenthe'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionNLDFL = CountrySubdivision(
   alpha2: 'NL',
@@ -408,6 +414,7 @@ const countrySubdivisionNLDFL = CountrySubdivision(
     'no': 'Flevoland'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionNLDFR = CountrySubdivision(
   alpha2: 'NL',
@@ -493,6 +500,7 @@ const countrySubdivisionNLDFR = CountrySubdivision(
     'sl': 'Frizija'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionNLDGE = CountrySubdivision(
   alpha2: 'NL',
@@ -580,6 +588,7 @@ const countrySubdivisionNLDGE = CountrySubdivision(
     'sl': 'Gelderland'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionNLDGR = CountrySubdivision(
   alpha2: 'NL',
@@ -664,6 +673,7 @@ const countrySubdivisionNLDGR = CountrySubdivision(
     'no': 'Groningen'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionNLDLI = CountrySubdivision(
   alpha2: 'NL',
@@ -749,6 +759,7 @@ const countrySubdivisionNLDLI = CountrySubdivision(
     'sl': 'Limburg (Nizozemska)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionNLDNB = CountrySubdivision(
   alpha2: 'NL',
@@ -835,6 +846,7 @@ const countrySubdivisionNLDNB = CountrySubdivision(
     'ps': 'شمالي برابانټ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionNLDNH = CountrySubdivision(
   alpha2: 'NL',
@@ -922,6 +934,7 @@ const countrySubdivisionNLDNH = CountrySubdivision(
     'ps': 'شمالي هالنډ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionNLDOV = CountrySubdivision(
   alpha2: 'NL',
@@ -1008,6 +1021,7 @@ const countrySubdivisionNLDOV = CountrySubdivision(
     'sl': 'Overijssel'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionNLDSX = CountrySubdivision(
   alpha2: 'NL',
@@ -1022,6 +1036,7 @@ const countrySubdivisionNLDSX = CountrySubdivision(
     'ja': 'シント・マールテン'
   },
   type: 'country',
+  comments: null,
 );
 const countrySubdivisionNLDUT = CountrySubdivision(
   alpha2: 'NL',
@@ -1107,6 +1122,7 @@ const countrySubdivisionNLDUT = CountrySubdivision(
     'hy': 'Ուտրեխտ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionNLDZE = CountrySubdivision(
   alpha2: 'NL',
@@ -1191,6 +1207,7 @@ const countrySubdivisionNLDZE = CountrySubdivision(
     'sl': 'Zeeland'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionNLDZH = CountrySubdivision(
   alpha2: 'NL',
@@ -1278,4 +1295,5 @@ const countrySubdivisionNLDZH = CountrySubdivision(
     'ps': 'سویلي هالنډ'
   },
   type: 'province',
+  comments: null,
 );

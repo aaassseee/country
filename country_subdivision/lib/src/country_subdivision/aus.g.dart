@@ -87,6 +87,7 @@ const countrySubdivisionAUSACT = CountrySubdivision(
     'sq': 'Territori i Kryeqytetit Australian'
   },
   type: 'territory',
+  comments: null,
 );
 const countrySubdivisionAUSNSW = CountrySubdivision(
   alpha2: 'AU',
@@ -183,6 +184,7 @@ const countrySubdivisionAUSNSW = CountrySubdivision(
     'sd': 'نيو سائوٿ ويلز'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionAUSNT = CountrySubdivision(
   alpha2: 'AU',
@@ -273,6 +275,7 @@ const countrySubdivisionAUSNT = CountrySubdivision(
     'sd': 'نادرن خطو'
   },
   type: 'territory',
+  comments: null,
 );
 const countrySubdivisionAUSQLD = CountrySubdivision(
   alpha2: 'AU',
@@ -372,6 +375,7 @@ const countrySubdivisionAUSQLD = CountrySubdivision(
     'sd': 'ڪوئينزلينڊ'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionAUSSA = CountrySubdivision(
   alpha2: 'AU',
@@ -467,6 +471,7 @@ const countrySubdivisionAUSSA = CountrySubdivision(
     'uz': 'Janubiy avstraliya'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionAUSTAS = CountrySubdivision(
   alpha2: 'AU',
@@ -565,6 +570,7 @@ const countrySubdivisionAUSTAS = CountrySubdivision(
     'sd': 'تسمانيا'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionAUSVIC = CountrySubdivision(
   alpha2: 'AU',
@@ -659,6 +665,7 @@ const countrySubdivisionAUSVIC = CountrySubdivision(
     'uz': 'Viktoriya (shtat)'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionAUSWA = CountrySubdivision(
   alpha2: 'AU',
@@ -753,4 +760,5 @@ const countrySubdivisionAUSWA = CountrySubdivision(
     'uz': 'Gʻarbiy avstraliya'
   },
   type: 'state',
+  comments: null,
 );

@@ -64,6 +64,7 @@ const countrySubdivisionMNE01 = CountrySubdivision(
     'hr': 'Općina Andrijevica'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMNE02 = CountrySubdivision(
   alpha2: 'ME',
@@ -129,6 +130,7 @@ const countrySubdivisionMNE02 = CountrySubdivision(
     'fa': 'شهرداری بار'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMNE03 = CountrySubdivision(
   alpha2: 'ME',
@@ -193,6 +195,7 @@ const countrySubdivisionMNE03 = CountrySubdivision(
     'fa': 'شهرداری برانه'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMNE04 = CountrySubdivision(
   alpha2: 'ME',
@@ -256,6 +259,7 @@ const countrySubdivisionMNE04 = CountrySubdivision(
     'fa': 'شهرداری بیجلو پولجه'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMNE05 = CountrySubdivision(
   alpha2: 'ME',
@@ -320,6 +324,7 @@ const countrySubdivisionMNE05 = CountrySubdivision(
     'fa': 'شهرداری بودوا'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMNE06 = CountrySubdivision(
   alpha2: 'ME',
@@ -382,6 +387,7 @@ const countrySubdivisionMNE06 = CountrySubdivision(
     'fa': 'پایتخت سلطنتی قدیمی ستینجی'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMNE07 = CountrySubdivision(
   alpha2: 'ME',
@@ -443,6 +449,7 @@ const countrySubdivisionMNE07 = CountrySubdivision(
     'fa': 'شهرداری دانیلوگراد'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMNE08 = CountrySubdivision(
   alpha2: 'ME',
@@ -520,6 +527,7 @@ const countrySubdivisionMNE08 = CountrySubdivision(
     'ps': 'هرتسګ نووي'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMNE09 = CountrySubdivision(
   alpha2: 'ME',
@@ -583,6 +591,7 @@ const countrySubdivisionMNE09 = CountrySubdivision(
     'fa': 'شهرداری کولاژین'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMNE10 = CountrySubdivision(
   alpha2: 'ME',
@@ -629,6 +638,7 @@ const countrySubdivisionMNE10 = CountrySubdivision(
     'it': 'Comune di Cattaro'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMNE11 = CountrySubdivision(
   alpha2: 'ME',
@@ -692,6 +702,7 @@ const countrySubdivisionMNE11 = CountrySubdivision(
     'fa': 'شهرداری موجوکوچ'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMNE12 = CountrySubdivision(
   alpha2: 'ME',
@@ -755,6 +766,7 @@ const countrySubdivisionMNE12 = CountrySubdivision(
     'hy': 'Նիկշիչ'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMNE13 = CountrySubdivision(
   alpha2: 'ME',
@@ -820,6 +832,7 @@ const countrySubdivisionMNE13 = CountrySubdivision(
     'sq': 'Komuna e Plavës'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMNE14 = CountrySubdivision(
   alpha2: 'ME',
@@ -884,6 +897,7 @@ const countrySubdivisionMNE14 = CountrySubdivision(
     'fa': 'شهرداری پلیفلیا'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMNE15 = CountrySubdivision(
   alpha2: 'ME',
@@ -946,6 +960,7 @@ const countrySubdivisionMNE15 = CountrySubdivision(
     'fa': 'شهرداری پلوزین'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMNE16 = CountrySubdivision(
   alpha2: 'ME',
@@ -987,6 +1002,7 @@ const countrySubdivisionMNE16 = CountrySubdivision(
     'id': 'Munisipalitas Podgorica'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMNE17 = CountrySubdivision(
   alpha2: 'ME',
@@ -1031,6 +1047,7 @@ const countrySubdivisionMNE17 = CountrySubdivision(
     'ru': 'Рожае'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMNE18 = CountrySubdivision(
   alpha2: 'ME',
@@ -1094,6 +1111,7 @@ const countrySubdivisionMNE18 = CountrySubdivision(
     'fa': 'شهرداری شاونیک'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMNE19 = CountrySubdivision(
   alpha2: 'ME',
@@ -1136,6 +1154,7 @@ const countrySubdivisionMNE19 = CountrySubdivision(
     'uk': 'Муніципалітет Тиват'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMNE20 = CountrySubdivision(
   alpha2: 'ME',
@@ -1199,6 +1218,7 @@ const countrySubdivisionMNE20 = CountrySubdivision(
     'fa': 'شهرداری اولکینج'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMNE21 = CountrySubdivision(
   alpha2: 'ME',
@@ -1262,6 +1282,7 @@ const countrySubdivisionMNE21 = CountrySubdivision(
     'fa': 'شهرداری ژابلیاک'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMNE22 = CountrySubdivision(
   alpha2: 'ME',
@@ -1289,6 +1310,7 @@ const countrySubdivisionMNE22 = CountrySubdivision(
     'ru': 'Гусине'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMNE23 = CountrySubdivision(
   alpha2: 'ME',
@@ -1318,6 +1340,7 @@ const countrySubdivisionMNE23 = CountrySubdivision(
     'sq': 'Komuna e Petnjicës'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionMNE24 = CountrySubdivision(
   alpha2: 'ME',
@@ -1334,4 +1357,5 @@ const countrySubdivisionMNE24 = CountrySubdivision(
           latitude: 41.8297, longitude: 18.4337921)),
   translations: {'en': 'Tuzi', 'ja': 'トゥジ'},
   type: 'municipality',
+  comments: null,
 );

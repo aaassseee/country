@@ -60,6 +60,7 @@ const countrySubdivisionCAFAC = CountrySubdivision(
     'no': 'Ouham'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionCAFBB = CountrySubdivision(
   alpha2: 'CF',
@@ -123,6 +124,7 @@ const countrySubdivisionCAFBB = CountrySubdivision(
     'hy': 'Բամինգի Բանգորան'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionCAFBGF = CountrySubdivision(
   alpha2: 'CF',
@@ -223,6 +225,7 @@ const countrySubdivisionCAFBGF = CountrySubdivision(
     'ps': 'بانګویی'
   },
   type: 'commune',
+  comments: null,
 );
 const countrySubdivisionCAFBK = CountrySubdivision(
   alpha2: 'CF',
@@ -285,6 +288,7 @@ const countrySubdivisionCAFBK = CountrySubdivision(
     'hy': 'Ստորին Կոտտո'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionCAFHK = CountrySubdivision(
   alpha2: 'CF',
@@ -346,6 +350,7 @@ const countrySubdivisionCAFHK = CountrySubdivision(
     'no': 'Haute-Kotto'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionCAFHM = CountrySubdivision(
   alpha2: 'CF',
@@ -407,6 +412,7 @@ const countrySubdivisionCAFHM = CountrySubdivision(
     'fa': 'هاوت امبومو'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionCAFHS = CountrySubdivision(
   alpha2: 'CF',
@@ -468,6 +474,7 @@ const countrySubdivisionCAFHS = CountrySubdivision(
     'no': 'Mambéré-Kadéï'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionCAFKB = CountrySubdivision(
   alpha2: 'CF',
@@ -528,6 +535,7 @@ const countrySubdivisionCAFKB = CountrySubdivision(
     'fa': 'نانا گریبیزی'
   },
   type: 'economic_prefecture',
+  comments: null,
 );
 const countrySubdivisionCAFKG = CountrySubdivision(
   alpha2: 'CF',
@@ -589,6 +597,7 @@ const countrySubdivisionCAFKG = CountrySubdivision(
     'fa': 'کمو'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionCAFLB = CountrySubdivision(
   alpha2: 'CF',
@@ -650,6 +659,7 @@ const countrySubdivisionCAFLB = CountrySubdivision(
     'no': 'Lobaye'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionCAFMB = CountrySubdivision(
   alpha2: 'CF',
@@ -711,6 +721,7 @@ const countrySubdivisionCAFMB = CountrySubdivision(
     'fa': 'امبومو'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionCAFMP = CountrySubdivision(
   alpha2: 'CF',
@@ -771,6 +782,7 @@ const countrySubdivisionCAFMP = CountrySubdivision(
     'no': 'Ombella-M’Poko'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionCAFNM = CountrySubdivision(
   alpha2: 'CF',
@@ -832,6 +844,7 @@ const countrySubdivisionCAFNM = CountrySubdivision(
     'no': 'Nana-Mambéré'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionCAFOP = CountrySubdivision(
   alpha2: 'CF',
@@ -892,6 +905,7 @@ const countrySubdivisionCAFOP = CountrySubdivision(
     'fa': 'اوهام-پنده'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionCAFSE = CountrySubdivision(
   alpha2: 'CF',
@@ -953,6 +967,7 @@ const countrySubdivisionCAFSE = CountrySubdivision(
     'fa': 'سنگا-مبائر'
   },
   type: 'economic_prefecture',
+  comments: null,
 );
 const countrySubdivisionCAFUK = CountrySubdivision(
   alpha2: 'CF',
@@ -1015,6 +1030,7 @@ const countrySubdivisionCAFUK = CountrySubdivision(
     'he': 'מחוז אואקה'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionCAFVK = CountrySubdivision(
   alpha2: 'CF',
@@ -1077,4 +1093,5 @@ const countrySubdivisionCAFVK = CountrySubdivision(
     'he': 'מחוז ווקגה'
   },
   type: 'prefecture',
+  comments: null,
 );

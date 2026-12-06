@@ -68,6 +68,7 @@ const countrySubdivisionCHLAI = CountrySubdivision(
     'no': 'Aisén'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCHLAN = CountrySubdivision(
   alpha2: 'CL',
@@ -141,6 +142,7 @@ const countrySubdivisionCHLAN = CountrySubdivision(
     'yue_Hans': '安托法加斯塔大区'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCHLAP = CountrySubdivision(
   alpha2: 'CL',
@@ -199,6 +201,7 @@ const countrySubdivisionCHLAP = CountrySubdivision(
     'yue_Hans': '阿列卡同帕利拿哥达大区'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCHLAR = CountrySubdivision(
   alpha2: 'CL',
@@ -271,6 +274,7 @@ const countrySubdivisionCHLAR = CountrySubdivision(
     'yue_Hans': '阿劳卡尼亚大区'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCHLAT = CountrySubdivision(
   alpha2: 'CL',
@@ -340,6 +344,7 @@ const countrySubdivisionCHLAT = CountrySubdivision(
     'yue_Hans': '阿塔卡马大区'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCHLBI = CountrySubdivision(
   alpha2: 'CL',
@@ -418,6 +423,7 @@ const countrySubdivisionCHLBI = CountrySubdivision(
     'yue_Hans': '比奥比奥大区'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCHLCO = CountrySubdivision(
   alpha2: 'CL',
@@ -488,6 +494,7 @@ const countrySubdivisionCHLCO = CountrySubdivision(
     'yue_Hans': '科金博大区'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCHLLI = CountrySubdivision(
   alpha2: 'CL',
@@ -557,6 +564,7 @@ const countrySubdivisionCHLLI = CountrySubdivision(
     'yue_Hans': '奥伊金斯将军解放者大区'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCHLLL = CountrySubdivision(
   alpha2: 'CL',
@@ -629,6 +637,7 @@ const countrySubdivisionCHLLL = CountrySubdivision(
     'yue_Hans': '湖大区'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCHLLR = CountrySubdivision(
   alpha2: 'CL',
@@ -701,6 +710,7 @@ const countrySubdivisionCHLLR = CountrySubdivision(
     'yue_Hans': '河大区'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCHLMA = CountrySubdivision(
   alpha2: 'CL',
@@ -772,6 +782,7 @@ const countrySubdivisionCHLMA = CountrySubdivision(
     'yue_Hans': '麦哲伦同智利南极大区'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCHLML = CountrySubdivision(
   alpha2: 'CL',
@@ -843,6 +854,7 @@ const countrySubdivisionCHLML = CountrySubdivision(
     'yue_Hans': '马乌莱大区'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCHLNB = CountrySubdivision(
   alpha2: 'CL',
@@ -891,6 +903,7 @@ const countrySubdivisionCHLNB = CountrySubdivision(
     'yue_Hans': '纽夫莱大区'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCHLRM = CountrySubdivision(
   alpha2: 'CL',
@@ -961,6 +974,7 @@ const countrySubdivisionCHLRM = CountrySubdivision(
     'yue_Hans': '圣地亚哥都会大区'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCHLTA = CountrySubdivision(
   alpha2: 'CL',
@@ -1035,6 +1049,7 @@ const countrySubdivisionCHLTA = CountrySubdivision(
     'yue_Hans': '塔拉帕卡大区'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionCHLVS = CountrySubdivision(
   alpha2: 'CL',
@@ -1103,4 +1118,5 @@ const countrySubdivisionCHLVS = CountrySubdivision(
     'no': 'Valparaíso'
   },
   type: 'region',
+  comments: null,
 );

@@ -59,6 +59,7 @@ const countrySubdivisionCOG11 = CountrySubdivision(
     'fa': 'بخش بوئنزا'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOG12 = CountrySubdivision(
   alpha2: 'CG',
@@ -119,6 +120,7 @@ const countrySubdivisionCOG12 = CountrySubdivision(
     'fa': 'بخش پول'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOG13 = CountrySubdivision(
   alpha2: 'CG',
@@ -179,6 +181,7 @@ const countrySubdivisionCOG13 = CountrySubdivision(
     'fa': 'ناحیه سنگا (جمهوری کنگو)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOG14 = CountrySubdivision(
   alpha2: 'CG',
@@ -240,6 +243,7 @@ const countrySubdivisionCOG14 = CountrySubdivision(
     'fa': 'ناحیه پلاتیوکس (جمهوری کنگو)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOG15 = CountrySubdivision(
   alpha2: 'CG',
@@ -300,6 +304,7 @@ const countrySubdivisionCOG15 = CountrySubdivision(
     'fa': 'بخش کووت اوست'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOG16 = CountrySubdivision(
   alpha2: 'CG',
@@ -316,6 +321,7 @@ const countrySubdivisionCOG16 = CountrySubdivision(
     'ccp': '𑄛𑄧𑄠𑄬𑄚𑄳𑄑𑄴-𑄚𑄧𑄠𑄨𑄢𑄴'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOG2 = CountrySubdivision(
   alpha2: 'CG',
@@ -378,6 +384,7 @@ const countrySubdivisionCOG2 = CountrySubdivision(
     'zu': 'Lékoumou Department'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOG5 = CountrySubdivision(
   alpha2: 'CG',
@@ -437,6 +444,7 @@ const countrySubdivisionCOG5 = CountrySubdivision(
     'fa': 'بخش کویلو'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOG7 = CountrySubdivision(
   alpha2: 'CG',
@@ -497,6 +505,7 @@ const countrySubdivisionCOG7 = CountrySubdivision(
     'ca': 'Likouala'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOG8 = CountrySubdivision(
   alpha2: 'CG',
@@ -560,6 +569,7 @@ const countrySubdivisionCOG8 = CountrySubdivision(
     'fa': 'بخش کووت'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOG9 = CountrySubdivision(
   alpha2: 'CG',
@@ -622,6 +632,7 @@ const countrySubdivisionCOG9 = CountrySubdivision(
     'sw': 'Mkoa wa Niari'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionCOGBZV = CountrySubdivision(
   alpha2: 'CG',
@@ -721,4 +732,5 @@ const countrySubdivisionCOGBZV = CountrySubdivision(
     'ps': 'برازاویل'
   },
   type: 'department',
+  comments: null,
 );

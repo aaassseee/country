@@ -64,6 +64,7 @@ const countrySubdivisionPAN1 = CountrySubdivision(
     'gl': 'Provincia de Bocas del Toro'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPAN10 = CountrySubdivision(
   alpha2: 'PA',
@@ -101,6 +102,7 @@ const countrySubdivisionPAN10 = CountrySubdivision(
     'th': 'จังหวัดปานามาโอเอสเต'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPAN2 = CountrySubdivision(
   alpha2: 'PA',
@@ -166,6 +168,7 @@ const countrySubdivisionPAN2 = CountrySubdivision(
     'gl': 'Provincia de Coclé'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPAN3 = CountrySubdivision(
   alpha2: 'PA',
@@ -233,6 +236,7 @@ const countrySubdivisionPAN3 = CountrySubdivision(
     'gl': 'Provincia de Colón'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPAN4 = CountrySubdivision(
   alpha2: 'PA',
@@ -298,6 +302,7 @@ const countrySubdivisionPAN4 = CountrySubdivision(
     'hy': 'Չիրիկի'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPAN5 = CountrySubdivision(
   alpha2: 'PA',
@@ -364,6 +369,7 @@ const countrySubdivisionPAN5 = CountrySubdivision(
     'gl': 'Provincia de Darién'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPAN6 = CountrySubdivision(
   alpha2: 'PA',
@@ -427,6 +433,7 @@ const countrySubdivisionPAN6 = CountrySubdivision(
     'cy': 'Talaith Herrera'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPAN7 = CountrySubdivision(
   alpha2: 'PA',
@@ -490,6 +497,7 @@ const countrySubdivisionPAN7 = CountrySubdivision(
     'cy': 'Talaith Los Santos'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPAN8 = CountrySubdivision(
   alpha2: 'PA',
@@ -544,6 +552,7 @@ const countrySubdivisionPAN8 = CountrySubdivision(
     'cy': 'Talaith Panamá'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPAN9 = CountrySubdivision(
   alpha2: 'PA',
@@ -607,6 +616,7 @@ const countrySubdivisionPAN9 = CountrySubdivision(
     'gl': 'Provincia de Veraguas'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPANEM = CountrySubdivision(
   alpha2: 'PA',
@@ -663,6 +673,7 @@ const countrySubdivisionPANEM = CountrySubdivision(
     'no': 'Embera Wounaan Comarca'
   },
   type: 'indigenous_region',
+  comments: null,
 );
 const countrySubdivisionPANKY = CountrySubdivision(
   alpha2: 'PA',
@@ -727,6 +738,7 @@ const countrySubdivisionPANKY = CountrySubdivision(
     'gl': 'Comarca Guna Yala'
   },
   type: 'indigenous_region',
+  comments: null,
 );
 const countrySubdivisionPANNB = CountrySubdivision(
   alpha2: 'PA',
@@ -783,4 +795,5 @@ const countrySubdivisionPANNB = CountrySubdivision(
     'no': 'Ngobe-Bugle Comarca'
   },
   type: 'indigenous_region',
+  comments: null,
 );

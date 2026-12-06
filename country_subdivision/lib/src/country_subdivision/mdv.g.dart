@@ -53,6 +53,7 @@ const countrySubdivisionMDV00 = CountrySubdivision(
     'fa': 'آبسنگ حلقوی الیف'
   },
   type: 'administrative_atoll',
+  comments: null,
 );
 const countrySubdivisionMDV01 = CountrySubdivision(
   alpha2: 'MV',
@@ -94,6 +95,7 @@ const countrySubdivisionMDV01 = CountrySubdivision(
     'mk': 'Аду'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionMDV02 = CountrySubdivision(
   alpha2: 'MV',
@@ -154,6 +156,7 @@ const countrySubdivisionMDV02 = CountrySubdivision(
     'he': 'אטול אליף אליף'
   },
   type: 'administrative_atoll',
+  comments: null,
 );
 const countrySubdivisionMDV03 = CountrySubdivision(
   alpha2: 'MV',
@@ -215,6 +218,7 @@ const countrySubdivisionMDV03 = CountrySubdivision(
     'fa': 'آبسنگ حلقوی لهاویانی'
   },
   type: 'administrative_atoll',
+  comments: null,
 );
 const countrySubdivisionMDV04 = CountrySubdivision(
   alpha2: 'MV',
@@ -280,6 +284,7 @@ const countrySubdivisionMDV04 = CountrySubdivision(
     'no': 'Vaavu Atoll'
   },
   type: 'administrative_atoll',
+  comments: null,
 );
 const countrySubdivisionMDV05 = CountrySubdivision(
   alpha2: 'MV',
@@ -345,6 +350,7 @@ const countrySubdivisionMDV05 = CountrySubdivision(
     'ca': 'Atol Laamu'
   },
   type: 'administrative_atoll',
+  comments: null,
 );
 const countrySubdivisionMDV07 = CountrySubdivision(
   alpha2: 'MV',
@@ -411,6 +417,7 @@ const countrySubdivisionMDV07 = CountrySubdivision(
     'no': 'Haa Alif Atoll'
   },
   type: 'administrative_atoll',
+  comments: null,
 );
 const countrySubdivisionMDV08 = CountrySubdivision(
   alpha2: 'MV',
@@ -447,6 +454,7 @@ const countrySubdivisionMDV08 = CountrySubdivision(
     'th': 'กอลูมาดูลู'
   },
   type: 'administrative_atoll',
+  comments: null,
 );
 const countrySubdivisionMDV12 = CountrySubdivision(
   alpha2: 'MV',
@@ -512,6 +520,7 @@ const countrySubdivisionMDV12 = CountrySubdivision(
     'no': 'Meemu Atoll'
   },
   type: 'administrative_atoll',
+  comments: null,
 );
 const countrySubdivisionMDV13 = CountrySubdivision(
   alpha2: 'MV',
@@ -578,6 +587,7 @@ const countrySubdivisionMDV13 = CountrySubdivision(
     'no': 'Raa Atoll'
   },
   type: 'administrative_atoll',
+  comments: null,
 );
 const countrySubdivisionMDV14 = CountrySubdivision(
   alpha2: 'MV',
@@ -644,6 +654,7 @@ const countrySubdivisionMDV14 = CountrySubdivision(
     'fa': 'فافو اتول'
   },
   type: 'administrative_atoll',
+  comments: null,
 );
 const countrySubdivisionMDV17 = CountrySubdivision(
   alpha2: 'MV',
@@ -708,6 +719,7 @@ const countrySubdivisionMDV17 = CountrySubdivision(
     'fa': 'آبسنگ حلقوی دهالو'
   },
   type: 'administrative_atoll',
+  comments: null,
 );
 const countrySubdivisionMDV20 = CountrySubdivision(
   alpha2: 'MV',
@@ -776,6 +788,7 @@ const countrySubdivisionMDV20 = CountrySubdivision(
     'fa': 'آبسنگ حلقوی با'
   },
   type: 'administrative_atoll',
+  comments: null,
 );
 const countrySubdivisionMDV23 = CountrySubdivision(
   alpha2: 'MV',
@@ -843,6 +856,7 @@ const countrySubdivisionMDV23 = CountrySubdivision(
     'fa': 'آبسنگ حلقوی هائو'
   },
   type: 'administrative_atoll',
+  comments: null,
 );
 const countrySubdivisionMDV24 = CountrySubdivision(
   alpha2: 'MV',
@@ -908,6 +922,7 @@ const countrySubdivisionMDV24 = CountrySubdivision(
     'no': 'Shaviyani Atoll'
   },
   type: 'administrative_atoll',
+  comments: null,
 );
 const countrySubdivisionMDV25 = CountrySubdivision(
   alpha2: 'MV',
@@ -975,6 +990,7 @@ const countrySubdivisionMDV25 = CountrySubdivision(
     'no': 'Noonu Atoll'
   },
   type: 'administrative_atoll',
+  comments: null,
 );
 const countrySubdivisionMDV26 = CountrySubdivision(
   alpha2: 'MV',
@@ -1037,6 +1053,7 @@ const countrySubdivisionMDV26 = CountrySubdivision(
     'fa': 'آبسنگ حلقوی کافو'
   },
   type: 'administrative_atoll',
+  comments: null,
 );
 const countrySubdivisionMDV27 = CountrySubdivision(
   alpha2: 'MV',
@@ -1103,6 +1120,7 @@ const countrySubdivisionMDV27 = CountrySubdivision(
     'fa': 'آبسنگ حلقوی گافو الیف'
   },
   type: 'administrative_atoll',
+  comments: null,
 );
 const countrySubdivisionMDV28 = CountrySubdivision(
   alpha2: 'MV',
@@ -1168,6 +1186,7 @@ const countrySubdivisionMDV28 = CountrySubdivision(
     'fa': 'آبسنگ حلقوی غافو'
   },
   type: 'administrative_atoll',
+  comments: null,
 );
 const countrySubdivisionMDV29 = CountrySubdivision(
   alpha2: 'MV',
@@ -1237,6 +1256,7 @@ const countrySubdivisionMDV29 = CountrySubdivision(
     'fa': 'آبسنگ گناویانی'
   },
   type: 'administrative_atoll',
+  comments: null,
 );
 const countrySubdivisionMDVMLE = CountrySubdivision(
   alpha2: 'MV',
@@ -1335,4 +1355,5 @@ const countrySubdivisionMDVMLE = CountrySubdivision(
     'my': 'မာလေမြို့'
   },
   type: 'city',
+  comments: null,
 );

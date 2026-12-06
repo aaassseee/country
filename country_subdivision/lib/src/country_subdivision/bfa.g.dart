@@ -43,6 +43,7 @@ const countrySubdivisionBFA01 = CountrySubdivision(
     'no': 'Boucle du Mouhoun'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionBFA02 = CountrySubdivision(
   alpha2: 'BF',
@@ -88,6 +89,7 @@ const countrySubdivisionBFA02 = CountrySubdivision(
     'fa': 'ناحیه آبشار'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionBFA03 = CountrySubdivision(
   alpha2: 'BF',
@@ -134,6 +136,7 @@ const countrySubdivisionBFA03 = CountrySubdivision(
     'fa': 'ناحیه مرکز (بورکینافاسو)'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionBFA04 = CountrySubdivision(
   alpha2: 'BF',
@@ -178,6 +181,7 @@ const countrySubdivisionBFA04 = CountrySubdivision(
     'fa': 'ناحیه مرکز-است'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionBFA05 = CountrySubdivision(
   alpha2: 'BF',
@@ -224,6 +228,7 @@ const countrySubdivisionBFA05 = CountrySubdivision(
     'fa': 'ناحیه مرکز نورد'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionBFA06 = CountrySubdivision(
   alpha2: 'BF',
@@ -269,6 +274,7 @@ const countrySubdivisionBFA06 = CountrySubdivision(
     'fa': 'ناحیه مرکز اوست'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionBFA07 = CountrySubdivision(
   alpha2: 'BF',
@@ -313,6 +319,7 @@ const countrySubdivisionBFA07 = CountrySubdivision(
     'fa': 'ناحیه مرکز سود'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionBFA08 = CountrySubdivision(
   alpha2: 'BF',
@@ -357,6 +364,7 @@ const countrySubdivisionBFA08 = CountrySubdivision(
     'he': 'מחוז המזרח של בורקינה פאסו'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionBFA09 = CountrySubdivision(
   alpha2: 'BF',
@@ -403,6 +411,7 @@ const countrySubdivisionBFA09 = CountrySubdivision(
     'ar': 'إقليم هوتس-باسنز'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionBFA10 = CountrySubdivision(
   alpha2: 'BF',
@@ -448,6 +457,7 @@ const countrySubdivisionBFA10 = CountrySubdivision(
     'fa': 'ناحیه نورد (بورکینافاسو)'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionBFA11 = CountrySubdivision(
   alpha2: 'BF',
@@ -493,6 +503,7 @@ const countrySubdivisionBFA11 = CountrySubdivision(
     'fa': 'ناحیه پلاتیوکس مرکزی'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionBFA12 = CountrySubdivision(
   alpha2: 'BF',
@@ -537,6 +548,7 @@ const countrySubdivisionBFA12 = CountrySubdivision(
     'fa': 'ناحیه ساحل'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionBFA13 = CountrySubdivision(
   alpha2: 'BF',
@@ -582,6 +594,7 @@ const countrySubdivisionBFA13 = CountrySubdivision(
     'fa': 'ناحیه سود اوست (بورکینافاسو)'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionBFABAL = CountrySubdivision(
   alpha2: 'BF',
@@ -639,6 +652,7 @@ const countrySubdivisionBFABAL = CountrySubdivision(
     'no': 'Balé'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFABAM = CountrySubdivision(
   alpha2: 'BF',
@@ -699,6 +713,7 @@ const countrySubdivisionBFABAM = CountrySubdivision(
     'ca': 'Bam'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFABAN = CountrySubdivision(
   alpha2: 'BF',
@@ -758,6 +773,7 @@ const countrySubdivisionBFABAN = CountrySubdivision(
     'no': 'Banwa'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFABAZ = CountrySubdivision(
   alpha2: 'BF',
@@ -817,6 +833,7 @@ const countrySubdivisionBFABAZ = CountrySubdivision(
     'no': 'Bazèga'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFABGR = CountrySubdivision(
   alpha2: 'BF',
@@ -876,6 +893,7 @@ const countrySubdivisionBFABGR = CountrySubdivision(
     'fa': 'استان بوگوریبا'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFABLG = CountrySubdivision(
   alpha2: 'BF',
@@ -936,6 +954,7 @@ const countrySubdivisionBFABLG = CountrySubdivision(
     'no': 'Boulgou'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFABLK = CountrySubdivision(
   alpha2: 'BF',
@@ -995,6 +1014,7 @@ const countrySubdivisionBFABLK = CountrySubdivision(
     'ceb': 'Province du Boulkiemdé'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFACOM = CountrySubdivision(
   alpha2: 'BF',
@@ -1053,6 +1073,7 @@ const countrySubdivisionBFACOM = CountrySubdivision(
     'gu': 'કોમોઇ પ્રાંત'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFAGAN = CountrySubdivision(
   alpha2: 'BF',
@@ -1112,6 +1133,7 @@ const countrySubdivisionBFAGAN = CountrySubdivision(
     'ca': 'Ganzourgou'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFAGNA = CountrySubdivision(
   alpha2: 'BF',
@@ -1173,6 +1195,7 @@ const countrySubdivisionBFAGNA = CountrySubdivision(
     'fa': 'استان گناگنا'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFAGOU = CountrySubdivision(
   alpha2: 'BF',
@@ -1232,6 +1255,7 @@ const countrySubdivisionBFAGOU = CountrySubdivision(
     'fa': 'استان گورما'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFAHOU = CountrySubdivision(
   alpha2: 'BF',
@@ -1292,6 +1316,7 @@ const countrySubdivisionBFAHOU = CountrySubdivision(
     'fa': 'استان هوت'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFAIOB = CountrySubdivision(
   alpha2: 'BF',
@@ -1350,6 +1375,7 @@ const countrySubdivisionBFAIOB = CountrySubdivision(
     'fa': 'استان ایوبا'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFAKAD = CountrySubdivision(
   alpha2: 'BF',
@@ -1410,6 +1436,7 @@ const countrySubdivisionBFAKAD = CountrySubdivision(
     'no': 'Kadiogo'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFAKEN = CountrySubdivision(
   alpha2: 'BF',
@@ -1469,6 +1496,7 @@ const countrySubdivisionBFAKEN = CountrySubdivision(
     'fa': 'استان کندوگو'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFAKMD = CountrySubdivision(
   alpha2: 'BF',
@@ -1528,6 +1556,7 @@ const countrySubdivisionBFAKMD = CountrySubdivision(
     'fa': 'استان کومنجری'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFAKMP = CountrySubdivision(
   alpha2: 'BF',
@@ -1587,6 +1616,7 @@ const countrySubdivisionBFAKMP = CountrySubdivision(
     'fa': 'استان کمپینگا'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFAKOP = CountrySubdivision(
   alpha2: 'BF',
@@ -1646,6 +1676,7 @@ const countrySubdivisionBFAKOP = CountrySubdivision(
     'fa': 'استان کولپلوگو'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFAKOS = CountrySubdivision(
   alpha2: 'BF',
@@ -1706,6 +1737,7 @@ const countrySubdivisionBFAKOS = CountrySubdivision(
     'fa': 'استان کوسی'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFAKOT = CountrySubdivision(
   alpha2: 'BF',
@@ -1765,6 +1797,7 @@ const countrySubdivisionBFAKOT = CountrySubdivision(
     'fa': 'استان کوریتینگا'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFAKOW = CountrySubdivision(
   alpha2: 'BF',
@@ -1823,6 +1856,7 @@ const countrySubdivisionBFAKOW = CountrySubdivision(
     'fa': 'استان کوروگو'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFALER = CountrySubdivision(
   alpha2: 'BF',
@@ -1882,6 +1916,7 @@ const countrySubdivisionBFALER = CountrySubdivision(
     'no': 'Léraba'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFALOR = CountrySubdivision(
   alpha2: 'BF',
@@ -1941,6 +1976,7 @@ const countrySubdivisionBFALOR = CountrySubdivision(
     'ca': 'Loroum'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFAMOU = CountrySubdivision(
   alpha2: 'BF',
@@ -1999,6 +2035,7 @@ const countrySubdivisionBFAMOU = CountrySubdivision(
     'no': 'Mouhoun'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFANAM = CountrySubdivision(
   alpha2: 'BF',
@@ -2059,6 +2096,7 @@ const countrySubdivisionBFANAM = CountrySubdivision(
     'ca': 'Namentenga'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFANAO = CountrySubdivision(
   alpha2: 'BF',
@@ -2117,6 +2155,7 @@ const countrySubdivisionBFANAO = CountrySubdivision(
     'no': 'Nahouri'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFANAY = CountrySubdivision(
   alpha2: 'BF',
@@ -2176,6 +2215,7 @@ const countrySubdivisionBFANAY = CountrySubdivision(
     'fa': 'استان نایالا'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFANOU = CountrySubdivision(
   alpha2: 'BF',
@@ -2233,6 +2273,7 @@ const countrySubdivisionBFANOU = CountrySubdivision(
     'no': 'Noumbiel'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFAOUB = CountrySubdivision(
   alpha2: 'BF',
@@ -2291,6 +2332,7 @@ const countrySubdivisionBFAOUB = CountrySubdivision(
     'ca': 'Oubritenga'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFAOUD = CountrySubdivision(
   alpha2: 'BF',
@@ -2349,6 +2391,7 @@ const countrySubdivisionBFAOUD = CountrySubdivision(
     'ca': 'Oudalan'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFAPAS = CountrySubdivision(
   alpha2: 'BF',
@@ -2408,6 +2451,7 @@ const countrySubdivisionBFAPAS = CountrySubdivision(
     'no': 'Passoré'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFAPON = CountrySubdivision(
   alpha2: 'BF',
@@ -2467,6 +2511,7 @@ const countrySubdivisionBFAPON = CountrySubdivision(
     'ca': 'Poni'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFASEN = CountrySubdivision(
   alpha2: 'BF',
@@ -2525,6 +2570,7 @@ const countrySubdivisionBFASEN = CountrySubdivision(
     'no': 'Séno'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFASIS = CountrySubdivision(
   alpha2: 'BF',
@@ -2585,6 +2631,7 @@ const countrySubdivisionBFASIS = CountrySubdivision(
     'ca': 'Província de Sissili'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFASMT = CountrySubdivision(
   alpha2: 'BF',
@@ -2644,6 +2691,7 @@ const countrySubdivisionBFASMT = CountrySubdivision(
     'ca': 'Sanmatenga'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFASNG = CountrySubdivision(
   alpha2: 'BF',
@@ -2702,6 +2750,7 @@ const countrySubdivisionBFASNG = CountrySubdivision(
     'no': 'Sanguié'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFASOM = CountrySubdivision(
   alpha2: 'BF',
@@ -2745,6 +2794,7 @@ const countrySubdivisionBFASOM = CountrySubdivision(
     'id': 'Provinsi Soum'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFASOR = CountrySubdivision(
   alpha2: 'BF',
@@ -2803,6 +2853,7 @@ const countrySubdivisionBFASOR = CountrySubdivision(
     'no': 'Sourou'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFATAP = CountrySubdivision(
   alpha2: 'BF',
@@ -2864,6 +2915,7 @@ const countrySubdivisionBFATAP = CountrySubdivision(
     'sw': 'Tapoa'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFATUI = CountrySubdivision(
   alpha2: 'BF',
@@ -2922,6 +2974,7 @@ const countrySubdivisionBFATUI = CountrySubdivision(
     'no': 'Tuy'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFAYAG = CountrySubdivision(
   alpha2: 'BF',
@@ -2979,6 +3032,7 @@ const countrySubdivisionBFAYAG = CountrySubdivision(
     'no': 'Yagha'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFAYAT = CountrySubdivision(
   alpha2: 'BF',
@@ -3038,6 +3092,7 @@ const countrySubdivisionBFAYAT = CountrySubdivision(
     'ca': 'Yatenga'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFAZIR = CountrySubdivision(
   alpha2: 'BF',
@@ -3097,6 +3152,7 @@ const countrySubdivisionBFAZIR = CountrySubdivision(
     'no': 'Ziro'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFAZON = CountrySubdivision(
   alpha2: 'BF',
@@ -3154,6 +3210,7 @@ const countrySubdivisionBFAZON = CountrySubdivision(
     'no': 'Zondoma'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionBFAZOU = CountrySubdivision(
   alpha2: 'BF',
@@ -3213,4 +3270,5 @@ const countrySubdivisionBFAZOU = CountrySubdivision(
     'ca': 'Zoundwéogo'
   },
   type: 'province',
+  comments: null,
 );

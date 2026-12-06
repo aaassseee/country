@@ -67,6 +67,7 @@ const countrySubdivisionZMB01 = CountrySubdivision(
     'zu': 'Western Province, Zambiya'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZMB02 = CountrySubdivision(
   alpha2: 'ZM',
@@ -133,6 +134,7 @@ const countrySubdivisionZMB02 = CountrySubdivision(
     'fa': 'استان مرکزی، زامبیا'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZMB03 = CountrySubdivision(
   alpha2: 'ZM',
@@ -198,6 +200,7 @@ const countrySubdivisionZMB03 = CountrySubdivision(
     'he': 'האזור המזרחי'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZMB04 = CountrySubdivision(
   alpha2: 'ZM',
@@ -264,6 +267,7 @@ const countrySubdivisionZMB04 = CountrySubdivision(
     'hu': 'Luapula'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZMB05 = CountrySubdivision(
   alpha2: 'ZM',
@@ -327,6 +331,7 @@ const countrySubdivisionZMB05 = CountrySubdivision(
     'he': 'אזור הצפון'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZMB06 = CountrySubdivision(
   alpha2: 'ZM',
@@ -393,6 +398,7 @@ const countrySubdivisionZMB06 = CountrySubdivision(
     'fa': 'استان شمال غربی (زامبیا)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZMB07 = CountrySubdivision(
   alpha2: 'ZM',
@@ -459,6 +465,7 @@ const countrySubdivisionZMB07 = CountrySubdivision(
     'ga': 'Cúige an Deiscirt'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZMB08 = CountrySubdivision(
   alpha2: 'ZM',
@@ -525,6 +532,7 @@ const countrySubdivisionZMB08 = CountrySubdivision(
     'he': 'מחוז קופרבלט'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZMB09 = CountrySubdivision(
   alpha2: 'ZM',
@@ -589,6 +597,7 @@ const countrySubdivisionZMB09 = CountrySubdivision(
     'fa': 'استان لوساکا'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionZMB10 = CountrySubdivision(
   alpha2: 'ZM',
@@ -641,4 +650,5 @@ const countrySubdivisionZMB10 = CountrySubdivision(
     'fa': 'استان موچینگا'
   },
   type: 'province',
+  comments: null,
 );

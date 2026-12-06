@@ -65,6 +65,7 @@ const countrySubdivisionNICAN = CountrySubdivision(
     'fa': 'ناحیه خودمختار ساحل کارائیب شمالی'
   },
   type: 'autonomous_region',
+  comments: null,
 );
 const countrySubdivisionNICAS = CountrySubdivision(
   alpha2: 'NI',
@@ -132,6 +133,7 @@ const countrySubdivisionNICAS = CountrySubdivision(
     'fa': 'ناحیه خودمختار ساحل کارائیب جنوبی'
   },
   type: 'autonomous_region',
+  comments: null,
 );
 const countrySubdivisionNICBO = CountrySubdivision(
   alpha2: 'NI',
@@ -197,6 +199,7 @@ const countrySubdivisionNICBO = CountrySubdivision(
     'no': 'Boaco'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionNICCA = CountrySubdivision(
   alpha2: 'NI',
@@ -262,6 +265,7 @@ const countrySubdivisionNICCA = CountrySubdivision(
     'fa': 'بخش کارازو'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionNICCI = CountrySubdivision(
   alpha2: 'NI',
@@ -327,6 +331,7 @@ const countrySubdivisionNICCI = CountrySubdivision(
     'fa': 'دپارتمان چیناندگا'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionNICCO = CountrySubdivision(
   alpha2: 'NI',
@@ -392,6 +397,7 @@ const countrySubdivisionNICCO = CountrySubdivision(
     'az': 'Çontales departamenti'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionNICES = CountrySubdivision(
   alpha2: 'NI',
@@ -457,6 +463,7 @@ const countrySubdivisionNICES = CountrySubdivision(
     'fa': 'ناحیه استلی'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionNICGR = CountrySubdivision(
   alpha2: 'NI',
@@ -509,6 +516,7 @@ const countrySubdivisionNICGR = CountrySubdivision(
     'th': 'จังหวัดกรานาดา'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionNICJI = CountrySubdivision(
   alpha2: 'NI',
@@ -573,6 +581,7 @@ const countrySubdivisionNICJI = CountrySubdivision(
     'fa': 'بخش جینوتگا'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionNICLE = CountrySubdivision(
   alpha2: 'NI',
@@ -629,6 +638,7 @@ const countrySubdivisionNICLE = CountrySubdivision(
     'tr': 'León (il)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionNICMD = CountrySubdivision(
   alpha2: 'NI',
@@ -694,6 +704,7 @@ const countrySubdivisionNICMD = CountrySubdivision(
     'fa': 'بخش مدریز'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionNICMN = CountrySubdivision(
   alpha2: 'NI',
@@ -760,6 +771,7 @@ const countrySubdivisionNICMN = CountrySubdivision(
     'fa': 'بخش ماناگوا'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionNICMS = CountrySubdivision(
   alpha2: 'NI',
@@ -825,6 +837,7 @@ const countrySubdivisionNICMS = CountrySubdivision(
     'fa': 'بخش ماسایا'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionNICMT = CountrySubdivision(
   alpha2: 'NI',
@@ -890,6 +903,7 @@ const countrySubdivisionNICMT = CountrySubdivision(
     'no': 'Matagalpa'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionNICNS = CountrySubdivision(
   alpha2: 'NI',
@@ -955,6 +969,7 @@ const countrySubdivisionNICNS = CountrySubdivision(
     'fa': 'بخش نوئوا سگوویا'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionNICRI = CountrySubdivision(
   alpha2: 'NI',
@@ -1008,6 +1023,7 @@ const countrySubdivisionNICRI = CountrySubdivision(
     'tr': 'Rivas (il)'
   },
   type: 'department',
+  comments: null,
 );
 const countrySubdivisionNICSJ = CountrySubdivision(
   alpha2: 'NI',
@@ -1074,4 +1090,5 @@ const countrySubdivisionNICSJ = CountrySubdivision(
     'he': 'ריו סן חואן'
   },
   type: 'department',
+  comments: null,
 );

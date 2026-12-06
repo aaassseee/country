@@ -27,6 +27,7 @@ const countrySubdivisionSGP01 = CountrySubdivision(
     'id': 'Dewan Pengembangan Masyarakat Singapura Tengah'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSGP02 = CountrySubdivision(
   alpha2: 'SG',
@@ -58,6 +59,7 @@ const countrySubdivisionSGP02 = CountrySubdivision(
     'ms': 'Majlis Pembangunan Masyarakat Timur Laut'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSGP03 = CountrySubdivision(
   alpha2: 'SG',
@@ -84,6 +86,7 @@ const countrySubdivisionSGP03 = CountrySubdivision(
     'id': 'Dewan Pengembangan Masyarakat Barat Laut'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSGP04 = CountrySubdivision(
   alpha2: 'SG',
@@ -112,6 +115,7 @@ const countrySubdivisionSGP04 = CountrySubdivision(
     'id': 'Dewan Pengembangan Masyarakat Tenggara'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSGP05 = CountrySubdivision(
   alpha2: 'SG',
@@ -140,4 +144,5 @@ const countrySubdivisionSGP05 = CountrySubdivision(
     'id': 'Dewan Pengembangan Masyarakat Barat Daya'
   },
   type: 'district',
+  comments: null,
 );

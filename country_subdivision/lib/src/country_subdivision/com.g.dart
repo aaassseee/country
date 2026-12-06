@@ -70,6 +70,7 @@ const countrySubdivisionCOMA = CountrySubdivision(
     'no': 'Anjouan'
   },
   type: 'island',
+  comments: null,
 );
 const countrySubdivisionCOMG = CountrySubdivision(
   alpha2: 'KM',
@@ -140,6 +141,7 @@ const countrySubdivisionCOMG = CountrySubdivision(
     'ha_NE': 'Grande Comore'
   },
   type: 'island',
+  comments: null,
 );
 const countrySubdivisionCOMM = CountrySubdivision(
   alpha2: 'KM',
@@ -210,4 +212,5 @@ const countrySubdivisionCOMM = CountrySubdivision(
     'hu': 'Mohéli'
   },
   type: 'island',
+  comments: null,
 );

@@ -51,6 +51,7 @@ const countrySubdivisionLCA01 = CountrySubdivision(
     'no': 'Anse la Raye Quarter'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLCA02 = CountrySubdivision(
   alpha2: 'LC',
@@ -84,6 +85,7 @@ const countrySubdivisionLCA02 = CountrySubdivision(
     'uk': 'Кастрі'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLCA03 = CountrySubdivision(
   alpha2: 'LC',
@@ -115,6 +117,7 @@ const countrySubdivisionLCA03 = CountrySubdivision(
     'id': 'Kuarter Choiseul'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLCA05 = CountrySubdivision(
   alpha2: 'LC',
@@ -166,6 +169,7 @@ const countrySubdivisionLCA05 = CountrySubdivision(
     'no': 'Dennery'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLCA06 = CountrySubdivision(
   alpha2: 'LC',
@@ -218,6 +222,7 @@ const countrySubdivisionLCA06 = CountrySubdivision(
     'ca': 'Gros Islet'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLCA07 = CountrySubdivision(
   alpha2: 'LC',
@@ -269,6 +274,7 @@ const countrySubdivisionLCA07 = CountrySubdivision(
     'no': 'Laborie'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLCA08 = CountrySubdivision(
   alpha2: 'LC',
@@ -319,6 +325,7 @@ const countrySubdivisionLCA08 = CountrySubdivision(
     'no': 'Micoud Quarter'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLCA10 = CountrySubdivision(
   alpha2: 'LC',
@@ -352,6 +359,7 @@ const countrySubdivisionLCA10 = CountrySubdivision(
     'id': 'Kuarter Soufrière'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLCA11 = CountrySubdivision(
   alpha2: 'LC',
@@ -403,6 +411,7 @@ const countrySubdivisionLCA11 = CountrySubdivision(
     'ga': 'Vieux Fort'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionLCA12 = CountrySubdivision(
   alpha2: 'LC',
@@ -453,4 +462,5 @@ const countrySubdivisionLCA12 = CountrySubdivision(
     'no': 'Kanariene'
   },
   type: 'district',
+  comments: null,
 );

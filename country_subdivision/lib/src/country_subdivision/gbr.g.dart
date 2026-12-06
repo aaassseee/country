@@ -29,6 +29,7 @@ const countrySubdivisionGBRABC = CountrySubdivision(
     'pt': 'Armagh'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionGBRABD = CountrySubdivision(
   alpha2: 'GB',
@@ -94,6 +95,7 @@ const countrySubdivisionGBRABD = CountrySubdivision(
     'yue_Hans': '鸭巴甸郡'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRABE = CountrySubdivision(
   alpha2: 'GB',
@@ -186,6 +188,7 @@ const countrySubdivisionGBRABE = CountrySubdivision(
     'sd': 'ايبرڊين'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRAGB = CountrySubdivision(
   alpha2: 'GB',
@@ -244,6 +247,7 @@ const countrySubdivisionGBRAGB = CountrySubdivision(
     'ar': 'أرغيل وبوت'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRAGY = CountrySubdivision(
   alpha2: 'GB',
@@ -313,6 +317,7 @@ const countrySubdivisionGBRAGY = CountrySubdivision(
     'ur': 'انگلسی'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRAND = CountrySubdivision(
   alpha2: 'GB',
@@ -344,6 +349,7 @@ const countrySubdivisionGBRAND = CountrySubdivision(
     'az': 'Ards və Norf-Daun'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionGBRANN = CountrySubdivision(
   alpha2: 'GB',
@@ -365,6 +371,7 @@ const countrySubdivisionGBRANN = CountrySubdivision(
     'ccp': '𑄃𑄚𑄴𑄑𑄳𑄢𑄨𑄟𑄴 𑄃𑄳𑄃 𑄚𑄨𑄅𑄪𑄑𑄭𑄅𑄪𑄚𑄴𑄝𑄬'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionGBRANS = CountrySubdivision(
   alpha2: 'GB',
@@ -432,6 +439,7 @@ const countrySubdivisionGBRANS = CountrySubdivision(
     'sk': 'Angus'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRBAS = CountrySubdivision(
   alpha2: 'GB',
@@ -483,6 +491,7 @@ const countrySubdivisionGBRBAS = CountrySubdivision(
     'hy': 'Բաթ և Հյուսիս-արևելյան Սոմերսեթ'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRBBD = CountrySubdivision(
   alpha2: 'GB',
@@ -531,6 +540,7 @@ const countrySubdivisionGBRBBD = CountrySubdivision(
     'yue_Hans': '布力般-达温'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRBCP = CountrySubdivision(
   alpha2: 'GB',
@@ -557,6 +567,7 @@ const countrySubdivisionGBRBCP = CountrySubdivision(
     'zh': '伯恩茅斯，基督城和普尔统一管理区'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRBDF = CountrySubdivision(
   alpha2: 'GB',
@@ -596,6 +607,7 @@ const countrySubdivisionGBRBDF = CountrySubdivision(
     'ga': 'Bedford'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRBDG = CountrySubdivision(
   alpha2: 'GB',
@@ -659,6 +671,7 @@ const countrySubdivisionGBRBDG = CountrySubdivision(
     'et': 'Barking and Dagenham'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRBEN = CountrySubdivision(
   alpha2: 'GB',
@@ -723,6 +736,7 @@ const countrySubdivisionGBRBEN = CountrySubdivision(
     'hy': 'Բրենտ'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRBEX = CountrySubdivision(
   alpha2: 'GB',
@@ -782,6 +796,7 @@ const countrySubdivisionGBRBEX = CountrySubdivision(
     'no': 'Bexley'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRBFS = CountrySubdivision(
   alpha2: 'GB',
@@ -813,6 +828,7 @@ const countrySubdivisionGBRBFS = CountrySubdivision(
     'ga': 'ceantar Bhéal Feirste'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRBGE = CountrySubdivision(
   alpha2: 'GB',
@@ -867,6 +883,7 @@ const countrySubdivisionGBRBGE = CountrySubdivision(
     'ps': 'بریډ جند'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRBGW = CountrySubdivision(
   alpha2: 'GB',
@@ -919,6 +936,7 @@ const countrySubdivisionGBRBGW = CountrySubdivision(
     'da': 'Blaenau Gwent'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRBIR = CountrySubdivision(
   alpha2: 'GB',
@@ -1002,6 +1020,7 @@ const countrySubdivisionGBRBIR = CountrySubdivision(
     'ga': 'Birmingham'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRBKM = CountrySubdivision(
   alpha2: 'GB',
@@ -1080,6 +1099,7 @@ const countrySubdivisionGBRBKM = CountrySubdivision(
     'az': 'Bakingemşir'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBRBNE = CountrySubdivision(
   alpha2: 'GB',
@@ -1149,6 +1169,7 @@ const countrySubdivisionGBRBNE = CountrySubdivision(
     'no': 'Barnet'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRBNH = CountrySubdivision(
   alpha2: 'GB',
@@ -1216,6 +1237,7 @@ const countrySubdivisionGBRBNH = CountrySubdivision(
     'yue_Hans': '白礼顿-贺夫'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRBNS = CountrySubdivision(
   alpha2: 'GB',
@@ -1257,6 +1279,7 @@ const countrySubdivisionGBRBNS = CountrySubdivision(
     'ga': 'Barnsley'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRBOL = CountrySubdivision(
   alpha2: 'GB',
@@ -1300,6 +1323,7 @@ const countrySubdivisionGBRBOL = CountrySubdivision(
     'uk': 'Болтон'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRBPL = CountrySubdivision(
   alpha2: 'GB',
@@ -1378,6 +1402,7 @@ const countrySubdivisionGBRBPL = CountrySubdivision(
     'no': 'Blackpool'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRBRC = CountrySubdivision(
   alpha2: 'GB',
@@ -1426,6 +1451,7 @@ const countrySubdivisionGBRBRC = CountrySubdivision(
     'hy': 'Բրեքնել Ֆորեսթ'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRBRD = CountrySubdivision(
   alpha2: 'GB',
@@ -1468,6 +1494,7 @@ const countrySubdivisionGBRBRD = CountrySubdivision(
     'ga': 'Bradford'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRBRY = CountrySubdivision(
   alpha2: 'GB',
@@ -1536,6 +1563,7 @@ const countrySubdivisionGBRBRY = CountrySubdivision(
     'no': 'Bromley'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRBST = CountrySubdivision(
   alpha2: 'GB',
@@ -1629,6 +1657,7 @@ const countrySubdivisionGBRBST = CountrySubdivision(
     'yo_BJ': 'Bristol'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRBUR = CountrySubdivision(
   alpha2: 'GB',
@@ -1670,6 +1699,7 @@ const countrySubdivisionGBRBUR = CountrySubdivision(
     'hy': 'Բյուրի'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRCAM = CountrySubdivision(
   alpha2: 'GB',
@@ -1747,6 +1777,7 @@ const countrySubdivisionGBRCAM = CountrySubdivision(
     'az': 'Kembricşir'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBRCAY = CountrySubdivision(
   alpha2: 'GB',
@@ -1794,6 +1825,7 @@ const countrySubdivisionGBRCAY = CountrySubdivision(
     'no': 'Caerphilly'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRCBF = CountrySubdivision(
   alpha2: 'GB',
@@ -1835,6 +1867,7 @@ const countrySubdivisionGBRCBF = CountrySubdivision(
     'cy': 'Canol Swydd Bedford'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRCCG = CountrySubdivision(
   alpha2: 'GB',
@@ -1865,6 +1898,7 @@ const countrySubdivisionGBRCCG = CountrySubdivision(
     'pt': 'Causeway Coast and Glens'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionGBRCGN = CountrySubdivision(
   alpha2: 'GB',
@@ -1921,6 +1955,7 @@ const countrySubdivisionGBRCGN = CountrySubdivision(
     'tr': 'Ceredigion'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRCHE = CountrySubdivision(
   alpha2: 'GB',
@@ -1960,6 +1995,7 @@ const countrySubdivisionGBRCHE = CountrySubdivision(
     'ga': 'Cheshire Thoir'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRCHW = CountrySubdivision(
   alpha2: 'GB',
@@ -1998,6 +2034,7 @@ const countrySubdivisionGBRCHW = CountrySubdivision(
     'hy': 'Չեստեր և Արևմտյան Չեշիր'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRCLD = CountrySubdivision(
   alpha2: 'GB',
@@ -2040,6 +2077,7 @@ const countrySubdivisionGBRCLD = CountrySubdivision(
     'hy': 'Կալդերդեյլ'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRCLK = CountrySubdivision(
   alpha2: 'GB',
@@ -2094,6 +2132,7 @@ const countrySubdivisionGBRCLK = CountrySubdivision(
     'az': 'Klakmannanşir'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRCMA = CountrySubdivision(
   alpha2: 'GB',
@@ -2172,6 +2211,7 @@ const countrySubdivisionGBRCMA = CountrySubdivision(
     'az': 'Kambriya'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBRCMD = CountrySubdivision(
   alpha2: 'GB',
@@ -2238,6 +2278,7 @@ const countrySubdivisionGBRCMD = CountrySubdivision(
     'th': 'ลอนดอนโบโรออฟคามเดิน'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRCMN = CountrySubdivision(
   alpha2: 'GB',
@@ -2298,6 +2339,7 @@ const countrySubdivisionGBRCMN = CountrySubdivision(
     'hy': 'Կարմարթենշիր'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRCON = CountrySubdivision(
   alpha2: 'GB',
@@ -2375,6 +2417,7 @@ const countrySubdivisionGBRCON = CountrySubdivision(
     'ga': 'Corn na Breataine'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRCOV = CountrySubdivision(
   alpha2: 'GB',
@@ -2454,6 +2497,7 @@ const countrySubdivisionGBRCOV = CountrySubdivision(
     'ga': 'Coventry'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRCRF = CountrySubdivision(
   alpha2: 'GB',
@@ -2548,6 +2592,7 @@ const countrySubdivisionGBRCRF = CountrySubdivision(
     'no': 'Cardiff'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRCRY = CountrySubdivision(
   alpha2: 'GB',
@@ -2605,6 +2650,7 @@ const countrySubdivisionGBRCRY = CountrySubdivision(
     'no': 'Croydon'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRCWY = CountrySubdivision(
   alpha2: 'GB',
@@ -2654,6 +2700,7 @@ const countrySubdivisionGBRCWY = CountrySubdivision(
     'pt': 'Conwy County Borough'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRDAL = CountrySubdivision(
   alpha2: 'GB',
@@ -2689,6 +2736,7 @@ const countrySubdivisionGBRDAL = CountrySubdivision(
     'cy': 'Bwrdeistref Darlington'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRDBY = CountrySubdivision(
   alpha2: 'GB',
@@ -2767,6 +2815,7 @@ const countrySubdivisionGBRDBY = CountrySubdivision(
     'my': 'ဒါဘီရှိုင်းယား'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBRDEN = CountrySubdivision(
   alpha2: 'GB',
@@ -2822,6 +2871,7 @@ const countrySubdivisionGBRDEN = CountrySubdivision(
     'da': 'Denbighshire'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRDER = CountrySubdivision(
   alpha2: 'GB',
@@ -2904,6 +2954,7 @@ const countrySubdivisionGBRDER = CountrySubdivision(
     'no': 'Derby'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRDEV = CountrySubdivision(
   alpha2: 'GB',
@@ -2984,6 +3035,7 @@ const countrySubdivisionGBRDEV = CountrySubdivision(
     'sq': 'Devon (Angli)'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBRDGY = CountrySubdivision(
   alpha2: 'GB',
@@ -3039,6 +3091,7 @@ const countrySubdivisionGBRDGY = CountrySubdivision(
     'hy': 'Դամֆրիս ընդ Գալոուեյ'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRDNC = CountrySubdivision(
   alpha2: 'GB',
@@ -3081,6 +3134,7 @@ const countrySubdivisionGBRDNC = CountrySubdivision(
     'ga': 'Doncaster'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRDND = CountrySubdivision(
   alpha2: 'GB',
@@ -3164,6 +3218,7 @@ const countrySubdivisionGBRDND = CountrySubdivision(
     'no': 'Dundee'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRDOR = CountrySubdivision(
   alpha2: 'GB',
@@ -3241,6 +3296,7 @@ const countrySubdivisionGBRDOR = CountrySubdivision(
     'no': 'Dorset'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBRDRS = CountrySubdivision(
   alpha2: 'GB',
@@ -3265,6 +3321,7 @@ const countrySubdivisionGBRDRS = CountrySubdivision(
     'ga': 'Cathair Dhoire agus an Srath Bán'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionGBRDUD = CountrySubdivision(
   alpha2: 'GB',
@@ -3301,6 +3358,7 @@ const countrySubdivisionGBRDUD = CountrySubdivision(
     'ga': 'Dudley'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRDUR = CountrySubdivision(
   alpha2: 'GB',
@@ -3374,6 +3432,7 @@ const countrySubdivisionGBRDUR = CountrySubdivision(
     'ga': 'Contae Durham'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBREAL = CountrySubdivision(
   alpha2: 'GB',
@@ -3433,6 +3492,7 @@ const countrySubdivisionGBREAL = CountrySubdivision(
     'th': 'ลอนดอนโบโรออฟอีลิง'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBREAY = CountrySubdivision(
   alpha2: 'GB',
@@ -3492,6 +3552,7 @@ const countrySubdivisionGBREAY = CountrySubdivision(
     'no': 'East Ayrshire'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBREDH = CountrySubdivision(
   alpha2: 'GB',
@@ -3588,6 +3649,7 @@ const countrySubdivisionGBREDH = CountrySubdivision(
     'ky': 'Эдинбург'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBREDU = CountrySubdivision(
   alpha2: 'GB',
@@ -3643,6 +3705,7 @@ const countrySubdivisionGBREDU = CountrySubdivision(
     'no': 'East Dunbartonshire'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRELN = CountrySubdivision(
   alpha2: 'GB',
@@ -3702,6 +3765,7 @@ const countrySubdivisionGBRELN = CountrySubdivision(
     'yue_Hans': '东洛锡安'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRELS = CountrySubdivision(
   alpha2: 'GB',
@@ -3764,6 +3828,7 @@ const countrySubdivisionGBRELS = CountrySubdivision(
     'th': 'เอาเตอร์เฮบริดีส'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRENF = CountrySubdivision(
   alpha2: 'GB',
@@ -3828,6 +3893,7 @@ const countrySubdivisionGBRENF = CountrySubdivision(
     'no': 'Enfield'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRENG = CountrySubdivision(
   alpha2: 'GB',
@@ -3926,6 +3992,7 @@ const countrySubdivisionGBRENG = CountrySubdivision(
     'yue_Hans': '英伦'
   },
   type: 'country',
+  comments: null,
 );
 const countrySubdivisionGBRERW = CountrySubdivision(
   alpha2: 'GB',
@@ -3973,6 +4040,7 @@ const countrySubdivisionGBRERW = CountrySubdivision(
     'no': 'East Renfrewshire'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRERY = CountrySubdivision(
   alpha2: 'GB',
@@ -4046,6 +4114,7 @@ const countrySubdivisionGBRERY = CountrySubdivision(
     'no': 'East Riding of Yorkshire'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRESS = CountrySubdivision(
   alpha2: 'GB',
@@ -4126,6 +4195,7 @@ const countrySubdivisionGBRESS = CountrySubdivision(
     'uz': 'Essex'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBRESX = CountrySubdivision(
   alpha2: 'GB',
@@ -4206,6 +4276,7 @@ const countrySubdivisionGBRESX = CountrySubdivision(
     'my': 'အိစက်စက်'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBRFAL = CountrySubdivision(
   alpha2: 'GB',
@@ -4260,6 +4331,7 @@ const countrySubdivisionGBRFAL = CountrySubdivision(
     'he': 'פולקרק'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRFIF = CountrySubdivision(
   alpha2: 'GB',
@@ -4328,6 +4400,7 @@ const countrySubdivisionGBRFIF = CountrySubdivision(
     'gl': 'Fife, Escocia'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRFLN = CountrySubdivision(
   alpha2: 'GB',
@@ -4387,6 +4460,7 @@ const countrySubdivisionGBRFLN = CountrySubdivision(
     'da': 'Flintshire'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRFMO = CountrySubdivision(
   alpha2: 'GB',
@@ -4408,6 +4482,7 @@ const countrySubdivisionGBRFMO = CountrySubdivision(
     'ga': 'Fhear Manach agus na hÓmaí'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionGBRGAT = CountrySubdivision(
   alpha2: 'GB',
@@ -4448,6 +4523,7 @@ const countrySubdivisionGBRGAT = CountrySubdivision(
     'uk': 'Метропольне бюро в Гейтсхеді'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRGLG = CountrySubdivision(
   alpha2: 'GB',
@@ -4547,6 +4623,7 @@ const countrySubdivisionGBRGLG = CountrySubdivision(
     'sd': 'گلاسگو'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRGLS = CountrySubdivision(
   alpha2: 'GB',
@@ -4625,6 +4702,7 @@ const countrySubdivisionGBRGLS = CountrySubdivision(
     'no': 'Gloucestershire'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBRGRE = CountrySubdivision(
   alpha2: 'GB',
@@ -4684,6 +4762,7 @@ const countrySubdivisionGBRGRE = CountrySubdivision(
     'ga': 'Buirg Ríoga Greenwich'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRGWN = CountrySubdivision(
   alpha2: 'GB',
@@ -4753,6 +4832,7 @@ const countrySubdivisionGBRGWN = CountrySubdivision(
     'tr': 'Gwynedd'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRHAL = CountrySubdivision(
   alpha2: 'GB',
@@ -4802,6 +4882,7 @@ const countrySubdivisionGBRHAL = CountrySubdivision(
     'ga': 'Halton'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRHAM = CountrySubdivision(
   alpha2: 'GB',
@@ -4881,6 +4962,7 @@ const countrySubdivisionGBRHAM = CountrySubdivision(
     'az': 'Hempşir'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBRHAV = CountrySubdivision(
   alpha2: 'GB',
@@ -4942,6 +5024,7 @@ const countrySubdivisionGBRHAV = CountrySubdivision(
     'no': 'Havering'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRHCK = CountrySubdivision(
   alpha2: 'GB',
@@ -5002,6 +5085,7 @@ const countrySubdivisionGBRHCK = CountrySubdivision(
     'no': 'Hackney'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRHEF = CountrySubdivision(
   alpha2: 'GB',
@@ -5079,6 +5163,7 @@ const countrySubdivisionGBRHEF = CountrySubdivision(
     'az': 'Herefordşir qraflığı'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRHIL = CountrySubdivision(
   alpha2: 'GB',
@@ -5143,6 +5228,7 @@ const countrySubdivisionGBRHIL = CountrySubdivision(
     'no': 'Hillingdon'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRHLD = CountrySubdivision(
   alpha2: 'GB',
@@ -5203,6 +5289,7 @@ const countrySubdivisionGBRHLD = CountrySubdivision(
     'hy': 'Հայլենդ'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRHMF = CountrySubdivision(
   alpha2: 'GB',
@@ -5265,6 +5352,7 @@ const countrySubdivisionGBRHMF = CountrySubdivision(
     'no': 'Hammersmith and Fulham'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRHNS = CountrySubdivision(
   alpha2: 'GB',
@@ -5320,6 +5408,7 @@ const countrySubdivisionGBRHNS = CountrySubdivision(
     'no': 'Hounslow'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRHPL = CountrySubdivision(
   alpha2: 'GB',
@@ -5364,6 +5453,7 @@ const countrySubdivisionGBRHPL = CountrySubdivision(
     'hy': 'Հարթլփուլ'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRHRT = CountrySubdivision(
   alpha2: 'GB',
@@ -5442,6 +5532,7 @@ const countrySubdivisionGBRHRT = CountrySubdivision(
     'no': 'Hertfordshire'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBRHRW = CountrySubdivision(
   alpha2: 'GB',
@@ -5498,6 +5589,7 @@ const countrySubdivisionGBRHRW = CountrySubdivision(
     'no': 'Harrow'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRHRY = CountrySubdivision(
   alpha2: 'GB',
@@ -5558,6 +5650,7 @@ const countrySubdivisionGBRHRY = CountrySubdivision(
     'yue_Hans': '夏灵基'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRIOS = CountrySubdivision(
   alpha2: 'GB',
@@ -5633,6 +5726,7 @@ const countrySubdivisionGBRIOS = CountrySubdivision(
     'lv': 'Sili salas'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRIOW = CountrySubdivision(
   alpha2: 'GB',
@@ -5717,6 +5811,7 @@ const countrySubdivisionGBRIOW = CountrySubdivision(
     'my': 'အယ်လော့ဝိုက်'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRISL = CountrySubdivision(
   alpha2: 'GB',
@@ -5776,6 +5871,7 @@ const countrySubdivisionGBRISL = CountrySubdivision(
     'bg': 'Ислингтън'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRIVC = CountrySubdivision(
   alpha2: 'GB',
@@ -5830,6 +5926,7 @@ const countrySubdivisionGBRIVC = CountrySubdivision(
     'no': 'Inverclyde'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRKEC = CountrySubdivision(
   alpha2: 'GB',
@@ -5900,6 +5997,7 @@ const countrySubdivisionGBRKEC = CountrySubdivision(
     'th': 'รอยัลโบโรออฟเคนซิงทันแอนด์เชลซี'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRKEN = CountrySubdivision(
   alpha2: 'GB',
@@ -5982,6 +6080,7 @@ const countrySubdivisionGBRKEN = CountrySubdivision(
     'ne': 'केन्ट'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBRKHL = CountrySubdivision(
   alpha2: 'GB',
@@ -6063,6 +6162,7 @@ const countrySubdivisionGBRKHL = CountrySubdivision(
     'ky': 'Кингстон-Апон-Халл'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRKIR = CountrySubdivision(
   alpha2: 'GB',
@@ -6111,6 +6211,7 @@ const countrySubdivisionGBRKIR = CountrySubdivision(
     'ga': 'Kirklees'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRKTT = CountrySubdivision(
   alpha2: 'GB',
@@ -6167,6 +6268,7 @@ const countrySubdivisionGBRKTT = CountrySubdivision(
     'no': 'Kingston upon Thames'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRKWL = CountrySubdivision(
   alpha2: 'GB',
@@ -6217,6 +6319,7 @@ const countrySubdivisionGBRKWL = CountrySubdivision(
     'hu': 'Knowsley'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRLAN = CountrySubdivision(
   alpha2: 'GB',
@@ -6295,6 +6398,7 @@ const countrySubdivisionGBRLAN = CountrySubdivision(
     'no': 'Lancashire'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBRLBC = CountrySubdivision(
   alpha2: 'GB',
@@ -6316,6 +6420,7 @@ const countrySubdivisionGBRLBC = CountrySubdivision(
     'ru': 'Лисберн и Каслри'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionGBRLBH = CountrySubdivision(
   alpha2: 'GB',
@@ -6380,6 +6485,7 @@ const countrySubdivisionGBRLBH = CountrySubdivision(
     'yue_Hans': '琳宝区'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRLCE = CountrySubdivision(
   alpha2: 'GB',
@@ -6459,6 +6565,7 @@ const countrySubdivisionGBRLCE = CountrySubdivision(
     'ga': 'Cathair Leicester'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRLDS = CountrySubdivision(
   alpha2: 'GB',
@@ -6508,6 +6615,7 @@ const countrySubdivisionGBRLDS = CountrySubdivision(
     'hy': 'Սիթի օֆ Լիդս'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRLEC = CountrySubdivision(
   alpha2: 'GB',
@@ -6590,6 +6698,7 @@ const countrySubdivisionGBRLEC = CountrySubdivision(
     'az': 'Lesterşir'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBRLEW = CountrySubdivision(
   alpha2: 'GB',
@@ -6648,6 +6757,7 @@ const countrySubdivisionGBRLEW = CountrySubdivision(
     'no': 'Lewisham'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRLIN = CountrySubdivision(
   alpha2: 'GB',
@@ -6728,6 +6838,7 @@ const countrySubdivisionGBRLIN = CountrySubdivision(
     'no': 'Lincolnshire'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBRLIV = CountrySubdivision(
   alpha2: 'GB',
@@ -6812,6 +6923,7 @@ const countrySubdivisionGBRLIV = CountrySubdivision(
     'ga': 'Learpholl'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRLND = CountrySubdivision(
   alpha2: 'GB',
@@ -6919,6 +7031,7 @@ const countrySubdivisionGBRLND = CountrySubdivision(
     'no': 'City of London'
   },
   type: 'city_corporation',
+  comments: null,
 );
 const countrySubdivisionGBRLUT = CountrySubdivision(
   alpha2: 'GB',
@@ -6990,6 +7103,7 @@ const countrySubdivisionGBRLUT = CountrySubdivision(
     'no': 'Luton'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRMAN = CountrySubdivision(
   alpha2: 'GB',
@@ -7073,6 +7187,7 @@ const countrySubdivisionGBRMAN = CountrySubdivision(
     'ga': 'Manchain'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRMDB = CountrySubdivision(
   alpha2: 'GB',
@@ -7151,6 +7266,7 @@ const countrySubdivisionGBRMDB = CountrySubdivision(
     'no': 'Middlesbrough'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRMDW = CountrySubdivision(
   alpha2: 'GB',
@@ -7206,6 +7322,7 @@ const countrySubdivisionGBRMDW = CountrySubdivision(
     'is': 'Medway'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRMEA = CountrySubdivision(
   alpha2: 'GB',
@@ -7236,6 +7353,7 @@ const countrySubdivisionGBRMEA = CountrySubdivision(
     'pt': 'Mid and East Antrim'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionGBRMIK = CountrySubdivision(
   alpha2: 'GB',
@@ -7282,6 +7400,7 @@ const countrySubdivisionGBRMIK = CountrySubdivision(
     'zh': '米尔顿凯恩斯区'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRMLN = CountrySubdivision(
   alpha2: 'GB',
@@ -7341,6 +7460,7 @@ const countrySubdivisionGBRMLN = CountrySubdivision(
     'tr': 'Midlothian'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRMON = CountrySubdivision(
   alpha2: 'GB',
@@ -7403,6 +7523,7 @@ const countrySubdivisionGBRMON = CountrySubdivision(
     'tr': 'Monmouthshire'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRMRT = CountrySubdivision(
   alpha2: 'GB',
@@ -7463,6 +7584,7 @@ const countrySubdivisionGBRMRT = CountrySubdivision(
     'no': 'Merton'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRMRY = CountrySubdivision(
   alpha2: 'GB',
@@ -7519,6 +7641,7 @@ const countrySubdivisionGBRMRY = CountrySubdivision(
     'yue_Hans': '慕礼'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRMTY = CountrySubdivision(
   alpha2: 'GB',
@@ -7559,6 +7682,7 @@ const countrySubdivisionGBRMTY = CountrySubdivision(
     'de': 'Merthyr Tydfil'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRMUL = CountrySubdivision(
   alpha2: 'GB',
@@ -7589,6 +7713,7 @@ const countrySubdivisionGBRMUL = CountrySubdivision(
     'pt': 'Mid-Ulster'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionGBRNAY = CountrySubdivision(
   alpha2: 'GB',
@@ -7647,6 +7772,7 @@ const countrySubdivisionGBRNAY = CountrySubdivision(
     'hy': 'Նորթ Էրշիր'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRNBL = CountrySubdivision(
   alpha2: 'GB',
@@ -7726,6 +7852,7 @@ const countrySubdivisionGBRNBL = CountrySubdivision(
     'sw': 'Northumberland'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRNEL = CountrySubdivision(
   alpha2: 'GB',
@@ -7771,6 +7898,7 @@ const countrySubdivisionGBRNEL = CountrySubdivision(
     'eu': 'North East Lincolnshire'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRNET = CountrySubdivision(
   alpha2: 'GB',
@@ -7851,6 +7979,7 @@ const countrySubdivisionGBRNET = CountrySubdivision(
     'ga': 'Newcastle upon Tyne'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRNFK = CountrySubdivision(
   alpha2: 'GB',
@@ -7930,6 +8059,7 @@ const countrySubdivisionGBRNFK = CountrySubdivision(
     'no': 'Norfolk'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBRNGM = CountrySubdivision(
   alpha2: 'GB',
@@ -8019,6 +8149,7 @@ const countrySubdivisionGBRNGM = CountrySubdivision(
     'no': 'Nottingham'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRNIR = CountrySubdivision(
   alpha2: 'GB',
@@ -8113,6 +8244,7 @@ const countrySubdivisionGBRNIR = CountrySubdivision(
     'tk': 'Demirgazyk Irlandiýa'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionGBRNLK = CountrySubdivision(
   alpha2: 'GB',
@@ -8170,6 +8302,7 @@ const countrySubdivisionGBRNLK = CountrySubdivision(
     'mk': 'Северен Ланаркшир'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRNLN = CountrySubdivision(
   alpha2: 'GB',
@@ -8218,6 +8351,7 @@ const countrySubdivisionGBRNLN = CountrySubdivision(
     'hy': 'Հյուսիսային Լինքոլնշիր'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRNMD = CountrySubdivision(
   alpha2: 'GB',
@@ -8249,6 +8383,7 @@ const countrySubdivisionGBRNMD = CountrySubdivision(
     'ca': 'Newry, Mourne and Down'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionGBRNSM = CountrySubdivision(
   alpha2: 'GB',
@@ -8297,6 +8432,7 @@ const countrySubdivisionGBRNSM = CountrySubdivision(
     'no': 'North Somerset'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRNTH = CountrySubdivision(
   alpha2: 'GB',
@@ -8377,6 +8513,7 @@ const countrySubdivisionGBRNTH = CountrySubdivision(
     'ms': 'Northamptonshire'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBRNTL = CountrySubdivision(
   alpha2: 'GB',
@@ -8435,6 +8572,7 @@ const countrySubdivisionGBRNTL = CountrySubdivision(
     'el': 'Νιθ Ποτ Τόλμποτ'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRNTT = CountrySubdivision(
   alpha2: 'GB',
@@ -8515,6 +8653,7 @@ const countrySubdivisionGBRNTT = CountrySubdivision(
     'gl': 'Nottinghamshire'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBRNTY = CountrySubdivision(
   alpha2: 'GB',
@@ -8564,6 +8703,7 @@ const countrySubdivisionGBRNTY = CountrySubdivision(
     'he': 'צפון טיינסייד'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRNWM = CountrySubdivision(
   alpha2: 'GB',
@@ -8631,6 +8771,7 @@ const countrySubdivisionGBRNWM = CountrySubdivision(
     'mk': 'Њуам'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRNWP = CountrySubdivision(
   alpha2: 'GB',
@@ -8662,6 +8803,7 @@ const countrySubdivisionGBRNWP = CountrySubdivision(
     'ja': 'シティ・オヴ・ニューポート'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRNYK = CountrySubdivision(
   alpha2: 'GB',
@@ -8737,6 +8879,7 @@ const countrySubdivisionGBRNYK = CountrySubdivision(
     'sd': 'نارٿ يارڪ شائر'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBROLD = CountrySubdivision(
   alpha2: 'GB',
@@ -8778,6 +8921,7 @@ const countrySubdivisionGBROLD = CountrySubdivision(
     'ga': 'Oldham'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRORK = CountrySubdivision(
   alpha2: 'GB',
@@ -8857,6 +9001,7 @@ const countrySubdivisionGBRORK = CountrySubdivision(
     'no': 'Orknøyene'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBROXF = CountrySubdivision(
   alpha2: 'GB',
@@ -8951,6 +9096,7 @@ const countrySubdivisionGBROXF = CountrySubdivision(
     'sd': 'آڪسفورڊ'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBRPEM = CountrySubdivision(
   alpha2: 'GB',
@@ -9017,6 +9163,7 @@ const countrySubdivisionGBRPEM = CountrySubdivision(
     'tr': 'Pembrokeshire'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRPKN = CountrySubdivision(
   alpha2: 'GB',
@@ -9076,6 +9223,7 @@ const countrySubdivisionGBRPKN = CountrySubdivision(
     'no': 'Perth and Kinross'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRPLY = CountrySubdivision(
   alpha2: 'GB',
@@ -9154,6 +9302,7 @@ const countrySubdivisionGBRPLY = CountrySubdivision(
     'ga': 'Cathair Plymouth'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRPOR = CountrySubdivision(
   alpha2: 'GB',
@@ -9241,6 +9390,7 @@ const countrySubdivisionGBRPOR = CountrySubdivision(
     'no': 'Portsmouth'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRPOW = CountrySubdivision(
   alpha2: 'GB',
@@ -9303,6 +9453,7 @@ const countrySubdivisionGBRPOW = CountrySubdivision(
     'tr': 'Powys'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRPTE = CountrySubdivision(
   alpha2: 'GB',
@@ -9376,6 +9527,7 @@ const countrySubdivisionGBRPTE = CountrySubdivision(
     'cy': 'Dinas Peterborough'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRRCC = CountrySubdivision(
   alpha2: 'GB',
@@ -9422,6 +9574,7 @@ const countrySubdivisionGBRRCC = CountrySubdivision(
     'ga': 'Redcar agus Cleveland'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRRCH = CountrySubdivision(
   alpha2: 'GB',
@@ -9462,6 +9615,7 @@ const countrySubdivisionGBRRCH = CountrySubdivision(
     'ga': 'Rochdale'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRRCT = CountrySubdivision(
   alpha2: 'GB',
@@ -9509,6 +9663,7 @@ const countrySubdivisionGBRRCT = CountrySubdivision(
     'no': 'Rhondda Cynon Taf'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRRDB = CountrySubdivision(
   alpha2: 'GB',
@@ -9571,6 +9726,7 @@ const countrySubdivisionGBRRDB = CountrySubdivision(
     'no': 'Redbridge'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRRDG = CountrySubdivision(
   alpha2: 'GB',
@@ -9648,6 +9804,7 @@ const countrySubdivisionGBRRDG = CountrySubdivision(
     'no': 'Reading'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRRFW = CountrySubdivision(
   alpha2: 'GB',
@@ -9707,6 +9864,7 @@ const countrySubdivisionGBRRFW = CountrySubdivision(
     'yue_Hans': '联福郡'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRRIC = CountrySubdivision(
   alpha2: 'GB',
@@ -9767,6 +9925,7 @@ const countrySubdivisionGBRRIC = CountrySubdivision(
     'az': 'Riçmond-apon-Tems'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRROT = CountrySubdivision(
   alpha2: 'GB',
@@ -9807,6 +9966,7 @@ const countrySubdivisionGBRROT = CountrySubdivision(
     'ga': 'Rotherham'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRRUT = CountrySubdivision(
   alpha2: 'GB',
@@ -9880,6 +10040,7 @@ const countrySubdivisionGBRRUT = CountrySubdivision(
     'tr': 'Rutland'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRSAW = CountrySubdivision(
   alpha2: 'GB',
@@ -9924,6 +10085,7 @@ const countrySubdivisionGBRSAW = CountrySubdivision(
     'uk': 'Сандвелл'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRSAY = CountrySubdivision(
   alpha2: 'GB',
@@ -9980,6 +10142,7 @@ const countrySubdivisionGBRSAY = CountrySubdivision(
     'he': 'סאות׳ איירשייר'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRSCB = CountrySubdivision(
   alpha2: 'GB',
@@ -10039,6 +10202,7 @@ const countrySubdivisionGBRSCB = CountrySubdivision(
     'yue_Hans': '苏格兰边区'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRSCT = CountrySubdivision(
   alpha2: 'GB',
@@ -10135,6 +10299,7 @@ const countrySubdivisionGBRSCT = CountrySubdivision(
     'yue_Hans': '苏格兰'
   },
   type: 'country',
+  comments: null,
 );
 const countrySubdivisionGBRSFK = CountrySubdivision(
   alpha2: 'GB',
@@ -10215,6 +10380,7 @@ const countrySubdivisionGBRSFK = CountrySubdivision(
     'hy': 'Սուֆոլք'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBRSFT = CountrySubdivision(
   alpha2: 'GB',
@@ -10258,6 +10424,7 @@ const countrySubdivisionGBRSFT = CountrySubdivision(
     'ga': 'Sefton'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRSGC = CountrySubdivision(
   alpha2: 'GB',
@@ -10309,6 +10476,7 @@ const countrySubdivisionGBRSGC = CountrySubdivision(
     'ga': 'Gloucestershire Theas'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRSHF = CountrySubdivision(
   alpha2: 'GB',
@@ -10389,6 +10557,7 @@ const countrySubdivisionGBRSHF = CountrySubdivision(
     'ga': 'Sheffield'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRSHN = CountrySubdivision(
   alpha2: 'GB',
@@ -10430,6 +10599,7 @@ const countrySubdivisionGBRSHN = CountrySubdivision(
     'ga': 'St Helens'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRSHR = CountrySubdivision(
   alpha2: 'GB',
@@ -10503,6 +10673,7 @@ const countrySubdivisionGBRSHR = CountrySubdivision(
     'no': 'Shropshire'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRSKP = CountrySubdivision(
   alpha2: 'GB',
@@ -10543,6 +10714,7 @@ const countrySubdivisionGBRSKP = CountrySubdivision(
     'ga': 'Stockport'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRSLF = CountrySubdivision(
   alpha2: 'GB',
@@ -10591,6 +10763,7 @@ const countrySubdivisionGBRSLF = CountrySubdivision(
     'uk': 'Солфорд'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRSLG = CountrySubdivision(
   alpha2: 'GB',
@@ -10647,6 +10820,7 @@ const countrySubdivisionGBRSLG = CountrySubdivision(
     'cy': 'Bwrdeistref Slough'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRSLK = CountrySubdivision(
   alpha2: 'GB',
@@ -10708,6 +10882,7 @@ const countrySubdivisionGBRSLK = CountrySubdivision(
     'mk': 'Јужен Ланаркшир'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRSND = CountrySubdivision(
   alpha2: 'GB',
@@ -10749,6 +10924,7 @@ const countrySubdivisionGBRSND = CountrySubdivision(
     'he': 'הסיטי של סנדרלנד'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRSOL = CountrySubdivision(
   alpha2: 'GB',
@@ -10787,6 +10963,7 @@ const countrySubdivisionGBRSOL = CountrySubdivision(
     'ga': 'Solihull'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRSOM = CountrySubdivision(
   alpha2: 'GB',
@@ -10868,6 +11045,7 @@ const countrySubdivisionGBRSOM = CountrySubdivision(
     'pa': 'ਸਮਰਸੈੱਟ'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBRSOS = CountrySubdivision(
   alpha2: 'GB',
@@ -10933,6 +11111,7 @@ const countrySubdivisionGBRSOS = CountrySubdivision(
     'no': 'Southend-on-Sea'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRSRY = CountrySubdivision(
   alpha2: 'GB',
@@ -11016,6 +11195,7 @@ const countrySubdivisionGBRSRY = CountrySubdivision(
     'hr': 'Surrey (grofovija)'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBRSTE = CountrySubdivision(
   alpha2: 'GB',
@@ -11090,6 +11270,7 @@ const countrySubdivisionGBRSTE = CountrySubdivision(
     'ga': 'Stoke-on-Trent'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRSTG = CountrySubdivision(
   alpha2: 'GB',
@@ -11141,6 +11322,7 @@ const countrySubdivisionGBRSTG = CountrySubdivision(
     'hu': 'Stirling'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRSTH = CountrySubdivision(
   alpha2: 'GB',
@@ -11229,6 +11411,7 @@ const countrySubdivisionGBRSTH = CountrySubdivision(
     'no': 'Southampton'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRSTN = CountrySubdivision(
   alpha2: 'GB',
@@ -11284,6 +11467,7 @@ const countrySubdivisionGBRSTN = CountrySubdivision(
     'hy': 'Սաթն'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRSTS = CountrySubdivision(
   alpha2: 'GB',
@@ -11362,6 +11546,7 @@ const countrySubdivisionGBRSTS = CountrySubdivision(
     'ne': 'स्टाफोर्डशायर'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBRSTT = CountrySubdivision(
   alpha2: 'GB',
@@ -11406,6 +11591,7 @@ const countrySubdivisionGBRSTT = CountrySubdivision(
     'cy': 'Bwrdeistref Stockton-on-Tees'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRSTY = CountrySubdivision(
   alpha2: 'GB',
@@ -11448,6 +11634,7 @@ const countrySubdivisionGBRSTY = CountrySubdivision(
     'ga': 'Tyneside Theas'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRSWA = CountrySubdivision(
   alpha2: 'GB',
@@ -11529,6 +11716,7 @@ const countrySubdivisionGBRSWA = CountrySubdivision(
     'no': 'Swansea'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRSWD = CountrySubdivision(
   alpha2: 'GB',
@@ -11574,6 +11762,7 @@ const countrySubdivisionGBRSWD = CountrySubdivision(
     'cy': 'Bwrdeistref Swindon'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRSWK = CountrySubdivision(
   alpha2: 'GB',
@@ -11632,6 +11821,7 @@ const countrySubdivisionGBRSWK = CountrySubdivision(
     'bg': 'Съдърк'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRTAM = CountrySubdivision(
   alpha2: 'GB',
@@ -11672,6 +11862,7 @@ const countrySubdivisionGBRTAM = CountrySubdivision(
     'ca': 'Tameside'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRTFW = CountrySubdivision(
   alpha2: 'GB',
@@ -11718,6 +11909,7 @@ const countrySubdivisionGBRTFW = CountrySubdivision(
     'ga': 'Telford agus Wrekin'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRTHR = CountrySubdivision(
   alpha2: 'GB',
@@ -11768,6 +11960,7 @@ const countrySubdivisionGBRTHR = CountrySubdivision(
     'ga': 'Thurrock'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRTOB = CountrySubdivision(
   alpha2: 'GB',
@@ -11821,6 +12014,7 @@ const countrySubdivisionGBRTOB = CountrySubdivision(
     'he': 'טורביי'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRTOF = CountrySubdivision(
   alpha2: 'GB',
@@ -11872,6 +12066,7 @@ const countrySubdivisionGBRTOF = CountrySubdivision(
     'hy': 'Տորվայն'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRTRF = CountrySubdivision(
   alpha2: 'GB',
@@ -11922,6 +12117,7 @@ const countrySubdivisionGBRTRF = CountrySubdivision(
     'hy': 'Թրաֆորդ'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRTWH = CountrySubdivision(
   alpha2: 'GB',
@@ -11986,6 +12182,7 @@ const countrySubdivisionGBRTWH = CountrySubdivision(
     'yue_Hans': '塔村区'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRVGL = CountrySubdivision(
   alpha2: 'GB',
@@ -12039,6 +12236,7 @@ const countrySubdivisionGBRVGL = CountrySubdivision(
     'da': 'Vale of Glamorgan'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRWAR = CountrySubdivision(
   alpha2: 'GB',
@@ -12115,6 +12313,7 @@ const countrySubdivisionGBRWAR = CountrySubdivision(
     'no': 'Warwickshire'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBRWBK = CountrySubdivision(
   alpha2: 'GB',
@@ -12166,6 +12365,7 @@ const countrySubdivisionGBRWBK = CountrySubdivision(
     'ga': 'Berkshire Thiar'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRWDU = CountrySubdivision(
   alpha2: 'GB',
@@ -12220,6 +12420,7 @@ const countrySubdivisionGBRWDU = CountrySubdivision(
     'az': 'Uest Danbartonşir'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRWFT = CountrySubdivision(
   alpha2: 'GB',
@@ -12280,6 +12481,7 @@ const countrySubdivisionGBRWFT = CountrySubdivision(
     'ar': 'ناحية غابة والثام في لندن'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRWGN = CountrySubdivision(
   alpha2: 'GB',
@@ -12321,6 +12523,7 @@ const countrySubdivisionGBRWGN = CountrySubdivision(
     'yue_Hans': '韦根都市自治市'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRWIL = CountrySubdivision(
   alpha2: 'GB',
@@ -12399,6 +12602,7 @@ const countrySubdivisionGBRWIL = CountrySubdivision(
     'yue_Hans': '渭州郡'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRWKF = CountrySubdivision(
   alpha2: 'GB',
@@ -12447,6 +12651,7 @@ const countrySubdivisionGBRWKF = CountrySubdivision(
     'ga': 'Wakefield'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRWLL = CountrySubdivision(
   alpha2: 'GB',
@@ -12494,6 +12699,7 @@ const countrySubdivisionGBRWLL = CountrySubdivision(
     'uk': 'Волсолл'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRWLN = CountrySubdivision(
   alpha2: 'GB',
@@ -12553,6 +12759,7 @@ const countrySubdivisionGBRWLN = CountrySubdivision(
     'hy': 'Ուեսթ Լոտիան'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRWLS = CountrySubdivision(
   alpha2: 'GB',
@@ -12649,6 +12856,7 @@ const countrySubdivisionGBRWLS = CountrySubdivision(
     'yue_Hans': '威尔斯'
   },
   type: 'country',
+  comments: null,
 );
 const countrySubdivisionGBRWLV = CountrySubdivision(
   alpha2: 'GB',
@@ -12725,6 +12933,7 @@ const countrySubdivisionGBRWLV = CountrySubdivision(
     'ga': 'Wolverhampton'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRWND = CountrySubdivision(
   alpha2: 'GB',
@@ -12784,6 +12993,7 @@ const countrySubdivisionGBRWND = CountrySubdivision(
     'no': 'Wandsworth'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRWNM = CountrySubdivision(
   alpha2: 'GB',
@@ -12839,6 +13049,7 @@ const countrySubdivisionGBRWNM = CountrySubdivision(
     'ga': 'Windsor agus Maidenhead'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRWOK = CountrySubdivision(
   alpha2: 'GB',
@@ -12885,6 +13096,7 @@ const countrySubdivisionGBRWOK = CountrySubdivision(
     'cy': 'Bwrdeistref Wokingham'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRWOR = CountrySubdivision(
   alpha2: 'GB',
@@ -12961,6 +13173,7 @@ const countrySubdivisionGBRWOR = CountrySubdivision(
     'el': 'Γούστερσιρ'
   },
   type: 'council_area',
+  comments: null,
 );
 const countrySubdivisionGBRWRL = CountrySubdivision(
   alpha2: 'GB',
@@ -13006,6 +13219,7 @@ const countrySubdivisionGBRWRL = CountrySubdivision(
     'hy': 'Ուիրրալ'
   },
   type: 'metropolitan_district',
+  comments: null,
 );
 const countrySubdivisionGBRWRT = CountrySubdivision(
   alpha2: 'GB',
@@ -13062,6 +13276,7 @@ const countrySubdivisionGBRWRT = CountrySubdivision(
     'cy': 'Bwrdeistref Warrington'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRWRX = CountrySubdivision(
   alpha2: 'GB',
@@ -13114,6 +13329,7 @@ const countrySubdivisionGBRWRX = CountrySubdivision(
     'ga': 'Contaebhuirg Wrecsam'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRWSM = CountrySubdivision(
   alpha2: 'GB',
@@ -13195,6 +13411,7 @@ const countrySubdivisionGBRWSM = CountrySubdivision(
     'sr_Latn': 'Grad Vestminster'
   },
   type: 'london_borough',
+  comments: null,
 );
 const countrySubdivisionGBRWSX = CountrySubdivision(
   alpha2: 'GB',
@@ -13273,6 +13490,7 @@ const countrySubdivisionGBRWSX = CountrySubdivision(
     'no': 'West Sussex'
   },
   type: 'two-tier_county',
+  comments: null,
 );
 const countrySubdivisionGBRYOR = CountrySubdivision(
   alpha2: 'GB',
@@ -13352,6 +13570,7 @@ const countrySubdivisionGBRYOR = CountrySubdivision(
     'ga': 'Cathair Eabhrac'
   },
   type: 'unitary_authority',
+  comments: null,
 );
 const countrySubdivisionGBRZET = CountrySubdivision(
   alpha2: 'GB',
@@ -13433,4 +13652,5 @@ const countrySubdivisionGBRZET = CountrySubdivision(
     'mr': 'शेटलँड'
   },
   type: 'council_area',
+  comments: null,
 );

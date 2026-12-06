@@ -68,6 +68,7 @@ const countrySubdivisionPERAMA = CountrySubdivision(
     'hy': 'Ամազոնաս'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPERANC = CountrySubdivision(
   alpha2: 'PE',
@@ -136,6 +137,7 @@ const countrySubdivisionPERANC = CountrySubdivision(
     'no': 'Ancash'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPERAPU = CountrySubdivision(
   alpha2: 'PE',
@@ -203,6 +205,7 @@ const countrySubdivisionPERAPU = CountrySubdivision(
     'no': 'Apurímac'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPERARE = CountrySubdivision(
   alpha2: 'PE',
@@ -273,6 +276,7 @@ const countrySubdivisionPERARE = CountrySubdivision(
     'hy': 'Արեկիպա'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPERAYA = CountrySubdivision(
   alpha2: 'PE',
@@ -340,6 +344,7 @@ const countrySubdivisionPERAYA = CountrySubdivision(
     'no': 'Ayacucho'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPERCAJ = CountrySubdivision(
   alpha2: 'PE',
@@ -405,6 +410,7 @@ const countrySubdivisionPERCAJ = CountrySubdivision(
     'he': 'קחמארקה'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPERCAL = CountrySubdivision(
   alpha2: 'PE',
@@ -449,6 +455,7 @@ const countrySubdivisionPERCAL = CountrySubdivision(
     'th': 'แคว้นกายาโอ'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPERCUS = CountrySubdivision(
   alpha2: 'PE',
@@ -515,6 +522,7 @@ const countrySubdivisionPERCUS = CountrySubdivision(
     'he': 'מחוז קוסקו'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPERHUC = CountrySubdivision(
   alpha2: 'PE',
@@ -579,6 +587,7 @@ const countrySubdivisionPERHUC = CountrySubdivision(
     'he': 'וואנוקו'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPERHUV = CountrySubdivision(
   alpha2: 'PE',
@@ -644,6 +653,7 @@ const countrySubdivisionPERHUV = CountrySubdivision(
     'no': 'Huancavelica'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPERICA = CountrySubdivision(
   alpha2: 'PE',
@@ -707,6 +717,7 @@ const countrySubdivisionPERICA = CountrySubdivision(
     'no': 'Ica'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPERJUN = CountrySubdivision(
   alpha2: 'PE',
@@ -771,6 +782,7 @@ const countrySubdivisionPERJUN = CountrySubdivision(
     'no': 'Junín'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPERLAL = CountrySubdivision(
   alpha2: 'PE',
@@ -835,6 +847,7 @@ const countrySubdivisionPERLAL = CountrySubdivision(
     'hy': 'Լա Լիբերտադ'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPERLAM = CountrySubdivision(
   alpha2: 'PE',
@@ -898,6 +911,7 @@ const countrySubdivisionPERLAM = CountrySubdivision(
     'no': 'Lambayeque'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPERLIM = CountrySubdivision(
   alpha2: 'PE',
@@ -966,6 +980,7 @@ const countrySubdivisionPERLIM = CountrySubdivision(
     'hy': 'Լիմա'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPERLMA = CountrySubdivision(
   alpha2: 'PE',
@@ -1030,6 +1045,7 @@ const countrySubdivisionPERLMA = CountrySubdivision(
     'jv': 'Propinsi Lima'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionPERLOR = CountrySubdivision(
   alpha2: 'PE',
@@ -1097,6 +1113,7 @@ const countrySubdivisionPERLOR = CountrySubdivision(
     'hy': 'Լորետո'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPERMDD = CountrySubdivision(
   alpha2: 'PE',
@@ -1158,6 +1175,7 @@ const countrySubdivisionPERMDD = CountrySubdivision(
     'no': 'Madre de Dios'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPERMOQ = CountrySubdivision(
   alpha2: 'PE',
@@ -1223,6 +1241,7 @@ const countrySubdivisionPERMOQ = CountrySubdivision(
     'he': 'מחוז מוקגואה'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPERPAS = CountrySubdivision(
   alpha2: 'PE',
@@ -1287,6 +1306,7 @@ const countrySubdivisionPERPAS = CountrySubdivision(
     'no': 'Pasco'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPERPIU = CountrySubdivision(
   alpha2: 'PE',
@@ -1350,6 +1370,7 @@ const countrySubdivisionPERPIU = CountrySubdivision(
     'no': 'Piura'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPERPUN = CountrySubdivision(
   alpha2: 'PE',
@@ -1405,6 +1426,7 @@ const countrySubdivisionPERPUN = CountrySubdivision(
     'no': 'Puno'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPERSAM = CountrySubdivision(
   alpha2: 'PE',
@@ -1470,6 +1492,7 @@ const countrySubdivisionPERSAM = CountrySubdivision(
     'no': 'San Martín'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPERTAC = CountrySubdivision(
   alpha2: 'PE',
@@ -1535,6 +1558,7 @@ const countrySubdivisionPERTAC = CountrySubdivision(
     'no': 'Tacna'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPERTUM = CountrySubdivision(
   alpha2: 'PE',
@@ -1598,6 +1622,7 @@ const countrySubdivisionPERTUM = CountrySubdivision(
     'no': 'Tumbes'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionPERUCA = CountrySubdivision(
   alpha2: 'PE',
@@ -1664,4 +1689,5 @@ const countrySubdivisionPERUCA = CountrySubdivision(
     'no': 'Ucayali'
   },
   type: 'region',
+  comments: null,
 );

@@ -73,6 +73,7 @@ const countrySubdivisionIRN00 = CountrySubdivision(
     'no': 'Markazi'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN01 = CountrySubdivision(
   alpha2: 'IR',
@@ -153,6 +154,7 @@ const countrySubdivisionIRN01 = CountrySubdivision(
     'no': 'Gilan'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN02 = CountrySubdivision(
   alpha2: 'IR',
@@ -228,6 +230,7 @@ const countrySubdivisionIRN02 = CountrySubdivision(
     'no': 'Mazandaran'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN03 = CountrySubdivision(
   alpha2: 'IR',
@@ -306,6 +309,7 @@ const countrySubdivisionIRN03 = CountrySubdivision(
     'no': 'Øst-Aserbajdsjan'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN04 = CountrySubdivision(
   alpha2: 'IR',
@@ -381,6 +385,7 @@ const countrySubdivisionIRN04 = CountrySubdivision(
     'no': 'Vest-Aserbajdsjan'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN05 = CountrySubdivision(
   alpha2: 'IR',
@@ -454,6 +459,7 @@ const countrySubdivisionIRN05 = CountrySubdivision(
     'no': 'Kermanshah'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN06 = CountrySubdivision(
   alpha2: 'IR',
@@ -530,6 +536,7 @@ const countrySubdivisionIRN06 = CountrySubdivision(
     'no': 'Khuzestan'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN07 = CountrySubdivision(
   alpha2: 'IR',
@@ -609,6 +616,7 @@ const countrySubdivisionIRN07 = CountrySubdivision(
     'no': 'Fars'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN08 = CountrySubdivision(
   alpha2: 'IR',
@@ -681,6 +689,7 @@ const countrySubdivisionIRN08 = CountrySubdivision(
     'no': 'Kermān'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN09 = CountrySubdivision(
   alpha2: 'IR',
@@ -755,6 +764,7 @@ const countrySubdivisionIRN09 = CountrySubdivision(
     'no': 'Razavi-Khorasan'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN10 = CountrySubdivision(
   alpha2: 'IR',
@@ -832,6 +842,7 @@ const countrySubdivisionIRN10 = CountrySubdivision(
     'no': 'Isfahan (provins)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN11 = CountrySubdivision(
   alpha2: 'IR',
@@ -905,6 +916,7 @@ const countrySubdivisionIRN11 = CountrySubdivision(
     'no': 'Sistan og Balutsjistan'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN12 = CountrySubdivision(
   alpha2: 'IR',
@@ -984,6 +996,7 @@ const countrySubdivisionIRN12 = CountrySubdivision(
     'no': 'Kurdistan'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN13 = CountrySubdivision(
   alpha2: 'IR',
@@ -1059,6 +1072,7 @@ const countrySubdivisionIRN13 = CountrySubdivision(
     'no': 'Hamadan'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN14 = CountrySubdivision(
   alpha2: 'IR',
@@ -1133,6 +1147,7 @@ const countrySubdivisionIRN14 = CountrySubdivision(
     'no': 'Chahar Mahaal og Bakhtiari'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN15 = CountrySubdivision(
   alpha2: 'IR',
@@ -1207,6 +1222,7 @@ const countrySubdivisionIRN15 = CountrySubdivision(
     'no': 'Luristan'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN16 = CountrySubdivision(
   alpha2: 'IR',
@@ -1274,6 +1290,7 @@ const countrySubdivisionIRN16 = CountrySubdivision(
     'no': 'Ilam'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN17 = CountrySubdivision(
   alpha2: 'IR',
@@ -1345,6 +1362,7 @@ const countrySubdivisionIRN17 = CountrySubdivision(
     'no': 'Kohkiluyeh og Buyer Ahmad'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN18 = CountrySubdivision(
   alpha2: 'IR',
@@ -1415,6 +1433,7 @@ const countrySubdivisionIRN18 = CountrySubdivision(
     'no': 'Bushehr'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN19 = CountrySubdivision(
   alpha2: 'IR',
@@ -1484,6 +1503,7 @@ const countrySubdivisionIRN19 = CountrySubdivision(
     'no': 'Zanjan'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN20 = CountrySubdivision(
   alpha2: 'IR',
@@ -1551,6 +1571,7 @@ const countrySubdivisionIRN20 = CountrySubdivision(
     'no': 'Semnan'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN21 = CountrySubdivision(
   alpha2: 'IR',
@@ -1619,6 +1640,7 @@ const countrySubdivisionIRN21 = CountrySubdivision(
     'no': 'Yazd'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN22 = CountrySubdivision(
   alpha2: 'IR',
@@ -1687,6 +1709,7 @@ const countrySubdivisionIRN22 = CountrySubdivision(
     'no': 'Hormozgan'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN23 = CountrySubdivision(
   alpha2: 'IR',
@@ -1762,6 +1785,7 @@ const countrySubdivisionIRN23 = CountrySubdivision(
     'no': 'Teheran'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN24 = CountrySubdivision(
   alpha2: 'IR',
@@ -1840,6 +1864,7 @@ const countrySubdivisionIRN24 = CountrySubdivision(
     'no': 'Ardabil'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN25 = CountrySubdivision(
   alpha2: 'IR',
@@ -1914,6 +1939,7 @@ const countrySubdivisionIRN25 = CountrySubdivision(
     'no': 'Qom'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN26 = CountrySubdivision(
   alpha2: 'IR',
@@ -1984,6 +2010,7 @@ const countrySubdivisionIRN26 = CountrySubdivision(
     'no': 'Qazvin (provins)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN27 = CountrySubdivision(
   alpha2: 'IR',
@@ -2060,6 +2087,7 @@ const countrySubdivisionIRN27 = CountrySubdivision(
     'no': 'Golestan'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN28 = CountrySubdivision(
   alpha2: 'IR',
@@ -2133,6 +2161,7 @@ const countrySubdivisionIRN28 = CountrySubdivision(
     'no': 'Nord-Khorasan'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN29 = CountrySubdivision(
   alpha2: 'IR',
@@ -2207,6 +2236,7 @@ const countrySubdivisionIRN29 = CountrySubdivision(
     'no': 'Sør-Khorasan'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIRN30 = CountrySubdivision(
   alpha2: 'IR',
@@ -2277,4 +2307,5 @@ const countrySubdivisionIRN30 = CountrySubdivision(
     'no': 'Alborz Kommune'
   },
   type: 'province',
+  comments: null,
 );

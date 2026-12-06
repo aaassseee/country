@@ -67,6 +67,7 @@ const countrySubdivisionCUB01 = CountrySubdivision(
     'cy': 'Talaith Pinar del Río'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCUB03 = CountrySubdivision(
   alpha2: 'CU',
@@ -102,6 +103,7 @@ const countrySubdivisionCUB03 = CountrySubdivision(
     'mr': 'हवाना प्रांत'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCUB04 = CountrySubdivision(
   alpha2: 'CU',
@@ -173,6 +175,7 @@ const countrySubdivisionCUB04 = CountrySubdivision(
     'et': 'Matanzase provints'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCUB05 = CountrySubdivision(
   alpha2: 'CU',
@@ -244,6 +247,7 @@ const countrySubdivisionCUB05 = CountrySubdivision(
     'az': 'Vilya-Klara əyaləti'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCUB06 = CountrySubdivision(
   alpha2: 'CU',
@@ -313,6 +317,7 @@ const countrySubdivisionCUB06 = CountrySubdivision(
     'et': 'Cienfuegose provints'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCUB07 = CountrySubdivision(
   alpha2: 'CU',
@@ -381,6 +386,7 @@ const countrySubdivisionCUB07 = CountrySubdivision(
     'hy': 'Սանկտի Սպիրիտուս'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCUB08 = CountrySubdivision(
   alpha2: 'CU',
@@ -449,6 +455,7 @@ const countrySubdivisionCUB08 = CountrySubdivision(
     'et': 'Ciego de Ávila provints'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCUB09 = CountrySubdivision(
   alpha2: 'CU',
@@ -518,6 +525,7 @@ const countrySubdivisionCUB09 = CountrySubdivision(
     'et': 'Camagüey provints'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCUB10 = CountrySubdivision(
   alpha2: 'CU',
@@ -586,6 +594,7 @@ const countrySubdivisionCUB10 = CountrySubdivision(
     'cy': 'Talaith Las Tunas'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCUB11 = CountrySubdivision(
   alpha2: 'CU',
@@ -657,6 +666,7 @@ const countrySubdivisionCUB11 = CountrySubdivision(
     'cy': 'Talaith Holguín'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCUB12 = CountrySubdivision(
   alpha2: 'CU',
@@ -728,6 +738,7 @@ const countrySubdivisionCUB12 = CountrySubdivision(
     'cy': 'Talaith Granma'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCUB13 = CountrySubdivision(
   alpha2: 'CU',
@@ -795,6 +806,7 @@ const countrySubdivisionCUB13 = CountrySubdivision(
     'he': 'סנטיאגו דה קובה'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCUB14 = CountrySubdivision(
   alpha2: 'CU',
@@ -852,6 +864,7 @@ const countrySubdivisionCUB14 = CountrySubdivision(
     'th': 'จังหวัดกวนตานาโม'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCUB15 = CountrySubdivision(
   alpha2: 'CU',
@@ -919,6 +932,7 @@ const countrySubdivisionCUB15 = CountrySubdivision(
     'gl': 'provincia de Artemisa'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCUB16 = CountrySubdivision(
   alpha2: 'CU',
@@ -985,6 +999,7 @@ const countrySubdivisionCUB16 = CountrySubdivision(
     'cy': 'Talaith Mayabeque'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionCUB99 = CountrySubdivision(
   alpha2: 'CU',
@@ -1057,4 +1072,5 @@ const countrySubdivisionCUB99 = CountrySubdivision(
     'ga': 'Isla de la Juventud'
   },
   type: 'special_municipality',
+  comments: null,
 );

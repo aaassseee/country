@@ -59,6 +59,7 @@ const countrySubdivisionGNBBA = CountrySubdivision(
     'fa': 'ناحیه بافتا'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGNBBL = CountrySubdivision(
   alpha2: 'GW',
@@ -120,6 +121,7 @@ const countrySubdivisionGNBBL = CountrySubdivision(
     'fa': 'ناحیه بولاما'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGNBBM = CountrySubdivision(
   alpha2: 'GW',
@@ -179,6 +181,7 @@ const countrySubdivisionGNBBM = CountrySubdivision(
     'no': 'Biombo'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGNBBS = CountrySubdivision(
   alpha2: 'GW',
@@ -277,6 +280,7 @@ const countrySubdivisionGNBBS = CountrySubdivision(
     'ps': 'بیساو'
   },
   type: 'autonomous_sector',
+  comments: null,
 );
 const countrySubdivisionGNBCA = CountrySubdivision(
   alpha2: 'GW',
@@ -336,6 +340,7 @@ const countrySubdivisionGNBCA = CountrySubdivision(
     'no': 'Cacheu'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGNBGA = CountrySubdivision(
   alpha2: 'GW',
@@ -396,6 +401,7 @@ const countrySubdivisionGNBGA = CountrySubdivision(
     'fa': 'ناحیه گابو'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGNBL = CountrySubdivision(
   alpha2: 'GW',
@@ -415,6 +421,7 @@ const countrySubdivisionGNBL = CountrySubdivision(
     'ru': 'Восточная провинция'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionGNBN = CountrySubdivision(
   alpha2: 'GW',
@@ -435,6 +442,7 @@ const countrySubdivisionGNBN = CountrySubdivision(
     'ru': 'Северная провинция'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionGNBOI = CountrySubdivision(
   alpha2: 'GW',
@@ -495,6 +503,7 @@ const countrySubdivisionGNBOI = CountrySubdivision(
     'no': 'Oio'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGNBQU = CountrySubdivision(
   alpha2: 'GW',
@@ -556,6 +565,7 @@ const countrySubdivisionGNBQU = CountrySubdivision(
     'fa': 'ناحیه کوینارا'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionGNBS = CountrySubdivision(
   alpha2: 'GW',
@@ -574,6 +584,7 @@ const countrySubdivisionGNBS = CountrySubdivision(
     'ru': 'Южная провинция'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionGNBTO = CountrySubdivision(
   alpha2: 'GW',
@@ -632,4 +643,5 @@ const countrySubdivisionGNBTO = CountrySubdivision(
     'fa': 'ناحیه تومبالی'
   },
   type: 'region',
+  comments: null,
 );

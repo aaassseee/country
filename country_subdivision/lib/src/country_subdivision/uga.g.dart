@@ -63,6 +63,7 @@ const countrySubdivisionUGA101 = CountrySubdivision(
     'zu': 'Kalangala District'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA102 = CountrySubdivision(
   alpha2: 'UG',
@@ -123,6 +124,7 @@ const countrySubdivisionUGA102 = CountrySubdivision(
     'be': 'акруга Кампала'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionUGA103 = CountrySubdivision(
   alpha2: 'UG',
@@ -184,6 +186,7 @@ const countrySubdivisionUGA103 = CountrySubdivision(
     'ml': 'കിബൊഗ ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA104 = CountrySubdivision(
   alpha2: 'UG',
@@ -245,6 +248,7 @@ const countrySubdivisionUGA104 = CountrySubdivision(
     'ml': 'ലുവീരൊ ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA105 = CountrySubdivision(
   alpha2: 'UG',
@@ -306,6 +310,7 @@ const countrySubdivisionUGA105 = CountrySubdivision(
     'ml': 'മസക ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA106 = CountrySubdivision(
   alpha2: 'UG',
@@ -366,6 +371,7 @@ const countrySubdivisionUGA106 = CountrySubdivision(
     'ml': 'മ്പിഗി ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA107 = CountrySubdivision(
   alpha2: 'UG',
@@ -427,6 +433,7 @@ const countrySubdivisionUGA107 = CountrySubdivision(
     'ml': 'മുബെൻഡെ ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA108 = CountrySubdivision(
   alpha2: 'UG',
@@ -489,6 +496,7 @@ const countrySubdivisionUGA108 = CountrySubdivision(
     'ml': 'മുകുണൊ ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA109 = CountrySubdivision(
   alpha2: 'UG',
@@ -548,6 +556,7 @@ const countrySubdivisionUGA109 = CountrySubdivision(
     'fa': 'ناحیه ناکاسونگولا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA110 = CountrySubdivision(
   alpha2: 'UG',
@@ -605,6 +614,7 @@ const countrySubdivisionUGA110 = CountrySubdivision(
     'fa': 'ناحیه راکای'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA111 = CountrySubdivision(
   alpha2: 'UG',
@@ -663,6 +673,7 @@ const countrySubdivisionUGA111 = CountrySubdivision(
     'no': 'Sembabule'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA112 = CountrySubdivision(
   alpha2: 'UG',
@@ -724,6 +735,7 @@ const countrySubdivisionUGA112 = CountrySubdivision(
     'ml': 'കയുങ ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA113 = CountrySubdivision(
   alpha2: 'UG',
@@ -788,6 +800,7 @@ const countrySubdivisionUGA113 = CountrySubdivision(
     'he': 'מחוז ואקיסו'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA114 = CountrySubdivision(
   alpha2: 'UG',
@@ -849,6 +862,7 @@ const countrySubdivisionUGA114 = CountrySubdivision(
     'ml': 'ല്യൻടോൻഡെ ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA115 = CountrySubdivision(
   alpha2: 'UG',
@@ -910,6 +924,7 @@ const countrySubdivisionUGA115 = CountrySubdivision(
     'ml': 'മിട്യന ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA116 = CountrySubdivision(
   alpha2: 'UG',
@@ -969,6 +984,7 @@ const countrySubdivisionUGA116 = CountrySubdivision(
     'fa': 'ناحیه ناکاسکه'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA117 = CountrySubdivision(
   alpha2: 'UG',
@@ -1021,6 +1037,7 @@ const countrySubdivisionUGA117 = CountrySubdivision(
     'sw': 'Wilaya ya Buikwe'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA118 = CountrySubdivision(
   alpha2: 'UG',
@@ -1073,6 +1090,7 @@ const countrySubdivisionUGA118 = CountrySubdivision(
     'sw': 'Wilaya ya Bukomansimbi'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA119 = CountrySubdivision(
   alpha2: 'UG',
@@ -1127,6 +1145,7 @@ const countrySubdivisionUGA119 = CountrySubdivision(
     'sw': 'Wilaya ya Butambala'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA120 = CountrySubdivision(
   alpha2: 'UG',
@@ -1181,6 +1200,7 @@ const countrySubdivisionUGA120 = CountrySubdivision(
     'sw': 'Wilaya ya Buvuma'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA121 = CountrySubdivision(
   alpha2: 'UG',
@@ -1235,6 +1255,7 @@ const countrySubdivisionUGA121 = CountrySubdivision(
     'sw': 'Wilaya ya Gomba'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA122 = CountrySubdivision(
   alpha2: 'UG',
@@ -1289,6 +1310,7 @@ const countrySubdivisionUGA122 = CountrySubdivision(
     'sw': 'Wilaya ya Kalungu'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA123 = CountrySubdivision(
   alpha2: 'UG',
@@ -1343,6 +1365,7 @@ const countrySubdivisionUGA123 = CountrySubdivision(
     'sw': 'Wilaya ya Kyankwanzi'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA124 = CountrySubdivision(
   alpha2: 'UG',
@@ -1397,6 +1420,7 @@ const countrySubdivisionUGA124 = CountrySubdivision(
     'sw': 'Wilaya ya Lwengo'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA125 = CountrySubdivision(
   alpha2: 'UG',
@@ -1421,6 +1445,7 @@ const countrySubdivisionUGA125 = CountrySubdivision(
     'sw': 'Wilaya ya Kyotera'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA126 = CountrySubdivision(
   alpha2: 'UG',
@@ -1437,6 +1462,7 @@ const countrySubdivisionUGA126 = CountrySubdivision(
           latitude: -1.4823178, longitude: 29.573433)),
   translations: {'en': 'Kasanda'},
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA201 = CountrySubdivision(
   alpha2: 'UG',
@@ -1476,6 +1502,7 @@ const countrySubdivisionUGA201 = CountrySubdivision(
     'ml': 'ബുഗിരി ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA202 = CountrySubdivision(
   alpha2: 'UG',
@@ -1535,6 +1562,7 @@ const countrySubdivisionUGA202 = CountrySubdivision(
     'fa': 'ناحیه بوسیا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA203 = CountrySubdivision(
   alpha2: 'UG',
@@ -1595,6 +1623,7 @@ const countrySubdivisionUGA203 = CountrySubdivision(
     'fa': 'ناحیه ایگانگا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA204 = CountrySubdivision(
   alpha2: 'UG',
@@ -1655,6 +1684,7 @@ const countrySubdivisionUGA204 = CountrySubdivision(
     'fa': 'ناحیه جینجا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA205 = CountrySubdivision(
   alpha2: 'UG',
@@ -1714,6 +1744,7 @@ const countrySubdivisionUGA205 = CountrySubdivision(
     'fa': 'ناحیه کامولی'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA206 = CountrySubdivision(
   alpha2: 'UG',
@@ -1772,6 +1803,7 @@ const countrySubdivisionUGA206 = CountrySubdivision(
     'he': 'קפצ׳ורווה'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA207 = CountrySubdivision(
   alpha2: 'UG',
@@ -1831,6 +1863,7 @@ const countrySubdivisionUGA207 = CountrySubdivision(
     'fa': 'ناحیه کاتاکوی'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA208 = CountrySubdivision(
   alpha2: 'UG',
@@ -1890,6 +1923,7 @@ const countrySubdivisionUGA208 = CountrySubdivision(
     'fa': 'ناحیه کومی'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA209 = CountrySubdivision(
   alpha2: 'UG',
@@ -1948,6 +1982,7 @@ const countrySubdivisionUGA209 = CountrySubdivision(
     'no': 'Mbale'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA210 = CountrySubdivision(
   alpha2: 'UG',
@@ -2007,6 +2042,7 @@ const countrySubdivisionUGA210 = CountrySubdivision(
     'fa': 'ناحیه پالیسا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA211 = CountrySubdivision(
   alpha2: 'UG',
@@ -2066,6 +2102,7 @@ const countrySubdivisionUGA211 = CountrySubdivision(
     'fa': 'ناحیه سوروتی'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA212 = CountrySubdivision(
   alpha2: 'UG',
@@ -2127,6 +2164,7 @@ const countrySubdivisionUGA212 = CountrySubdivision(
     'fa': 'ناحیه تورورو'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA213 = CountrySubdivision(
   alpha2: 'UG',
@@ -2185,6 +2223,7 @@ const countrySubdivisionUGA213 = CountrySubdivision(
     'no': 'Kaberamaido'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA214 = CountrySubdivision(
   alpha2: 'UG',
@@ -2245,6 +2284,7 @@ const countrySubdivisionUGA214 = CountrySubdivision(
     'ml': 'മയുഗെ ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA215 = CountrySubdivision(
   alpha2: 'UG',
@@ -2304,6 +2344,7 @@ const countrySubdivisionUGA215 = CountrySubdivision(
     'fa': 'ناحیه سیرونکو'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA216 = CountrySubdivision(
   alpha2: 'UG',
@@ -2364,6 +2405,7 @@ const countrySubdivisionUGA216 = CountrySubdivision(
     'no': 'Amuria'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA217 = CountrySubdivision(
   alpha2: 'UG',
@@ -2425,6 +2467,7 @@ const countrySubdivisionUGA217 = CountrySubdivision(
     'fa': 'ناحیه بوداکا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA218 = CountrySubdivision(
   alpha2: 'UG',
@@ -2484,6 +2527,7 @@ const countrySubdivisionUGA218 = CountrySubdivision(
     'fa': 'ناحیه بودا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA219 = CountrySubdivision(
   alpha2: 'UG',
@@ -2541,6 +2585,7 @@ const countrySubdivisionUGA219 = CountrySubdivision(
     'no': 'Butaleja'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA220 = CountrySubdivision(
   alpha2: 'UG',
@@ -2601,6 +2646,7 @@ const countrySubdivisionUGA220 = CountrySubdivision(
     'ga': 'Ceantar Bukwo'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA221 = CountrySubdivision(
   alpha2: 'UG',
@@ -2660,6 +2706,7 @@ const countrySubdivisionUGA221 = CountrySubdivision(
     'fa': 'ناحیه بوتالجا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA222 = CountrySubdivision(
   alpha2: 'UG',
@@ -2720,6 +2767,7 @@ const countrySubdivisionUGA222 = CountrySubdivision(
     'ml': 'കലിരൊ ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA223 = CountrySubdivision(
   alpha2: 'UG',
@@ -2779,6 +2827,7 @@ const countrySubdivisionUGA223 = CountrySubdivision(
     'fa': 'ناحیه منافوا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA224 = CountrySubdivision(
   alpha2: 'UG',
@@ -2838,6 +2887,7 @@ const countrySubdivisionUGA224 = CountrySubdivision(
     'fa': 'ناحیه ناموتومبا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA225 = CountrySubdivision(
   alpha2: 'UG',
@@ -2890,6 +2940,7 @@ const countrySubdivisionUGA225 = CountrySubdivision(
     'sw': 'Wilaya ya Bulambuli'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA226 = CountrySubdivision(
   alpha2: 'UG',
@@ -2941,6 +2992,7 @@ const countrySubdivisionUGA226 = CountrySubdivision(
     'sw': 'Wilaya ya Buyende'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA227 = CountrySubdivision(
   alpha2: 'UG',
@@ -2993,6 +3045,7 @@ const countrySubdivisionUGA227 = CountrySubdivision(
     'sw': 'Wilaya ya Kibuku'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA228 = CountrySubdivision(
   alpha2: 'UG',
@@ -3046,6 +3099,7 @@ const countrySubdivisionUGA228 = CountrySubdivision(
     'sw': 'Wilaya ya Kween'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA229 = CountrySubdivision(
   alpha2: 'UG',
@@ -3099,6 +3153,7 @@ const countrySubdivisionUGA229 = CountrySubdivision(
     'sw': 'Wilaya ya Luuka'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA230 = CountrySubdivision(
   alpha2: 'UG',
@@ -3150,6 +3205,7 @@ const countrySubdivisionUGA230 = CountrySubdivision(
     'sw': 'Wilaya ya Namayingo'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA231 = CountrySubdivision(
   alpha2: 'UG',
@@ -3202,6 +3258,7 @@ const countrySubdivisionUGA231 = CountrySubdivision(
     'sw': 'Wilaya ya Ngora'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA232 = CountrySubdivision(
   alpha2: 'UG',
@@ -3254,6 +3311,7 @@ const countrySubdivisionUGA232 = CountrySubdivision(
     'sw': 'Wilaya ya Serere'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA233 = CountrySubdivision(
   alpha2: 'UG',
@@ -3277,6 +3335,7 @@ const countrySubdivisionUGA233 = CountrySubdivision(
     'sw': 'Wilaya ya Butebo'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA234 = CountrySubdivision(
   alpha2: 'UG',
@@ -3299,6 +3358,7 @@ const countrySubdivisionUGA234 = CountrySubdivision(
     'sw': 'Wilaya ya Namisindwa'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA235 = CountrySubdivision(
   alpha2: 'UG',
@@ -3315,6 +3375,7 @@ const countrySubdivisionUGA235 = CountrySubdivision(
           latitude: -1.4823178, longitude: 29.573433)),
   translations: {'en': 'Bugweri', 'ja': 'ブグウェリ県'},
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA236 = CountrySubdivision(
   alpha2: 'UG',
@@ -3331,6 +3392,7 @@ const countrySubdivisionUGA236 = CountrySubdivision(
           latitude: -1.4823178, longitude: 29.573433)),
   translations: {'en': 'Kapelebyong', 'ja': 'カペレビョン県'},
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA237 = CountrySubdivision(
   alpha2: 'UG',
@@ -3346,6 +3408,7 @@ const countrySubdivisionUGA237 = CountrySubdivision(
     'nl': 'Kalaki'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA301 = CountrySubdivision(
   alpha2: 'UG',
@@ -3404,6 +3467,7 @@ const countrySubdivisionUGA301 = CountrySubdivision(
     'no': 'Adjumani'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA302 = CountrySubdivision(
   alpha2: 'UG',
@@ -3462,6 +3526,7 @@ const countrySubdivisionUGA302 = CountrySubdivision(
     'fa': 'ناحیه آپاک'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA303 = CountrySubdivision(
   alpha2: 'UG',
@@ -3520,6 +3585,7 @@ const countrySubdivisionUGA303 = CountrySubdivision(
     'fa': 'ناحیه آروا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA304 = CountrySubdivision(
   alpha2: 'UG',
@@ -3577,6 +3643,7 @@ const countrySubdivisionUGA304 = CountrySubdivision(
     'fa': 'ناحیه گولو'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA305 = CountrySubdivision(
   alpha2: 'UG',
@@ -3635,6 +3702,7 @@ const countrySubdivisionUGA305 = CountrySubdivision(
     'fa': 'ناحیه کیتگوم'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA306 = CountrySubdivision(
   alpha2: 'UG',
@@ -3693,6 +3761,7 @@ const countrySubdivisionUGA306 = CountrySubdivision(
     'fa': 'ناحیه کوتیدو'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA307 = CountrySubdivision(
   alpha2: 'UG',
@@ -3753,6 +3822,7 @@ const countrySubdivisionUGA307 = CountrySubdivision(
     'fa': 'ناحیه لیرا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA308 = CountrySubdivision(
   alpha2: 'UG',
@@ -3813,6 +3883,7 @@ const countrySubdivisionUGA308 = CountrySubdivision(
     'fa': 'ناحیه موروتو'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA309 = CountrySubdivision(
   alpha2: 'UG',
@@ -3872,6 +3943,7 @@ const countrySubdivisionUGA309 = CountrySubdivision(
     'fa': 'ناحیه موویو'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA310 = CountrySubdivision(
   alpha2: 'UG',
@@ -3931,6 +4003,7 @@ const countrySubdivisionUGA310 = CountrySubdivision(
     'fa': 'ناحیه نبی'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA311 = CountrySubdivision(
   alpha2: 'UG',
@@ -3991,6 +4064,7 @@ const countrySubdivisionUGA311 = CountrySubdivision(
     'fa': 'ناحیه ناکاپیریپیریت'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA312 = CountrySubdivision(
   alpha2: 'UG',
@@ -4030,6 +4104,7 @@ const countrySubdivisionUGA312 = CountrySubdivision(
     'ml': 'പടെർ ജില്ല'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA313 = CountrySubdivision(
   alpha2: 'UG',
@@ -4089,6 +4164,7 @@ const countrySubdivisionUGA313 = CountrySubdivision(
     'fa': 'ناحیه یومبه'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA314 = CountrySubdivision(
   alpha2: 'UG',
@@ -4150,6 +4226,7 @@ const countrySubdivisionUGA314 = CountrySubdivision(
     'no': 'Abim'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA315 = CountrySubdivision(
   alpha2: 'UG',
@@ -4208,6 +4285,7 @@ const countrySubdivisionUGA315 = CountrySubdivision(
     'no': 'Amolatar'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA316 = CountrySubdivision(
   alpha2: 'UG',
@@ -4267,6 +4345,7 @@ const countrySubdivisionUGA316 = CountrySubdivision(
     'no': 'Amuru'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA317 = CountrySubdivision(
   alpha2: 'UG',
@@ -4327,6 +4406,7 @@ const countrySubdivisionUGA317 = CountrySubdivision(
     'no': 'Abim²'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA318 = CountrySubdivision(
   alpha2: 'UG',
@@ -4385,6 +4465,7 @@ const countrySubdivisionUGA318 = CountrySubdivision(
     'fa': 'ناحیه کابونگ'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA319 = CountrySubdivision(
   alpha2: 'UG',
@@ -4444,6 +4525,7 @@ const countrySubdivisionUGA319 = CountrySubdivision(
     'no': 'Amuru²'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA320 = CountrySubdivision(
   alpha2: 'UG',
@@ -4499,6 +4581,7 @@ const countrySubdivisionUGA320 = CountrySubdivision(
     'fa': 'ناحیه ماراچا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA321 = CountrySubdivision(
   alpha2: 'UG',
@@ -4558,6 +4641,7 @@ const countrySubdivisionUGA321 = CountrySubdivision(
     'fa': 'ناحیه اویام'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA322 = CountrySubdivision(
   alpha2: 'UG',
@@ -4609,6 +4693,7 @@ const countrySubdivisionUGA322 = CountrySubdivision(
     'sw': 'Wilaya ya Agago'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA323 = CountrySubdivision(
   alpha2: 'UG',
@@ -4660,6 +4745,7 @@ const countrySubdivisionUGA323 = CountrySubdivision(
     'sw': 'Wilaya ya Alebtong'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA324 = CountrySubdivision(
   alpha2: 'UG',
@@ -4711,6 +4797,7 @@ const countrySubdivisionUGA324 = CountrySubdivision(
     'sw': 'Wilaya ya Amudat'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA325 = CountrySubdivision(
   alpha2: 'UG',
@@ -4762,6 +4849,7 @@ const countrySubdivisionUGA325 = CountrySubdivision(
     'sw': 'Wilaya ya Kole'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA326 = CountrySubdivision(
   alpha2: 'UG',
@@ -4813,6 +4901,7 @@ const countrySubdivisionUGA326 = CountrySubdivision(
     'sw': 'Wilaya ya Lamwo'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA327 = CountrySubdivision(
   alpha2: 'UG',
@@ -4865,6 +4954,7 @@ const countrySubdivisionUGA327 = CountrySubdivision(
     'sw': 'Wilaya ya Napak'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA328 = CountrySubdivision(
   alpha2: 'UG',
@@ -4917,6 +5007,7 @@ const countrySubdivisionUGA328 = CountrySubdivision(
     'sw': 'Wilaya ya Nwoya'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA329 = CountrySubdivision(
   alpha2: 'UG',
@@ -4968,6 +5059,7 @@ const countrySubdivisionUGA329 = CountrySubdivision(
     'sw': 'Wilaya ya Otuke'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA330 = CountrySubdivision(
   alpha2: 'UG',
@@ -5020,6 +5112,7 @@ const countrySubdivisionUGA330 = CountrySubdivision(
     'sw': 'Wilaya ya Zombo'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA331 = CountrySubdivision(
   alpha2: 'UG',
@@ -5038,6 +5131,7 @@ const countrySubdivisionUGA331 = CountrySubdivision(
     'sw': 'Wilaya ya Omoro'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA332 = CountrySubdivision(
   alpha2: 'UG',
@@ -5061,6 +5155,7 @@ const countrySubdivisionUGA332 = CountrySubdivision(
     'sw': 'Wilaya ya Pakwach'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA333 = CountrySubdivision(
   alpha2: 'UG',
@@ -5077,6 +5172,7 @@ const countrySubdivisionUGA333 = CountrySubdivision(
           latitude: -1.4823178, longitude: 29.573433)),
   translations: {'en': 'Kwania', 'ja': 'クワニア県'},
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA334 = CountrySubdivision(
   alpha2: 'UG',
@@ -5091,6 +5187,7 @@ const countrySubdivisionUGA334 = CountrySubdivision(
       minCoordinate: null),
   translations: {'en': 'Nabilatuk', 'ja': 'ナビラトゥク県'},
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA335 = CountrySubdivision(
   alpha2: 'UG',
@@ -5107,6 +5204,7 @@ const countrySubdivisionUGA335 = CountrySubdivision(
     'sw': 'Wilaya ya Karenga'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA336 = CountrySubdivision(
   alpha2: 'UG',
@@ -5121,6 +5219,7 @@ const countrySubdivisionUGA336 = CountrySubdivision(
     'sw': 'Wilaya ya Madi-Okollo'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA337 = CountrySubdivision(
   alpha2: 'UG',
@@ -5137,6 +5236,7 @@ const countrySubdivisionUGA337 = CountrySubdivision(
     'sw': 'Wilaya ya Obongi'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA401 = CountrySubdivision(
   alpha2: 'UG',
@@ -5195,6 +5295,7 @@ const countrySubdivisionUGA401 = CountrySubdivision(
     'no': 'Bundibugyo'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA402 = CountrySubdivision(
   alpha2: 'UG',
@@ -5253,6 +5354,7 @@ const countrySubdivisionUGA402 = CountrySubdivision(
     'fa': 'ناحیه بوشنی'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA403 = CountrySubdivision(
   alpha2: 'UG',
@@ -5311,6 +5413,7 @@ const countrySubdivisionUGA403 = CountrySubdivision(
     'fa': 'ناحیه هویما'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA404 = CountrySubdivision(
   alpha2: 'UG',
@@ -5370,6 +5473,7 @@ const countrySubdivisionUGA404 = CountrySubdivision(
     'fa': 'ناحیه کاباله'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA405 = CountrySubdivision(
   alpha2: 'UG',
@@ -5428,6 +5532,7 @@ const countrySubdivisionUGA405 = CountrySubdivision(
     'fa': 'ناحیه کاباروله'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA406 = CountrySubdivision(
   alpha2: 'UG',
@@ -5486,6 +5591,7 @@ const countrySubdivisionUGA406 = CountrySubdivision(
     'fa': 'ناحیه کاسهسی'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA407 = CountrySubdivision(
   alpha2: 'UG',
@@ -5543,6 +5649,7 @@ const countrySubdivisionUGA407 = CountrySubdivision(
     'no': 'Kibaale'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA408 = CountrySubdivision(
   alpha2: 'UG',
@@ -5580,6 +5687,7 @@ const countrySubdivisionUGA408 = CountrySubdivision(
     'id': 'Distrik Kisoro'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA409 = CountrySubdivision(
   alpha2: 'UG',
@@ -5639,6 +5747,7 @@ const countrySubdivisionUGA409 = CountrySubdivision(
     'fa': 'ناحیه ماسندی'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA410 = CountrySubdivision(
   alpha2: 'UG',
@@ -5696,6 +5805,7 @@ const countrySubdivisionUGA410 = CountrySubdivision(
     'no': 'Mbarara'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA411 = CountrySubdivision(
   alpha2: 'UG',
@@ -5754,6 +5864,7 @@ const countrySubdivisionUGA411 = CountrySubdivision(
     'fa': 'ناحیه نتونگامو'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA412 = CountrySubdivision(
   alpha2: 'UG',
@@ -5813,6 +5924,7 @@ const countrySubdivisionUGA412 = CountrySubdivision(
     'fa': 'ناحیه روکونگیری'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA413 = CountrySubdivision(
   alpha2: 'UG',
@@ -5870,6 +5982,7 @@ const countrySubdivisionUGA413 = CountrySubdivision(
     'no': 'Kamwenge'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA414 = CountrySubdivision(
   alpha2: 'UG',
@@ -5928,6 +6041,7 @@ const countrySubdivisionUGA414 = CountrySubdivision(
     'fa': 'ناحیه کانونگو'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA415 = CountrySubdivision(
   alpha2: 'UG',
@@ -5985,6 +6099,7 @@ const countrySubdivisionUGA415 = CountrySubdivision(
     'no': 'Kyenjojo'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA416 = CountrySubdivision(
   alpha2: 'UG',
@@ -6044,6 +6159,7 @@ const countrySubdivisionUGA416 = CountrySubdivision(
     'fa': 'ناحیه بولیسا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA417 = CountrySubdivision(
   alpha2: 'UG',
@@ -6102,6 +6218,7 @@ const countrySubdivisionUGA417 = CountrySubdivision(
     'fa': 'ناحیه ایباندا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA418 = CountrySubdivision(
   alpha2: 'UG',
@@ -6158,6 +6275,7 @@ const countrySubdivisionUGA418 = CountrySubdivision(
     'fa': 'ناحیه ایسینگیرو'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA419 = CountrySubdivision(
   alpha2: 'UG',
@@ -6214,6 +6332,7 @@ const countrySubdivisionUGA419 = CountrySubdivision(
     'fa': 'ناحیه کیروهورا'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA420 = CountrySubdivision(
   alpha2: 'UG',
@@ -6264,6 +6383,7 @@ const countrySubdivisionUGA420 = CountrySubdivision(
     'sw': 'Wilaya ya Buhweju'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA421 = CountrySubdivision(
   alpha2: 'UG',
@@ -6314,6 +6434,7 @@ const countrySubdivisionUGA421 = CountrySubdivision(
     'fa': 'ناحیه کیریاندونگو'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA422 = CountrySubdivision(
   alpha2: 'UG',
@@ -6365,6 +6486,7 @@ const countrySubdivisionUGA422 = CountrySubdivision(
     'sw': 'Wilaya ya Kyegegwa'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA423 = CountrySubdivision(
   alpha2: 'UG',
@@ -6416,6 +6538,7 @@ const countrySubdivisionUGA423 = CountrySubdivision(
     'sw': 'Wilaya ya Mitooma'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA424 = CountrySubdivision(
   alpha2: 'UG',
@@ -6467,6 +6590,7 @@ const countrySubdivisionUGA424 = CountrySubdivision(
     'sw': 'Wilaya ya Ntoroko'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA425 = CountrySubdivision(
   alpha2: 'UG',
@@ -6518,6 +6642,7 @@ const countrySubdivisionUGA425 = CountrySubdivision(
     'sw': 'Wilaya ya Rubirizi'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA426 = CountrySubdivision(
   alpha2: 'UG',
@@ -6568,6 +6693,7 @@ const countrySubdivisionUGA426 = CountrySubdivision(
     'sw': 'Wilaya ya Sheema'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA427 = CountrySubdivision(
   alpha2: 'UG',
@@ -6591,6 +6717,7 @@ const countrySubdivisionUGA427 = CountrySubdivision(
     'sw': 'Wilaya ya Kagadi'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA428 = CountrySubdivision(
   alpha2: 'UG',
@@ -6615,6 +6742,7 @@ const countrySubdivisionUGA428 = CountrySubdivision(
     'sw': 'Wilaya ya Kakumiro'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA429 = CountrySubdivision(
   alpha2: 'UG',
@@ -6638,6 +6766,7 @@ const countrySubdivisionUGA429 = CountrySubdivision(
     'sw': 'Wilaya ya Rubanda'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA430 = CountrySubdivision(
   alpha2: 'UG',
@@ -6662,6 +6791,7 @@ const countrySubdivisionUGA430 = CountrySubdivision(
     'sw': 'Wilaya ya Bunyangabu'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA431 = CountrySubdivision(
   alpha2: 'UG',
@@ -6685,6 +6815,7 @@ const countrySubdivisionUGA431 = CountrySubdivision(
     'sw': 'Wilaya ya Rukiga'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA432 = CountrySubdivision(
   alpha2: 'UG',
@@ -6701,6 +6832,7 @@ const countrySubdivisionUGA432 = CountrySubdivision(
           latitude: -1.4823178, longitude: 29.573433)),
   translations: {'en': 'Kikuube', 'ja': 'キクベ県'},
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA433 = CountrySubdivision(
   alpha2: 'UG',
@@ -6718,6 +6850,7 @@ const countrySubdivisionUGA433 = CountrySubdivision(
     'sw': 'Wilaya ya Kazo'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA434 = CountrySubdivision(
   alpha2: 'UG',
@@ -6734,6 +6867,7 @@ const countrySubdivisionUGA434 = CountrySubdivision(
     'sw': 'Wilaya ya Kitagwenda'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGA435 = CountrySubdivision(
   alpha2: 'UG',
@@ -6750,6 +6884,7 @@ const countrySubdivisionUGA435 = CountrySubdivision(
     'sw': 'Wilaya ya Rwampara'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionUGAC = CountrySubdivision(
   alpha2: 'UG',
@@ -6792,6 +6927,7 @@ const countrySubdivisionUGAC = CountrySubdivision(
     'vi': 'Trung Uganda'
   },
   type: 'geographical_region',
+  comments: null,
 );
 const countrySubdivisionUGAE = CountrySubdivision(
   alpha2: 'UG',
@@ -6832,6 +6968,7 @@ const countrySubdivisionUGAE = CountrySubdivision(
     'vi': 'Đông Uganda'
   },
   type: 'geographical_region',
+  comments: null,
 );
 const countrySubdivisionUGAN = CountrySubdivision(
   alpha2: 'UG',
@@ -6870,6 +7007,7 @@ const countrySubdivisionUGAN = CountrySubdivision(
     'vi': 'Bắc Uganda'
   },
   type: 'geographical_region',
+  comments: null,
 );
 const countrySubdivisionUGAW = CountrySubdivision(
   alpha2: 'UG',
@@ -6908,4 +7046,5 @@ const countrySubdivisionUGAW = CountrySubdivision(
     'vi': 'Tây Uganda'
   },
   type: 'geographical_region',
+  comments: null,
 );

@@ -96,6 +96,7 @@ const countrySubdivisionGMBB = CountrySubdivision(
     'ps': 'بانجول'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionGMBL = CountrySubdivision(
   alpha2: 'GM',
@@ -162,6 +163,7 @@ const countrySubdivisionGMBL = CountrySubdivision(
     'fa': 'ناحیه پست رودخانه'
   },
   type: 'division',
+  comments: null,
 );
 const countrySubdivisionGMBM = CountrySubdivision(
   alpha2: 'GM',
@@ -226,6 +228,7 @@ const countrySubdivisionGMBM = CountrySubdivision(
     'fa': 'ناحیه مرکزی رودخانه'
   },
   type: 'division',
+  comments: null,
 );
 const countrySubdivisionGMBN = CountrySubdivision(
   alpha2: 'GM',
@@ -291,6 +294,7 @@ const countrySubdivisionGMBN = CountrySubdivision(
     'fa': 'ناحیه بانک شمالی'
   },
   type: 'division',
+  comments: null,
 );
 const countrySubdivisionGMBU = CountrySubdivision(
   alpha2: 'GM',
@@ -356,6 +360,7 @@ const countrySubdivisionGMBU = CountrySubdivision(
     'fa': 'ناحیه بالای رودخانه'
   },
   type: 'division',
+  comments: null,
 );
 const countrySubdivisionGMBW = CountrySubdivision(
   alpha2: 'GM',
@@ -421,4 +426,5 @@ const countrySubdivisionGMBW = CountrySubdivision(
     'fa': 'ناحیه غربی (گامبیا)'
   },
   type: 'division',
+  comments: null,
 );

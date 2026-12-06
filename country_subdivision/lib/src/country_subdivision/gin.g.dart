@@ -55,6 +55,7 @@ const countrySubdivisionGINB = CountrySubdivision(
     'hy': 'Բոկե'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionGINBE = CountrySubdivision(
   alpha2: 'GN',
@@ -113,6 +114,7 @@ const countrySubdivisionGINBE = CountrySubdivision(
     'fa': 'استان بیلا'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINBF = CountrySubdivision(
   alpha2: 'GN',
@@ -169,6 +171,7 @@ const countrySubdivisionGINBF = CountrySubdivision(
     'fa': 'استان بوفا'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINBK = CountrySubdivision(
   alpha2: 'GN',
@@ -205,6 +208,7 @@ const countrySubdivisionGINBK = CountrySubdivision(
     'fa': 'استان بوکه'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINC = CountrySubdivision(
   alpha2: 'GN',
@@ -303,6 +307,7 @@ const countrySubdivisionGINC = CountrySubdivision(
     'ps': 'کوناکری'
   },
   type: 'governorate',
+  comments: null,
 );
 const countrySubdivisionGINCO = CountrySubdivision(
   alpha2: 'GN',
@@ -360,6 +365,7 @@ const countrySubdivisionGINCO = CountrySubdivision(
     'fa': 'استان کویا'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGIND = CountrySubdivision(
   alpha2: 'GN',
@@ -417,6 +423,7 @@ const countrySubdivisionGIND = CountrySubdivision(
     'hy': 'Կինդիա'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionGINDB = CountrySubdivision(
   alpha2: 'GN',
@@ -474,6 +481,7 @@ const countrySubdivisionGINDB = CountrySubdivision(
     'fa': 'استان دابولا'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINDI = CountrySubdivision(
   alpha2: 'GN',
@@ -530,6 +538,7 @@ const countrySubdivisionGINDI = CountrySubdivision(
     'fa': 'استان دوگینیرای'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINDL = CountrySubdivision(
   alpha2: 'GN',
@@ -584,6 +593,7 @@ const countrySubdivisionGINDL = CountrySubdivision(
     'fa': 'استان دالابا'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINDU = CountrySubdivision(
   alpha2: 'GN',
@@ -640,6 +650,7 @@ const countrySubdivisionGINDU = CountrySubdivision(
     'fa': 'استان دوبریکا'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINF = CountrySubdivision(
   alpha2: 'GN',
@@ -681,6 +692,7 @@ const countrySubdivisionGINF = CountrySubdivision(
     'uk': 'Фарана'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionGINFA = CountrySubdivision(
   alpha2: 'GN',
@@ -716,6 +728,7 @@ const countrySubdivisionGINFA = CountrySubdivision(
     'pt': 'Faranah²'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINFO = CountrySubdivision(
   alpha2: 'GN',
@@ -751,6 +764,7 @@ const countrySubdivisionGINFO = CountrySubdivision(
     'fa': 'استان فورکاریا'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINFR = CountrySubdivision(
   alpha2: 'GN',
@@ -808,6 +822,7 @@ const countrySubdivisionGINFR = CountrySubdivision(
     'fa': 'استان فریا'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINGA = CountrySubdivision(
   alpha2: 'GN',
@@ -864,6 +879,7 @@ const countrySubdivisionGINGA = CountrySubdivision(
     'fa': 'استان گائول'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINGU = CountrySubdivision(
   alpha2: 'GN',
@@ -921,6 +937,7 @@ const countrySubdivisionGINGU = CountrySubdivision(
     'fa': 'استان گوکدو'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINK = CountrySubdivision(
   alpha2: 'GN',
@@ -979,6 +996,7 @@ const countrySubdivisionGINK = CountrySubdivision(
     'hy': 'Կանկան'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionGINKA = CountrySubdivision(
   alpha2: 'GN',
@@ -1015,6 +1033,7 @@ const countrySubdivisionGINKA = CountrySubdivision(
     'he': 'קאנקאן (נפה)'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINKB = CountrySubdivision(
   alpha2: 'GN',
@@ -1072,6 +1091,7 @@ const countrySubdivisionGINKB = CountrySubdivision(
     'fa': 'استان کوبیا'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINKD = CountrySubdivision(
   alpha2: 'GN',
@@ -1108,6 +1128,7 @@ const countrySubdivisionGINKD = CountrySubdivision(
     'sv': 'Kindia (prefektur)'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINKE = CountrySubdivision(
   alpha2: 'GN',
@@ -1165,6 +1186,7 @@ const countrySubdivisionGINKE = CountrySubdivision(
     'fa': 'استان کاروانه'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINKN = CountrySubdivision(
   alpha2: 'GN',
@@ -1223,6 +1245,7 @@ const countrySubdivisionGINKN = CountrySubdivision(
     'fa': 'استان کوندره'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINKO = CountrySubdivision(
   alpha2: 'GN',
@@ -1280,6 +1303,7 @@ const countrySubdivisionGINKO = CountrySubdivision(
     'fa': 'استان کوروسا'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINKS = CountrySubdivision(
   alpha2: 'GN',
@@ -1337,6 +1361,7 @@ const countrySubdivisionGINKS = CountrySubdivision(
     'fa': 'استان کیسیدوگو'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINL = CountrySubdivision(
   alpha2: 'GN',
@@ -1378,6 +1403,7 @@ const countrySubdivisionGINL = CountrySubdivision(
     'id': 'Region Labé'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionGINLA = CountrySubdivision(
   alpha2: 'GN',
@@ -1434,6 +1460,7 @@ const countrySubdivisionGINLA = CountrySubdivision(
     'fa': 'استان لابی'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINLE = CountrySubdivision(
   alpha2: 'GN',
@@ -1489,6 +1516,7 @@ const countrySubdivisionGINLE = CountrySubdivision(
     'no': 'Lélouma'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINLO = CountrySubdivision(
   alpha2: 'GN',
@@ -1545,6 +1573,7 @@ const countrySubdivisionGINLO = CountrySubdivision(
     'ca': 'Lola'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINM = CountrySubdivision(
   alpha2: 'GN',
@@ -1600,6 +1629,7 @@ const countrySubdivisionGINM = CountrySubdivision(
     'hy': 'Մամու'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionGINMC = CountrySubdivision(
   alpha2: 'GN',
@@ -1656,6 +1686,7 @@ const countrySubdivisionGINMC = CountrySubdivision(
     'ca': 'Macenta'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINMD = CountrySubdivision(
   alpha2: 'GN',
@@ -1711,6 +1742,7 @@ const countrySubdivisionGINMD = CountrySubdivision(
     'no': 'Mandiana'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINML = CountrySubdivision(
   alpha2: 'GN',
@@ -1766,6 +1798,7 @@ const countrySubdivisionGINML = CountrySubdivision(
     'no': 'Mali'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINMM = CountrySubdivision(
   alpha2: 'GN',
@@ -1802,6 +1835,7 @@ const countrySubdivisionGINMM = CountrySubdivision(
     'ar': 'محافظة مامو'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINN = CountrySubdivision(
   alpha2: 'GN',
@@ -1856,6 +1890,7 @@ const countrySubdivisionGINN = CountrySubdivision(
     'hy': 'Նզերեկորե'
   },
   type: 'administrative_region',
+  comments: null,
 );
 const countrySubdivisionGINNZ = CountrySubdivision(
   alpha2: 'GN',
@@ -1890,6 +1925,7 @@ const countrySubdivisionGINNZ = CountrySubdivision(
     'ar': 'محافظة نزريكوري'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINPI = CountrySubdivision(
   alpha2: 'GN',
@@ -1946,6 +1982,7 @@ const countrySubdivisionGINPI = CountrySubdivision(
     'ca': 'Pita'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINSI = CountrySubdivision(
   alpha2: 'GN',
@@ -2002,6 +2039,7 @@ const countrySubdivisionGINSI = CountrySubdivision(
     'no': 'Siguiri'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINTE = CountrySubdivision(
   alpha2: 'GN',
@@ -2059,6 +2097,7 @@ const countrySubdivisionGINTE = CountrySubdivision(
     'ca': 'Télimélé'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINTO = CountrySubdivision(
   alpha2: 'GN',
@@ -2115,6 +2154,7 @@ const countrySubdivisionGINTO = CountrySubdivision(
     'ca': 'Tougué'
   },
   type: 'prefecture',
+  comments: null,
 );
 const countrySubdivisionGINYO = CountrySubdivision(
   alpha2: 'GN',
@@ -2170,4 +2210,5 @@ const countrySubdivisionGINYO = CountrySubdivision(
     'no': 'Yomou'
   },
   type: 'prefecture',
+  comments: null,
 );

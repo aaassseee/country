@@ -60,6 +60,7 @@ const countrySubdivisionSLEE = CountrySubdivision(
     'ca': 'Província Oriental (Sierra Leone)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionSLEN = CountrySubdivision(
   alpha2: 'SL',
@@ -120,6 +121,7 @@ const countrySubdivisionSLEN = CountrySubdivision(
     'no': 'Northern'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionSLENW = CountrySubdivision(
   alpha2: 'SL',
@@ -142,6 +144,7 @@ const countrySubdivisionSLENW = CountrySubdivision(
     'pt': 'Província do Noroeste (Serra Leoa)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionSLES = CountrySubdivision(
   alpha2: 'SL',
@@ -202,6 +205,7 @@ const countrySubdivisionSLES = CountrySubdivision(
     'no': 'Southern'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionSLEW = CountrySubdivision(
   alpha2: 'SL',
@@ -264,4 +268,5 @@ const countrySubdivisionSLEW = CountrySubdivision(
     'fa': 'ناحیه غربی'
   },
   type: 'area',
+  comments: null,
 );

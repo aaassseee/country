@@ -15,6 +15,7 @@ const countrySubdivisionAND02 = CountrySubdivision(
           latitude: 42.5650681, longitude: 1.596212)),
   translations: {'en': 'Canillo', 'ja': 'カニーリョ教区'},
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionAND03 = CountrySubdivision(
   alpha2: 'AD',
@@ -31,6 +32,7 @@ const countrySubdivisionAND03 = CountrySubdivision(
           latitude: 42.5292109, longitude: 1.5711714)),
   translations: {'en': 'Encamp', 'ja': 'アンカム教区'},
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionAND04 = CountrySubdivision(
   alpha2: 'AD',
@@ -47,6 +49,7 @@ const countrySubdivisionAND04 = CountrySubdivision(
           latitude: 42.5366981, longitude: 1.5084028)),
   translations: {'en': 'La Massana', 'ja': 'ラ・マサナ教区'},
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionAND05 = CountrySubdivision(
   alpha2: 'AD',
@@ -63,6 +66,7 @@ const countrySubdivisionAND05 = CountrySubdivision(
           latitude: 42.552393, longitude: 1.531403)),
   translations: {'en': 'Ordino', 'ja': 'オルディノ教区'},
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionAND06 = CountrySubdivision(
   alpha2: 'AD',
@@ -79,6 +83,7 @@ const countrySubdivisionAND06 = CountrySubdivision(
           latitude: 42.4613938, longitude: 1.4893715)),
   translations: {'en': 'Sant Julià de Lòria', 'ja': 'サン・ジュリア・デ・ロリア教区'},
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionAND07 = CountrySubdivision(
   alpha2: 'AD',
@@ -95,6 +100,7 @@ const countrySubdivisionAND07 = CountrySubdivision(
           latitude: 42.4966062, longitude: 1.5053926)),
   translations: {'en': 'Andorra la Vella', 'ja': 'アンドラ・ラ・ベリャ教区'},
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionAND08 = CountrySubdivision(
   alpha2: 'AD',
@@ -111,4 +117,5 @@ const countrySubdivisionAND08 = CountrySubdivision(
           latitude: 42.5067774, longitude: 1.5285531)),
   translations: {'en': 'Escaldes-Engordany', 'ja': 'エスカルデス＝エンゴルダニ教区'},
   type: 'parish',
+  comments: null,
 );

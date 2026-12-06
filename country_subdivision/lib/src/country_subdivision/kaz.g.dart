@@ -84,6 +84,7 @@ const countrySubdivisionKAZAKM = CountrySubdivision(
     'yue_Hans': '厄莫拉州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionKAZAKT = CountrySubdivision(
   alpha2: 'KZ',
@@ -162,6 +163,7 @@ const countrySubdivisionKAZAKT = CountrySubdivision(
     'yue_Hans': '厄托别州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionKAZALA = CountrySubdivision(
   alpha2: 'KZ',
@@ -258,6 +260,7 @@ const countrySubdivisionKAZALA = CountrySubdivision(
     'ps': 'الماته'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionKAZALM = CountrySubdivision(
   alpha2: 'KZ',
@@ -337,6 +340,7 @@ const countrySubdivisionKAZALM = CountrySubdivision(
     'yue_Hans': '阿拉木图州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionKAZAST = CountrySubdivision(
   alpha2: 'KZ',
@@ -440,6 +444,7 @@ const countrySubdivisionKAZAST = CountrySubdivision(
     'sd': 'نور سلطان'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionKAZATY = CountrySubdivision(
   alpha2: 'KZ',
@@ -524,6 +529,7 @@ const countrySubdivisionKAZATY = CountrySubdivision(
     'yue_Hans': '阿特劳州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionKAZKAR = CountrySubdivision(
   alpha2: 'KZ',
@@ -608,6 +614,7 @@ const countrySubdivisionKAZKAR = CountrySubdivision(
     'yue_Hans': '卡拉干达州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionKAZKUS = CountrySubdivision(
   alpha2: 'KZ',
@@ -687,6 +694,7 @@ const countrySubdivisionKAZKUS = CountrySubdivision(
     'yue_Hans': '哥斯塔里州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionKAZKZY = CountrySubdivision(
   alpha2: 'KZ',
@@ -772,6 +780,7 @@ const countrySubdivisionKAZKZY = CountrySubdivision(
     'yue_Hans': '基孜罗达州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionKAZMAN = CountrySubdivision(
   alpha2: 'KZ',
@@ -849,6 +858,7 @@ const countrySubdivisionKAZMAN = CountrySubdivision(
     'yue_Hans': '曼节斯套州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionKAZPAV = CountrySubdivision(
   alpha2: 'KZ',
@@ -927,6 +937,7 @@ const countrySubdivisionKAZPAV = CountrySubdivision(
     'yue_Hans': '巴甫洛达州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionKAZSEV = CountrySubdivision(
   alpha2: 'KZ',
@@ -1010,6 +1021,7 @@ const countrySubdivisionKAZSEV = CountrySubdivision(
     'yue_Hans': '北哈萨克州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionKAZSHY = CountrySubdivision(
   alpha2: 'KZ',
@@ -1090,6 +1102,7 @@ const countrySubdivisionKAZSHY = CountrySubdivision(
     'zh': '希姆肯特'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionKAZVOS = CountrySubdivision(
   alpha2: 'KZ',
@@ -1173,6 +1186,7 @@ const countrySubdivisionKAZVOS = CountrySubdivision(
     'yue_Hans': '东哈萨克州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionKAZYUZ = CountrySubdivision(
   alpha2: 'KZ',
@@ -1256,6 +1270,7 @@ const countrySubdivisionKAZYUZ = CountrySubdivision(
     'yue_Hans': '突厥斯坦州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionKAZZAP = CountrySubdivision(
   alpha2: 'KZ',
@@ -1341,6 +1356,7 @@ const countrySubdivisionKAZZAP = CountrySubdivision(
     'yue_Hans': '西哈萨克州'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionKAZZHA = CountrySubdivision(
   alpha2: 'KZ',
@@ -1420,4 +1436,5 @@ const countrySubdivisionKAZZHA = CountrySubdivision(
     'yue_Hans': '江布州'
   },
   type: 'region',
+  comments: null,
 );

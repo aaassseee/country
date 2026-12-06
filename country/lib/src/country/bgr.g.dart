@@ -5,7 +5,7 @@ const countryBGR = Country(
   alpha3: 'BGR',
   continent: Continent.europe,
   countryCode: '359',
-  currencyCode: 'BGN',
+  currencyCode: 'EUR',
   distanceUnit: DistanceUnit.kilometres,
   gec: 'BU',
   geo: GeoData(
@@ -73,6 +73,7 @@ const countryBGR = Country(
   eeaMember: true,
   euMember: true,
   esmMember: false,
+  euvatMember: true,
   altCurrency: null,
   g7Member: false,
   g20Member: false,

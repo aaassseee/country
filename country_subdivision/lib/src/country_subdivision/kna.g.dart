@@ -55,6 +55,7 @@ const countrySubdivisionKNA01 = CountrySubdivision(
     'no': 'Christ Church Nichola Town prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionKNA02 = CountrySubdivision(
   alpha2: 'KN',
@@ -113,6 +114,7 @@ const countrySubdivisionKNA02 = CountrySubdivision(
     'no': 'Saint Anne Sandy Point prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionKNA03 = CountrySubdivision(
   alpha2: 'KN',
@@ -170,6 +172,7 @@ const countrySubdivisionKNA03 = CountrySubdivision(
     'mk': 'Сент Џорџ Бастер'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionKNA04 = CountrySubdivision(
   alpha2: 'KN',
@@ -227,6 +230,7 @@ const countrySubdivisionKNA04 = CountrySubdivision(
     'mk': 'Сент Џорџ Џинџерланд'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionKNA05 = CountrySubdivision(
   alpha2: 'KN',
@@ -283,6 +287,7 @@ const countrySubdivisionKNA05 = CountrySubdivision(
     'no': 'Saint James Windward prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionKNA06 = CountrySubdivision(
   alpha2: 'KN',
@@ -340,6 +345,7 @@ const countrySubdivisionKNA06 = CountrySubdivision(
     'mk': 'Сент Џон Капистер'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionKNA07 = CountrySubdivision(
   alpha2: 'KN',
@@ -396,6 +402,7 @@ const countrySubdivisionKNA07 = CountrySubdivision(
     'no': 'Saint John Figtree prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionKNA08 = CountrySubdivision(
   alpha2: 'KN',
@@ -452,6 +459,7 @@ const countrySubdivisionKNA08 = CountrySubdivision(
     'no': 'Saint Mary Cayon prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionKNA09 = CountrySubdivision(
   alpha2: 'KN',
@@ -508,6 +516,7 @@ const countrySubdivisionKNA09 = CountrySubdivision(
     'no': 'Saint Paul Capisterre prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionKNA10 = CountrySubdivision(
   alpha2: 'KN',
@@ -564,6 +573,7 @@ const countrySubdivisionKNA10 = CountrySubdivision(
     'no': 'Saint Paul Charlestown prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionKNA11 = CountrySubdivision(
   alpha2: 'KN',
@@ -620,6 +630,7 @@ const countrySubdivisionKNA11 = CountrySubdivision(
     'no': 'Saint Peter Basseterre prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionKNA12 = CountrySubdivision(
   alpha2: 'KN',
@@ -676,6 +687,7 @@ const countrySubdivisionKNA12 = CountrySubdivision(
     'no': 'Saint Thomas Lowland prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionKNA13 = CountrySubdivision(
   alpha2: 'KN',
@@ -731,6 +743,7 @@ const countrySubdivisionKNA13 = CountrySubdivision(
     'no': 'Saint Thomas Middle Island prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionKNA15 = CountrySubdivision(
   alpha2: 'KN',
@@ -788,6 +801,7 @@ const countrySubdivisionKNA15 = CountrySubdivision(
     'no': 'Trinity Palmetto Point prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionKNAK = CountrySubdivision(
   alpha2: 'KN',
@@ -845,6 +859,7 @@ const countrySubdivisionKNAK = CountrySubdivision(
     'id': 'Saint Kitts'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionKNAN = CountrySubdivision(
   alpha2: 'KN',
@@ -902,4 +917,5 @@ const countrySubdivisionKNAN = CountrySubdivision(
     'id': 'Nevis'
   },
   type: 'state',
+  comments: null,
 );

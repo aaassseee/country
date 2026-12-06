@@ -60,6 +60,7 @@ const countrySubdivisionPLW002 = CountrySubdivision(
     'fa': 'ایملیک'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionPLW004 = CountrySubdivision(
   alpha2: 'PW',
@@ -123,6 +124,7 @@ const countrySubdivisionPLW004 = CountrySubdivision(
     'fa': 'استان ایرایی'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionPLW010 = CountrySubdivision(
   alpha2: 'PW',
@@ -185,6 +187,7 @@ const countrySubdivisionPLW010 = CountrySubdivision(
     'fa': 'آنگور'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionPLW050 = CountrySubdivision(
   alpha2: 'PW',
@@ -243,6 +246,7 @@ const countrySubdivisionPLW050 = CountrySubdivision(
     'ceb': 'State of Hatohobei'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionPLW100 = CountrySubdivision(
   alpha2: 'PW',
@@ -300,6 +304,7 @@ const countrySubdivisionPLW100 = CountrySubdivision(
     'mk': 'Кајангел'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionPLW150 = CountrySubdivision(
   alpha2: 'PW',
@@ -369,6 +374,7 @@ const countrySubdivisionPLW150 = CountrySubdivision(
     'ro': 'Koror'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionPLW212 = CountrySubdivision(
   alpha2: 'PW',
@@ -432,6 +438,7 @@ const countrySubdivisionPLW212 = CountrySubdivision(
     'fa': 'ملکیک'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionPLW214 = CountrySubdivision(
   alpha2: 'PW',
@@ -489,6 +496,7 @@ const countrySubdivisionPLW214 = CountrySubdivision(
     'fa': 'نگارارد'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionPLW218 = CountrySubdivision(
   alpha2: 'PW',
@@ -545,6 +553,7 @@ const countrySubdivisionPLW218 = CountrySubdivision(
     'fa': 'نگارچلونگ'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionPLW222 = CountrySubdivision(
   alpha2: 'PW',
@@ -601,6 +610,7 @@ const countrySubdivisionPLW222 = CountrySubdivision(
     'fa': 'نگاردماو'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionPLW224 = CountrySubdivision(
   alpha2: 'PW',
@@ -660,6 +670,7 @@ const countrySubdivisionPLW224 = CountrySubdivision(
     'he': 'נגטפנג'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionPLW226 = CountrySubdivision(
   alpha2: 'PW',
@@ -717,6 +728,7 @@ const countrySubdivisionPLW226 = CountrySubdivision(
     'fa': 'نگچسار'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionPLW227 = CountrySubdivision(
   alpha2: 'PW',
@@ -773,6 +785,7 @@ const countrySubdivisionPLW227 = CountrySubdivision(
     'no': 'Ngeremlengui'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionPLW228 = CountrySubdivision(
   alpha2: 'PW',
@@ -829,6 +842,7 @@ const countrySubdivisionPLW228 = CountrySubdivision(
     'fa': 'نگیوال'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionPLW350 = CountrySubdivision(
   alpha2: 'PW',
@@ -890,6 +904,7 @@ const countrySubdivisionPLW350 = CountrySubdivision(
     'fa': 'پلیلیو'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionPLW370 = CountrySubdivision(
   alpha2: 'PW',
@@ -949,4 +964,5 @@ const countrySubdivisionPLW370 = CountrySubdivision(
     'mk': 'Сонсорол'
   },
   type: 'state',
+  comments: null,
 );

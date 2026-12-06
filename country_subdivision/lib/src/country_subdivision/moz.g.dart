@@ -68,6 +68,7 @@ const countrySubdivisionMOZA = CountrySubdivision(
     'zu': 'Niassa (Isifundazwe)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMOZB = CountrySubdivision(
   alpha2: 'MZ',
@@ -134,6 +135,7 @@ const countrySubdivisionMOZB = CountrySubdivision(
     'he': 'מניקה'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMOZG = CountrySubdivision(
   alpha2: 'MZ',
@@ -202,6 +204,7 @@ const countrySubdivisionMOZG = CountrySubdivision(
     'hy': 'Գազա'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMOZI = CountrySubdivision(
   alpha2: 'MZ',
@@ -267,6 +270,7 @@ const countrySubdivisionMOZI = CountrySubdivision(
     'cy': 'Talaith Inhambane'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMOZL = CountrySubdivision(
   alpha2: 'MZ',
@@ -321,6 +325,7 @@ const countrySubdivisionMOZL = CountrySubdivision(
     'hy': 'Մապուտո նահանգ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMOZMPM = CountrySubdivision(
   alpha2: 'MZ',
@@ -419,6 +424,7 @@ const countrySubdivisionMOZMPM = CountrySubdivision(
     'kk': 'Мапуту'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionMOZN = CountrySubdivision(
   alpha2: 'MZ',
@@ -484,6 +490,7 @@ const countrySubdivisionMOZN = CountrySubdivision(
     'he': 'מחוז נמפולה'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMOZP = CountrySubdivision(
   alpha2: 'MZ',
@@ -554,6 +561,7 @@ const countrySubdivisionMOZP = CountrySubdivision(
     'ml': 'ക്യാബോ ദെൽഗാഡോ പ്രവിശ്യ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMOZQ = CountrySubdivision(
   alpha2: 'MZ',
@@ -618,6 +626,7 @@ const countrySubdivisionMOZQ = CountrySubdivision(
     'cy': 'Talaith Zambezia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMOZS = CountrySubdivision(
   alpha2: 'MZ',
@@ -684,6 +693,7 @@ const countrySubdivisionMOZS = CountrySubdivision(
     'he': 'מחוז סופאלה'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionMOZT = CountrySubdivision(
   alpha2: 'MZ',
@@ -750,4 +760,5 @@ const countrySubdivisionMOZT = CountrySubdivision(
     'no': 'Tete'
   },
   type: 'province',
+  comments: null,
 );

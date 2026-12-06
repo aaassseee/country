@@ -59,6 +59,7 @@ const countrySubdivisionATG03 = CountrySubdivision(
     'no': 'Saint George prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionATG04 = CountrySubdivision(
   alpha2: 'AG',
@@ -107,6 +108,7 @@ const countrySubdivisionATG04 = CountrySubdivision(
     'ru': 'Сент-Джон'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionATG05 = CountrySubdivision(
   alpha2: 'AG',
@@ -168,6 +170,7 @@ const countrySubdivisionATG05 = CountrySubdivision(
     'no': 'Saint Mary prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionATG06 = CountrySubdivision(
   alpha2: 'AG',
@@ -230,6 +233,7 @@ const countrySubdivisionATG06 = CountrySubdivision(
     'fa': 'پاریس سنت پل (آنتیگوا و باربودا)'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionATG07 = CountrySubdivision(
   alpha2: 'AG',
@@ -291,6 +295,7 @@ const countrySubdivisionATG07 = CountrySubdivision(
     'fa': 'پریش سنت پیتر (آنتیگوا و باربودا)'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionATG08 = CountrySubdivision(
   alpha2: 'AG',
@@ -351,6 +356,7 @@ const countrySubdivisionATG08 = CountrySubdivision(
     'no': 'Saint Philip prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionATG10 = CountrySubdivision(
   alpha2: 'AG',
@@ -430,6 +436,7 @@ const countrySubdivisionATG10 = CountrySubdivision(
     'ps': 'باربودا'
   },
   type: 'dependency',
+  comments: null,
 );
 const countrySubdivisionATG11 = CountrySubdivision(
   alpha2: 'AG',
@@ -494,4 +501,5 @@ const countrySubdivisionATG11 = CountrySubdivision(
     'no': 'Redonda'
   },
   type: 'dependency',
+  comments: null,
 );

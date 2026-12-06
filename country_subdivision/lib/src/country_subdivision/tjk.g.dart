@@ -92,6 +92,7 @@ const countrySubdivisionTJKDU = CountrySubdivision(
     'sd': 'دوشنبي'
   },
   type: 'capital_territory',
+  comments: null,
 );
 const countrySubdivisionTJKGB = CountrySubdivision(
   alpha2: 'TJ',
@@ -166,6 +167,7 @@ const countrySubdivisionTJKGB = CountrySubdivision(
     'ro': 'Gorno-Badahșan'
   },
   type: 'autonomous_region',
+  comments: null,
 );
 const countrySubdivisionTJKKT = CountrySubdivision(
   alpha2: 'TJ',
@@ -235,6 +237,7 @@ const countrySubdivisionTJKKT = CountrySubdivision(
     'ro': 'Hatlon'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionTJKRA = CountrySubdivision(
   alpha2: 'TJ',
@@ -294,6 +297,7 @@ const countrySubdivisionTJKRA = CountrySubdivision(
     'eu': 'Errepublikarekiko mendekotasunpeko barrutiak'
   },
   type: 'districts_under_republic_administration',
+  comments: null,
 );
 const countrySubdivisionTJKSU = CountrySubdivision(
   alpha2: 'TJ',
@@ -375,4 +379,5 @@ const countrySubdivisionTJKSU = CountrySubdivision(
     'ky': 'Согдий областы'
   },
   type: 'region',
+  comments: null,
 );

@@ -759,7 +759,7 @@ class Countries {
   /// Country: The Federal Democratic Republic of Nepal
   static const Country npl = countryNPL;
 
-  /// Country: The Republic of Nauru
+  /// Country: The Republic of Naoero
   static const Country nru = countryNRU;
 
   /// Country: Niue

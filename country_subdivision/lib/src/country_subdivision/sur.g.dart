@@ -61,6 +61,7 @@ const countrySubdivisionSURBR = CountrySubdivision(
     'mk': 'Брокопондо (округ)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSURCM = CountrySubdivision(
   alpha2: 'SR',
@@ -120,6 +121,7 @@ const countrySubdivisionSURCM = CountrySubdivision(
     'no': 'Commewijne'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSURCR = CountrySubdivision(
   alpha2: 'SR',
@@ -180,6 +182,7 @@ const countrySubdivisionSURCR = CountrySubdivision(
     'cs': 'Coronie'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSURMA = CountrySubdivision(
   alpha2: 'SR',
@@ -239,6 +242,7 @@ const countrySubdivisionSURMA = CountrySubdivision(
     'ca': 'Marowijne'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSURNI = CountrySubdivision(
   alpha2: 'SR',
@@ -297,6 +301,7 @@ const countrySubdivisionSURNI = CountrySubdivision(
     'no': 'Nickerie'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSURPM = CountrySubdivision(
   alpha2: 'SR',
@@ -346,6 +351,7 @@ const countrySubdivisionSURPM = CountrySubdivision(
     'mk': 'Парамарибо (округ)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSURPR = CountrySubdivision(
   alpha2: 'SR',
@@ -407,6 +413,7 @@ const countrySubdivisionSURPR = CountrySubdivision(
     'mk': 'Пара (округ)'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSURSA = CountrySubdivision(
   alpha2: 'SR',
@@ -467,6 +474,7 @@ const countrySubdivisionSURSA = CountrySubdivision(
     'jv': 'Dhistrik Saramacca'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSURSI = CountrySubdivision(
   alpha2: 'SR',
@@ -527,6 +535,7 @@ const countrySubdivisionSURSI = CountrySubdivision(
     'jv': 'Dhistrik Sipaliwini'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSURWA = CountrySubdivision(
   alpha2: 'SR',
@@ -588,4 +597,5 @@ const countrySubdivisionSURWA = CountrySubdivision(
     'no': 'Wanica'
   },
   type: 'district',
+  comments: null,
 );

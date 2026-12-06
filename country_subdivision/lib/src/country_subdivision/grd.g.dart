@@ -57,6 +57,7 @@ const countrySubdivisionGRD01 = CountrySubdivision(
     'fa': 'پریش سنت اندرو (گرنادا)'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionGRD02 = CountrySubdivision(
   alpha2: 'GD',
@@ -115,6 +116,7 @@ const countrySubdivisionGRD02 = CountrySubdivision(
     'fa': 'پاریس سنت دیوید (گرنادا)'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionGRD03 = CountrySubdivision(
   alpha2: 'GD',
@@ -175,6 +177,7 @@ const countrySubdivisionGRD03 = CountrySubdivision(
     'fa': 'پریش سنت جورج (گرنادا)'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionGRD04 = CountrySubdivision(
   alpha2: 'GD',
@@ -232,6 +235,7 @@ const countrySubdivisionGRD04 = CountrySubdivision(
     'fa': 'پریش سنت جان (گرنادا)'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionGRD05 = CountrySubdivision(
   alpha2: 'GD',
@@ -289,6 +293,7 @@ const countrySubdivisionGRD05 = CountrySubdivision(
     'fa': 'پاریس سنت مارک (گرنادا)'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionGRD06 = CountrySubdivision(
   alpha2: 'GD',
@@ -346,6 +351,7 @@ const countrySubdivisionGRD06 = CountrySubdivision(
     'fa': 'پریش سنت پاتریک (گرنادا)'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionGRD10 = CountrySubdivision(
   alpha2: 'GD',
@@ -403,4 +409,5 @@ const countrySubdivisionGRD10 = CountrySubdivision(
     'ca': 'Carriacou i Petita Martinica'
   },
   type: 'dependency',
+  comments: null,
 );

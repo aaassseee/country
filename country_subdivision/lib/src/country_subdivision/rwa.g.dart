@@ -96,6 +96,7 @@ const countrySubdivisionRWA01 = CountrySubdivision(
     'zu': 'Kigali'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionRWA02 = CountrySubdivision(
   alpha2: 'RW',
@@ -163,6 +164,7 @@ const countrySubdivisionRWA02 = CountrySubdivision(
     'eu': 'Ekialdeko probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionRWA03 = CountrySubdivision(
   alpha2: 'RW',
@@ -229,6 +231,7 @@ const countrySubdivisionRWA03 = CountrySubdivision(
     'eu': 'Iparraldeko probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionRWA04 = CountrySubdivision(
   alpha2: 'RW',
@@ -295,6 +298,7 @@ const countrySubdivisionRWA04 = CountrySubdivision(
     'eu': 'Mendebaldeko probintzia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionRWA05 = CountrySubdivision(
   alpha2: 'RW',
@@ -363,4 +367,5 @@ const countrySubdivisionRWA05 = CountrySubdivision(
     'he': 'מחוז הדרום'
   },
   type: 'province',
+  comments: null,
 );

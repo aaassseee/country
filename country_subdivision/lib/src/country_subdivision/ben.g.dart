@@ -65,6 +65,7 @@ const countrySubdivisionBENAK = CountrySubdivision(
     'sw': 'Atakora'
   },
   type: 'departments',
+  comments: null,
 );
 const countrySubdivisionBENAL = CountrySubdivision(
   alpha2: 'BJ',
@@ -131,6 +132,7 @@ const countrySubdivisionBENAL = CountrySubdivision(
     'sw': 'Alibori'
   },
   type: 'departments',
+  comments: null,
 );
 const countrySubdivisionBENAQ = CountrySubdivision(
   alpha2: 'BJ',
@@ -196,6 +198,7 @@ const countrySubdivisionBENAQ = CountrySubdivision(
     'sw': 'Atlantique (Benin)'
   },
   type: 'departments',
+  comments: null,
 );
 const countrySubdivisionBENBO = CountrySubdivision(
   alpha2: 'BJ',
@@ -261,6 +264,7 @@ const countrySubdivisionBENBO = CountrySubdivision(
     'sw': 'Borgou'
   },
   type: 'departments',
+  comments: null,
 );
 const countrySubdivisionBENCO = CountrySubdivision(
   alpha2: 'BJ',
@@ -326,6 +330,7 @@ const countrySubdivisionBENCO = CountrySubdivision(
     'sw': 'Collines (Benin)'
   },
   type: 'departments',
+  comments: null,
 );
 const countrySubdivisionBENDO = CountrySubdivision(
   alpha2: 'BJ',
@@ -391,6 +396,7 @@ const countrySubdivisionBENDO = CountrySubdivision(
     'sw': 'Donga'
   },
   type: 'departments',
+  comments: null,
 );
 const countrySubdivisionBENKO = CountrySubdivision(
   alpha2: 'BJ',
@@ -456,6 +462,7 @@ const countrySubdivisionBENKO = CountrySubdivision(
     'sw': 'Couffo'
   },
   type: 'departments',
+  comments: null,
 );
 const countrySubdivisionBENLI = CountrySubdivision(
   alpha2: 'BJ',
@@ -521,6 +528,7 @@ const countrySubdivisionBENLI = CountrySubdivision(
     'sw': 'Mkoa wa Pwani (Benin)'
   },
   type: 'departments',
+  comments: null,
 );
 const countrySubdivisionBENMO = CountrySubdivision(
   alpha2: 'BJ',
@@ -587,6 +595,7 @@ const countrySubdivisionBENMO = CountrySubdivision(
     'sw': 'Mono (Benin)'
   },
   type: 'departments',
+  comments: null,
 );
 const countrySubdivisionBENOU = CountrySubdivision(
   alpha2: 'BJ',
@@ -652,6 +661,7 @@ const countrySubdivisionBENOU = CountrySubdivision(
     'sw': 'Ouémé'
   },
   type: 'departments',
+  comments: null,
 );
 const countrySubdivisionBENPL = CountrySubdivision(
   alpha2: 'BJ',
@@ -717,6 +727,7 @@ const countrySubdivisionBENPL = CountrySubdivision(
     'sw': 'Plateau (Benin)'
   },
   type: 'departments',
+  comments: null,
 );
 const countrySubdivisionBENZO = CountrySubdivision(
   alpha2: 'BJ',
@@ -784,4 +795,5 @@ const countrySubdivisionBENZO = CountrySubdivision(
     'sw': 'Zou'
   },
   type: 'departments',
+  comments: null,
 );

@@ -87,6 +87,7 @@ const countrySubdivisionAUT1 = CountrySubdivision(
     'sw': 'Burgenland'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionAUT2 = CountrySubdivision(
   alpha2: 'AT',
@@ -174,6 +175,7 @@ const countrySubdivisionAUT2 = CountrySubdivision(
     'sq': 'Kärnten'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionAUT3 = CountrySubdivision(
   alpha2: 'AT',
@@ -262,6 +264,7 @@ const countrySubdivisionAUT3 = CountrySubdivision(
     'sq': 'Austria e Poshtme'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionAUT4 = CountrySubdivision(
   alpha2: 'AT',
@@ -349,6 +352,7 @@ const countrySubdivisionAUT4 = CountrySubdivision(
     'sq': 'Austria e Epërme'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionAUT5 = CountrySubdivision(
   alpha2: 'AT',
@@ -435,6 +439,7 @@ const countrySubdivisionAUT5 = CountrySubdivision(
     'sq': 'Salzburgu (shteti federal)'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionAUT6 = CountrySubdivision(
   alpha2: 'AT',
@@ -522,6 +527,7 @@ const countrySubdivisionAUT6 = CountrySubdivision(
     'sq': 'Stiria'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionAUT7 = CountrySubdivision(
   alpha2: 'AT',
@@ -609,6 +615,7 @@ const countrySubdivisionAUT7 = CountrySubdivision(
     'sq': 'Tiroli'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionAUT8 = CountrySubdivision(
   alpha2: 'AT',
@@ -696,6 +703,7 @@ const countrySubdivisionAUT8 = CountrySubdivision(
     'sd': 'وورارلبرگ'
   },
   type: 'state',
+  comments: null,
 );
 const countrySubdivisionAUT9 = CountrySubdivision(
   alpha2: 'AT',
@@ -800,4 +808,5 @@ const countrySubdivisionAUT9 = CountrySubdivision(
     'sd': 'ويانا'
   },
   type: 'state',
+  comments: null,
 );

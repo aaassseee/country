@@ -58,6 +58,7 @@ const countrySubdivisionBRB01 = CountrySubdivision(
     'no': 'Christ Church prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionBRB02 = CountrySubdivision(
   alpha2: 'BB',
@@ -118,6 +119,7 @@ const countrySubdivisionBRB02 = CountrySubdivision(
     'no': 'Saint Andrew prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionBRB03 = CountrySubdivision(
   alpha2: 'BB',
@@ -178,6 +180,7 @@ const countrySubdivisionBRB03 = CountrySubdivision(
     'no': 'Saint George prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionBRB04 = CountrySubdivision(
   alpha2: 'BB',
@@ -238,6 +241,7 @@ const countrySubdivisionBRB04 = CountrySubdivision(
     'no': 'Saint James prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionBRB05 = CountrySubdivision(
   alpha2: 'BB',
@@ -298,6 +302,7 @@ const countrySubdivisionBRB05 = CountrySubdivision(
     'no': 'Saint John'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionBRB06 = CountrySubdivision(
   alpha2: 'BB',
@@ -358,6 +363,7 @@ const countrySubdivisionBRB06 = CountrySubdivision(
     'no': 'Saint Joseph prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionBRB07 = CountrySubdivision(
   alpha2: 'BB',
@@ -417,6 +423,7 @@ const countrySubdivisionBRB07 = CountrySubdivision(
     'no': 'Saint Lucy prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionBRB08 = CountrySubdivision(
   alpha2: 'BB',
@@ -485,6 +492,7 @@ const countrySubdivisionBRB08 = CountrySubdivision(
     'hu': 'Saint Michael'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionBRB09 = CountrySubdivision(
   alpha2: 'BB',
@@ -545,6 +553,7 @@ const countrySubdivisionBRB09 = CountrySubdivision(
     'no': 'Saint Peter prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionBRB10 = CountrySubdivision(
   alpha2: 'BB',
@@ -606,6 +615,7 @@ const countrySubdivisionBRB10 = CountrySubdivision(
     'be': 'Сент-Філіп'
   },
   type: 'parish',
+  comments: null,
 );
 const countrySubdivisionBRB11 = CountrySubdivision(
   alpha2: 'BB',
@@ -666,4 +676,5 @@ const countrySubdivisionBRB11 = CountrySubdivision(
     'no': 'Saint Thomas prestegjeld'
   },
   type: 'parish',
+  comments: null,
 );

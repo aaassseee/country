@@ -96,6 +96,7 @@ const countrySubdivisionPRK01 = CountrySubdivision(
     'sd': 'پيانگ يانگ'
   },
   type: 'capital_city',
+  comments: null,
 );
 const countrySubdivisionPRK02 = CountrySubdivision(
   alpha2: 'KP',
@@ -158,6 +159,7 @@ const countrySubdivisionPRK02 = CountrySubdivision(
     'he': 'דרום פויאנג'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPRK03 = CountrySubdivision(
   alpha2: 'KP',
@@ -221,6 +223,7 @@ const countrySubdivisionPRK03 = CountrySubdivision(
     'he': 'צפון פויאנג'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPRK04 = CountrySubdivision(
   alpha2: 'KP',
@@ -285,6 +288,7 @@ const countrySubdivisionPRK04 = CountrySubdivision(
     'sr_Latn': 'Čagang'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPRK05 = CountrySubdivision(
   alpha2: 'KP',
@@ -348,6 +352,7 @@ const countrySubdivisionPRK05 = CountrySubdivision(
     'sr_Latn': 'Južni Hvanghe'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPRK06 = CountrySubdivision(
   alpha2: 'KP',
@@ -411,6 +416,7 @@ const countrySubdivisionPRK06 = CountrySubdivision(
     'sr_Latn': 'Severni Hvanghe'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPRK07 = CountrySubdivision(
   alpha2: 'KP',
@@ -475,6 +481,7 @@ const countrySubdivisionPRK07 = CountrySubdivision(
     'sr_Latn': 'Kangvon'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPRK08 = CountrySubdivision(
   alpha2: 'KP',
@@ -538,6 +545,7 @@ const countrySubdivisionPRK08 = CountrySubdivision(
     'sr_Latn': 'Južni Hamgjong'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPRK09 = CountrySubdivision(
   alpha2: 'KP',
@@ -594,6 +602,7 @@ const countrySubdivisionPRK09 = CountrySubdivision(
     'th': 'จังหวัดฮัมกย็องเหนือ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPRK10 = CountrySubdivision(
   alpha2: 'KP',
@@ -656,6 +665,7 @@ const countrySubdivisionPRK10 = CountrySubdivision(
     'hy': 'Յանգանդո'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionPRK13 = CountrySubdivision(
   alpha2: 'KP',
@@ -718,6 +728,7 @@ const countrySubdivisionPRK13 = CountrySubdivision(
     'mn': 'Расон'
   },
   type: 'special_city',
+  comments: null,
 );
 const countrySubdivisionPRK14 = CountrySubdivision(
   alpha2: 'KP',
@@ -774,4 +785,5 @@ const countrySubdivisionPRK14 = CountrySubdivision(
     'uz': 'Nampxo'
   },
   type: 'metropolitan_city',
+  comments: null,
 );

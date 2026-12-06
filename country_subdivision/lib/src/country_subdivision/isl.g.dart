@@ -19,6 +19,7 @@ const countrySubdivisionISL0 = CountrySubdivision(
     'ja': 'レイキャヴィーク'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionISL1 = CountrySubdivision(
   alpha2: 'IS',
@@ -92,6 +93,7 @@ const countrySubdivisionISL1 = CountrySubdivision(
     'ps': 'آیسلنډ مرکزي سیمه'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionISL2 = CountrySubdivision(
   alpha2: 'IS',
@@ -167,6 +169,7 @@ const countrySubdivisionISL2 = CountrySubdivision(
     'ps': 'سودورنس'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionISL3 = CountrySubdivision(
   alpha2: 'IS',
@@ -243,6 +246,7 @@ const countrySubdivisionISL3 = CountrySubdivision(
     'ps': 'وستورلنډ'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionISL4 = CountrySubdivision(
   alpha2: 'IS',
@@ -319,6 +323,7 @@ const countrySubdivisionISL4 = CountrySubdivision(
     'ps': 'وست فیردیر'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionISL5 = CountrySubdivision(
   alpha2: 'IS',
@@ -393,6 +398,7 @@ const countrySubdivisionISL5 = CountrySubdivision(
     'ps': 'نوردورلند وسترا'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionISL6 = CountrySubdivision(
   alpha2: 'IS',
@@ -467,6 +473,7 @@ const countrySubdivisionISL6 = CountrySubdivision(
     'ps': 'نوردورلند ایسترا'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionISL7 = CountrySubdivision(
   alpha2: 'IS',
@@ -541,6 +548,7 @@ const countrySubdivisionISL7 = CountrySubdivision(
     'ps': 'استورلند'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionISL8 = CountrySubdivision(
   alpha2: 'IS',
@@ -616,6 +624,7 @@ const countrySubdivisionISL8 = CountrySubdivision(
     'ps': 'سودورلند'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionISLAKH = CountrySubdivision(
   alpha2: 'IS',
@@ -647,6 +656,7 @@ const countrySubdivisionISLAKH = CountrySubdivision(
     'sv': 'Akrahreppur'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLAKN = CountrySubdivision(
   alpha2: 'IS',
@@ -701,6 +711,7 @@ const countrySubdivisionISLAKN = CountrySubdivision(
     'vi': 'Akranes'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLAKU = CountrySubdivision(
   alpha2: 'IS',
@@ -766,6 +777,7 @@ const countrySubdivisionISLAKU = CountrySubdivision(
     'yue_Hans': '阿克雷里'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLARN = CountrySubdivision(
   alpha2: 'IS',
@@ -795,6 +807,7 @@ const countrySubdivisionISLARN = CountrySubdivision(
     'sv': 'Árneshreppur'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLASA = CountrySubdivision(
   alpha2: 'IS',
@@ -825,6 +838,7 @@ const countrySubdivisionISLASA = CountrySubdivision(
     'sv': 'Ásahreppur'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLBLA = CountrySubdivision(
   alpha2: 'IS',
@@ -857,6 +871,7 @@ const countrySubdivisionISLBLA = CountrySubdivision(
     'sv': 'Bláskógabyggð'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLBLO = CountrySubdivision(
   alpha2: 'IS',
@@ -895,6 +910,7 @@ const countrySubdivisionISLBLO = CountrySubdivision(
     'uk': 'Бльондюоус'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLBOG = CountrySubdivision(
   alpha2: 'IS',
@@ -926,6 +942,7 @@ const countrySubdivisionISLBOG = CountrySubdivision(
     'uk': 'Боргарбігд'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLBOL = CountrySubdivision(
   alpha2: 'IS',
@@ -962,6 +979,7 @@ const countrySubdivisionISLBOL = CountrySubdivision(
     'tr': 'Bolungarvík'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLDAB = CountrySubdivision(
   alpha2: 'IS',
@@ -991,6 +1009,7 @@ const countrySubdivisionISLDAB = CountrySubdivision(
     'sv': 'Dalabyggð'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLDAV = CountrySubdivision(
   alpha2: 'IS',
@@ -1020,6 +1039,7 @@ const countrySubdivisionISLDAV = CountrySubdivision(
     'sv': 'Dalvíkurbyggð'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLEOM = CountrySubdivision(
   alpha2: 'IS',
@@ -1049,6 +1069,7 @@ const countrySubdivisionISLEOM = CountrySubdivision(
     'sv': 'Eyja- og Miklaholtshreppur'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLEYF = CountrySubdivision(
   alpha2: 'IS',
@@ -1077,6 +1098,7 @@ const countrySubdivisionISLEYF = CountrySubdivision(
     'sv': 'Eyjafjarðarsveit'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLFJD = CountrySubdivision(
   alpha2: 'IS',
@@ -1116,6 +1138,7 @@ const countrySubdivisionISLFJD = CountrySubdivision(
     'uk': 'Фьярдабіггд'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLFJL = CountrySubdivision(
   alpha2: 'IS',
@@ -1144,6 +1167,7 @@ const countrySubdivisionISLFJL = CountrySubdivision(
     'sv': 'Fjallabyggð'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLFLA = CountrySubdivision(
   alpha2: 'IS',
@@ -1171,6 +1195,7 @@ const countrySubdivisionISLFLA = CountrySubdivision(
     'sv': 'Flóahreppur'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLFLR = CountrySubdivision(
   alpha2: 'IS',
@@ -1201,6 +1226,7 @@ const countrySubdivisionISLFLR = CountrySubdivision(
     'sv': 'Fljótsdalshreppur'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLGAR = CountrySubdivision(
   alpha2: 'IS',
@@ -1211,6 +1237,7 @@ const countrySubdivisionISLGAR = CountrySubdivision(
   geo: null,
   translations: {'en': 'Garðabær'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLGOG = CountrySubdivision(
   alpha2: 'IS',
@@ -1224,6 +1251,7 @@ const countrySubdivisionISLGOG = CountrySubdivision(
     'ja': 'グリムスネース＝グラプニンフスフレップル'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLGRN = CountrySubdivision(
   alpha2: 'IS',
@@ -1245,6 +1273,7 @@ const countrySubdivisionISLGRN = CountrySubdivision(
     'sv': 'Grindavíkurbær'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLGRU = CountrySubdivision(
   alpha2: 'IS',
@@ -1278,6 +1307,7 @@ const countrySubdivisionISLGRU = CountrySubdivision(
     'sv': 'Grundarfjörður'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLGRY = CountrySubdivision(
   alpha2: 'IS',
@@ -1288,6 +1318,7 @@ const countrySubdivisionISLGRY = CountrySubdivision(
   geo: null,
   translations: {'en': 'Grýtubakkahreppur', 'ja': 'グリートゥバッカフレップル'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLHAF = CountrySubdivision(
   alpha2: 'IS',
@@ -1298,6 +1329,7 @@ const countrySubdivisionISLHAF = CountrySubdivision(
   geo: null,
   translations: {'en': 'Hafnarfjarðarkaupstaður'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLHEL = CountrySubdivision(
   alpha2: 'IS',
@@ -1308,6 +1340,7 @@ const countrySubdivisionISLHEL = CountrySubdivision(
   geo: null,
   translations: {'en': 'Helgafellssveit', 'ja': 'ヘルガフェルススヴェイト'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLHRG = CountrySubdivision(
   alpha2: 'IS',
@@ -1318,6 +1351,7 @@ const countrySubdivisionISLHRG = CountrySubdivision(
   geo: null,
   translations: {'en': 'Hörgársveit'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLHRU = CountrySubdivision(
   alpha2: 'IS',
@@ -1328,6 +1362,7 @@ const countrySubdivisionISLHRU = CountrySubdivision(
   geo: null,
   translations: {'en': 'Hrunamannahreppur', 'ja': 'フルーナマンナフレップル'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLHUT = CountrySubdivision(
   alpha2: 'IS',
@@ -1338,6 +1373,7 @@ const countrySubdivisionISLHUT = CountrySubdivision(
   geo: null,
   translations: {'en': 'Húnavatnshreppur', 'ja': 'フーナヴァスフレップル'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLHUV = CountrySubdivision(
   alpha2: 'IS',
@@ -1368,6 +1404,7 @@ const countrySubdivisionISLHUV = CountrySubdivision(
     'sv': 'Húnaþing vestra'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLHVA = CountrySubdivision(
   alpha2: 'IS',
@@ -1378,6 +1415,7 @@ const countrySubdivisionISLHVA = CountrySubdivision(
   geo: null,
   translations: {'en': 'Hvalfjarðarsveit', 'ja': 'クヴァールフィヤルザルスヴェイト'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLHVE = CountrySubdivision(
   alpha2: 'IS',
@@ -1388,6 +1426,7 @@ const countrySubdivisionISLHVE = CountrySubdivision(
   geo: null,
   translations: {'en': 'Hveragerðisbær'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLISA = CountrySubdivision(
   alpha2: 'IS',
@@ -1398,6 +1437,7 @@ const countrySubdivisionISLISA = CountrySubdivision(
   geo: null,
   translations: {'en': 'Ísafjarðarbær', 'ja': 'イーサフィヤルザルバイル'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLKAL = CountrySubdivision(
   alpha2: 'IS',
@@ -1408,6 +1448,7 @@ const countrySubdivisionISLKAL = CountrySubdivision(
   geo: null,
   translations: {'en': 'Kaldrananeshreppur', 'ja': 'カルドゥラナネースフレップル'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLKJO = CountrySubdivision(
   alpha2: 'IS',
@@ -1418,6 +1459,7 @@ const countrySubdivisionISLKJO = CountrySubdivision(
   geo: null,
   translations: {'en': 'Kjósarhreppur', 'ja': 'キョゥサルフレップル'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLKOP = CountrySubdivision(
   alpha2: 'IS',
@@ -1428,6 +1470,7 @@ const countrySubdivisionISLKOP = CountrySubdivision(
   geo: null,
   translations: {'en': 'Kópavogsbær'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLLAN = CountrySubdivision(
   alpha2: 'IS',
@@ -1438,6 +1481,7 @@ const countrySubdivisionISLLAN = CountrySubdivision(
   geo: null,
   translations: {'en': 'Langanesbyggð', 'ja': 'ラゥンガネースビッグズ'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLMOS = CountrySubdivision(
   alpha2: 'IS',
@@ -1448,6 +1492,7 @@ const countrySubdivisionISLMOS = CountrySubdivision(
   geo: null,
   translations: {'en': 'Mosfellsbær', 'ja': 'モスフェルスバイル'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLMUL = CountrySubdivision(
   alpha2: 'IS',
@@ -1470,6 +1515,7 @@ const countrySubdivisionISLMUL = CountrySubdivision(
     'sv': 'Múlaþing'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLMYR = CountrySubdivision(
   alpha2: 'IS',
@@ -1480,6 +1526,7 @@ const countrySubdivisionISLMYR = CountrySubdivision(
   geo: null,
   translations: {'en': 'Mýrdalshreppur', 'ja': 'ミールダルスフレップル'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLNOR = CountrySubdivision(
   alpha2: 'IS',
@@ -1490,6 +1537,7 @@ const countrySubdivisionISLNOR = CountrySubdivision(
   geo: null,
   translations: {'en': 'Norðurþing', 'ja': 'ノルズルシンク'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLRGE = CountrySubdivision(
   alpha2: 'IS',
@@ -1500,6 +1548,7 @@ const countrySubdivisionISLRGE = CountrySubdivision(
   geo: null,
   translations: {'en': 'Rangárþing eystra', 'ja': 'ラゥングアゥルシンク・エイストラ'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLRGY = CountrySubdivision(
   alpha2: 'IS',
@@ -1510,6 +1559,7 @@ const countrySubdivisionISLRGY = CountrySubdivision(
   geo: null,
   translations: {'en': 'Rangárþing ytra', 'ja': 'ラゥングアゥルシンク・イートラ'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLRHH = CountrySubdivision(
   alpha2: 'IS',
@@ -1520,6 +1570,7 @@ const countrySubdivisionISLRHH = CountrySubdivision(
   geo: null,
   translations: {'en': 'Reykhólahreppur', 'ja': 'レイクホゥラフレップル'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLRKN = CountrySubdivision(
   alpha2: 'IS',
@@ -1530,6 +1581,7 @@ const countrySubdivisionISLRKN = CountrySubdivision(
   geo: null,
   translations: {'en': 'Reykjanesbær', 'ja': 'レイキャネースバイル'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLRKV = CountrySubdivision(
   alpha2: 'IS',
@@ -1540,6 +1592,7 @@ const countrySubdivisionISLRKV = CountrySubdivision(
   geo: null,
   translations: {'en': 'Reykjavíkurborg'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLSBH = CountrySubdivision(
   alpha2: 'IS',
@@ -1550,6 +1603,7 @@ const countrySubdivisionISLSBH = CountrySubdivision(
   geo: null,
   translations: {'en': 'Svalbarðshreppur', 'ja': 'スヴァルバルズスフレップル'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLSBT = CountrySubdivision(
   alpha2: 'IS',
@@ -1563,6 +1617,7 @@ const countrySubdivisionISLSBT = CountrySubdivision(
     'ja': 'スヴァルバルズスストラゥンダルフレップル'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLSDN = CountrySubdivision(
   alpha2: 'IS',
@@ -1573,6 +1628,7 @@ const countrySubdivisionISLSDN = CountrySubdivision(
   geo: null,
   translations: {'en': 'Suðurnesjabær'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLSDV = CountrySubdivision(
   alpha2: 'IS',
@@ -1599,6 +1655,7 @@ const countrySubdivisionISLSDV = CountrySubdivision(
     'sv': 'Súðavíkurhreppur'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLSEL = CountrySubdivision(
   alpha2: 'IS',
@@ -1609,6 +1666,7 @@ const countrySubdivisionISLSEL = CountrySubdivision(
   geo: null,
   translations: {'en': 'Seltjarnarnesbær'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLSFA = CountrySubdivision(
   alpha2: 'IS',
@@ -1644,6 +1702,7 @@ const countrySubdivisionISLSFA = CountrySubdivision(
     'uk': 'Аурборг'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLSHF = CountrySubdivision(
   alpha2: 'IS',
@@ -1654,6 +1713,7 @@ const countrySubdivisionISLSHF = CountrySubdivision(
   geo: null,
   translations: {'en': 'Sveitarfélagið Hornafjörður'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLSKF = CountrySubdivision(
   alpha2: 'IS',
@@ -1664,6 +1724,7 @@ const countrySubdivisionISLSKF = CountrySubdivision(
   geo: null,
   translations: {'en': 'Skaftárhreppur', 'ja': 'スカフタアゥルフレップル'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLSKG = CountrySubdivision(
   alpha2: 'IS',
@@ -1674,6 +1735,7 @@ const countrySubdivisionISLSKG = CountrySubdivision(
   geo: null,
   translations: {'en': 'Skagabyggð', 'ja': 'スカーガビッグズ'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLSKO = CountrySubdivision(
   alpha2: 'IS',
@@ -1684,6 +1746,7 @@ const countrySubdivisionISLSKO = CountrySubdivision(
   geo: null,
   translations: {'en': 'Skorradalshreppur', 'ja': 'スコッラダールスフレップル'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLSKU = CountrySubdivision(
   alpha2: 'IS',
@@ -1694,6 +1757,7 @@ const countrySubdivisionISLSKU = CountrySubdivision(
   geo: null,
   translations: {'en': 'Skútustaðahreppur', 'ja': 'スクートゥスターザフレップル'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLSNF = CountrySubdivision(
   alpha2: 'IS',
@@ -1704,6 +1768,7 @@ const countrySubdivisionISLSNF = CountrySubdivision(
   geo: null,
   translations: {'en': 'Snæfellsbær', 'ja': 'スナイフェルスバイル'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLSOG = CountrySubdivision(
   alpha2: 'IS',
@@ -1717,6 +1782,7 @@ const countrySubdivisionISLSOG = CountrySubdivision(
     'ja': 'スキェイザ＝グヌープヴェーリャフレップル'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLSOL = CountrySubdivision(
   alpha2: 'IS',
@@ -1727,6 +1793,7 @@ const countrySubdivisionISLSOL = CountrySubdivision(
   geo: null,
   translations: {'en': 'Sveitarfélagið Ölfus'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLSSF = CountrySubdivision(
   alpha2: 'IS',
@@ -1737,6 +1804,7 @@ const countrySubdivisionISLSSF = CountrySubdivision(
   geo: null,
   translations: {'en': 'Sveitarfélagið Skagafjörður'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLSSS = CountrySubdivision(
   alpha2: 'IS',
@@ -1779,6 +1847,7 @@ const countrySubdivisionISLSSS = CountrySubdivision(
     'tr': 'Sveitarfélagið Skagaströnd'
   },
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLSTR = CountrySubdivision(
   alpha2: 'IS',
@@ -1789,6 +1858,7 @@ const countrySubdivisionISLSTR = CountrySubdivision(
   geo: null,
   translations: {'en': 'Strandabyggð', 'ja': 'ストラゥンダビッグズ'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLSTY = CountrySubdivision(
   alpha2: 'IS',
@@ -1799,6 +1869,7 @@ const countrySubdivisionISLSTY = CountrySubdivision(
   geo: null,
   translations: {'en': 'Stykkishólmsbær'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLSVG = CountrySubdivision(
   alpha2: 'IS',
@@ -1809,6 +1880,7 @@ const countrySubdivisionISLSVG = CountrySubdivision(
   geo: null,
   translations: {'en': 'Sveitarfélagið Vogar'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLTAL = CountrySubdivision(
   alpha2: 'IS',
@@ -1819,6 +1891,7 @@ const countrySubdivisionISLTAL = CountrySubdivision(
   geo: null,
   translations: {'en': 'Tálknafjarðarhreppur', 'ja': 'タゥルクナフィヤルザルフレップル'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLTHG = CountrySubdivision(
   alpha2: 'IS',
@@ -1829,6 +1902,7 @@ const countrySubdivisionISLTHG = CountrySubdivision(
   geo: null,
   translations: {'en': 'Þingeyjarsveit', 'ja': 'シンクエイヤルスヴェイト'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLTJO = CountrySubdivision(
   alpha2: 'IS',
@@ -1839,6 +1913,7 @@ const countrySubdivisionISLTJO = CountrySubdivision(
   geo: null,
   translations: {'en': 'Tjörneshreppur', 'ja': 'チョールネースフレップル'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLVEM = CountrySubdivision(
   alpha2: 'IS',
@@ -1849,6 +1924,7 @@ const countrySubdivisionISLVEM = CountrySubdivision(
   geo: null,
   translations: {'en': 'Vestmannaeyjabær'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLVER = CountrySubdivision(
   alpha2: 'IS',
@@ -1859,6 +1935,7 @@ const countrySubdivisionISLVER = CountrySubdivision(
   geo: null,
   translations: {'en': 'Vesturbyggð', 'ja': 'ヴェストゥルビッグズ'},
   type: 'municipality',
+  comments: null,
 );
 const countrySubdivisionISLVOP = CountrySubdivision(
   alpha2: 'IS',
@@ -1869,4 +1946,5 @@ const countrySubdivisionISLVOP = CountrySubdivision(
   geo: null,
   translations: {'en': 'Vopnafjarðarhreppur', 'ja': 'ヴォプナフィヤルザルフレップル'},
   type: 'municipality',
+  comments: null,
 );

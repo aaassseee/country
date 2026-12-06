@@ -64,8 +64,8 @@ const countryROU = Country(
   addressFormat:
       '{{recipient}}\n{{street}}\n{{postalcode}} {{city}}\n{{country}}',
   vatRates: VatRates(
-    standard: 19,
-    reduced: [5, 9],
+    standard: 21,
+    reduced: [11],
     superReduced: null,
     parking: null,
   ),
@@ -73,6 +73,7 @@ const countryROU = Country(
   eeaMember: true,
   euMember: true,
   esmMember: false,
+  euvatMember: true,
   altCurrency: null,
   g7Member: false,
   g20Member: false,

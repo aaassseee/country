@@ -83,6 +83,7 @@ const countrySubdivisionBESBO = CountrySubdivision(
     'uz': 'Bonayre'
   },
   type: 'special_municipality',
+  comments: null,
 );
 const countrySubdivisionBESSA = CountrySubdivision(
   alpha2: 'BQ',
@@ -158,6 +159,7 @@ const countrySubdivisionBESSA = CountrySubdivision(
     'hi': 'साबा'
   },
   type: 'special_municipality',
+  comments: null,
 );
 const countrySubdivisionBESSE = CountrySubdivision(
   alpha2: 'BQ',
@@ -238,4 +240,5 @@ const countrySubdivisionBESSE = CountrySubdivision(
     'sl': 'Sveti Evstahij (otok)'
   },
   type: 'special_municipality',
+  comments: null,
 );

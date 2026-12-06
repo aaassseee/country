@@ -58,6 +58,7 @@ const countrySubdivisionMRT01 = CountrySubdivision(
     'fa': 'استان حوض شرقی'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMRT02 = CountrySubdivision(
   alpha2: 'MR',
@@ -117,6 +118,7 @@ const countrySubdivisionMRT02 = CountrySubdivision(
     'fa': 'استان حوض غربی'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMRT03 = CountrySubdivision(
   alpha2: 'MR',
@@ -177,6 +179,7 @@ const countrySubdivisionMRT03 = CountrySubdivision(
     'fa': 'استان عصابه'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMRT04 = CountrySubdivision(
   alpha2: 'MR',
@@ -236,6 +239,7 @@ const countrySubdivisionMRT04 = CountrySubdivision(
     'fa': 'استان گرگول'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMRT05 = CountrySubdivision(
   alpha2: 'MR',
@@ -296,6 +300,7 @@ const countrySubdivisionMRT05 = CountrySubdivision(
     'fa': 'استان براکنه'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMRT06 = CountrySubdivision(
   alpha2: 'MR',
@@ -356,6 +361,7 @@ const countrySubdivisionMRT06 = CountrySubdivision(
     'fa': 'استان ترارزه'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMRT07 = CountrySubdivision(
   alpha2: 'MR',
@@ -416,6 +422,7 @@ const countrySubdivisionMRT07 = CountrySubdivision(
     'no': 'Adrar'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMRT08 = CountrySubdivision(
   alpha2: 'MR',
@@ -480,6 +487,7 @@ const countrySubdivisionMRT08 = CountrySubdivision(
     'he': 'דחלט נואדיבו'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMRT09 = CountrySubdivision(
   alpha2: 'MR',
@@ -539,6 +547,7 @@ const countrySubdivisionMRT09 = CountrySubdivision(
     'fa': 'استان تگانت'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMRT10 = CountrySubdivision(
   alpha2: 'MR',
@@ -598,6 +607,7 @@ const countrySubdivisionMRT10 = CountrySubdivision(
     'fa': 'استان گیدی ماغا'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMRT11 = CountrySubdivision(
   alpha2: 'MR',
@@ -657,6 +667,7 @@ const countrySubdivisionMRT11 = CountrySubdivision(
     'fa': 'استان تیرس زمور'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMRT12 = CountrySubdivision(
   alpha2: 'MR',
@@ -717,6 +728,7 @@ const countrySubdivisionMRT12 = CountrySubdivision(
     'fa': 'استان اینشیری'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMRT13 = CountrySubdivision(
   alpha2: 'MR',
@@ -738,6 +750,7 @@ const countrySubdivisionMRT13 = CountrySubdivision(
     'ru': 'Западный Нуакшот'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMRT14 = CountrySubdivision(
   alpha2: 'MR',
@@ -761,6 +774,7 @@ const countrySubdivisionMRT14 = CountrySubdivision(
     'sv': 'Nouakchott-Nord'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionMRT15 = CountrySubdivision(
   alpha2: 'MR',
@@ -782,4 +796,5 @@ const countrySubdivisionMRT15 = CountrySubdivision(
     'it': 'Regione di Nouakchott-Sud'
   },
   type: 'region',
+  comments: null,
 );

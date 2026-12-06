@@ -105,6 +105,7 @@ void printAllCountry() {
 | eeaMember                      | &check;  | is a member of the European Economic Area                                                        |
 | euMember                       | &check;  | is a member of the European Union                                                                |
 | esmMember                      | &check;  | is a member of the European Single Market                                                        |
+| euvatMember                    | &check;  | is a member of the European Union VAT area (falls back to `euMember` when unset)                  |
 | altCurrency                    | &check;  | complementary currency                                                                           |
 | isoShortNameByLanguage         | &cross;  | Map for storing country short name by locale                                                     |
 

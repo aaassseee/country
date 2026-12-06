@@ -35,6 +35,7 @@ const countrySubdivisionSTP01 = CountrySubdivision(
     'zh': '阿瓜格蘭德縣'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSTP02 = CountrySubdivision(
   alpha2: 'ST',
@@ -67,6 +68,7 @@ const countrySubdivisionSTP02 = CountrySubdivision(
     'uk': 'Кантагалу'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSTP03 = CountrySubdivision(
   alpha2: 'ST',
@@ -98,6 +100,7 @@ const countrySubdivisionSTP03 = CountrySubdivision(
     'uk': 'Кауї'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSTP04 = CountrySubdivision(
   alpha2: 'ST',
@@ -132,6 +135,7 @@ const countrySubdivisionSTP04 = CountrySubdivision(
     'uk': 'Лемба'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSTP05 = CountrySubdivision(
   alpha2: 'ST',
@@ -164,6 +168,7 @@ const countrySubdivisionSTP05 = CountrySubdivision(
     'uk': 'Лобата'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSTP06 = CountrySubdivision(
   alpha2: 'ST',
@@ -196,6 +201,7 @@ const countrySubdivisionSTP06 = CountrySubdivision(
     'uk': 'Мі-Зочі'
   },
   type: 'district',
+  comments: null,
 );
 const countrySubdivisionSTPP = CountrySubdivision(
   alpha2: 'ST',
@@ -228,4 +234,5 @@ const countrySubdivisionSTPP = CountrySubdivision(
     'cy': 'Talaith Príncipe'
   },
   type: 'autonomous_region',
+  comments: null,
 );

@@ -31,6 +31,7 @@ void main() {
     expect(subdivision.geo?.coordinate.latitude, 64.2008413);
     expect(subdivision.translations['en'], 'Alaska');
     expect(subdivision.type, 'state');
+    expect(subdivision.comments, isNull);
 
     final sameSubdivision = CountrySubdivision.fromJson(
       {
@@ -61,6 +62,23 @@ void main() {
     expect(alaska.fullCode, 'US-AK');
     expect(CountrySubdivisions.byCountry('US'), contains(alaska));
     expect(CountrySubdivisions.maybeByCode('US', 'UNKNOWN'), isNull);
+  });
+
+  test('carries subdivision comments', () {
+    // Outlying areas in the source data reference their own country entry.
+    expect(
+      CountrySubdivisions.byCode('US', 'AS').comments,
+      'see also separate entry under AS',
+    );
+    expect(CountrySubdivisions.byCode('US', 'AK').comments, isNull);
+  });
+
+  test('keeps partially available geo data', () {
+    // Hauts-de-France only provides a longitude in the source data.
+    final hautsDeFrance = CountrySubdivisions.byCode('FR', 'HDF');
+
+    expect(hautsDeFrance.geo?.coordinate.latitude, isNull);
+    expect(hautsDeFrance.geo?.coordinate.longitude, 2.81877);
   });
 
   test('generated subdivisions have consistent lookup data', () {

@@ -82,6 +82,7 @@ const countrySubdivisionITA21 = CountrySubdivision(
     'ky': 'Пьемонт'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionITA23 = CountrySubdivision(
   alpha2: 'IT',
@@ -169,6 +170,7 @@ const countrySubdivisionITA23 = CountrySubdivision(
     'no': 'Aostadalen'
   },
   type: 'autonomous_region',
+  comments: null,
 );
 const countrySubdivisionITA25 = CountrySubdivision(
   alpha2: 'IT',
@@ -253,6 +255,7 @@ const countrySubdivisionITA25 = CountrySubdivision(
     'ky': 'Ломбардия'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionITA32 = CountrySubdivision(
   alpha2: 'IT',
@@ -334,6 +337,7 @@ const countrySubdivisionITA32 = CountrySubdivision(
     'ps': 'ترنتینو التو ادیجه'
   },
   type: 'autonomous_region',
+  comments: null,
 );
 const countrySubdivisionITA34 = CountrySubdivision(
   alpha2: 'IT',
@@ -414,6 +418,7 @@ const countrySubdivisionITA34 = CountrySubdivision(
     'bn': 'ভেনেটো'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionITA36 = CountrySubdivision(
   alpha2: 'IT',
@@ -499,6 +504,7 @@ const countrySubdivisionITA36 = CountrySubdivision(
     'ps': 'فریولي ونتزیا جولیا'
   },
   type: 'autonomous_region',
+  comments: null,
 );
 const countrySubdivisionITA42 = CountrySubdivision(
   alpha2: 'IT',
@@ -581,6 +587,7 @@ const countrySubdivisionITA42 = CountrySubdivision(
     'ky': 'Лигурия'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionITA45 = CountrySubdivision(
   alpha2: 'IT',
@@ -662,6 +669,7 @@ const countrySubdivisionITA45 = CountrySubdivision(
     'no': 'Emilia-Romagna'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionITA52 = CountrySubdivision(
   alpha2: 'IT',
@@ -746,6 +754,7 @@ const countrySubdivisionITA52 = CountrySubdivision(
     'ps': 'توسکاني'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionITA55 = CountrySubdivision(
   alpha2: 'IT',
@@ -825,6 +834,7 @@ const countrySubdivisionITA55 = CountrySubdivision(
     'no': 'Umbria'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionITA57 = CountrySubdivision(
   alpha2: 'IT',
@@ -903,6 +913,7 @@ const countrySubdivisionITA57 = CountrySubdivision(
     'kk': 'Марке'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionITA62 = CountrySubdivision(
   alpha2: 'IT',
@@ -986,6 +997,7 @@ const countrySubdivisionITA62 = CountrySubdivision(
     'my': 'လာဇီယို'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionITA65 = CountrySubdivision(
   alpha2: 'IT',
@@ -1070,6 +1082,7 @@ const countrySubdivisionITA65 = CountrySubdivision(
     'bn': 'আবরুৎসো'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionITA67 = CountrySubdivision(
   alpha2: 'IT',
@@ -1147,6 +1160,7 @@ const countrySubdivisionITA67 = CountrySubdivision(
     'bn': 'মোলিজে'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionITA72 = CountrySubdivision(
   alpha2: 'IT',
@@ -1228,6 +1242,7 @@ const countrySubdivisionITA72 = CountrySubdivision(
     'no': 'Campania'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionITA75 = CountrySubdivision(
   alpha2: 'IT',
@@ -1310,6 +1325,7 @@ const countrySubdivisionITA75 = CountrySubdivision(
     'ps': 'پولیا'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionITA77 = CountrySubdivision(
   alpha2: 'IT',
@@ -1391,6 +1407,7 @@ const countrySubdivisionITA77 = CountrySubdivision(
     'ps': 'باسیلیکاتا'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionITA78 = CountrySubdivision(
   alpha2: 'IT',
@@ -1473,6 +1490,7 @@ const countrySubdivisionITA78 = CountrySubdivision(
     'so': 'Calabria'
   },
   type: 'region',
+  comments: null,
 );
 const countrySubdivisionITA82 = CountrySubdivision(
   alpha2: 'IT',
@@ -1565,6 +1583,7 @@ const countrySubdivisionITA82 = CountrySubdivision(
     'my': 'စစ္စလီကျွန်း'
   },
   type: 'autonomous_region',
+  comments: null,
 );
 const countrySubdivisionITA88 = CountrySubdivision(
   alpha2: 'IT',
@@ -1660,6 +1679,7 @@ const countrySubdivisionITA88 = CountrySubdivision(
     'no': 'Sardinia'
   },
   type: 'autonomous_region',
+  comments: null,
 );
 const countrySubdivisionITAAG = CountrySubdivision(
   alpha2: 'IT',
@@ -1737,6 +1757,7 @@ const countrySubdivisionITAAG = CountrySubdivision(
     'ga': 'Libero consorzio comunale Agrigento'
   },
   type: 'free_municipal_consortium',
+  comments: null,
 );
 const countrySubdivisionITAAL = CountrySubdivision(
   alpha2: 'IT',
@@ -1815,6 +1836,7 @@ const countrySubdivisionITAAL = CountrySubdivision(
     'ga': 'Cúige Alessandria'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAAN = CountrySubdivision(
   alpha2: 'IT',
@@ -1893,6 +1915,7 @@ const countrySubdivisionITAAN = CountrySubdivision(
     'ga': 'Cúige Ancona'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAAP = CountrySubdivision(
   alpha2: 'IT',
@@ -1970,6 +1993,7 @@ const countrySubdivisionITAAP = CountrySubdivision(
     'ga': 'Cúige Ascoli Piceno'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAAQ = CountrySubdivision(
   alpha2: 'IT',
@@ -2041,6 +2065,7 @@ const countrySubdivisionITAAQ = CountrySubdivision(
     'yue_Hans': '拉圭拉省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAAR = CountrySubdivision(
   alpha2: 'IT',
@@ -2121,6 +2146,7 @@ const countrySubdivisionITAAR = CountrySubdivision(
     'ga': 'Cúige Arezzo'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAAT = CountrySubdivision(
   alpha2: 'IT',
@@ -2199,6 +2225,7 @@ const countrySubdivisionITAAT = CountrySubdivision(
     'ga': 'Cúige Asti'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAAV = CountrySubdivision(
   alpha2: 'IT',
@@ -2276,6 +2303,7 @@ const countrySubdivisionITAAV = CountrySubdivision(
     'ga': 'Cúige Avellino'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITABA = CountrySubdivision(
   alpha2: 'IT',
@@ -2353,6 +2381,7 @@ const countrySubdivisionITABA = CountrySubdivision(
     'ga': 'Ceannchathair Bari'
   },
   type: 'metropolitan_city',
+  comments: null,
 );
 const countrySubdivisionITABG = CountrySubdivision(
   alpha2: 'IT',
@@ -2432,6 +2461,7 @@ const countrySubdivisionITABG = CountrySubdivision(
     'ga': 'Cúige Bergamo'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITABI = CountrySubdivision(
   alpha2: 'IT',
@@ -2508,6 +2538,7 @@ const countrySubdivisionITABI = CountrySubdivision(
     'ga': 'Cúige Biella'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITABL = CountrySubdivision(
   alpha2: 'IT',
@@ -2586,6 +2617,7 @@ const countrySubdivisionITABL = CountrySubdivision(
     'ga': 'Cúige Belluno'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITABN = CountrySubdivision(
   alpha2: 'IT',
@@ -2664,6 +2696,7 @@ const countrySubdivisionITABN = CountrySubdivision(
     'ga': 'Cúige Benevento'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITABO = CountrySubdivision(
   alpha2: 'IT',
@@ -2743,6 +2776,7 @@ const countrySubdivisionITABO = CountrySubdivision(
     'ga': 'Ceannchathair Bologna'
   },
   type: 'metropolitan_city',
+  comments: null,
 );
 const countrySubdivisionITABR = CountrySubdivision(
   alpha2: 'IT',
@@ -2821,6 +2855,7 @@ const countrySubdivisionITABR = CountrySubdivision(
     'yue_Hans': '布林迪西省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITABS = CountrySubdivision(
   alpha2: 'IT',
@@ -2901,6 +2936,7 @@ const countrySubdivisionITABS = CountrySubdivision(
     'ga': 'Cúige Brescia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITABT = CountrySubdivision(
   alpha2: 'IT',
@@ -2979,6 +3015,7 @@ const countrySubdivisionITABT = CountrySubdivision(
     'yue_Hans': '巴列他-安德里亚-特拉尼省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITABZ = CountrySubdivision(
   alpha2: 'IT',
@@ -3055,6 +3092,7 @@ const countrySubdivisionITABZ = CountrySubdivision(
     'ky': 'Болцан Өзэркин Провинциясы'
   },
   type: 'autonomous_province',
+  comments: null,
 );
 const countrySubdivisionITACA = CountrySubdivision(
   alpha2: 'IT',
@@ -3134,6 +3172,7 @@ const countrySubdivisionITACA = CountrySubdivision(
     'sq': 'Qyteti metropolitan i Kaljarit'
   },
   type: 'metropolitan_city',
+  comments: null,
 );
 const countrySubdivisionITACB = CountrySubdivision(
   alpha2: 'IT',
@@ -3211,6 +3250,7 @@ const countrySubdivisionITACB = CountrySubdivision(
     'ga': 'Cúige Campobasso'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITACE = CountrySubdivision(
   alpha2: 'IT',
@@ -3288,6 +3328,7 @@ const countrySubdivisionITACE = CountrySubdivision(
     'ga': 'Cúige Caserta'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITACH = CountrySubdivision(
   alpha2: 'IT',
@@ -3367,6 +3408,7 @@ const countrySubdivisionITACH = CountrySubdivision(
     'yue_Hans': '基替省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITACL = CountrySubdivision(
   alpha2: 'IT',
@@ -3443,6 +3485,7 @@ const countrySubdivisionITACL = CountrySubdivision(
     'ga': 'Libero consorzio comunale Caltanissetta'
   },
   type: 'free_municipal_consortium',
+  comments: null,
 );
 const countrySubdivisionITACN = CountrySubdivision(
   alpha2: 'IT',
@@ -3522,6 +3565,7 @@ const countrySubdivisionITACN = CountrySubdivision(
     'hy': 'Կունեո'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITACO = CountrySubdivision(
   alpha2: 'IT',
@@ -3601,6 +3645,7 @@ const countrySubdivisionITACO = CountrySubdivision(
     'ga': 'Cúige Como'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITACR = CountrySubdivision(
   alpha2: 'IT',
@@ -3679,6 +3724,7 @@ const countrySubdivisionITACR = CountrySubdivision(
     'ga': 'Cúige Cremona'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITACS = CountrySubdivision(
   alpha2: 'IT',
@@ -3757,6 +3803,7 @@ const countrySubdivisionITACS = CountrySubdivision(
     'ga': 'Cúige Cosenza'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITACT = CountrySubdivision(
   alpha2: 'IT',
@@ -3837,6 +3884,7 @@ const countrySubdivisionITACT = CountrySubdivision(
     'ga': 'Ceannchathair Catania'
   },
   type: 'metropolitan_city',
+  comments: null,
 );
 const countrySubdivisionITACZ = CountrySubdivision(
   alpha2: 'IT',
@@ -3906,6 +3954,7 @@ const countrySubdivisionITACZ = CountrySubdivision(
     'th': 'จังหวัดคาตันซาโร'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAEN = CountrySubdivision(
   alpha2: 'IT',
@@ -3981,6 +4030,7 @@ const countrySubdivisionITAEN = CountrySubdivision(
     'ga': 'Libero consorzio comunale Enna'
   },
   type: 'free_municipal_consortium',
+  comments: null,
 );
 const countrySubdivisionITAFC = CountrySubdivision(
   alpha2: 'IT',
@@ -4058,6 +4108,7 @@ const countrySubdivisionITAFC = CountrySubdivision(
     'ga': 'Cúige Forlì-Cesena'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAFE = CountrySubdivision(
   alpha2: 'IT',
@@ -4136,6 +4187,7 @@ const countrySubdivisionITAFE = CountrySubdivision(
     'ga': 'Cúige Ferrara'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAFG = CountrySubdivision(
   alpha2: 'IT',
@@ -4217,6 +4269,7 @@ const countrySubdivisionITAFG = CountrySubdivision(
     'yue_Hans': '霍治亚省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAFI = CountrySubdivision(
   alpha2: 'IT',
@@ -4296,6 +4349,7 @@ const countrySubdivisionITAFI = CountrySubdivision(
     'ga': 'Ceannchathair Fhlórans'
   },
   type: 'metropolitan_city',
+  comments: null,
 );
 const countrySubdivisionITAFM = CountrySubdivision(
   alpha2: 'IT',
@@ -4373,6 +4427,7 @@ const countrySubdivisionITAFM = CountrySubdivision(
     'ga': 'Cúige Fermo'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAFR = CountrySubdivision(
   alpha2: 'IT',
@@ -4450,6 +4505,7 @@ const countrySubdivisionITAFR = CountrySubdivision(
     'ga': 'Cúige Frosinone'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAGE = CountrySubdivision(
   alpha2: 'IT',
@@ -4510,6 +4566,7 @@ const countrySubdivisionITAGE = CountrySubdivision(
     'ga': 'Ceannchathair Genova'
   },
   type: 'metropolitan_city',
+  comments: null,
 );
 const countrySubdivisionITAGO = CountrySubdivision(
   alpha2: 'IT',
@@ -4572,6 +4629,7 @@ const countrySubdivisionITAGO = CountrySubdivision(
     'th': 'จังหวัดโกริตเซีย'
   },
   type: 'decentralized_regional_entity',
+  comments: null,
 );
 const countrySubdivisionITAGR = CountrySubdivision(
   alpha2: 'IT',
@@ -4641,6 +4699,7 @@ const countrySubdivisionITAGR = CountrySubdivision(
     'th': 'จังหวัดกรอสเซตโต'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAIM = CountrySubdivision(
   alpha2: 'IT',
@@ -4718,6 +4777,7 @@ const countrySubdivisionITAIM = CountrySubdivision(
     'ga': 'Cúige Imperia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAIS = CountrySubdivision(
   alpha2: 'IT',
@@ -4793,6 +4853,7 @@ const countrySubdivisionITAIS = CountrySubdivision(
     'ga': 'Cúige Isernia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAKR = CountrySubdivision(
   alpha2: 'IT',
@@ -4873,6 +4934,7 @@ const countrySubdivisionITAKR = CountrySubdivision(
     'ga': 'Cúige Crotone'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITALC = CountrySubdivision(
   alpha2: 'IT',
@@ -4952,6 +5014,7 @@ const countrySubdivisionITALC = CountrySubdivision(
     'ga': 'Cúige Lecco'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITALE = CountrySubdivision(
   alpha2: 'IT',
@@ -5030,6 +5093,7 @@ const countrySubdivisionITALE = CountrySubdivision(
     'yue_Hans': '坜车省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITALI = CountrySubdivision(
   alpha2: 'IT',
@@ -5109,6 +5173,7 @@ const countrySubdivisionITALI = CountrySubdivision(
     'sk': 'Livorno (provincia)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITALO = CountrySubdivision(
   alpha2: 'IT',
@@ -5187,6 +5252,7 @@ const countrySubdivisionITALO = CountrySubdivision(
     'mk': 'Лоди'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITALT = CountrySubdivision(
   alpha2: 'IT',
@@ -5264,6 +5330,7 @@ const countrySubdivisionITALT = CountrySubdivision(
     'ga': 'Cúige Latina'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITALU = CountrySubdivision(
   alpha2: 'IT',
@@ -5340,6 +5407,7 @@ const countrySubdivisionITALU = CountrySubdivision(
     'sk': 'Lucca (provincia)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAMB = CountrySubdivision(
   alpha2: 'IT',
@@ -5415,6 +5483,7 @@ const countrySubdivisionITAMB = CountrySubdivision(
     'sk': 'Monza e Brianza (provincia)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAMC = CountrySubdivision(
   alpha2: 'IT',
@@ -5491,6 +5560,7 @@ const countrySubdivisionITAMC = CountrySubdivision(
     'ga': 'Cúige Macerata'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAME = CountrySubdivision(
   alpha2: 'IT',
@@ -5575,6 +5645,7 @@ const countrySubdivisionITAME = CountrySubdivision(
     'ga': 'Ceannchathair Messina'
   },
   type: 'metropolitan_city',
+  comments: null,
 );
 const countrySubdivisionITAMI = CountrySubdivision(
   alpha2: 'IT',
@@ -5655,6 +5726,7 @@ const countrySubdivisionITAMI = CountrySubdivision(
     'ga': 'Ceannchathair Milano'
   },
   type: 'metropolitan_city',
+  comments: null,
 );
 const countrySubdivisionITAMN = CountrySubdivision(
   alpha2: 'IT',
@@ -5736,6 +5808,7 @@ const countrySubdivisionITAMN = CountrySubdivision(
     'yue_Hans': '曼图亚省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAMO = CountrySubdivision(
   alpha2: 'IT',
@@ -5812,6 +5885,7 @@ const countrySubdivisionITAMO = CountrySubdivision(
     'ga': 'Cúige Modena'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAMS = CountrySubdivision(
   alpha2: 'IT',
@@ -5889,6 +5963,7 @@ const countrySubdivisionITAMS = CountrySubdivision(
     'sk': 'Massa-Carrara (provincia)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAMT = CountrySubdivision(
   alpha2: 'IT',
@@ -5959,6 +6034,7 @@ const countrySubdivisionITAMT = CountrySubdivision(
     'th': 'จังหวัดมาเตรา'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITANA = CountrySubdivision(
   alpha2: 'IT',
@@ -6038,6 +6114,7 @@ const countrySubdivisionITANA = CountrySubdivision(
     'ga': 'Ceannchathair Napoli'
   },
   type: 'metropolitan_city',
+  comments: null,
 );
 const countrySubdivisionITANO = CountrySubdivision(
   alpha2: 'IT',
@@ -6116,6 +6193,7 @@ const countrySubdivisionITANO = CountrySubdivision(
     'ga': 'Cúige Novara'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITANU = CountrySubdivision(
   alpha2: 'IT',
@@ -6194,6 +6272,7 @@ const countrySubdivisionITANU = CountrySubdivision(
     'sq': 'Provinca e Nuoros'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAOR = CountrySubdivision(
   alpha2: 'IT',
@@ -6272,6 +6351,7 @@ const countrySubdivisionITAOR = CountrySubdivision(
     'sq': 'Provinca e Oristanos'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAPA = CountrySubdivision(
   alpha2: 'IT',
@@ -6340,6 +6420,7 @@ const countrySubdivisionITAPA = CountrySubdivision(
     'ga': 'Ceannchathair Palermo'
   },
   type: 'metropolitan_city',
+  comments: null,
 );
 const countrySubdivisionITAPC = CountrySubdivision(
   alpha2: 'IT',
@@ -6407,6 +6488,7 @@ const countrySubdivisionITAPC = CountrySubdivision(
     'ga': 'Cúige Piacenza'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAPD = CountrySubdivision(
   alpha2: 'IT',
@@ -6486,6 +6568,7 @@ const countrySubdivisionITAPD = CountrySubdivision(
     'cy': 'Talaith Padova'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAPE = CountrySubdivision(
   alpha2: 'IT',
@@ -6564,6 +6647,7 @@ const countrySubdivisionITAPE = CountrySubdivision(
     'yue_Hans': '皮斯卡拉省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAPG = CountrySubdivision(
   alpha2: 'IT',
@@ -6643,6 +6727,7 @@ const countrySubdivisionITAPG = CountrySubdivision(
     'ga': 'Cúige Perugia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAPI = CountrySubdivision(
   alpha2: 'IT',
@@ -6720,6 +6805,7 @@ const countrySubdivisionITAPI = CountrySubdivision(
     'ga': 'Cúige Pisa'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAPN = CountrySubdivision(
   alpha2: 'IT',
@@ -6790,6 +6876,7 @@ const countrySubdivisionITAPN = CountrySubdivision(
     'ga': 'Cúige Pordenone'
   },
   type: 'decentralized_regional_entity',
+  comments: null,
 );
 const countrySubdivisionITAPO = CountrySubdivision(
   alpha2: 'IT',
@@ -6866,6 +6953,7 @@ const countrySubdivisionITAPO = CountrySubdivision(
     'sk': 'Prato (provincia)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAPR = CountrySubdivision(
   alpha2: 'IT',
@@ -6934,6 +7022,7 @@ const countrySubdivisionITAPR = CountrySubdivision(
     'th': 'จังหวัดปาร์มา'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAPT = CountrySubdivision(
   alpha2: 'IT',
@@ -7010,6 +7099,7 @@ const countrySubdivisionITAPT = CountrySubdivision(
     'sk': 'Pistoia (provincia)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAPU = CountrySubdivision(
   alpha2: 'IT',
@@ -7086,6 +7176,7 @@ const countrySubdivisionITAPU = CountrySubdivision(
     'ga': 'Cúige Pesaro agus Urbino'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAPV = CountrySubdivision(
   alpha2: 'IT',
@@ -7163,6 +7254,7 @@ const countrySubdivisionITAPV = CountrySubdivision(
     'ga': 'Cúige Pavia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAPZ = CountrySubdivision(
   alpha2: 'IT',
@@ -7239,6 +7331,7 @@ const countrySubdivisionITAPZ = CountrySubdivision(
     'ga': 'Cúige Potenza'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITARA = CountrySubdivision(
   alpha2: 'IT',
@@ -7318,6 +7411,7 @@ const countrySubdivisionITARA = CountrySubdivision(
     'ga': 'Cúige Ravenna'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITARC = CountrySubdivision(
   alpha2: 'IT',
@@ -7395,6 +7489,7 @@ const countrySubdivisionITARC = CountrySubdivision(
     'ga': 'Ceannchathair Reggio Calabria'
   },
   type: 'metropolitan_city',
+  comments: null,
 );
 const countrySubdivisionITARE = CountrySubdivision(
   alpha2: 'IT',
@@ -7470,6 +7565,7 @@ const countrySubdivisionITARE = CountrySubdivision(
     'he': 'רג׳ו-אמיליה'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITARG = CountrySubdivision(
   alpha2: 'IT',
@@ -7547,6 +7643,7 @@ const countrySubdivisionITARG = CountrySubdivision(
     'ga': 'Libero consorzio comunale Ragusa'
   },
   type: 'free_municipal_consortium',
+  comments: null,
 );
 const countrySubdivisionITARI = CountrySubdivision(
   alpha2: 'IT',
@@ -7623,6 +7720,7 @@ const countrySubdivisionITARI = CountrySubdivision(
     'ga': 'Cúige Rieti'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITARM = CountrySubdivision(
   alpha2: 'IT',
@@ -7697,6 +7795,7 @@ const countrySubdivisionITARM = CountrySubdivision(
     'ga': 'Ceannchathair na Róimhe'
   },
   type: 'metropolitan_city',
+  comments: null,
 );
 const countrySubdivisionITARN = CountrySubdivision(
   alpha2: 'IT',
@@ -7773,6 +7872,7 @@ const countrySubdivisionITARN = CountrySubdivision(
     'he': 'רימיני'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITARO = CountrySubdivision(
   alpha2: 'IT',
@@ -7851,6 +7951,7 @@ const countrySubdivisionITARO = CountrySubdivision(
     'ga': 'Cúige Rovigo'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITASA = CountrySubdivision(
   alpha2: 'IT',
@@ -7928,6 +8029,7 @@ const countrySubdivisionITASA = CountrySubdivision(
     'ga': 'Cúige Salerno'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITASI = CountrySubdivision(
   alpha2: 'IT',
@@ -8007,6 +8109,7 @@ const countrySubdivisionITASI = CountrySubdivision(
     'ga': 'Cúige Siena'
   },
   type: 'free_municipal_consortium',
+  comments: null,
 );
 const countrySubdivisionITASO = CountrySubdivision(
   alpha2: 'IT',
@@ -8085,6 +8188,7 @@ const countrySubdivisionITASO = CountrySubdivision(
     'ga': 'Cúige Sondrio'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITASP = CountrySubdivision(
   alpha2: 'IT',
@@ -8160,6 +8264,7 @@ const countrySubdivisionITASP = CountrySubdivision(
     'ga': 'Cúige La Spezia'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITASR = CountrySubdivision(
   alpha2: 'IT',
@@ -8238,6 +8343,7 @@ const countrySubdivisionITASR = CountrySubdivision(
     'ga': 'Libero consorzio comunale Siracusa'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITASS = CountrySubdivision(
   alpha2: 'IT',
@@ -8316,6 +8422,7 @@ const countrySubdivisionITASS = CountrySubdivision(
     'sq': 'Provinca e Sasarit'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITASU = CountrySubdivision(
   alpha2: 'IT',
@@ -8357,6 +8464,7 @@ const countrySubdivisionITASU = CountrySubdivision(
     'vi': 'Sud Sardegna'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITASV = CountrySubdivision(
   alpha2: 'IT',
@@ -8434,6 +8542,7 @@ const countrySubdivisionITASV = CountrySubdivision(
     'ga': 'Cúige Savona'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITATA = CountrySubdivision(
   alpha2: 'IT',
@@ -8512,6 +8621,7 @@ const countrySubdivisionITATA = CountrySubdivision(
     'yue_Hans': '塔兰托省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITATE = CountrySubdivision(
   alpha2: 'IT',
@@ -8590,6 +8700,7 @@ const countrySubdivisionITATE = CountrySubdivision(
     'yue_Hans': '泰拉莫省'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITATN = CountrySubdivision(
   alpha2: 'IT',
@@ -8662,6 +8773,7 @@ const countrySubdivisionITATN = CountrySubdivision(
     'ur': 'ترینتینو'
   },
   type: 'autonomous_province',
+  comments: null,
 );
 const countrySubdivisionITATO = CountrySubdivision(
   alpha2: 'IT',
@@ -8742,6 +8854,7 @@ const countrySubdivisionITATO = CountrySubdivision(
     'ga': 'Ceannchathair Torino'
   },
   type: 'metropolitan_city',
+  comments: null,
 );
 const countrySubdivisionITATP = CountrySubdivision(
   alpha2: 'IT',
@@ -8818,6 +8931,7 @@ const countrySubdivisionITATP = CountrySubdivision(
     'ga': 'Libero consorzio comunale Trapani'
   },
   type: 'free_municipal_consortium',
+  comments: null,
 );
 const countrySubdivisionITATR = CountrySubdivision(
   alpha2: 'IT',
@@ -8897,6 +9011,7 @@ const countrySubdivisionITATR = CountrySubdivision(
     'ga': 'Cúige Terni'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITATS = CountrySubdivision(
   alpha2: 'IT',
@@ -8967,6 +9082,7 @@ const countrySubdivisionITATS = CountrySubdivision(
     'ga': 'Cúige Trieste'
   },
   type: 'decentralized_regional_entity',
+  comments: null,
 );
 const countrySubdivisionITATV = CountrySubdivision(
   alpha2: 'IT',
@@ -9046,6 +9162,7 @@ const countrySubdivisionITATV = CountrySubdivision(
     'ga': 'Cúige Treviso'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAUD = CountrySubdivision(
   alpha2: 'IT',
@@ -9116,6 +9233,7 @@ const countrySubdivisionITAUD = CountrySubdivision(
     'ga': 'Cúige Udine'
   },
   type: 'decentralized_regional_entity',
+  comments: null,
 );
 const countrySubdivisionITAVA = CountrySubdivision(
   alpha2: 'IT',
@@ -9194,6 +9312,7 @@ const countrySubdivisionITAVA = CountrySubdivision(
     'ga': 'Cúige Varese'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAVB = CountrySubdivision(
   alpha2: 'IT',
@@ -9271,6 +9390,7 @@ const countrySubdivisionITAVB = CountrySubdivision(
     'he': 'ורבנו-קוזיו-אוסולה'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAVC = CountrySubdivision(
   alpha2: 'IT',
@@ -9347,6 +9467,7 @@ const countrySubdivisionITAVC = CountrySubdivision(
     'ga': 'Cúige Vercelli'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAVE = CountrySubdivision(
   alpha2: 'IT',
@@ -9426,6 +9547,7 @@ const countrySubdivisionITAVE = CountrySubdivision(
     'ga': 'Ceannchathair na Veinéise'
   },
   type: 'metropolitan_city',
+  comments: null,
 );
 const countrySubdivisionITAVI = CountrySubdivision(
   alpha2: 'IT',
@@ -9505,6 +9627,7 @@ const countrySubdivisionITAVI = CountrySubdivision(
     'ga': 'Cúige Vicenza'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAVR = CountrySubdivision(
   alpha2: 'IT',
@@ -9583,6 +9706,7 @@ const countrySubdivisionITAVR = CountrySubdivision(
     'ga': 'Cúige Verona'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAVT = CountrySubdivision(
   alpha2: 'IT',
@@ -9660,6 +9784,7 @@ const countrySubdivisionITAVT = CountrySubdivision(
     'ga': 'Cúige Viterbo'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionITAVV = CountrySubdivision(
   alpha2: 'IT',
@@ -9736,4 +9861,5 @@ const countrySubdivisionITAVV = CountrySubdivision(
     'ga': 'Cúige Vibo Valentia'
   },
   type: 'province',
+  comments: null,
 );

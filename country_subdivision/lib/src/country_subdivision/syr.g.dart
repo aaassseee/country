@@ -52,6 +52,7 @@ const countrySubdivisionSYRDI = CountrySubdivision(
     'th': 'เขตผู้ว่าการดามัสกัส'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionSYRDR = CountrySubdivision(
   alpha2: 'SY',
@@ -111,6 +112,7 @@ const countrySubdivisionSYRDR = CountrySubdivision(
     'yue_Hans': '德拉 (省)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionSYRDY = CountrySubdivision(
   alpha2: 'SY',
@@ -182,6 +184,7 @@ const countrySubdivisionSYRDY = CountrySubdivision(
     'yue_Hans': '代尔祖尔 (省)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionSYRHA = CountrySubdivision(
   alpha2: 'SY',
@@ -252,6 +255,7 @@ const countrySubdivisionSYRHA = CountrySubdivision(
     'yue_Hans': '哈塞克 (省)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionSYRHI = CountrySubdivision(
   alpha2: 'SY',
@@ -323,6 +327,7 @@ const countrySubdivisionSYRHI = CountrySubdivision(
     'yue_Hans': '荷姆斯 (省)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionSYRHL = CountrySubdivision(
   alpha2: 'SY',
@@ -386,6 +391,7 @@ const countrySubdivisionSYRHL = CountrySubdivision(
     'yue_Hans': '阿勒颇 (省)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionSYRHM = CountrySubdivision(
   alpha2: 'SY',
@@ -456,6 +462,7 @@ const countrySubdivisionSYRHM = CountrySubdivision(
     'yue_Hans': '哈马 (省)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionSYRID = CountrySubdivision(
   alpha2: 'SY',
@@ -527,6 +534,7 @@ const countrySubdivisionSYRID = CountrySubdivision(
     'yue_Hans': '伊德利卜 (省)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionSYRLA = CountrySubdivision(
   alpha2: 'SY',
@@ -595,6 +603,7 @@ const countrySubdivisionSYRLA = CountrySubdivision(
     'yue_Hans': '拉塔基亚 (省)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionSYRQU = CountrySubdivision(
   alpha2: 'SY',
@@ -665,6 +674,7 @@ const countrySubdivisionSYRQU = CountrySubdivision(
     'yue_Hans': '古奈特拉 (省)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionSYRRA = CountrySubdivision(
   alpha2: 'SY',
@@ -727,6 +737,7 @@ const countrySubdivisionSYRRA = CountrySubdivision(
     'yue_Hans': '拉卡 (省)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionSYRRD = CountrySubdivision(
   alpha2: 'SY',
@@ -797,6 +808,7 @@ const countrySubdivisionSYRRD = CountrySubdivision(
     'yue_Hans': '大马士革 (省)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionSYRSU = CountrySubdivision(
   alpha2: 'SY',
@@ -866,6 +878,7 @@ const countrySubdivisionSYRSU = CountrySubdivision(
     'yue_Hans': '苏韦达 (省)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionSYRTA = CountrySubdivision(
   alpha2: 'SY',
@@ -937,4 +950,5 @@ const countrySubdivisionSYRTA = CountrySubdivision(
     'yue_Hans': '他图斯 (省)'
   },
   type: 'province',
+  comments: null,
 );

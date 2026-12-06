@@ -62,6 +62,7 @@ const countrySubdivisionMLT01 = CountrySubdivision(
     'hy': 'Ատտարդ'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT02 = CountrySubdivision(
   alpha2: 'MT',
@@ -124,6 +125,7 @@ const countrySubdivisionMLT02 = CountrySubdivision(
     'hy': 'Բալցան'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT03 = CountrySubdivision(
   alpha2: 'MT',
@@ -190,6 +192,7 @@ const countrySubdivisionMLT03 = CountrySubdivision(
     'hy': 'Բիրգու'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT04 = CountrySubdivision(
   alpha2: 'MT',
@@ -266,6 +269,7 @@ const countrySubdivisionMLT04 = CountrySubdivision(
     'ps': 'بیرکیرکارا'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT05 = CountrySubdivision(
   alpha2: 'MT',
@@ -330,6 +334,7 @@ const countrySubdivisionMLT05 = CountrySubdivision(
     'hy': 'Բիրզեբուջա'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT06 = CountrySubdivision(
   alpha2: 'MT',
@@ -394,6 +399,7 @@ const countrySubdivisionMLT06 = CountrySubdivision(
     'he': 'קוספיקאה'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT07 = CountrySubdivision(
   alpha2: 'MT',
@@ -457,6 +463,7 @@ const countrySubdivisionMLT07 = CountrySubdivision(
     'hy': 'Դինգլի'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT08 = CountrySubdivision(
   alpha2: 'MT',
@@ -529,6 +536,7 @@ const countrySubdivisionMLT08 = CountrySubdivision(
     'hy': 'Ֆգուրա'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT09 = CountrySubdivision(
   alpha2: 'MT',
@@ -590,6 +598,7 @@ const countrySubdivisionMLT09 = CountrySubdivision(
     'fa': 'فلوریانا'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT10 = CountrySubdivision(
   alpha2: 'MT',
@@ -650,6 +659,7 @@ const countrySubdivisionMLT10 = CountrySubdivision(
     'fa': 'فونتانا (غودش)'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT11 = CountrySubdivision(
   alpha2: 'MT',
@@ -709,6 +719,7 @@ const countrySubdivisionMLT11 = CountrySubdivision(
     'fa': 'گودجا'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT12 = CountrySubdivision(
   alpha2: 'MT',
@@ -770,6 +781,7 @@ const countrySubdivisionMLT12 = CountrySubdivision(
     'no': 'Gżira'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT13 = CountrySubdivision(
   alpha2: 'MT',
@@ -834,6 +846,7 @@ const countrySubdivisionMLT13 = CountrySubdivision(
     'fa': 'گاجنسیلم'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT14 = CountrySubdivision(
   alpha2: 'MT',
@@ -896,6 +909,7 @@ const countrySubdivisionMLT14 = CountrySubdivision(
     'sk': 'Għarb'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT15 = CountrySubdivision(
   alpha2: 'MT',
@@ -956,6 +970,7 @@ const countrySubdivisionMLT15 = CountrySubdivision(
     'fa': 'گارگور'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT16 = CountrySubdivision(
   alpha2: 'MT',
@@ -1016,6 +1031,7 @@ const countrySubdivisionMLT16 = CountrySubdivision(
     'fa': 'گاسری'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT17 = CountrySubdivision(
   alpha2: 'MT',
@@ -1076,6 +1092,7 @@ const countrySubdivisionMLT17 = CountrySubdivision(
     'hy': 'Աշաք'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT18 = CountrySubdivision(
   alpha2: 'MT',
@@ -1141,6 +1158,7 @@ const countrySubdivisionMLT18 = CountrySubdivision(
     'ps': 'هامرون (مالت)'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT19 = CountrySubdivision(
   alpha2: 'MT',
@@ -1200,6 +1218,7 @@ const countrySubdivisionMLT19 = CountrySubdivision(
     'fa': 'ایکلین'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT20 = CountrySubdivision(
   alpha2: 'MT',
@@ -1264,6 +1283,7 @@ const countrySubdivisionMLT20 = CountrySubdivision(
     'hy': 'Սենգլեա'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT21 = CountrySubdivision(
   alpha2: 'MT',
@@ -1337,6 +1357,7 @@ const countrySubdivisionMLT21 = CountrySubdivision(
     'hy': 'Կալկարա'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT22 = CountrySubdivision(
   alpha2: 'MT',
@@ -1396,6 +1417,7 @@ const countrySubdivisionMLT22 = CountrySubdivision(
     'fa': 'کرشم'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT23 = CountrySubdivision(
   alpha2: 'MT',
@@ -1455,6 +1477,7 @@ const countrySubdivisionMLT23 = CountrySubdivision(
     'fa': 'کرکوپ'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT24 = CountrySubdivision(
   alpha2: 'MT',
@@ -1514,6 +1537,7 @@ const countrySubdivisionMLT24 = CountrySubdivision(
     'fa': 'بخش لیخا'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT25 = CountrySubdivision(
   alpha2: 'MT',
@@ -1577,6 +1601,7 @@ const countrySubdivisionMLT25 = CountrySubdivision(
     'be': 'Лука (Мальта)'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT26 = CountrySubdivision(
   alpha2: 'MT',
@@ -1627,6 +1652,7 @@ const countrySubdivisionMLT26 = CountrySubdivision(
     'id': 'Marsa, Malta'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT27 = CountrySubdivision(
   alpha2: 'MT',
@@ -1687,6 +1713,7 @@ const countrySubdivisionMLT27 = CountrySubdivision(
     'no': 'Marsakala'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT28 = CountrySubdivision(
   alpha2: 'MT',
@@ -1750,6 +1777,7 @@ const countrySubdivisionMLT28 = CountrySubdivision(
     'kk': 'Марсашлокк'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT29 = CountrySubdivision(
   alpha2: 'MT',
@@ -1819,6 +1847,7 @@ const countrySubdivisionMLT29 = CountrySubdivision(
     'hy': 'Մդինա'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT30 = CountrySubdivision(
   alpha2: 'MT',
@@ -1883,6 +1912,7 @@ const countrySubdivisionMLT30 = CountrySubdivision(
     'sk': 'Mellieħa'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT31 = CountrySubdivision(
   alpha2: 'MT',
@@ -1943,6 +1973,7 @@ const countrySubdivisionMLT31 = CountrySubdivision(
     'fa': 'مگار'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT32 = CountrySubdivision(
   alpha2: 'MT',
@@ -2011,6 +2042,7 @@ const countrySubdivisionMLT32 = CountrySubdivision(
     'ro': 'Mosta'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT33 = CountrySubdivision(
   alpha2: 'MT',
@@ -2070,6 +2102,7 @@ const countrySubdivisionMLT33 = CountrySubdivision(
     'fa': 'مقابا'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT34 = CountrySubdivision(
   alpha2: 'MT',
@@ -2134,6 +2167,7 @@ const countrySubdivisionMLT34 = CountrySubdivision(
     'ps': 'مسيدا'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT35 = CountrySubdivision(
   alpha2: 'MT',
@@ -2193,6 +2227,7 @@ const countrySubdivisionMLT35 = CountrySubdivision(
     'fa': 'معمرفا'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT36 = CountrySubdivision(
   alpha2: 'MT',
@@ -2252,6 +2287,7 @@ const countrySubdivisionMLT36 = CountrySubdivision(
     'fa': 'مونکسار'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT37 = CountrySubdivision(
   alpha2: 'MT',
@@ -2311,6 +2347,7 @@ const countrySubdivisionMLT37 = CountrySubdivision(
     'fa': 'نادور'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT38 = CountrySubdivision(
   alpha2: 'MT',
@@ -2373,6 +2410,7 @@ const countrySubdivisionMLT38 = CountrySubdivision(
     'sk': 'Naxxar'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT39 = CountrySubdivision(
   alpha2: 'MT',
@@ -2434,6 +2472,7 @@ const countrySubdivisionMLT39 = CountrySubdivision(
     'ceb': 'Paola'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT40 = CountrySubdivision(
   alpha2: 'MT',
@@ -2493,6 +2532,7 @@ const countrySubdivisionMLT40 = CountrySubdivision(
     'fa': 'پمبروک (مالت)'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT41 = CountrySubdivision(
   alpha2: 'MT',
@@ -2537,6 +2577,7 @@ const countrySubdivisionMLT41 = CountrySubdivision(
     'id': 'Pietà, Malta'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT42 = CountrySubdivision(
   alpha2: 'MT',
@@ -2596,6 +2637,7 @@ const countrySubdivisionMLT42 = CountrySubdivision(
     'fa': 'قالا (مالت)'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT43 = CountrySubdivision(
   alpha2: 'MT',
@@ -2663,6 +2705,7 @@ const countrySubdivisionMLT43 = CountrySubdivision(
     'ps': 'کورمي'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT44 = CountrySubdivision(
   alpha2: 'MT',
@@ -2725,6 +2768,7 @@ const countrySubdivisionMLT44 = CountrySubdivision(
     'fa': 'قرندی'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT45 = CountrySubdivision(
   alpha2: 'MT',
@@ -2795,6 +2839,7 @@ const countrySubdivisionMLT45 = CountrySubdivision(
     'ps': 'ویکتوریا (مالتا)'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT46 = CountrySubdivision(
   alpha2: 'MT',
@@ -2861,6 +2906,7 @@ const countrySubdivisionMLT46 = CountrySubdivision(
     'ceb': 'Ir-Rabat'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT47 = CountrySubdivision(
   alpha2: 'MT',
@@ -2922,6 +2968,7 @@ const countrySubdivisionMLT47 = CountrySubdivision(
     'fa': 'سافی (مالت)'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT48 = CountrySubdivision(
   alpha2: 'MT',
@@ -2990,6 +3037,7 @@ const countrySubdivisionMLT48 = CountrySubdivision(
     'hy': 'Սեյնթ Ջուլիանս'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT49 = CountrySubdivision(
   alpha2: 'MT',
@@ -3051,6 +3099,7 @@ const countrySubdivisionMLT49 = CountrySubdivision(
     'ps': 'سان ګوان'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT50 = CountrySubdivision(
   alpha2: 'MT',
@@ -3112,6 +3161,7 @@ const countrySubdivisionMLT50 = CountrySubdivision(
     'no': 'San Lawrenz'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT51 = CountrySubdivision(
   alpha2: 'MT',
@@ -3176,6 +3226,7 @@ const countrySubdivisionMLT51 = CountrySubdivision(
     'sl': 'San Pawl il-Baħar'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT52 = CountrySubdivision(
   alpha2: 'MT',
@@ -3235,6 +3286,7 @@ const countrySubdivisionMLT52 = CountrySubdivision(
     'fa': 'سنات'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT53 = CountrySubdivision(
   alpha2: 'MT',
@@ -3294,6 +3346,7 @@ const countrySubdivisionMLT53 = CountrySubdivision(
     'fa': 'سانتا لوژیا'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT54 = CountrySubdivision(
   alpha2: 'MT',
@@ -3354,6 +3407,7 @@ const countrySubdivisionMLT54 = CountrySubdivision(
     'hy': 'Սանտա Վեներա'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT55 = CountrySubdivision(
   alpha2: 'MT',
@@ -3416,6 +3470,7 @@ const countrySubdivisionMLT55 = CountrySubdivision(
     'hy': 'Սիգիևի'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT56 = CountrySubdivision(
   alpha2: 'MT',
@@ -3488,6 +3543,7 @@ const countrySubdivisionMLT56 = CountrySubdivision(
     'ps': 'سليمه (ښار)'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT57 = CountrySubdivision(
   alpha2: 'MT',
@@ -3549,6 +3605,7 @@ const countrySubdivisionMLT57 = CountrySubdivision(
     'cs': 'Swieqi'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT58 = CountrySubdivision(
   alpha2: 'MT',
@@ -3610,6 +3667,7 @@ const countrySubdivisionMLT58 = CountrySubdivision(
     'ha_NE': 'Taʼ Xbiex'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT59 = CountrySubdivision(
   alpha2: 'MT',
@@ -3672,6 +3730,7 @@ const countrySubdivisionMLT59 = CountrySubdivision(
     'ps': 'ترزین'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT60 = CountrySubdivision(
   alpha2: 'MT',
@@ -3770,6 +3829,7 @@ const countrySubdivisionMLT60 = CountrySubdivision(
     'ps': 'والتا'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT61 = CountrySubdivision(
   alpha2: 'MT',
@@ -3831,6 +3891,7 @@ const countrySubdivisionMLT61 = CountrySubdivision(
     'fa': 'زاگرا'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT62 = CountrySubdivision(
   alpha2: 'MT',
@@ -3887,6 +3948,7 @@ const countrySubdivisionMLT62 = CountrySubdivision(
     'no': 'Xewkija'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT63 = CountrySubdivision(
   alpha2: 'MT',
@@ -3946,6 +4008,7 @@ const countrySubdivisionMLT63 = CountrySubdivision(
     'no': 'Xgħajra'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT64 = CountrySubdivision(
   alpha2: 'MT',
@@ -4013,6 +4076,7 @@ const countrySubdivisionMLT64 = CountrySubdivision(
     'ps': 'زابار'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT65 = CountrySubdivision(
   alpha2: 'MT',
@@ -4051,6 +4115,7 @@ const countrySubdivisionMLT65 = CountrySubdivision(
     'ru': 'Зеббудж Гоцо'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT66 = CountrySubdivision(
   alpha2: 'MT',
@@ -4116,6 +4181,7 @@ const countrySubdivisionMLT66 = CountrySubdivision(
     'hy': 'Զաբուջ'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT67 = CountrySubdivision(
   alpha2: 'MT',
@@ -4180,6 +4246,7 @@ const countrySubdivisionMLT67 = CountrySubdivision(
     'ro': 'Żejtun'
   },
   type: 'local_council',
+  comments: null,
 );
 const countrySubdivisionMLT68 = CountrySubdivision(
   alpha2: 'MT',
@@ -4244,4 +4311,5 @@ const countrySubdivisionMLT68 = CountrySubdivision(
     'ps': 'زوریک'
   },
   type: 'local_council',
+  comments: null,
 );

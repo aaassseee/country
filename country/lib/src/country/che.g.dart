@@ -73,6 +73,7 @@ const countryCHE = Country(
   eeaMember: false,
   euMember: false,
   esmMember: true,
+  euvatMember: false,
   altCurrency: null,
   g7Member: false,
   g20Member: false,

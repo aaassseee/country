@@ -66,6 +66,7 @@ const countrySubdivisionWLFAL = CountrySubdivision(
     'no': 'Alo'
   },
   type: 'administrative_precinct',
+  comments: null,
 );
 const countrySubdivisionWLFSG = CountrySubdivision(
   alpha2: 'WF',
@@ -130,6 +131,7 @@ const countrySubdivisionWLFSG = CountrySubdivision(
     'no': 'Sigave'
   },
   type: 'administrative_precinct',
+  comments: null,
 );
 const countrySubdivisionWLFUV = CountrySubdivision(
   alpha2: 'WF',
@@ -193,4 +195,5 @@ const countrySubdivisionWLFUV = CountrySubdivision(
     'no': 'Uvea'
   },
   type: 'administrative_precinct',
+  comments: null,
 );

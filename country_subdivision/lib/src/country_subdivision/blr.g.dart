@@ -84,6 +84,7 @@ const countrySubdivisionBLRBR = CountrySubdivision(
     'no': 'Brest'
   },
   type: 'oblast',
+  comments: null,
 );
 const countrySubdivisionBLRHM = CountrySubdivision(
   alpha2: 'BY',
@@ -178,6 +179,7 @@ const countrySubdivisionBLRHM = CountrySubdivision(
     'ps': 'مینسک'
   },
   type: 'city',
+  comments: null,
 );
 const countrySubdivisionBLRHO = CountrySubdivision(
   alpha2: 'BY',
@@ -263,6 +265,7 @@ const countrySubdivisionBLRHO = CountrySubdivision(
     'no': 'Homjel'
   },
   type: 'oblast',
+  comments: null,
 );
 const countrySubdivisionBLRHR = CountrySubdivision(
   alpha2: 'BY',
@@ -341,6 +344,7 @@ const countrySubdivisionBLRHR = CountrySubdivision(
     'no': 'Hrodna'
   },
   type: 'oblast',
+  comments: null,
 );
 const countrySubdivisionBLRMA = CountrySubdivision(
   alpha2: 'BY',
@@ -427,6 +431,7 @@ const countrySubdivisionBLRMA = CountrySubdivision(
     'no': 'Mahiljow'
   },
   type: 'oblast',
+  comments: null,
 );
 const countrySubdivisionBLRMI = CountrySubdivision(
   alpha2: 'BY',
@@ -510,6 +515,7 @@ const countrySubdivisionBLRMI = CountrySubdivision(
     'ga': 'Réigiún Mhionsc'
   },
   type: 'oblast',
+  comments: null,
 );
 const countrySubdivisionBLRVI = CountrySubdivision(
   alpha2: 'BY',
@@ -590,4 +596,5 @@ const countrySubdivisionBLRVI = CountrySubdivision(
     'sl': 'Vitebska oblast'
   },
   type: 'oblast',
+  comments: null,
 );

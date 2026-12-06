@@ -68,6 +68,7 @@ const countrySubdivisionGAB1 = CountrySubdivision(
     'zu': 'Estuaire Province'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionGAB2 = CountrySubdivision(
   alpha2: 'GA',
@@ -136,6 +137,7 @@ const countrySubdivisionGAB2 = CountrySubdivision(
     'he': 'אוט-אוגואה'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionGAB3 = CountrySubdivision(
   alpha2: 'GA',
@@ -202,6 +204,7 @@ const countrySubdivisionGAB3 = CountrySubdivision(
     'fa': 'استان مویان-اوگوئه'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionGAB4 = CountrySubdivision(
   alpha2: 'GA',
@@ -268,6 +271,7 @@ const countrySubdivisionGAB4 = CountrySubdivision(
     'he': 'מחוז נגוני'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionGAB5 = CountrySubdivision(
   alpha2: 'GA',
@@ -335,6 +339,7 @@ const countrySubdivisionGAB5 = CountrySubdivision(
     'he': 'מחוז ניאנגה'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionGAB6 = CountrySubdivision(
   alpha2: 'GA',
@@ -402,6 +407,7 @@ const countrySubdivisionGAB6 = CountrySubdivision(
     'he': 'אוגואה-איווינדו'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionGAB7 = CountrySubdivision(
   alpha2: 'GA',
@@ -470,6 +476,7 @@ const countrySubdivisionGAB7 = CountrySubdivision(
     'hy': 'Օգուվե-Լոլո'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionGAB8 = CountrySubdivision(
   alpha2: 'GA',
@@ -537,6 +544,7 @@ const countrySubdivisionGAB8 = CountrySubdivision(
     'fa': 'استان اوگوئه-مارتینتایم'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionGAB9 = CountrySubdivision(
   alpha2: 'GA',
@@ -603,4 +611,5 @@ const countrySubdivisionGAB9 = CountrySubdivision(
     'he': 'וולו-נטם'
   },
   type: 'province',
+  comments: null,
 );

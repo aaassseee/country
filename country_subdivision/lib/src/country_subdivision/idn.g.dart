@@ -87,6 +87,7 @@ const countrySubdivisionIDNAC = CountrySubdivision(
     'az': 'Açeh'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNBA = CountrySubdivision(
   alpha2: 'ID',
@@ -159,6 +160,7 @@ const countrySubdivisionIDNBA = CountrySubdivision(
     'zh': '巴厘岛'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNBB = CountrySubdivision(
   alpha2: 'ID',
@@ -227,6 +229,7 @@ const countrySubdivisionIDNBB = CountrySubdivision(
     'no': 'Bangka-Belitung'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNBE = CountrySubdivision(
   alpha2: 'ID',
@@ -294,6 +297,7 @@ const countrySubdivisionIDNBE = CountrySubdivision(
     'so': 'Bengkulu'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNBT = CountrySubdivision(
   alpha2: 'ID',
@@ -369,6 +373,7 @@ const countrySubdivisionIDNBT = CountrySubdivision(
     'az': 'Banten'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNGO = CountrySubdivision(
   alpha2: 'ID',
@@ -438,6 +443,7 @@ const countrySubdivisionIDNGO = CountrySubdivision(
     'no': 'Gorontalo'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNJA = CountrySubdivision(
   alpha2: 'ID',
@@ -510,6 +516,7 @@ const countrySubdivisionIDNJA = CountrySubdivision(
     'mk': 'Џамби (покраина)'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNJB = CountrySubdivision(
   alpha2: 'ID',
@@ -583,6 +590,7 @@ const countrySubdivisionIDNJB = CountrySubdivision(
     'so': 'Jawa Barat,'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNJI = CountrySubdivision(
   alpha2: 'ID',
@@ -662,6 +670,7 @@ const countrySubdivisionIDNJI = CountrySubdivision(
     'my': 'အရှေ့ ဂျာဗား'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNJK = CountrySubdivision(
   alpha2: 'ID',
@@ -766,6 +775,7 @@ const countrySubdivisionIDNJK = CountrySubdivision(
     'sd': 'جڪارتا'
   },
   type: 'capital_region',
+  comments: null,
 );
 const countrySubdivisionIDNJT = CountrySubdivision(
   alpha2: 'ID',
@@ -852,6 +862,7 @@ const countrySubdivisionIDNJT = CountrySubdivision(
     'so': 'Jawa tengah,'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNJW = CountrySubdivision(
   alpha2: 'ID',
@@ -944,6 +955,7 @@ const countrySubdivisionIDNJW = CountrySubdivision(
     'sq': 'Ishulli Java'
   },
   type: 'geographical_unit',
+  comments: null,
 );
 const countrySubdivisionIDNKA = CountrySubdivision(
   alpha2: 'ID',
@@ -1006,6 +1018,7 @@ const countrySubdivisionIDNKA = CountrySubdivision(
     'sr_Latn': 'Kalimantan'
   },
   type: 'geographical_unit',
+  comments: null,
 );
 const countrySubdivisionIDNKB = CountrySubdivision(
   alpha2: 'ID',
@@ -1077,6 +1090,7 @@ const countrySubdivisionIDNKB = CountrySubdivision(
     'so': 'Kalimantan Barat,'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNKI = CountrySubdivision(
   alpha2: 'ID',
@@ -1149,6 +1163,7 @@ const countrySubdivisionIDNKI = CountrySubdivision(
     'mk': 'Источен Калимантан'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNKR = CountrySubdivision(
   alpha2: 'ID',
@@ -1218,6 +1233,7 @@ const countrySubdivisionIDNKR = CountrySubdivision(
     'no': 'Kepulauan Riau'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNKS = CountrySubdivision(
   alpha2: 'ID',
@@ -1287,6 +1303,7 @@ const countrySubdivisionIDNKS = CountrySubdivision(
     'he': 'דרום קלימנטאן'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNKT = CountrySubdivision(
   alpha2: 'ID',
@@ -1360,6 +1377,7 @@ const countrySubdivisionIDNKT = CountrySubdivision(
     'my': 'အလယ်ပိုင်း ကာလီမန်တန်'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNKU = CountrySubdivision(
   alpha2: 'ID',
@@ -1417,6 +1435,7 @@ const countrySubdivisionIDNKU = CountrySubdivision(
     'ml': 'വടക്കൻ കലിമന്താൻ'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNLA = CountrySubdivision(
   alpha2: 'ID',
@@ -1489,6 +1508,7 @@ const countrySubdivisionIDNLA = CountrySubdivision(
     'so': 'Lampung,'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNMA = CountrySubdivision(
   alpha2: 'ID',
@@ -1561,6 +1581,7 @@ const countrySubdivisionIDNMA = CountrySubdivision(
     'hr': 'Maluku'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNML = CountrySubdivision(
   alpha2: 'ID',
@@ -1643,6 +1664,7 @@ const countrySubdivisionIDNML = CountrySubdivision(
     'sw': 'Visiwa vya Maluku'
   },
   type: 'geographical_unit',
+  comments: null,
 );
 const countrySubdivisionIDNMU = CountrySubdivision(
   alpha2: 'ID',
@@ -1713,6 +1735,7 @@ const countrySubdivisionIDNMU = CountrySubdivision(
     'no': 'Nord Maluku provins'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNNB = CountrySubdivision(
   alpha2: 'ID',
@@ -1783,6 +1806,7 @@ const countrySubdivisionIDNNB = CountrySubdivision(
     'he': 'מערב נוסה טנגרה'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNNT = CountrySubdivision(
   alpha2: 'ID',
@@ -1856,6 +1880,7 @@ const countrySubdivisionIDNNT = CountrySubdivision(
     'ps': 'ختیځ سوندای'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNNU = CountrySubdivision(
   alpha2: 'ID',
@@ -1929,6 +1954,7 @@ const countrySubdivisionIDNNU = CountrySubdivision(
     'sl': 'Mali Sundski otoki'
   },
   type: 'geographical_unit',
+  comments: null,
 );
 const countrySubdivisionIDNPA = CountrySubdivision(
   alpha2: 'ID',
@@ -2003,6 +2029,7 @@ const countrySubdivisionIDNPA = CountrySubdivision(
     'et': 'Paapua provints'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNPB = CountrySubdivision(
   alpha2: 'ID',
@@ -2076,6 +2103,100 @@ const countrySubdivisionIDNPB = CountrySubdivision(
     'hy': 'Արևմտյան Պապուա'
   },
   type: 'province',
+  comments: null,
+);
+const countrySubdivisionIDNPD = CountrySubdivision(
+  alpha2: 'ID',
+  alpha3: 'IDN',
+  code: 'PD',
+  name: 'Papua Barat Daya',
+  unofficialNames: [],
+  geo: CountrySubdivisionGeoData(
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: -0.86, longitude: 131.39),
+      maxCoordinate: null,
+      minCoordinate: null),
+  translations: {
+    'ar': 'بابوا الجنوبية الغربية',
+    'cs': 'Jihozápadní Papua',
+    'de': 'Südwestpapua',
+    'en': 'Papua Barat Daya',
+    'es': 'Papúa Suroccidental',
+    'et': 'Edela-Paapua provints',
+    'fi': 'Lounais-Papua',
+    'fr': 'Papouasie du Sud-Ouest',
+    'ga': 'Papua Thiar Theas',
+    'he': 'דרום-מערב פפואה',
+    'id': 'Papua Barat Daya',
+    'it': 'Papua sud-occidentale',
+    'ja': '南西パプア州',
+    'jv': 'Papua Kidul-Kulon',
+    'ka': 'სამხრეთ-დასავლეთი პაპუა',
+    'ko': '남서파푸아주',
+    'lt': 'Pietvakarių Papua',
+    'lv': 'Dienvidrietumu Papua',
+    'ms': 'Papua Barat Daya',
+    'nl': 'Zuidwest-Papoea',
+    'pl': 'Papua Południowo-Zachodnia',
+    'ro': 'Papua de Sud-Vest',
+    'ru': 'Юго-Западное Папуа',
+    'si': 'නිරිතදිග පැපුවා පළාත, ඉන්දුනීසියාව',
+    'sl': 'Jugozahodna Papua',
+    'ta': 'தென்மேற்கு பப்புவா',
+    'th': 'จังหวัดปาปัวตะวันตกเฉียงใต้',
+    'uk': 'Південно-Західне Папуа',
+    'ur': 'جنوب مغربی پاپوا',
+    'vi': 'Tây Nam Papua',
+    'zh': '西南巴布亚省'
+  },
+  type: 'province',
+  comments: null,
+);
+const countrySubdivisionIDNPE = CountrySubdivision(
+  alpha2: 'ID',
+  alpha3: 'IDN',
+  code: 'PE',
+  name: 'Papua Pegunungan',
+  unofficialNames: [],
+  geo: CountrySubdivisionGeoData(
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: -4.0, longitude: 139.5),
+      maxCoordinate: null,
+      minCoordinate: null),
+  translations: {
+    'ar': 'بابوا الجبلية',
+    'cs': 'Horská Papua',
+    'de': 'Hochland von Papua',
+    'en': 'Papua Pegunungan',
+    'es': 'Papúa de las Tierras Altas',
+    'fi': 'Ylänkö-Papua',
+    'fr': 'Papouasie des hautes terres',
+    'ga': 'Papua Ardchríche',
+    'he': 'רמת פפואה',
+    'id': 'Papua Pegunungan',
+    'it': 'Papua Pegunungan',
+    'ja': '山岳パプア州',
+    'jv': 'Papua Pagunungan',
+    'ka': 'პაპუა-პეგუნუნგანი',
+    'ko': '파푸아고원주',
+    'lt': 'Aukštumų Papua',
+    'lv': 'Kalnienes Papua',
+    'mk': 'Планинска Папуа',
+    'ms': 'Papua Pegunungan',
+    'pl': 'Papua Górska',
+    'pt': 'Alta Papua',
+    'ru': 'Папуа Пегунунган (провинция Индонезии)',
+    'si': 'හයිලන්ඩ් පැපුවා පළාත, ඉන්දුනීසියාව',
+    'sl': 'Višavska Papua',
+    'ta': 'மேல்நில பப்புவா மாநிலம்',
+    'th': 'จังหวัดปาปัวที่สูง',
+    'uk': 'Високогірне Папуа',
+    'ur': 'سطح مرتفع پاپوا',
+    'vi': 'Papua Cao nguyên',
+    'zh': '高地巴布亞省'
+  },
+  type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNPP = CountrySubdivision(
   alpha2: 'ID',
@@ -2146,6 +2267,98 @@ const countrySubdivisionIDNPP = CountrySubdivision(
     'uz': 'Gʻarbiy Yangi Gvineya'
   },
   type: 'geographical_unit',
+  comments: null,
+);
+const countrySubdivisionIDNPS = CountrySubdivision(
+  alpha2: 'ID',
+  alpha3: 'IDN',
+  code: 'PS',
+  name: 'Papua Selatan',
+  unofficialNames: [],
+  geo: CountrySubdivisionGeoData(
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: -6.5, longitude: 139.5),
+      maxCoordinate: null,
+      minCoordinate: null),
+  translations: {
+    'ar': 'بابوا الجنوبية',
+    'cs': 'Jižní Papua',
+    'de': 'Südpapua',
+    'en': 'Papua Selatan',
+    'es': 'Papúa Meridional',
+    'fi': 'Etelä-Papua',
+    'fr': 'Papouasie méridionale',
+    'ga': 'Papua Theas',
+    'he': 'דרום פפואה',
+    'id': 'Papua Selatan',
+    'it': 'Papua meridionale',
+    'ja': '南パプア州',
+    'jv': 'Papua Kidul',
+    'ka': 'სამხრეთი პაპუა',
+    'ko': '남파푸아주',
+    'lt': 'Pietų Papua',
+    'lv': 'Dienvidpapua',
+    'ms': 'Papua Selatan',
+    'pl': 'Papua Południowa',
+    'pt': 'Papua Meridional',
+    'ru': 'Южное Папуа (провинция Индонезии)',
+    'si': 'දකුණු පැපුවා පළාත, ඉන්දුනීසියාව',
+    'sl': 'Južna Papua',
+    'ta': 'தெற்கு பப்புவா',
+    'th': 'จังหวัดปาปัวใต้',
+    'uk': 'Південне Папуа',
+    'ur': 'جنوبی پاپوا',
+    'vi': 'Nam Papua',
+    'zh': '南巴布亞省'
+  },
+  type: 'province',
+  comments: null,
+);
+const countrySubdivisionIDNPT = CountrySubdivision(
+  alpha2: 'ID',
+  alpha3: 'IDN',
+  code: 'PT',
+  name: 'Papua Tengah',
+  unofficialNames: [],
+  geo: CountrySubdivisionGeoData(
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: -4.0, longitude: 136.0),
+      maxCoordinate: null,
+      minCoordinate: null),
+  translations: {
+    'ar': 'بابوا الوسطى',
+    'cs': 'Střední Papua',
+    'de': 'Papua Tengah',
+    'en': 'Papua Tengah',
+    'es': 'Papúa Central',
+    'fi': 'Keski-Papua',
+    'fr': 'Papouasie centrale',
+    'ga': 'Papua Láir',
+    'he': 'מרכז פפואה',
+    'id': 'Papua Tengah',
+    'it': 'Papua centrale',
+    'ja': '中部パプア州',
+    'jv': 'Papua Tengah',
+    'ka': 'ცენტრალური პაპუა',
+    'ko': '중앙파푸아주',
+    'lt': 'Centrinė Papua',
+    'lv': 'Centrālā Papua',
+    'ms': 'Papua Tengah',
+    'pl': 'Papua Środkowa',
+    'pt': 'Papua Central',
+    'ru': 'Центральное Папуа (провинция Индонезии)',
+    'si': 'මධ්යම පැපුවා පළාත, ඉන්දුනීසියාව',
+    'sl': 'Centralna Papua',
+    'ta': 'மத்திய பப்புவா',
+    'th': 'จังหวัดปาปัวกลาง',
+    'tr': 'Orta Papua',
+    'uk': 'Центральне Папуа',
+    'ur': 'وسطی پاپوا',
+    'vi': 'Trung Papua',
+    'zh': '中巴布亞省'
+  },
+  type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNRI = CountrySubdivision(
   alpha2: 'ID',
@@ -2215,6 +2428,7 @@ const countrySubdivisionIDNRI = CountrySubdivision(
     'az': 'Riau'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNSA = CountrySubdivision(
   alpha2: 'ID',
@@ -2283,6 +2497,7 @@ const countrySubdivisionIDNSA = CountrySubdivision(
     'ga': 'An tSulaivéis Thuaidh'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNSB = CountrySubdivision(
   alpha2: 'ID',
@@ -2355,6 +2570,7 @@ const countrySubdivisionIDNSB = CountrySubdivision(
     'az': 'Qərbi Sumatra'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNSG = CountrySubdivision(
   alpha2: 'ID',
@@ -2420,6 +2636,7 @@ const countrySubdivisionIDNSG = CountrySubdivision(
     'so': 'Sulawesi Tenggara,'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNSL = CountrySubdivision(
   alpha2: 'ID',
@@ -2501,6 +2718,7 @@ const countrySubdivisionIDNSL = CountrySubdivision(
     'bn': 'সুলাওসি'
   },
   type: 'geographical_unit',
+  comments: null,
 );
 const countrySubdivisionIDNSM = CountrySubdivision(
   alpha2: 'ID',
@@ -2587,6 +2805,7 @@ const countrySubdivisionIDNSM = CountrySubdivision(
     'no': 'Sumatra'
   },
   type: 'geographical_unit',
+  comments: null,
 );
 const countrySubdivisionIDNSN = CountrySubdivision(
   alpha2: 'ID',
@@ -2656,6 +2875,7 @@ const countrySubdivisionIDNSN = CountrySubdivision(
     'ca': 'Cèlebes Meridionals'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNSR = CountrySubdivision(
   alpha2: 'ID',
@@ -2723,6 +2943,7 @@ const countrySubdivisionIDNSR = CountrySubdivision(
     'mk': 'Западен Сулавеси'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNSS = CountrySubdivision(
   alpha2: 'ID',
@@ -2790,6 +3011,7 @@ const countrySubdivisionIDNSS = CountrySubdivision(
     'az': 'Cənubi Sumatra'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNST = CountrySubdivision(
   alpha2: 'ID',
@@ -2853,6 +3075,7 @@ const countrySubdivisionIDNST = CountrySubdivision(
     'no': 'Sentral Sulaweisi provins'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNSU = CountrySubdivision(
   alpha2: 'ID',
@@ -2929,6 +3152,7 @@ const countrySubdivisionIDNSU = CountrySubdivision(
     'mk': 'Северна Суматра'
   },
   type: 'province',
+  comments: null,
 );
 const countrySubdivisionIDNYO = CountrySubdivision(
   alpha2: 'ID',
@@ -3013,4 +3237,5 @@ const countrySubdivisionIDNYO = CountrySubdivision(
     'mk': 'Јогјакарта (покраина)'
   },
   type: 'special_region',
+  comments: null,
 );

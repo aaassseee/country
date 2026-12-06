@@ -101,6 +101,7 @@ const countrySubdivisionNOR03 = CountrySubdivision(
     'zh': '奥斯陆'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionNOR11 = CountrySubdivision(
   alpha2: 'NO',
@@ -173,6 +174,7 @@ const countrySubdivisionNOR11 = CountrySubdivision(
     'zh': '罗加兰郡'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionNOR15 = CountrySubdivision(
   alpha2: 'NO',
@@ -244,6 +246,7 @@ const countrySubdivisionNOR15 = CountrySubdivision(
     'zh': '默勒-鲁姆斯达尔郡'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionNOR18 = CountrySubdivision(
   alpha2: 'NO',
@@ -325,6 +328,7 @@ const countrySubdivisionNOR18 = CountrySubdivision(
     'zh': '诺尔兰郡'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionNOR21 = CountrySubdivision(
   alpha2: 'NO',
@@ -412,6 +416,7 @@ const countrySubdivisionNOR21 = CountrySubdivision(
     'zh': '斯瓦尔巴群岛'
   },
   type: 'arctic_region',
+  comments: 'See also country code SJ',
 );
 const countrySubdivisionNOR22 = CountrySubdivision(
   alpha2: 'NO',
@@ -492,6 +497,7 @@ const countrySubdivisionNOR22 = CountrySubdivision(
     'zh': '揚馬延島'
   },
   type: 'arctic_region',
+  comments: 'See also country code SJ',
 );
 const countrySubdivisionNOR30 = CountrySubdivision(
   alpha2: 'NO',
@@ -535,6 +541,7 @@ const countrySubdivisionNOR30 = CountrySubdivision(
     'tr': 'Viken'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionNOR34 = CountrySubdivision(
   alpha2: 'NO',
@@ -779,6 +786,7 @@ const countrySubdivisionNOR34 = CountrySubdivision(
     'yo_BJ': 'Innlandet'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionNOR38 = CountrySubdivision(
   alpha2: 'NO',
@@ -821,6 +829,7 @@ const countrySubdivisionNOR38 = CountrySubdivision(
     'tr': 'Vestfold og Telemark'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionNOR42 = CountrySubdivision(
   alpha2: 'NO',
@@ -869,6 +878,7 @@ const countrySubdivisionNOR42 = CountrySubdivision(
     'tr': 'Agder'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionNOR46 = CountrySubdivision(
   alpha2: 'NO',
@@ -908,6 +918,7 @@ const countrySubdivisionNOR46 = CountrySubdivision(
     'tr': 'Vestland'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionNOR50 = CountrySubdivision(
   alpha2: 'NO',
@@ -978,6 +989,7 @@ const countrySubdivisionNOR50 = CountrySubdivision(
     'id': 'Trøndelag'
   },
   type: 'county',
+  comments: null,
 );
 const countrySubdivisionNOR54 = CountrySubdivision(
   alpha2: 'NO',
@@ -1024,4 +1036,5 @@ const countrySubdivisionNOR54 = CountrySubdivision(
     'tr': 'Troms og Finnmark'
   },
   type: 'county',
+  comments: null,
 );
