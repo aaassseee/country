@@ -19,15 +19,21 @@ Add configuration at the bottom or add nothing to use default path
 - default:
 ```yaml
 country_generator:
+  generate: country
   sourceFolder: countries
   outputFolder: lib/gen
 ```
 - customize
 ```yaml
 country_generator:
+  generate: country
   sourceFolder: your/submodule/path
   outputFolder: your/output/path
 ```
+
+- `generate`: which generator to run, `country` (default) or `country_subdivision`
+- `sourceFolder`: folder holding the `countries` data
+- `outputFolder`: folder receiving the generated files
 
 ### Run
 ```shell

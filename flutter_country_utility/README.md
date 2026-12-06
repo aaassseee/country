@@ -10,7 +10,7 @@ Add the following lines in your pubspec.yaml file
 
 ```yaml
 dependencies:
-  country: ^latest_version
+  flutter_country_utility: ^latest_version
 ```
 
 [![pub package](https://img.shields.io/pub/v/flutter_country_utility.svg)](https://pub.dartlang.org/packages/flutter_country_utility)
