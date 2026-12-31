@@ -7,12 +7,10 @@ const countrySubdivisionIRLC = CountrySubdivision(
   name: 'Connacht',
   unofficialNames: ['Connaught'],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 51.8968917, longitude: -8.4863157),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 51.93586, longitude: -8.380579899999999),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 51.8561501, longitude: -8.54552)),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 53.78, longitude: -9.05),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'ar': 'كوناكت',
     'be': 'Конахт',
@@ -230,7 +228,7 @@ const countrySubdivisionIRLCO = CountrySubdivision(
   unofficialNames: ['Corcaigh', 'County Cork'],
   geo: CountrySubdivisionGeoData(
       coordinate:
-          CountrySubdivisionCoordinate(latitude: 51.8985, longitude: 8.4756),
+          CountrySubdivisionCoordinate(latitude: 51.8985, longitude: -8.4756),
       maxCoordinate: null,
       minCoordinate: null),
   translations: {
@@ -1280,7 +1278,7 @@ const countrySubdivisionIRLM = CountrySubdivision(
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
       coordinate:
-          CountrySubdivisionCoordinate(latitude: 52.2218, longitude: 8.5567),
+          CountrySubdivisionCoordinate(latitude: 52.2218, longitude: -8.5567),
       maxCoordinate: null,
       minCoordinate: null),
   translations: {
@@ -1880,8 +1878,8 @@ const countrySubdivisionIRLU = CountrySubdivision(
   name: 'Ulster',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate:
-          CountrySubdivisionCoordinate(latitude: 54.7617, longitude: 6.9612),
+      coordinate: CountrySubdivisionCoordinate(
+          latitude: 54.740722, longitude: -6.744556),
       maxCoordinate: null,
       minCoordinate: null),
   translations: {

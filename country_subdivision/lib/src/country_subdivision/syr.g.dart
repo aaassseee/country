@@ -264,8 +264,8 @@ const countrySubdivisionSYRHI = CountrySubdivision(
   name: 'Ḩimş',
   unofficialNames: ['Hims', 'Homs'],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 33.7348116, longitude: -117.9947778),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 34.7324, longitude: 36.7137),
       maxCoordinate: null,
       minCoordinate: null),
   translations: {

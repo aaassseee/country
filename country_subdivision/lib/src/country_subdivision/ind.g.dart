@@ -1598,12 +1598,10 @@ const countrySubdivisionINDLA = CountrySubdivision(
   name: 'Ladakh',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 34.0522342, longitude: -118.2436849),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 34.3373061, longitude: -118.1552891),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 33.7036519, longitude: -118.6681759)),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 34.1526, longitude: 77.5771),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'en': 'Ladakh',
     'ar': 'لداخ',

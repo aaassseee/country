@@ -47,7 +47,7 @@ const countryPER = Country(
   postalCode: true,
   postalCodeFormat: '(?:LIMA \\d{1,2}|CALLAO 0?\\d)|[0-2]\\d{4}',
   region: Region.americas,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'South America',
   unLocode: 'PE',
   unMember: true,

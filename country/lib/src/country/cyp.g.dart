@@ -37,7 +37,7 @@ const countryCYP = Country(
   isoLongName: 'The Republic of Cyprus',
   isoShortName: 'Cyprus',
   isoShortNameLowerCase: null,
-  languagesOfficial: ['el', 'tr', 'hy'],
+  languagesOfficial: ['el', 'tr'],
   languagesSpoken: ['el', 'tr', 'hy'],
   nationalDestinationCodeLengths: [2],
   nationalNumberLengths: [8],
@@ -58,7 +58,7 @@ const countryCYP = Country(
   vatRates: VatRates(
     standard: 19,
     reduced: [5, 9],
-    superReduced: null,
+    superReduced: 3,
     parking: null,
   ),
   nanpPrefix: null,

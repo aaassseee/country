@@ -47,7 +47,7 @@ const countryBRA = Country(
   postalCode: true,
   postalCodeFormat: '\\d{5}-?\\d{3}',
   region: Region.americas,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'South America',
   unLocode: 'BR',
   unMember: true,

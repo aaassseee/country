@@ -97,8 +97,8 @@ const countrySubdivisionRUSAL = CountrySubdivision(
   name: 'Altay, Respublika',
   unofficialNames: ['Altaj', 'Altay', 'Gorno-Altaj'],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 55.7671943, longitude: 37.606158),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 51.9582, longitude: 85.9603),
       maxCoordinate: null,
       minCoordinate: null),
   translations: {
@@ -805,8 +805,8 @@ const countrySubdivisionRUSBU = CountrySubdivision(
   name: 'Buryatiya, Respublika',
   unofficialNames: ['Buryat Republic', 'Burjatija'],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 55.7685161, longitude: 37.6425744),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 51.8335, longitude: 107.5841),
       maxCoordinate: null,
       minCoordinate: null),
   translations: {
@@ -900,8 +900,8 @@ const countrySubdivisionRUSCE = CountrySubdivision(
     'Čečenija'
   ],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 55.7521689, longitude: 37.5886438),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 43.3169, longitude: 45.6981),
       maxCoordinate: null,
       minCoordinate: null),
   translations: {
@@ -1264,8 +1264,8 @@ const countrySubdivisionRUSDA = CountrySubdivision(
   name: 'Dagestan, Respublika',
   unofficialNames: ['Dagestan, Respublika'],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 55.7599606, longitude: 37.6504362),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 42.9849, longitude: 47.5047),
       maxCoordinate: null,
       minCoordinate: null),
   translations: {
@@ -1613,8 +1613,8 @@ const countrySubdivisionRUSKAM = CountrySubdivision(
   name: 'Kamchatskaya oblast\'',
   unofficialNames: ['Kamchatskaya Oblast', 'Kamčatskaja Oblast', 'Kamčatka'],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 55.743583, longitude: 37.5880195),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 53.0452, longitude: 158.6483),
       maxCoordinate: null,
       minCoordinate: null),
   translations: {

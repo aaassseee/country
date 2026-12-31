@@ -78,10 +78,8 @@ const countrySubdivisionURYCA = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate:
           CountrySubdivisionCoordinate(latitude: -34.721, longitude: -55.959),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: -34.5166646, longitude: -56.2833322),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: -34.52278, longitude: -56.27778)),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'en': 'Canelones',
     'ar': 'إدارة كانيلونيس',
@@ -147,9 +145,9 @@ const countrySubdivisionURYCL = CountrySubdivision(
       coordinate:
           CountrySubdivisionCoordinate(latitude: -32.3769, longitude: -54.1654),
       maxCoordinate:
-          CountrySubdivisionCoordinate(latitude: -32.483, longitude: -54.18333),
+          CountrySubdivisionCoordinate(latitude: -32.36667, longitude: -53.517),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: -32.36667, longitude: -53.517)),
+          latitude: -32.483, longitude: -54.18333)),
   translations: {
     'en': 'Cerro Largo',
     'ar': 'سيرو لاغو',
@@ -213,10 +211,8 @@ const countrySubdivisionURYCO = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate:
           CountrySubdivisionCoordinate(latitude: -34.4607, longitude: -57.8339),
-      maxCoordinate:
-          CountrySubdivisionCoordinate(latitude: -34.4517, longitude: -57.7667),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: -35.5012, longitude: -56.7844)),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'en': 'Colonia',
     'ar': 'إدارة كولونيا',

@@ -64,9 +64,9 @@ const countryAUT = Country(
       '{{recipient}}\n{{street}}\n{{postalcode}} {{city}}\n{{country}}',
   vatRates: VatRates(
     standard: 20,
-    reduced: [10],
-    superReduced: null,
-    parking: 12,
+    reduced: [10, 13],
+    superReduced: 4.9,
+    parking: 13,
   ),
   nanpPrefix: null,
   eeaMember: true,

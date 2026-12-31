@@ -8229,8 +8229,8 @@ const countrySubdivisionFRA974 = CountrySubdivision(
   name: 'La Réunion',
   unofficialNames: ['Île Bourbon'],
   geo: CountrySubdivisionGeoData(
-      coordinate:
-          CountrySubdivisionCoordinate(latitude: 48.8499, longitude: 2.637),
+      coordinate: CountrySubdivisionCoordinate(
+          latitude: -21.115141, longitude: 55.536384),
       maxCoordinate: null,
       minCoordinate: null),
   translations: {
@@ -8436,8 +8436,7 @@ const countrySubdivisionFRABRE = CountrySubdivision(
   name: 'Bretagne',
   unofficialNames: ['Bretagne', 'Breizh'],
   geo: CountrySubdivisionGeoData(
-      coordinate:
-          CountrySubdivisionCoordinate(latitude: 47.002789, longitude: 1.68221),
+      coordinate: CountrySubdivisionCoordinate(latitude: 48.0, longitude: -3.0),
       maxCoordinate: null,
       minCoordinate: null),
   translations: {
@@ -8618,7 +8617,7 @@ const countrySubdivisionFRAGES = CountrySubdivision(
   unofficialNames: ['Grand Est'],
   geo: CountrySubdivisionGeoData(
       coordinate:
-          CountrySubdivisionCoordinate(latitude: 49.92086, longitude: 4.41123),
+          CountrySubdivisionCoordinate(latitude: 48.583333, longitude: 7.75),
       maxCoordinate: null,
       minCoordinate: null),
   translations: {
@@ -8693,7 +8692,7 @@ const countrySubdivisionFRAHDF = CountrySubdivision(
   unofficialNames: ['Hauts-de-France'],
   geo: CountrySubdivisionGeoData(
       coordinate:
-          CountrySubdivisionCoordinate(latitude: null, longitude: 2.81877),
+          CountrySubdivisionCoordinate(latitude: 49.916667, longitude: 2.7),
       maxCoordinate: null,
       minCoordinate: null),
   translations: {
@@ -8937,11 +8936,11 @@ const countrySubdivisionFRANC = CountrySubdivision(
   unofficialNames: ['Nouvelle-Calédonie'],
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
-          latitude: 35.7595731, longitude: -79.01929969999999),
+          latitude: -20.904305, longitude: 165.618042),
       maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 36.5881568, longitude: -75.4599515),
+          latitude: -19.1607355, longitude: 168.3325194),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 33.8409689, longitude: -84.32186899999999)),
+          latitude: -23.2514406, longitude: 163.3557129)),
   translations: {
     'en': 'New Caledonia',
     'fr': 'Nouvelle-Calédonie',
@@ -8959,7 +8958,7 @@ const countrySubdivisionFRANOR = CountrySubdivision(
   unofficialNames: ['Normandie', 'Normaundie'],
   geo: CountrySubdivisionGeoData(
       coordinate:
-          CountrySubdivisionCoordinate(latitude: 48.8499, longitude: 2.637),
+          CountrySubdivisionCoordinate(latitude: 49.4431, longitude: 1.0993),
       maxCoordinate: null,
       minCoordinate: null),
   translations: {

@@ -36,12 +36,12 @@ const countrySubdivisionSGP02 = CountrySubdivision(
   name: 'North East',
   unofficialNames: ['North East'],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 1.352083, longitude: 103.819836),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 1.38379, longitude: 103.925),
       maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 1.4707592, longitude: 104.0884808),
+          latitude: 1.41261, longitude: 103.965807),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 1.1587023, longitude: 103.6055448)),
+          latitude: 1.354012, longitude: 103.897617)),
   translations: {
     'en': 'North East',
     'es': 'Consejo del Noreste (Singapur)',
@@ -95,12 +95,12 @@ const countrySubdivisionSGP04 = CountrySubdivision(
   name: 'South East',
   unofficialNames: ['South East'],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 1.352083, longitude: 103.819836),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 1.33524, longitude: 103.932),
       maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 1.4707592, longitude: 104.0884808),
+          latitude: 1.389959, longitude: 104.003429),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 1.1587023, longitude: 103.6055448)),
+          latitude: 1.305241, longitude: 103.87302)),
   translations: {
     'de': 'Südost',
     'en': 'South East',
@@ -124,12 +124,12 @@ const countrySubdivisionSGP05 = CountrySubdivision(
   name: 'South West',
   unofficialNames: ['South West'],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 1.352083, longitude: 103.819836),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 1.33718, longitude: 103.705),
       maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 1.4707592, longitude: 104.0884808),
+          latitude: 1.430976, longitude: 103.846934),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 1.1587023, longitude: 103.6055448)),
+          latitude: 1.264309, longitude: 103.640391)),
   translations: {
     'de': 'South West Singapore District',
     'en': 'South West',

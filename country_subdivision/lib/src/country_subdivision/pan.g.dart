@@ -682,12 +682,12 @@ const countrySubdivisionPANKY = CountrySubdivision(
   name: 'Guna Yala',
   unofficialNames: ['Guna Yala'],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 8.537981, longitude: -80.782127),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 9.28269, longitude: -78.3273),
       maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 9.6477792, longitude: -77.15848799999999),
+          latitude: 9.573313, longitude: -77.373525),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 7.203556400000001, longitude: -83.05224109999999)),
+          latitude: 8.537812, longitude: -79.281047)),
   translations: {
     'ar': 'غونا يالا',
     'bg': 'Куна Яла',

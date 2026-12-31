@@ -97,10 +97,8 @@ const countrySubdivisionBGD03 = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 24.8473899, longitude: 89.37714079999999),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 24.8477604, longitude: 89.3775746),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 24.8471496, longitude: 89.37668409999999)),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'en': 'Bogra',
     'bn': 'বগুড়া জেলা',
@@ -293,10 +291,8 @@ const countrySubdivisionBGD07 = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 22.6851314, longitude: 90.6471553),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 22.6855212, longitude: 90.64759780000001),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 22.6847416, longitude: 90.64671279999999)),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'en': 'Bhola',
     'bn': 'ভোলা জেলা',
@@ -640,10 +636,8 @@ const countrySubdivisionBGD15 = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 23.6085755, longitude: 89.84325969999999),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 23.6090422, longitude: 89.84357089999999),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 23.608268, longitude: 89.84295929999999)),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'en': 'Faridpur',
     'bn': 'ফরিদপুর জেলা',
@@ -847,10 +841,8 @@ const countrySubdivisionBGD20 = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 24.372963, longitude: 91.4165201),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 24.3734684, longitude: 91.41687689999999),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 24.3727258, longitude: 91.41626819999999)),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'en': 'Habiganj',
     'bn': 'হবিগঞ্জ জেলা',
@@ -1532,10 +1524,8 @@ const countrySubdivisionBGD36 = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 23.1666835, longitude: 90.20494169999999),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 23.1668738, longitude: 90.20507769999999),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 23.1665025, longitude: 90.2048202)),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'en': 'Madaripur',
     'bn': 'মাদারীপুর জেলা',
@@ -1907,7 +1897,7 @@ const countrySubdivisionBGD45 = CountrySubdivision(
   unofficialNames: ['Nawabganj', 'Nawabgonj'],
   geo: CountrySubdivisionGeoData(
       coordinate:
-          CountrySubdivisionCoordinate(latitude: 29.9688, longitude: 77.5495),
+          CountrySubdivisionCoordinate(latitude: 24.73, longitude: 88.2),
       maxCoordinate: null,
       minCoordinate: null),
   translations: {
@@ -2349,10 +2339,8 @@ const countrySubdivisionBGD55 = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 25.7588, longitude: 89.24337700000001),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 25.758965, longitude: 89.2436118),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 25.7585418, longitude: 89.2431368)),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'en': 'Rangpur',
     'ar': 'مقاطعة رانجبور',
@@ -2575,10 +2563,8 @@ const countrySubdivisionBGD60 = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 24.8902772, longitude: 91.86371419999999),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 24.8905095, longitude: 91.864036),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 24.8900448, longitude: 91.8633924)),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'en': 'Sylhet',
     'ar': 'مقاطعة سيلهيت',

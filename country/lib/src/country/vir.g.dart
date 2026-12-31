@@ -47,7 +47,7 @@ const countryVIR = Country(
   postalCode: true,
   postalCodeFormat: '(008(?:(?:[0-4]\\d)|(?:5[01])))(?:[ \\-](\\d{4}))?',
   region: Region.americas,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'Caribbean',
   unLocode: 'VI',
   unMember: false,

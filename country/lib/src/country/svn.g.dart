@@ -65,7 +65,7 @@ const countrySVN = Country(
       '{{recipient}}\n{{street}}\n{{postalcode}} {{city}}\n{{country}}',
   vatRates: VatRates(
     standard: 22,
-    reduced: [9.5],
+    reduced: [5, 9.5],
     superReduced: null,
     parking: null,
   ),

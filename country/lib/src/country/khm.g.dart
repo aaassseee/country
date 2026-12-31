@@ -47,7 +47,7 @@ const countryKHM = Country(
   postalCode: true,
   postalCodeFormat: '\\d{5,6}',
   region: Region.asia,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'South-Eastern Asia',
   unLocode: 'KH',
   unMember: true,

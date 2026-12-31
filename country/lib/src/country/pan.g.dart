@@ -47,7 +47,7 @@ const countryPAN = Country(
   postalCode: false,
   postalCodeFormat: null,
   region: Region.americas,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'Central America',
   unLocode: 'PA',
   unMember: true,

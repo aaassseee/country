@@ -306,12 +306,12 @@ const countrySubdivisionIDNBT = CountrySubdivision(
   name: 'Banten',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: -0.789275, longitude: 113.921327),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: -6.25794, longitude: 106.167),
       maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 6.216999899999999, longitude: 141.0425),
+          latitude: -5.881036, longitude: 106.766176),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: -11.1082999, longitude: 94.7351)),
+          latitude: -7.002699, longitude: 105.117686)),
   translations: {
     'lv': 'Bantena',
     'mr': 'बांतेन',
@@ -382,12 +382,12 @@ const countrySubdivisionIDNGO = CountrySubdivision(
   name: 'Gorontalo',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: -0.789275, longitude: 113.921327),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 0.760501, longitude: 122.331),
       maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 6.216999899999999, longitude: 141.0425),
+          latitude: 1.027665, longitude: 123.501072),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: -11.1082999, longitude: 94.7351)),
+          latitude: 0.297838, longitude: 121.160439)),
   translations: {
     'lv': 'Gorontalo province',
     'mr': 'गोरोन्गस्टो प्रांत',
@@ -1517,12 +1517,10 @@ const countrySubdivisionIDNMA = CountrySubdivision(
   name: 'Maluku',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 42.4072107, longitude: -71.3824374),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 42.88679, longitude: -69.85886099999999),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 41.18705300000001, longitude: -73.5081419)),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: -3.6954, longitude: 128.1814),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'lv': 'Maluku province',
     'mr': 'मालुकू प्रांत',
@@ -1590,12 +1588,10 @@ const countrySubdivisionIDNML = CountrySubdivision(
   name: 'Kepulauan Maluku',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: -0.789275, longitude: 113.921327),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 6.216999899999999, longitude: 141.0425),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: -11.1082999, longitude: 94.7351)),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: -3.0, longitude: 129.0),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'lv': 'Moluku salas',
     'cy': 'Maluku²',
@@ -1963,12 +1959,10 @@ const countrySubdivisionIDNPA = CountrySubdivision(
   name: 'Papua',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 41.2033216, longitude: -77.1945247),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 42.5141658, longitude: -74.6895018),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 39.7197989, longitude: -80.51989499999999)),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: -2.5337, longitude: 140.7181),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'lv': 'Papua',
     'mr': 'पापुआ',
@@ -2038,12 +2032,12 @@ const countrySubdivisionIDNPB = CountrySubdivision(
   name: 'Papua Barat',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: -0.789275, longitude: 113.921327),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: -1.32525, longitude: 132.825),
       maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 6.216999899999999, longitude: 141.0425),
+          latitude: 1.075914, longitude: 135.265108),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: -11.1082999, longitude: 94.7351)),
+          latitude: -4.300714, longitude: 129.714854)),
   translations: {
     'lv': 'Rietumpapua province',
     'mr': 'पश्चिम पापुआ',

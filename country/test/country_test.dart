@@ -28,4 +28,16 @@ void main() {
     expect(Countries.aus.euMember, false);
     expect(Countries.aus.euvatMember, false);
   });
+
+  test('includes updated country data from submodule', () {
+    expect(Countries.are.nationality, 'Emirati');
+    expect(Countries.tls.currencyCode, 'USD');
+    expect(Countries.tls.languagesOfficial, containsAll(['pt', 'tet']));
+    expect(Countries.kor.nationalDestinationCodeLengths, [1, 2]);
+    expect(Countries.kor.nationalNumberLengths, [8, 9, 10]);
+    expect(Countries.kor.startOfWeek, Week.sunday);
+    expect(Countries.aut.vatRates?.reduced, [10, 13]);
+    expect(Countries.aut.vatRates?.superReduced, 4.9);
+    expect(Countries.aut.vatRates?.parking, 13);
+  });
 }

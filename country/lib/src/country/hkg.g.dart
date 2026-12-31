@@ -47,7 +47,7 @@ const countryHKG = Country(
   postalCode: false,
   postalCodeFormat: null,
   region: Region.asia,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'Eastern Asia',
   unLocode: 'HK',
   unMember: false,

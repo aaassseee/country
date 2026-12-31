@@ -37,7 +37,7 @@ const countryAZE = Country(
   isoLongName: 'The Republic of Azerbaijan',
   isoShortName: 'Azerbaijan',
   isoShortNameLowerCase: null,
-  languagesOfficial: ['az', 'hy'],
+  languagesOfficial: ['az'],
   languagesSpoken: ['az', 'hy'],
   nationalDestinationCodeLengths: [2],
   nationalNumberLengths: [8, 9],

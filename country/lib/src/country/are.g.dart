@@ -42,7 +42,7 @@ const countryARE = Country(
   nationalDestinationCodeLengths: [2],
   nationalNumberLengths: [7, 8, 9],
   nationalPrefix: '0',
-  nationality: 'Emirian',
+  nationality: 'Emirati',
   number: '784',
   postalCode: false,
   postalCodeFormat: null,

@@ -1676,9 +1676,9 @@ const countrySubdivisionCHNMO = CountrySubdivision(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 22.198745, longitude: 113.543873),
       maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 52.0766395, longitude: 4.313068599999999),
+          latitude: 22.2170639, longitude: 113.6127001),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 52.07662879999999, longitude: 4.3130354)),
+          latitude: 22.1066001, longitude: 113.5276053)),
   translations: {
     'en': 'Macau',
     'zh': '澳門',

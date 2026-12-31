@@ -945,8 +945,8 @@ const countrySubdivisionLVA059 = CountrySubdivision(
   name: 'Madonas novads',
   unofficialNames: ['Madona'],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 49.8498701, longitude: 18.2723841),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 56.805, longitude: 26.2344),
       maxCoordinate: null,
       minCoordinate: null),
   translations: {
