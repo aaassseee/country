@@ -140,19 +140,12 @@ class _CountryExampleState extends State<CountryExample> {
                 ),
               ],
             ),
-            Wrap(
-              spacing: 8,
-              runSpacing: 8,
-              children: [
-                for (final country in _shippingCountries)
-                  CountryChip(
-                    country: country,
-                    onDeleted: () => setState(() {
-                      _shippingCountries =
-                          _shippingCountries.exclude([country]);
-                    }),
-                  ),
-              ],
+            CountryChipList(
+              countries: _shippingCountries,
+              maxVisibleChips: 12,
+              onDeleted: (country) => setState(() {
+                _shippingCountries = _shippingCountries.exclude([country]);
+              }),
             ),
             const SizedBox(height: 24),
             FilledButton(

@@ -253,6 +253,15 @@ class _CountryMultiPickerState extends State<CountryMultiPicker> {
   late final Set<String> _selectedAlpha2;
   String _query = '';
 
+  List<Country> _allCountries = const [];
+  List<Country> _visibleCountries = const [];
+  List<Country> _selectedList = const [];
+  Map<String, String> _labelCache = const {};
+
+  Locale? _cachedLocale;
+  CountryWidgetTheme? _cachedTheme;
+  bool _cacheValid = false;
+
   TextEditingController get _effectiveSearchController =>
       widget.searchController ?? _internalController!;
 
@@ -270,6 +279,18 @@ class _CountryMultiPickerState extends State<CountryMultiPicker> {
   }
 
   @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final locale = widget.locale ?? context.currentLocale;
+    final countryTheme = CountryWidgetTheme.maybeOf(context);
+    if (!_cacheValid ||
+        _cachedLocale != locale ||
+        _cachedTheme != countryTheme) {
+      _rebuildCountryCache(locale, countryTheme);
+    }
+  }
+
+  @override
   void didUpdateWidget(covariant CountryMultiPicker oldWidget) {
     super.didUpdateWidget(oldWidget);
     if (widget.searchController != oldWidget.searchController) {
@@ -283,6 +304,22 @@ class _CountryMultiPickerState extends State<CountryMultiPicker> {
         _query = widget.searchController!.text;
       }
     }
+
+    final needsRebuild =
+        widget.selectableCountries != oldWidget.selectableCountries ||
+            widget.favoriteCountries != oldWidget.favoriteCountries ||
+            widget.excludedCountries != oldWidget.excludedCountries ||
+            widget.sortByName != oldWidget.sortByName ||
+            widget.comparator != oldWidget.comparator ||
+            widget.filterMatcher != oldWidget.filterMatcher ||
+            widget.locale != oldWidget.locale;
+
+    if (needsRebuild) {
+      _cacheValid = false;
+      final locale = widget.locale ?? context.currentLocale;
+      final countryTheme = CountryWidgetTheme.maybeOf(context);
+      _rebuildCountryCache(locale, countryTheme);
+    }
   }
 
   @override
@@ -291,22 +328,7 @@ class _CountryMultiPickerState extends State<CountryMultiPicker> {
     super.dispose();
   }
 
-  void _updateQuery(String value) {
-    if (_query != value) {
-      setState(() => _query = value);
-    }
-    widget.onSearchChanged?.call(value);
-  }
-
-  void _clearQuery() {
-    _effectiveSearchController.clear();
-    _updateQuery('');
-  }
-
-  List<Country> _resolveSelectable(
-    Locale locale,
-    CountryWidgetTheme? countryTheme,
-  ) {
+  void _rebuildCountryCache(Locale locale, CountryWidgetTheme? countryTheme) {
     final excluded =
         widget.excludedCountries ?? countryTheme?.excludedCountries ?? const [];
     final favorites =
@@ -322,17 +344,62 @@ class _CountryMultiPickerState extends State<CountryMultiPicker> {
     if (favorites.isNotEmpty) {
       list = list.prioritize(favorites);
     }
-    return list;
+
+    final labels = <String, String>{
+      for (final country in list)
+        country.alpha2: country.isoLocalizedShortNameOrDefault(locale),
+    };
+
+    _allCountries = list;
+    _labelCache = labels;
+    _cachedLocale = locale;
+    _cachedTheme = countryTheme;
+    _cacheValid = true;
+    _recomputeVisibleCountries();
+    _recomputeSelectedList();
   }
 
-  List<Country> _selectedCountries(List<Country> allCountries) {
-    return [
-      for (final country in allCountries)
+  void _recomputeVisibleCountries() {
+    final locale = _cachedLocale ?? context.currentLocale;
+    final matcher = widget.filterMatcher ?? _cachedTheme?.filterMatcher;
+    if (_query.trim().isEmpty) {
+      _visibleCountries = _allCountries;
+    } else if (matcher != null) {
+      _visibleCountries = _allCountries
+          .where((c) => matcher(c, _query, locale))
+          .toList(growable: false);
+    } else {
+      _visibleCountries = _allCountries.search(_query, locale: locale);
+    }
+  }
+
+  void _recomputeSelectedList() {
+    if (_selectedAlpha2.isEmpty) {
+      _selectedList = const [];
+      return;
+    }
+    _selectedList = [
+      for (final country in _allCountries)
         if (_selectedAlpha2.contains(country.alpha2)) country,
     ];
   }
 
-  void _toggle(Country country, List<Country> allCountries) {
+  void _updateQuery(String value) {
+    if (_query != value) {
+      setState(() {
+        _query = value;
+        _recomputeVisibleCountries();
+      });
+    }
+    widget.onSearchChanged?.call(value);
+  }
+
+  void _clearQuery() {
+    _effectiveSearchController.clear();
+    _updateQuery('');
+  }
+
+  void _toggle(Country country) {
     final alreadySelected = _selectedAlpha2.contains(country.alpha2);
     if (!alreadySelected &&
         widget.maxSelections != null &&
@@ -345,21 +412,20 @@ class _CountryMultiPickerState extends State<CountryMultiPicker> {
       } else {
         _selectedAlpha2.add(country.alpha2);
       }
+      _recomputeSelectedList();
     });
-    widget.onSelectionChanged?.call(_selectedCountries(allCountries));
+    widget.onSelectionChanged?.call(_selectedList);
   }
 
   Widget _buildRow(
     BuildContext context,
     Country country,
-    List<Country> allCountries,
     bool limitReached,
-    Locale locale,
     CountryWidgetTheme? countryTheme,
   ) {
     final isSelected = _selectedAlpha2.contains(country.alpha2);
     final isDisabled = !isSelected && limitReached;
-    final onToggle = isDisabled ? null : () => _toggle(country, allCountries);
+    final onToggle = isDisabled ? null : () => _toggle(country);
 
     if (widget.itemBuilder != null) {
       return widget.itemBuilder!(
@@ -378,6 +444,7 @@ class _CountryMultiPickerState extends State<CountryMultiPicker> {
     ];
 
     return CheckboxListTile(
+      key: ValueKey<String>(country.alpha2),
       value: isSelected,
       enabled: !isDisabled,
       activeColor: widget.activeColor,
@@ -391,13 +458,14 @@ class _CountryMultiPickerState extends State<CountryMultiPicker> {
               country: country,
               size: widget.flagSize,
               shape: widget.flagShape,
+              includeSemantics: false,
               builder: widget.flagBuilder,
             )
           : null,
       title: widget.titleBuilder != null
           ? widget.titleBuilder!(context, country)
           : Text(
-              country.isoLocalizedShortNameOrDefault(locale),
+              _labelCache[country.alpha2] ?? country.isoShortName,
               style: widget.itemTitleStyle ?? countryTheme?.itemTitleStyle,
             ),
       subtitle: widget.subtitleBuilder != null
@@ -420,16 +488,10 @@ class _CountryMultiPickerState extends State<CountryMultiPicker> {
   @override
   Widget build(BuildContext context) {
     final countryTheme = CountryWidgetTheme.maybeOf(context);
-    final locale = widget.locale ?? context.currentLocale;
+    final locale = _cachedLocale ?? widget.locale ?? context.currentLocale;
     final theme = Theme.of(context);
-    final allCountries = _resolveSelectable(locale, countryTheme);
-    final matcher = widget.filterMatcher ?? countryTheme?.filterMatcher;
-    final visibleCountries = _query.trim().isEmpty
-        ? allCountries
-        : (matcher != null
-            ? allCountries.where((c) => matcher(c, _query, locale)).toList()
-            : allCountries.search(_query, locale: locale));
-    final selectedList = _selectedCountries(allCountries);
+    final visibleCountries = _visibleCountries;
+    final selectedList = _selectedList;
     final limitReached = widget.maxSelections != null &&
         _selectedAlpha2.length >= widget.maxSelections!;
 
@@ -530,9 +592,9 @@ class _CountryMultiPickerState extends State<CountryMultiPicker> {
                               for (final country in visibleCountries) {
                                 _selectedAlpha2.add(country.alpha2);
                               }
+                              _recomputeSelectedList();
                             });
-                            widget.onSelectionChanged
-                                ?.call(_selectedCountries(allCountries));
+                            widget.onSelectionChanged?.call(_selectedList);
                           },
                     child: Text(effectiveSelectAllText),
                   ),
@@ -540,7 +602,10 @@ class _CountryMultiPickerState extends State<CountryMultiPicker> {
                   onPressed: _selectedAlpha2.isEmpty
                       ? null
                       : () {
-                          setState(_selectedAlpha2.clear);
+                          setState(() {
+                            _selectedAlpha2.clear();
+                            _selectedList = const [];
+                          });
                           widget.onSelectionChanged?.call(const []);
                         },
                   child: Text(effectiveClearAllText),
@@ -549,31 +614,38 @@ class _CountryMultiPickerState extends State<CountryMultiPicker> {
             ),
           ),
         if (widget.showSelectedChips && selectedList.isNotEmpty)
-          SizedBox(
-            height: widget.selectedChipsHeight,
-            child: ListView.separated(
-              padding: const EdgeInsets.symmetric(horizontal: 16),
-              scrollDirection: Axis.horizontal,
-              itemCount: selectedList.length,
-              separatorBuilder: (_, __) => const SizedBox(width: 8),
-              itemBuilder: (context, index) {
-                final country = selectedList[index];
-                if (widget.chipBuilder != null) {
-                  return widget.chipBuilder!(
-                    context,
-                    country,
-                    () => _toggle(country, allCountries),
+          RepaintBoundary(
+            child: SizedBox(
+              height: widget.selectedChipsHeight,
+              child: ListView.separated(
+                padding: const EdgeInsets.symmetric(horizontal: 16),
+                scrollDirection: Axis.horizontal,
+                itemCount: selectedList.length,
+                separatorBuilder: (_, __) => const SizedBox(width: 8),
+                itemBuilder: (context, index) {
+                  final country = selectedList[index];
+                  if (widget.chipBuilder != null) {
+                    return KeyedSubtree(
+                      key: ValueKey<String>(country.alpha2),
+                      child: widget.chipBuilder!(
+                        context,
+                        country,
+                        () => _toggle(country),
+                      ),
+                    );
+                  }
+                  return CountryChip(
+                    key: ValueKey<String>(country.alpha2),
+                    country: country,
+                    precomputedLabel: _labelCache[country.alpha2],
+                    showFlag: widget.showFlag,
+                    flagShape: widget.flagShape,
+                    flagBuilder: widget.flagBuilder,
+                    locale: locale,
+                    onDeleted: () => _toggle(country),
                   );
-                }
-                return CountryChip(
-                  country: country,
-                  showFlag: widget.showFlag,
-                  flagShape: widget.flagShape,
-                  flagBuilder: widget.flagBuilder,
-                  locale: locale,
-                  onDeleted: () => _toggle(country, allCountries),
-                );
-              },
+                },
+              ),
             ),
           ),
         Expanded(
@@ -590,36 +662,34 @@ class _CountryMultiPickerState extends State<CountryMultiPicker> {
                       ),
                     ),
                   ))
-              : widget.separatorBuilder != null
-                  ? ListView.separated(
-                      controller: widget.scrollController,
-                      padding: widget.listPadding,
-                      physics: widget.physics,
-                      itemCount: visibleCountries.length,
-                      separatorBuilder: widget.separatorBuilder!,
-                      itemBuilder: (context, index) => _buildRow(
-                        context,
-                        visibleCountries[index],
-                        allCountries,
-                        limitReached,
-                        locale,
-                        countryTheme,
-                      ),
-                    )
-                  : ListView.builder(
-                      controller: widget.scrollController,
-                      padding: widget.listPadding,
-                      physics: widget.physics,
-                      itemCount: visibleCountries.length,
-                      itemBuilder: (context, index) => _buildRow(
-                        context,
-                        visibleCountries[index],
-                        allCountries,
-                        limitReached,
-                        locale,
-                        countryTheme,
-                      ),
-                    ),
+              : RepaintBoundary(
+                  child: widget.separatorBuilder != null
+                      ? ListView.separated(
+                          controller: widget.scrollController,
+                          padding: widget.listPadding,
+                          physics: widget.physics,
+                          itemCount: visibleCountries.length,
+                          separatorBuilder: widget.separatorBuilder!,
+                          itemBuilder: (context, index) => _buildRow(
+                            context,
+                            visibleCountries[index],
+                            limitReached,
+                            countryTheme,
+                          ),
+                        )
+                      : ListView.builder(
+                          controller: widget.scrollController,
+                          padding: widget.listPadding,
+                          physics: widget.physics,
+                          itemCount: visibleCountries.length,
+                          itemBuilder: (context, index) => _buildRow(
+                            context,
+                            visibleCountries[index],
+                            limitReached,
+                            countryTheme,
+                          ),
+                        ),
+                ),
         ),
         if (widget.footer != null) widget.footer!,
         if (widget.onConfirm != null)

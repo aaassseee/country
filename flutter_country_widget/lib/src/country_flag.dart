@@ -37,6 +37,7 @@ class CountryFlag extends StatelessWidget {
     this.useAlpha2BadgeOnWindows,
     this.textStyle,
     this.semanticLabel,
+    this.includeSemantics = true,
     this.builder,
   });
 
@@ -89,23 +90,36 @@ class CountryFlag extends StatelessWidget {
   /// Defaults to the localized country name from [BuildContext].
   final String? semanticLabel;
 
+  /// Whether to wrap the flag in a [Semantics] node.
+  ///
+  /// Set to `false` when the flag is decorative inside a parent widget that
+  /// already exposes the country name (such as [CountryChip]).
+  final bool includeSemantics;
+
   /// Completely custom flag renderer (e.g. SVG or image assets), still wrapped
-  /// in accessible [Semantics].
+  /// in accessible [Semantics] when [includeSemantics] is `true`.
   final CountryFlagBuilder? builder;
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final countryTheme = CountryWidgetTheme.maybeOf(context);
-    final label = semanticLabel ?? context.localizedCountryName(country);
-
     final effectiveBuilder = builder ?? countryTheme?.flagBuilder;
-    if (effectiveBuilder != null) {
+
+    Widget wrapSemantics(Widget widget) {
+      if (!includeSemantics) {
+        return widget;
+      }
+      final label = semanticLabel ?? context.localizedCountryName(country);
       return Semantics(
         label: label,
         excludeSemantics: true,
-        child: effectiveBuilder(context, country),
+        child: widget,
       );
+    }
+
+    if (effectiveBuilder != null) {
+      return wrapSemantics(effectiveBuilder(context, country));
     }
 
     final effectiveSize = size ?? countryTheme?.flagSize ?? 24;
@@ -215,10 +229,6 @@ class CountryFlag extends StatelessWidget {
       };
     }
 
-    return Semantics(
-      label: label,
-      excludeSemantics: true,
-      child: child,
-    );
+    return wrapSemantics(child);
   }
 }

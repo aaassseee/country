@@ -71,6 +71,7 @@ class CountryChip extends StatelessWidget {
     this.clipBehavior = Clip.none,
     this.avatarBoxConstraints,
     this.deleteIconBoxConstraints,
+    this.precomputedLabel,
     this.locale,
   });
 
@@ -185,14 +186,21 @@ class CountryChip extends StatelessWidget {
   /// Constraints for the delete icon.
   final BoxConstraints? deleteIconBoxConstraints;
 
+  /// Optional precomputed label string to avoid repeated locale resolution
+  /// when rendering large collections of chips.
+  final String? precomputedLabel;
+
   /// Optional locale override for localized country names.
   final Locale? locale;
 
   String _resolveLabel(BuildContext context) {
-    final effectiveLocale = locale ?? context.currentLocale;
+    if (precomputedLabel != null) {
+      return precomputedLabel!;
+    }
     return switch (labelType) {
-      CountryChipLabelType.name =>
-        country.isoLocalizedShortNameOrDefault(effectiveLocale),
+      CountryChipLabelType.name => country.isoLocalizedShortNameOrDefault(
+          locale ?? context.currentLocale,
+        ),
       CountryChipLabelType.callingCode => country.dialCode,
       CountryChipLabelType.currency => country.currencyCode,
       CountryChipLabelType.alpha2 => country.alpha2,
@@ -202,6 +210,8 @@ class CountryChip extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final flagNeedsSemantics =
+        labelBuilder == null && labelType != CountryChipLabelType.name;
     final effectiveAvatar = avatar ??
         (showFlag
             ? CountryFlag(
@@ -209,6 +219,7 @@ class CountryChip extends StatelessWidget {
                 size: flagSize,
                 shape: flagShape,
                 forceAlpha2Badge: forceAlpha2Badge,
+                includeSemantics: flagNeedsSemantics,
                 builder: flagBuilder,
               )
             : null);

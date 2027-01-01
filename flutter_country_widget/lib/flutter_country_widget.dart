@@ -1,6 +1,7 @@
 export 'package:flutter_country_utility/flutter_country_utility.dart';
 
 export 'src/country_chip.dart';
+export 'src/country_chip_list.dart';
 export 'src/country_dropdown_menu.dart';
 export 'src/country_flag.dart';
 export 'src/country_multi_picker.dart';

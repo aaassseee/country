@@ -221,6 +221,86 @@ void main() {
     });
   });
 
+  group('CountryChipList', () {
+    testWidgets(
+        'wrap mode caps rendered chips for all 249 countries and supports remove & expand',
+        (tester) async {
+      var selected = List<Country>.of(Countries.values);
+
+      await tester.pumpWidget(
+        MaterialApp(
+          locale: const Locale('en', 'US'),
+          home: Scaffold(
+            body: StatefulBuilder(
+              builder: (context, setState) => SingleChildScrollView(
+                child: CountryChipList(
+                  countries: selected,
+                  maxVisibleChips: 10,
+                  onDeleted: (country) {
+                    setState(() {
+                      selected = selected.exclude([country]);
+                    });
+                  },
+                ),
+              ),
+            ),
+          ),
+        ),
+      );
+
+      // Only 10 chips are built instead of all 249!
+      expect(find.byType(CountryChip), findsNWidgets(10));
+      expect(find.text('+${Countries.values.length - 10} more'), findsOneWidget);
+
+      // Removing a chip updates smoothly while still capping at 10 chips.
+      await tester.tap(
+        find
+            .descendant(
+              of: find.byType(InputChip).first,
+              matching: find.byType(Icon),
+            )
+            .first,
+      );
+      await tester.pump();
+      expect(selected.length, Countries.values.length - 1);
+      expect(find.byType(CountryChip), findsNWidgets(10));
+      expect(find.text('+${Countries.values.length - 11} more'), findsOneWidget);
+    });
+
+    testWidgets('horizontal mode virtualizes all 249 chips lazily',
+        (tester) async {
+      Country? deleted;
+
+      await tester.pumpWidget(
+        MaterialApp(
+          locale: const Locale('en', 'US'),
+          home: Scaffold(
+            body: CountryChipList(
+              countries: Countries.values,
+              layout: CountryChipListLayout.horizontal,
+              onDeleted: (country) => deleted = country,
+            ),
+          ),
+        ),
+      );
+
+      final builtChips = tester.widgetList(find.byType(CountryChip)).length;
+      expect(builtChips, greaterThan(0));
+      expect(builtChips, lessThan(30));
+
+      await tester.tap(
+        find
+            .descendant(
+              of: find.byType(InputChip).first,
+              matching: find.byType(Icon),
+            )
+            .first,
+      );
+      await tester.pump();
+      expect(deleted, isNotNull);
+    });
+  });
+
   group('CountryPicker', () {
     testWidgets('filters countries via search, shows favorites, and selects',
         (tester) async {
@@ -470,6 +550,47 @@ void main() {
       await tester.tap(find.text('SAVE (2)'));
       await tester.pump();
       expect(confirmed, [Countries.hkg, Countries.jpn]);
+    });
+
+    testWidgets(
+        'selects all 249 countries and removes chips without building all 249 chips',
+        (tester) async {
+      List<Country>? latest;
+
+      await tester.pumpWidget(
+        MaterialApp(
+          locale: const Locale('en', 'US'),
+          home: Scaffold(
+            body: CountryMultiPicker(
+              selectableCountries: Countries.values,
+              onSelectionChanged: (list) => latest = list,
+            ),
+          ),
+        ),
+      );
+
+      await tester.tap(find.text('Select all'));
+      await tester.pump();
+
+      expect(latest?.length, Countries.values.length);
+      expect(find.text('${Countries.values.length} selected'), findsOneWidget);
+
+      // Horizontal chip strip is virtualized: far fewer than 249 CountryChips built.
+      final builtChips = tester.widgetList(find.byType(CountryChip)).length;
+      expect(builtChips, greaterThan(0));
+      expect(builtChips, lessThan(30));
+
+      // Remove first visible chip.
+      await tester.tap(
+        find
+            .descendant(
+              of: find.byType(InputChip).first,
+              matching: find.byType(Icon),
+            )
+            .first,
+      );
+      await tester.pump();
+      expect(latest?.length, Countries.values.length - 1);
     });
   });
 

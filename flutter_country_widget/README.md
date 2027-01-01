@@ -160,12 +160,20 @@ CountryDropdownMenu(
 )
 ```
 
-### CountryFlag & CountryChip
+### CountryFlag, CountryChip & CountryChipList
 
 `CountryFlag` renders emoji flags with accessible screen-reader labels,
 custom `builder` hook (e.g. for SVG flags), shaped containers, and automatic
 ISO alpha-2 badge fallback on Windows. `CountryChip` adapts between `Chip`,
 `ActionChip`, `FilterChip`, and `InputChip`.
+
+When displaying large selections (up to all 249 countries), use
+`CountryChipList`:
+- `CountryChipListLayout.wrap` (default) caps rendered chips to
+  `maxVisibleChips` (default `12`) with an interactive `+N more` / `Show less`
+  toggle so adding or removing chips stays fast.
+- `CountryChipListLayout.horizontal` renders a lazily virtualized horizontal
+  `ListView` with O(1) build cost.
 
 ```dart
 const CountryFlag(
@@ -178,6 +186,13 @@ CountryChip(
   country: Countries.hkg,
   labelType: CountryChipLabelType.currency,
   onDeleted: () {},
+);
+
+CountryChipList(
+  countries: selectedCountries,
+  layout: CountryChipListLayout.wrap,
+  maxVisibleChips: 12,
+  onDeleted: (country) {},
 );
 ```
 
