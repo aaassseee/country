@@ -47,7 +47,7 @@ const countryGUM = Country(
   postalCode: true,
   postalCodeFormat: '(969(?:[12]\\d|3[12]))(?:[ \\-](\\d{4}))?',
   region: Region.oceania,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'Micronesia',
   unLocode: 'GU',
   unMember: false,

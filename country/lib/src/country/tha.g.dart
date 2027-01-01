@@ -47,7 +47,7 @@ const countryTHA = Country(
   postalCode: true,
   postalCodeFormat: '\\d{5}',
   region: Region.asia,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'South-Eastern Asia',
   unLocode: 'TH',
   unMember: true,

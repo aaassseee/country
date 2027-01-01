@@ -47,7 +47,7 @@ const countryATG = Country(
   postalCode: false,
   postalCodeFormat: null,
   region: Region.americas,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'Caribbean',
   unLocode: 'AG',
   unMember: true,

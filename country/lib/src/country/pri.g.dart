@@ -47,7 +47,7 @@ const countryPRI = Country(
   postalCode: true,
   postalCodeFormat: '(00[679]\\d{2})(?:[ \\-](\\d{4}))?',
   region: Region.americas,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'Caribbean',
   unLocode: 'PR',
   unMember: false,

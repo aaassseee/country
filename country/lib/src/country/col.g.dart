@@ -47,7 +47,7 @@ const countryCOL = Country(
   postalCode: true,
   postalCodeFormat: '\\d{6}',
   region: Region.americas,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'South America',
   unLocode: 'CO',
   unMember: true,

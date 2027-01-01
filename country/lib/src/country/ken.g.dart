@@ -47,7 +47,7 @@ const countryKEN = Country(
   postalCode: true,
   postalCodeFormat: '\\d{5}',
   region: Region.africa,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'Eastern Africa',
   unLocode: 'KE',
   unMember: true,

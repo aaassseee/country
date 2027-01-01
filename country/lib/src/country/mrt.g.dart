@@ -37,7 +37,7 @@ const countryMRT = Country(
   isoLongName: 'The Islamic Republic of Mauritania',
   isoShortName: 'Mauritania',
   isoShortNameLowerCase: null,
-  languagesOfficial: ['ar', 'fr'],
+  languagesOfficial: ['ar'],
   languagesSpoken: ['ar', 'fr'],
   nationalDestinationCodeLengths: [2],
   nationalNumberLengths: [8],

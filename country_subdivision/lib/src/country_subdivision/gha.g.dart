@@ -74,12 +74,9 @@ const countrySubdivisionGHAAF = CountrySubdivision(
   name: 'Ahafo',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 7.946527, longitude: -1.023194),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 11.1750308, longitude: 1.199972),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 4.6339001, longitude: -3.2607859)),
+      coordinate: CountrySubdivisionCoordinate(latitude: 7.0, longitude: -2.45),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'en': 'Ahafo',
     'de': 'Ahafo Region',
@@ -171,12 +168,10 @@ const countrySubdivisionGHABE = CountrySubdivision(
   name: 'Bono East',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 7.946527, longitude: -1.023194),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 11.1750308, longitude: 1.199972),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 4.6339001, longitude: -3.2607859)),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 7.75, longitude: -1.05),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'en': 'Bono East',
     'ar': 'إقليم شرق بونو',
@@ -200,11 +195,9 @@ const countrySubdivisionGHABO = CountrySubdivision(
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
-          latitude: 7.946527, longitude: -1.023194),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 11.1750308, longitude: 1.199972),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 4.6339001, longitude: -3.2607859)),
+          latitude: 7.333333, longitude: -2.333333),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'en': 'Bono',
     'ar': 'إقليم بونو',
@@ -360,11 +353,9 @@ const countrySubdivisionGHANE = CountrySubdivision(
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
-          latitude: 7.946527, longitude: -1.023194),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 11.1750308, longitude: 1.199972),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 4.6339001, longitude: -3.2607859)),
+          latitude: 10.516667, longitude: -0.366667),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'en': 'North East',
     'de': 'North East Region',
@@ -472,11 +463,9 @@ const countrySubdivisionGHASV = CountrySubdivision(
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
-          latitude: 7.946527, longitude: -1.023194),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 11.1750308, longitude: 1.199972),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 4.6339001, longitude: -3.2607859)),
+          latitude: 9.083333, longitude: -1.816667),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'en': 'Savannah',
     'ar': 'منطقة السفانا',
@@ -695,12 +684,9 @@ const countrySubdivisionGHAWN = CountrySubdivision(
   name: 'Western North',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 7.946527, longitude: -1.023194),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 11.1750308, longitude: 1.199972),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 4.6339001, longitude: -3.2607859)),
+      coordinate: CountrySubdivisionCoordinate(latitude: 6.3, longitude: -2.8),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'en': 'Western North',
     'de': 'Western North Region',

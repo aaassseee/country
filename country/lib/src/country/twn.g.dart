@@ -47,7 +47,7 @@ const countryTWN = Country(
   postalCode: true,
   postalCodeFormat: '\\d{3}(?:\\d{2,3})?',
   region: Region.asia,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'Eastern Asia',
   unLocode: 'TW',
   unMember: false,

@@ -37,7 +37,7 @@ const countryNAM = Country(
   isoLongName: 'The Republic of Namibia',
   isoShortName: 'Namibia',
   isoShortNameLowerCase: null,
-  languagesOfficial: ['en', 'af'],
+  languagesOfficial: ['en'],
   languagesSpoken: ['en', 'af'],
   nationalDestinationCodeLengths: [2],
   nationalNumberLengths: [6, 7],

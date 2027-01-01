@@ -318,12 +318,10 @@ const countrySubdivisionIRN04 = CountrySubdivision(
   name: 'Az¯arbayjan-e Gharbi',
   unofficialNames: ['Azarbayjān-e Bakhtari', 'West Azerbaijan'],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 34.0489281, longitude: -111.0937311),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 37.0042599, longitude: -109.0452231),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 31.3321771, longitude: -114.8165909)),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 37.5528, longitude: 45.0759),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'en': 'West Azarbaijan',
     'ar': 'محافظة أذربيجان الغربية',

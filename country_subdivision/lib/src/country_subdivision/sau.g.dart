@@ -679,12 +679,12 @@ const countrySubdivisionSAU11 = CountrySubdivision(
   name: 'Al Bāḩah',
   unofficialNames: ['Baha'],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 21.4556901, longitude: 39.2133847),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 21.4561942, longitude: 39.2135471),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 20.1605, longitude: 41.4165),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 20.762867, longitude: 42.0339),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 21.4550067, longitude: 39.21315860000001)),
+          latitude: 19.36471, longitude: 40.79904)),
   translations: {
     'en': 'Al Bahah',
     'ar': 'منطقة الباحة',

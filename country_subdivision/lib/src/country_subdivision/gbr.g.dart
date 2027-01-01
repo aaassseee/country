@@ -6171,12 +6171,12 @@ const countrySubdivisionGBRKIR = CountrySubdivision(
   name: 'Kirklees',
   unofficialNames: ['Kirklees'],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 52.6020536, longitude: 1.2803263),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 53.6218, longitude: -1.73944),
       maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 52.6023597, longitude: 1.2817808),
+          latitude: 53.764147, longitude: -1.580957),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 52.6015222, longitude: 1.278804)),
+          latitude: 53.516062, longitude: -2.023902)),
   translations: {
     'en': 'Kirklees',
     'bg': 'Кърклийс',

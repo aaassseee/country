@@ -1925,11 +1925,11 @@ const countrySubdivisionNGANI = CountrySubdivision(
   unofficialNames: ['Niger'],
   geo: CountrySubdivisionGeoData(
       coordinate:
-          CountrySubdivisionCoordinate(latitude: 9.081999, longitude: 8.675277),
+          CountrySubdivisionCoordinate(latitude: 9.95553, longitude: 5.45494),
       maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 13.885645, longitude: 14.677982),
+          latitude: 11.346646, longitude: 7.338085),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 4.269857099999999, longitude: 2.676932)),
+          latitude: 8.206941, longitude: 3.572422)),
   translations: {
     'en': 'Niger',
     'ar': 'ولاية نيجر',

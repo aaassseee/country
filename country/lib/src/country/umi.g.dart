@@ -47,7 +47,7 @@ const countryUMI = Country(
   postalCode: true,
   postalCodeFormat: '96898',
   region: Region.americas,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'Northern America',
   unLocode: 'UM',
   unMember: false,

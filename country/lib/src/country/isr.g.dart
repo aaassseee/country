@@ -57,7 +57,7 @@ const countryISR = Country(
   addressFormat:
       '{{recipient}}\n{{street}}\n{{postalcode}} {{city}}\n{{country}}',
   vatRates: VatRates(
-    standard: 17,
+    standard: 18,
     reduced: [],
     superReduced: null,
     parking: null,

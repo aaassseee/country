@@ -47,7 +47,7 @@ const countryASM = Country(
   postalCode: true,
   postalCodeFormat: '(96799)(?:[ \\-](\\d{4}))?',
   region: Region.oceania,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'Polynesia',
   unLocode: 'AS',
   unMember: false,

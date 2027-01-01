@@ -47,7 +47,7 @@ const countrySLV = Country(
   postalCode: true,
   postalCodeFormat: 'CP [1-3][1-7][0-2]\\d',
   region: Region.americas,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'Central America',
   unLocode: 'SV',
   unMember: true,

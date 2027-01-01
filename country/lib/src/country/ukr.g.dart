@@ -66,7 +66,7 @@ const countryUKR = Country(
       '{{recipient}}\n{{street}}\n{{city}} {{region_short}}\n{{postalcode}}\n{{country}}',
   vatRates: VatRates(
     standard: 20,
-    reduced: [7],
+    reduced: [7, 14],
     superReduced: null,
     parking: null,
   ),

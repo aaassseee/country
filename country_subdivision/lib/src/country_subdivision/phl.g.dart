@@ -2738,11 +2738,9 @@ const countrySubdivisionPHLDVO = CountrySubdivision(
   unofficialNames: ['Davao Occidental'],
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
-          latitude: 12.879721, longitude: 121.774017),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 19.5740241, longitude: 126.6043837),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 4.5870339, longitude: 116.7029193)),
+          latitude: 6.083333, longitude: 125.666667),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'en': 'Davao Occidental',
     'es': 'Dávao Occidental',

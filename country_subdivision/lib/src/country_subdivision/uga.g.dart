@@ -1429,12 +1429,10 @@ const countrySubdivisionUGA125 = CountrySubdivision(
   name: 'Kyotera',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 1.373333, longitude: 32.290275),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 4.218628, longitude: 35.0330489),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: -1.4823178, longitude: 29.573433)),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: -0.633333, longitude: 31.55),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'ja': 'キョテラ県',
     'en': 'Kyotera',
@@ -1454,12 +1452,10 @@ const countrySubdivisionUGA126 = CountrySubdivision(
   name: 'Kasanda',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 1.373333, longitude: 32.290275),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 4.218628, longitude: 35.0330489),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: -1.4823178, longitude: 29.573433)),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 0.5333, longitude: 31.75),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {'en': 'Kasanda'},
   type: 'district',
   comments: null,
@@ -3320,12 +3316,10 @@ const countrySubdivisionUGA233 = CountrySubdivision(
   name: 'Butebo',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 1.373333, longitude: 32.290275),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 4.218628, longitude: 35.0330489),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: -1.4823178, longitude: 29.573433)),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 1.2, longitude: 33.916667),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'ja': 'ブテボ県',
     'en': 'Butebo',
@@ -3345,11 +3339,9 @@ const countrySubdivisionUGA234 = CountrySubdivision(
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
-          latitude: 1.373333, longitude: 32.290275),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 4.218628, longitude: 35.0330489),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: -1.4823178, longitude: 29.573433)),
+          latitude: 0.816667, longitude: 34.383333),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'ja': 'ナミシンドワ県',
     'en': 'Namisindwa',
@@ -3367,12 +3359,10 @@ const countrySubdivisionUGA235 = CountrySubdivision(
   name: 'Bugweri',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 1.373333, longitude: 32.290275),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 4.218628, longitude: 35.0330489),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: -1.4823178, longitude: 29.573433)),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 0.6333, longitude: 33.6167),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {'en': 'Bugweri', 'ja': 'ブグウェリ県'},
   type: 'district',
   comments: null,
@@ -3384,12 +3374,10 @@ const countrySubdivisionUGA236 = CountrySubdivision(
   name: 'Kapelebyong',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 1.373333, longitude: 32.290275),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 4.218628, longitude: 35.0330489),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: -1.4823178, longitude: 29.573433)),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 2.2, longitude: 33.7667),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {'en': 'Kapelebyong', 'ja': 'カペレビョン県'},
   type: 'district',
   comments: null,
@@ -5140,12 +5128,10 @@ const countrySubdivisionUGA332 = CountrySubdivision(
   name: 'Pakwach',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 1.373333, longitude: 32.290275),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 4.218628, longitude: 35.0330489),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: -1.4823178, longitude: 29.573433)),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 2.466667, longitude: 31.5),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'ja': 'パクワチ県',
     'en': 'Pakwach',
@@ -5164,12 +5150,10 @@ const countrySubdivisionUGA333 = CountrySubdivision(
   name: 'Kwania',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 1.373333, longitude: 32.290275),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 4.218628, longitude: 35.0330489),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: -1.4823178, longitude: 29.573433)),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 1.9167, longitude: 32.75),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {'en': 'Kwania', 'ja': 'クワニア県'},
   type: 'district',
   comments: null,
@@ -6703,11 +6687,9 @@ const countrySubdivisionUGA427 = CountrySubdivision(
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
-          latitude: 1.373333, longitude: 32.290275),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 4.218628, longitude: 35.0330489),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: -1.4823178, longitude: 29.573433)),
+          latitude: 0.933333, longitude: 30.816667),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'ja': 'カガディ県',
     'en': 'Kagadi',
@@ -6727,11 +6709,9 @@ const countrySubdivisionUGA428 = CountrySubdivision(
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
-          latitude: 1.373333, longitude: 32.290275),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 4.218628, longitude: 35.0330489),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: -1.4823178, longitude: 29.573433)),
+          latitude: 0.783333, longitude: 31.333333),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'ja': 'カクミロ県',
     'en': 'Kakumiro',
@@ -6751,12 +6731,10 @@ const countrySubdivisionUGA429 = CountrySubdivision(
   name: 'Rubanda',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 1.373333, longitude: 32.290275),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 4.218628, longitude: 35.0330489),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: -1.4823178, longitude: 29.573433)),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: -1.183333, longitude: 29.85),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'ja': 'ルバンダ県',
     'en': 'Rubanda',
@@ -6775,12 +6753,10 @@ const countrySubdivisionUGA430 = CountrySubdivision(
   name: 'Bunyangabu',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 1.373333, longitude: 32.290275),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 4.218628, longitude: 35.0330489),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: -1.4823178, longitude: 29.573433)),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 0.483333, longitude: 30.2),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'ja': 'ブニャンガブ県',
     'en': 'Bunyangabu',
@@ -6800,12 +6776,10 @@ const countrySubdivisionUGA431 = CountrySubdivision(
   name: 'Rukiga',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 1.373333, longitude: 32.290275),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 4.218628, longitude: 35.0330489),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: -1.4823178, longitude: 29.573433)),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: -1.183333, longitude: 30.1),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'ja': 'ルキガ県',
     'en': 'Rukiga',
@@ -6824,12 +6798,10 @@ const countrySubdivisionUGA432 = CountrySubdivision(
   name: 'Kikuube',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 1.373333, longitude: 32.290275),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 4.218628, longitude: 35.0330489),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: -1.4823178, longitude: 29.573433)),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 1.3328, longitude: 31.2075),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {'en': 'Kikuube', 'ja': 'キクベ県'},
   type: 'district',
   comments: null,

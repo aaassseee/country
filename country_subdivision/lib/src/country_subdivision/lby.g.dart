@@ -1132,12 +1132,12 @@ const countrySubdivisionLBYWD = CountrySubdivision(
   name: 'Wādī al Ḩayāt',
   unofficialNames: ['Wādī al Ḩayāt'],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 29.5240753, longitude: 31.2912463),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 29.5447935, longitude: 31.305119),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 29.5026438, longitude: 31.2627233)),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 26.3564, longitude: 12.679),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 27.7455, longitude: 14.5411),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 24.4986, longitude: 10.2665)),
   translations: {
     'en': 'Wadi al Hayaa',
     'ar': 'شعبية وادي الحياة',

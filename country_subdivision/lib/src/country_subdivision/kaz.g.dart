@@ -1030,12 +1030,9 @@ const countrySubdivisionKAZSHY = CountrySubdivision(
   name: 'Shymkent',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 48.019573, longitude: 66.923684),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 55.4419839, longitude: 87.315415),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 40.5685841, longitude: 46.493672)),
+      coordinate: CountrySubdivisionCoordinate(latitude: 42.3, longitude: 69.6),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'en': 'Shymkent',
     'af': 'Sjimkent',

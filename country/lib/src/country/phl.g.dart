@@ -47,7 +47,7 @@ const countryPHL = Country(
   postalCode: true,
   postalCodeFormat: '\\d{4}',
   region: Region.asia,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'South-Eastern Asia',
   unLocode: 'PH',
   unMember: true,
