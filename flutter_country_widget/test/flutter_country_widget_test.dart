@@ -543,7 +543,7 @@ void main() {
   });
 
   group('CountryDropdownMenu', () {
-    testWidgets('renders M3 dropdown menu and calls onSelected',
+    testWidgets('renders M3 dropdown menu, filters, and calls onSelected',
         (tester) async {
       Country? selected;
 
@@ -562,9 +562,43 @@ void main() {
 
       expect(find.text('Hong Kong'), findsAtLeastNWidgets(1));
 
-      await tester.tap(find.byType(DropdownMenu<Country>));
+      await tester.tap(find.byType(CountryDropdownMenu));
       await tester.pumpAndSettle();
 
+      await tester.tap(find.text('Japan').last);
+      await tester.pumpAndSettle();
+
+      expect(selected, Countries.jpn);
+    });
+
+    testWidgets('virtualizes all 249 countries lazily without eager build',
+        (tester) async {
+      Country? selected;
+
+      await tester.pumpWidget(
+        MaterialApp(
+          locale: const Locale('en', 'US'),
+          home: Scaffold(
+            body: CountryDropdownMenu(
+              selectableCountries: Countries.values,
+              menuHeight: 300,
+              onSelected: (value) => selected = value,
+            ),
+          ),
+        ),
+      );
+
+      await tester.tap(find.byType(CountryDropdownMenu));
+      await tester.pumpAndSettle();
+
+      // Only visible rows + cache extent are built (far fewer than 249).
+      final builtFlags = tester.widgetList(find.byType(CountryFlag)).length;
+      expect(builtFlags, greaterThan(0));
+      expect(builtFlags, lessThan(40));
+
+      // Typing filters instantly and allows selecting a distant country.
+      await tester.enterText(find.byType(TextField), 'japan');
+      await tester.pump();
       await tester.tap(find.text('Japan').last);
       await tester.pumpAndSettle();
 
