@@ -648,7 +648,9 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
       return KeyEventResult.ignored;
     }
 
-    if (event.logicalKey == LogicalKeyboardKey.escape && _isOpen) {
+    if (event is KeyDownEvent &&
+        event.logicalKey == LogicalKeyboardKey.escape &&
+        _isOpen) {
       _closeMenu();
       return KeyEventResult.handled;
     }
@@ -677,7 +679,8 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
       return KeyEventResult.handled;
     }
 
-    if ((event.logicalKey == LogicalKeyboardKey.enter ||
+    if (event is KeyDownEvent &&
+        (event.logicalKey == LogicalKeyboardKey.enter ||
             event.logicalKey == LogicalKeyboardKey.numpadEnter) &&
         _isOpen &&
         _highlightedIndex >= 0 &&
@@ -937,7 +940,10 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
               style: widget.textStyle,
               textAlign: widget.textAlign,
               decoration: decoration,
-              onTapOutside: (_) {},
+              onEditingComplete:
+                  widget.closeBehavior == DropdownMenuCloseBehavior.none
+                      ? () {}
+                      : null,
               onTap: () {
                 if (!_isOpen) {
                   _openMenu();

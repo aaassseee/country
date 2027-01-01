@@ -105,7 +105,13 @@ void main() {
           isTrue);
       // Countries with non-0 trunk prefix & consecutive lengths must keep valid E.164 digits
       expect(Countries.ukr.formatE164('+380 800 500 123'), '+380800500123');
+      expect(Countries.ukr.formatE164('810 380 800 500 123'), '+380800500123');
       expect(Countries.lbr.formatE164('+231 22 123 456'), '+23122123456');
+      expect(Countries.hkg.formatE164('(+852) 9123 4567'), '+85291234567');
+      expect(
+        Countries.hkg.isValidNationalNumberLength('(+852) 9123 4567'),
+        isTrue,
+      );
       expect(Countries.deu.formatE164('030 12345678'), '+493012345678');
       expect(Countries.usa.formatE164('1 (415) 555-0123'), '+14155550123');
       expect(Countries.usa.formatE164('(415) 555-0123'), '+14155550123');

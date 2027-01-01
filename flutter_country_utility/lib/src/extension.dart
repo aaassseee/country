@@ -143,6 +143,7 @@ extension CountryExtension on Country {
   );
   static final RegExp _nonDigitsPattern = RegExp(r'\D');
   static final RegExp _whitespacePattern = RegExp(r'[ \t]+');
+  static final RegExp _leadingPlusPattern = RegExp(r'^\(?\s*\+');
 
   /// Validates whether [phoneNumber] has a valid national significant number
   /// length according to [nationalNumberLengths].
@@ -150,10 +151,11 @@ extension CountryExtension on Country {
   /// Accepts formatted input (spaces, hyphens, parentheses), optional leading
   /// `+$countryCode`, and optional leading [normalizedNationalPrefix].
   bool isValidNationalNumberLength(String phoneNumber) {
-    final digits = _extractNationalDigits(phoneNumber);
-    if (digits == null || digits.isEmpty) {
+    final extracted = _extractNationalDigits(phoneNumber);
+    if (extracted == null || extracted.digits.isEmpty) {
       return false;
     }
+    final digits = extracted.digits;
     if (nationalNumberLengths.isEmpty) {
       return true;
     }
@@ -176,12 +178,11 @@ extension CountryExtension on Country {
   /// Strips formatting characters, handles an existing leading `+$countryCode`,
   /// and removes a leading [normalizedNationalPrefix] when applicable.
   String? formatE164(String phoneNumber) {
-    final trimmed = phoneNumber.trim();
-    final hasPlus = trimmed.startsWith('+');
-    var digits = _extractNationalDigits(trimmed);
-    if (digits == null || digits.isEmpty) {
+    final extracted = _extractNationalDigits(phoneNumber);
+    if (extracted == null || extracted.digits.isEmpty) {
       return null;
     }
+    var digits = extracted.digits;
 
     final trunk = normalizedNationalPrefix?.replaceAll(_nonDigitsPattern, '');
     if (trunk != null && trunk.isNotEmpty && digits.startsWith(trunk)) {
@@ -189,8 +190,9 @@ extension CountryExtension on Country {
       if (strippedLength == 0) {
         return null;
       }
-      final shouldStripTrunk =
-          !hasPlus || trunk == '0' || !nationalNumberLengths.contains(digits.length);
+      final shouldStripTrunk = !extracted.hasInternationalPrefix ||
+          trunk == '0' ||
+          !nationalNumberLengths.contains(digits.length);
       if (shouldStripTrunk &&
           (nationalNumberLengths.isEmpty ||
               nationalNumberLengths.contains(strippedLength))) {
@@ -201,12 +203,14 @@ extension CountryExtension on Country {
     return digits.isEmpty ? null : '+$countryCode$digits';
   }
 
-  String? _extractNationalDigits(String phoneNumber) {
+  ({String digits, bool hasInternationalPrefix})? _extractNationalDigits(
+    String phoneNumber,
+  ) {
     final trimmed = phoneNumber.trim();
     if (trimmed.isEmpty) {
       return null;
     }
-    final hasPlus = trimmed.startsWith('+');
+    final hasPlus = _leadingPlusPattern.hasMatch(trimmed);
     final digits = trimmed.replaceAll(_nonDigitsPattern, '');
     if (digits.isEmpty) {
       return null;
@@ -216,7 +220,9 @@ extension CountryExtension on Country {
         return null;
       }
       final national = digits.substring(countryCode.length);
-      return national.isEmpty ? null : national;
+      return national.isEmpty
+          ? null
+          : (digits: national, hasInternationalPrefix: true);
     }
     final intlPrefix =
         normalizedInternationalPrefix?.replaceAll(_nonDigitsPattern, '');
@@ -224,9 +230,11 @@ extension CountryExtension on Country {
         intlPrefix.isNotEmpty &&
         digits.startsWith('$intlPrefix$countryCode')) {
       final national = digits.substring(intlPrefix.length + countryCode.length);
-      return national.isEmpty ? null : national;
+      return national.isEmpty
+          ? null
+          : (digits: national, hasInternationalPrefix: true);
     }
-    return digits;
+    return (digits: digits, hasInternationalPrefix: false);
   }
 
   /// Formats a postal address using this country's [addressFormat] template,

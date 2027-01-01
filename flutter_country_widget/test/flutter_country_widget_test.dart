@@ -1309,21 +1309,29 @@ void main() {
 
   group('Second-pass regressions', () {
     testWidgets(
-      'CountryDropdownMenu desktop mouse click selects item, trailing button toggles cleanly, and Enter selects top filtered match',
+      'CountryDropdownMenu desktop mouse click selects item, trailing button toggles cleanly, Enter selects top filtered match, and outside tap unfocuses when closed',
       (tester) async {
         Country? selected;
+        final focusNode = FocusNode();
+        addTearDown(focusNode.dispose);
 
         await tester.pumpWidget(
           MaterialApp(
             locale: const Locale('en', 'US'),
             home: Scaffold(
-              body: CountryDropdownMenu(
-                selectableCountries: const [
-                  Countries.hkg,
-                  Countries.jpn,
-                  Countries.usa,
+              body: Column(
+                children: [
+                  CountryDropdownMenu(
+                    focusNode: focusNode,
+                    selectableCountries: const [
+                      Countries.hkg,
+                      Countries.jpn,
+                      Countries.usa,
+                    ],
+                    onSelected: (value) => selected = value,
+                  ),
+                  const SizedBox(height: 120, child: Center(child: Text('Outside'))),
                 ],
-                onSelected: (value) => selected = value,
               ),
             ),
           ),
@@ -1359,6 +1367,15 @@ void main() {
         );
         await tester.pumpAndSettle();
         expect(find.byIcon(Icons.arrow_drop_down), findsOneWidget);
+
+        // Clicking outside while menu is closed must unfocus the focused TextField
+        expect(focusNode.hasFocus, isTrue);
+        await tester.tap(
+          find.text('Outside'),
+          kind: PointerDeviceKind.mouse,
+        );
+        await tester.pump();
+        expect(focusNode.hasFocus, isFalse);
 
         // Default enableFilter + enableSearch highlights top match for Enter
         await tester.enterText(find.byType(TextField), 'hong');
@@ -1440,7 +1457,6 @@ void main() {
                   displayMode: CountryFlagDisplayMode.alpha2Badge,
                   shape: CountryFlagShape.circle,
                   border: Border(
-                    top: BorderSide(color: Colors.red, width: 2),
                     bottom: BorderSide(color: Colors.blue, width: 2),
                   ),
                 ),
@@ -1450,6 +1466,15 @@ void main() {
         ),
       );
       expect(tester.takeException(), isNull);
+      final containers = tester
+          .widgetList<Container>(find.byType(Container))
+          .where((c) => c.decoration is BoxDecoration)
+          .toList();
+      final badgeDecoration = containers.last.decoration! as BoxDecoration;
+      expect(
+        badgeDecoration.border,
+        Border.all(color: Colors.blue, width: 2),
+      );
     });
 
     testWidgets(

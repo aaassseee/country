@@ -148,7 +148,17 @@ class CountryFlag extends StatelessWidget {
 
   static BoxBorder? _safeCircleBorder(BoxBorder? border) {
     if (border == null || border.isUniform) return border;
-    return Border.fromBorderSide(border.top);
+    final candidates = <BorderSide>[
+      border.top,
+      border.bottom,
+      if (border is Border) ...[border.left, border.right],
+      if (border is BorderDirectional) ...[border.start, border.end],
+    ];
+    final side = candidates.firstWhere(
+      (s) => s != BorderSide.none,
+      orElse: () => BorderSide.none,
+    );
+    return Border.fromBorderSide(side);
   }
 
   static bool get _platformLacksReliableFlagEmoji =>
