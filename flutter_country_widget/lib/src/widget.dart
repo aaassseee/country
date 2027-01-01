@@ -67,6 +67,7 @@ class CountryDropdownButton extends StatefulWidget {
     bool showPlusSign = false,
     double? flagSize,
     CountryFlagShape? flagShape,
+    CountryFlagDisplayMode? flagDisplayMode,
     CountryFlagBuilder? flagBuilder,
     required CountryDropDownButtonType type,
     Iterable<Country> selectableCountries = Countries.values,
@@ -120,30 +121,27 @@ class CountryDropdownButton extends StatefulWidget {
             CountryDropDownButtonType.currency => country.currencyCode,
           };
 
-          if (flagBuilder != null || flagShape != null || flagSize != null) {
-            return Row(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                if (showFlagEmoji) ...[
-                  CountryFlag(
-                    country: country,
-                    size: flagSize ?? 20,
-                    shape: flagShape,
-                    builder: flagBuilder,
-                  ),
-                  const SizedBox(width: 8),
-                ],
-                Flexible(
-                  child: Text(labelText, overflow: TextOverflow.ellipsis),
-                ),
-              ],
-            );
+          if (!showFlagEmoji) {
+            return Text(labelText);
           }
 
-          return Text([
-            if (showFlagEmoji) country.flagEmoji,
-            labelText,
-          ].join(' '));
+          return Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              CountryFlag(
+                country: country,
+                size: flagSize ?? 20,
+                shape: flagShape,
+                displayMode: flagDisplayMode,
+                includeSemantics: false,
+                builder: flagBuilder,
+              ),
+              const SizedBox(width: 8),
+              Flexible(
+                child: Text(labelText, overflow: TextOverflow.ellipsis),
+              ),
+            ],
+          );
         },
         onChanged: onChanged,
         hint: hint,

@@ -1,3 +1,4 @@
+import 'package:country_flags/country_flags.dart' as cf;
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_country_utility/flutter_country_utility.dart';
@@ -6,19 +7,37 @@ import 'country_widget_theme.dart';
 
 /// Visual container shapes supported by [CountryFlag].
 enum CountryFlagShape {
-  /// Renders the flag glyph without an enclosing badge container.
+  /// Renders the flag in its default rectangular (or plain emoji) appearance.
   plain,
 
-  /// Renders the flag inside a circular container.
+  /// Renders the flag inside a circular clip/container.
   circle,
 
-  /// Renders the flag inside a rounded-rectangle container.
+  /// Renders the flag inside a rounded-rectangle clip/container.
   roundedRectangle,
 }
 
-/// Displays a country's flag emoji with accessible semantics, optional shaped
-/// styling, custom renderer hook, theme inheritance via [CountryWidgetTheme],
-/// and automatic alpha-2 badge fallback on Windows.
+/// Rendering mode used by [CountryFlag].
+enum CountryFlagDisplayMode {
+  /// Renders a crisp, full-color binary-SVG vector flag that works identically
+  /// across Web, Windows, macOS, Linux, Android, and iOS.
+  vector,
+
+  /// Renders the platform's native Unicode flag emoji ([Country.flagEmoji]).
+  emoji,
+
+  /// Renders native flag emoji on mobile/macOS and automatically uses crisp
+  /// vector flags on Web, Windows, and Linux where flag emojis are commonly
+  /// missing or unsupported.
+  emojiWithVectorFallback,
+
+  /// Renders a styled two-letter ISO 3166-1 alpha-2 badge (e.g. `US`, `HK`).
+  alpha2Badge,
+}
+
+/// Displays a country's flag with accessible semantics, crisp vector rendering
+/// across Web, Desktop, and Mobile, optional shaped styling, custom renderer
+/// hook, and theme inheritance via [CountryWidgetTheme].
 class CountryFlag extends StatelessWidget {
   /// Creates a [CountryFlag] widget for [country].
   const CountryFlag({
@@ -28,6 +47,7 @@ class CountryFlag extends StatelessWidget {
     this.width,
     this.height,
     this.shape,
+    this.displayMode,
     this.padding,
     this.borderRadius,
     this.backgroundColor,
@@ -44,7 +64,7 @@ class CountryFlag extends StatelessWidget {
   /// The country whose flag should be displayed.
   final Country country;
 
-  /// Visual size of the flag glyph or container.
+  /// Visual size (height) of the flag glyph or container.
   ///
   /// Defaults to [CountryWidgetTheme.flagSize] or `24`.
   final double? size;
@@ -59,6 +79,13 @@ class CountryFlag extends StatelessWidget {
   ///
   /// Defaults to [CountryWidgetTheme.flagShape] or [CountryFlagShape.plain].
   final CountryFlagShape? shape;
+
+  /// Rendering mode for the flag.
+  ///
+  /// Defaults to [CountryWidgetTheme.flagDisplayMode] or
+  /// [CountryFlagDisplayMode.vector] so flags render reliably on Web, Desktop
+  /// (Windows/macOS/Linux), and Mobile.
+  final CountryFlagDisplayMode? displayMode;
 
   /// Optional custom inner padding for shaped or badge containers.
   final EdgeInsetsGeometry? padding;
@@ -75,14 +102,14 @@ class CountryFlag extends StatelessWidget {
   /// Optional shadows for shaped containers or alpha-2 fallback badges.
   final List<BoxShadow>? boxShadow;
 
-  /// Forces rendering a styled ISO alpha-2 code badge instead of the emoji.
+  /// Forces rendering a styled ISO alpha-2 code badge instead of a flag.
   final bool? forceAlpha2Badge;
 
-  /// Automatically falls back to an alpha-2 badge on [TargetPlatform.windows],
-  /// where emoji flag glyphs are not rendered as flag images.
+  /// Legacy option: when [displayMode] is [CountryFlagDisplayMode.emoji] and
+  /// this is `true`, falls back to an alpha-2 badge on [TargetPlatform.windows].
   final bool? useAlpha2BadgeOnWindows;
 
-  /// Custom text style for the emoji or alpha-2 badge label.
+  /// Custom text style for emoji or alpha-2 badge labels.
   final TextStyle? textStyle;
 
   /// Overrides the accessibility label announced by screen readers.
@@ -96,9 +123,201 @@ class CountryFlag extends StatelessWidget {
   /// already exposes the country name (such as [CountryChip]).
   final bool includeSemantics;
 
-  /// Completely custom flag renderer (e.g. SVG or image assets), still wrapped
-  /// in accessible [Semantics] when [includeSemantics] is `true`.
+  /// Completely custom flag renderer (e.g. custom SVG or image assets), still
+  /// wrapped in accessible [Semantics] when [includeSemantics] is `true`.
   final CountryFlagBuilder? builder;
+
+  static bool get _platformLacksReliableFlagEmoji =>
+      kIsWeb ||
+      defaultTargetPlatform == TargetPlatform.windows ||
+      defaultTargetPlatform == TargetPlatform.linux;
+
+  Widget _buildAlpha2Badge(
+    ThemeData theme,
+    double effectiveSize,
+    CountryFlagShape effectiveShape,
+    Color? effectiveBackgroundColor,
+    BoxBorder? effectiveBorder,
+    BorderRadiusGeometry? effectiveBorderRadius,
+  ) {
+    final badgeRadius = effectiveShape == CountryFlagShape.circle
+        ? null
+        : (effectiveBorderRadius ??
+            BorderRadius.circular(effectiveSize * 0.22));
+    return Container(
+      width: width ??
+          (effectiveShape == CountryFlagShape.circle
+              ? effectiveSize
+              : effectiveSize * 1.35),
+      height: height ?? effectiveSize,
+      padding: padding,
+      alignment: Alignment.center,
+      decoration: BoxDecoration(
+        color:
+            effectiveBackgroundColor ?? theme.colorScheme.secondaryContainer,
+        border: effectiveBorder ??
+            Border.all(
+              color: theme.colorScheme.outlineVariant,
+              width: 0.75,
+            ),
+        boxShadow: boxShadow,
+        shape: effectiveShape == CountryFlagShape.circle
+            ? BoxShape.circle
+            : BoxShape.rectangle,
+        borderRadius: badgeRadius,
+      ),
+      child: Text(
+        country.alpha2,
+        style: textStyle ??
+            TextStyle(
+              fontSize: effectiveSize * 0.45,
+              fontWeight: FontWeight.w700,
+              letterSpacing: 0.4,
+              color: theme.colorScheme.onSecondaryContainer,
+              height: 1.0,
+            ),
+      ),
+    );
+  }
+
+  Widget _buildVectorFlag(
+    ThemeData theme,
+    double effectiveSize,
+    CountryFlagShape effectiveShape,
+    Color? effectiveBackgroundColor,
+    BoxBorder? effectiveBorder,
+    BorderRadiusGeometry? effectiveBorderRadius,
+  ) {
+    final flagWidth = width ??
+        (effectiveShape == CountryFlagShape.circle
+            ? effectiveSize
+            : effectiveSize * 4 / 3);
+    final flagHeight = height ?? effectiveSize;
+
+    final fallback = _buildAlpha2Badge(
+      theme,
+      effectiveSize,
+      effectiveShape,
+      effectiveBackgroundColor,
+      effectiveBorder,
+      effectiveBorderRadius,
+    );
+
+    final rawFlag = cf.CountryFlag.fromCountryCode(
+      country.alpha2,
+      theme: cf.ImageTheme(
+        width: flagWidth,
+        height: flagHeight,
+        shape: const cf.Rectangle(),
+      ),
+      fallback: fallback,
+    );
+
+    final BorderRadiusGeometry? clipRadius = switch (effectiveShape) {
+      CountryFlagShape.plain => effectiveBorderRadius ?? BorderRadius.circular(2),
+      CountryFlagShape.circle => null,
+      CountryFlagShape.roundedRectangle =>
+        effectiveBorderRadius ?? BorderRadius.circular(effectiveSize * 0.22),
+    };
+
+    final Widget clipped = effectiveShape == CountryFlagShape.circle
+        ? ClipOval(child: rawFlag)
+        : ClipRRect(
+            borderRadius: clipRadius!,
+            child: rawFlag,
+          );
+
+    final needsWrapper = padding != null ||
+        effectiveBackgroundColor != null ||
+        effectiveBorder != null ||
+        boxShadow != null;
+
+    if (!needsWrapper) {
+      return SizedBox(
+        width: flagWidth,
+        height: flagHeight,
+        child: clipped,
+      );
+    }
+
+    return Container(
+      padding: padding,
+      decoration: BoxDecoration(
+        color: effectiveBackgroundColor,
+        border: effectiveBorder,
+        boxShadow: boxShadow,
+        shape: effectiveShape == CountryFlagShape.circle
+            ? BoxShape.circle
+            : BoxShape.rectangle,
+        borderRadius: clipRadius,
+      ),
+      child: SizedBox(
+        width: flagWidth,
+        height: flagHeight,
+        child: clipped,
+      ),
+    );
+  }
+
+  Widget _buildEmojiFlag(
+    ThemeData theme,
+    double effectiveSize,
+    CountryFlagShape effectiveShape,
+    Color? effectiveBackgroundColor,
+    BoxBorder? effectiveBorder,
+    BorderRadiusGeometry? effectiveBorderRadius,
+  ) {
+    final emoji = Text(
+      country.flagEmoji,
+      style: textStyle ?? TextStyle(fontSize: effectiveSize, height: 1.1),
+    );
+
+    return switch (effectiveShape) {
+      CountryFlagShape.plain =>
+        (width != null || height != null || padding != null)
+            ? Container(
+                width: width,
+                height: height,
+                padding: padding,
+                alignment: Alignment.center,
+                child: emoji,
+              )
+            : emoji,
+      CountryFlagShape.circle => Container(
+          width: width ?? effectiveSize * 1.5,
+          height: height ?? effectiveSize * 1.5,
+          padding: padding,
+          alignment: Alignment.center,
+          decoration: BoxDecoration(
+            color: effectiveBackgroundColor ??
+                theme.colorScheme.surfaceContainerLow,
+            border: effectiveBorder,
+            boxShadow: boxShadow,
+            shape: BoxShape.circle,
+          ),
+          child: emoji,
+        ),
+      CountryFlagShape.roundedRectangle => Container(
+          width: width,
+          height: height,
+          padding: padding ??
+              EdgeInsets.symmetric(
+                horizontal: effectiveSize * 0.25,
+                vertical: effectiveSize * 0.12,
+              ),
+          alignment: Alignment.center,
+          decoration: BoxDecoration(
+            color: effectiveBackgroundColor ??
+                theme.colorScheme.surfaceContainerLow,
+            border: effectiveBorder,
+            boxShadow: boxShadow,
+            borderRadius: effectiveBorderRadius ??
+                BorderRadius.circular(effectiveSize * 0.25),
+          ),
+          child: emoji,
+        ),
+    };
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -129,105 +348,64 @@ class CountryFlag extends StatelessWidget {
         forceAlpha2Badge ?? countryTheme?.forceAlpha2Badge ?? false;
     final effectiveWindowsFallback = useAlpha2BadgeOnWindows ??
         countryTheme?.useAlpha2BadgeOnWindows ??
-        true;
+        false;
     final effectiveBackgroundColor =
         backgroundColor ?? countryTheme?.flagBackgroundColor;
     final effectiveBorder = border ?? countryTheme?.flagBorder;
     final effectiveBorderRadius =
         borderRadius ?? countryTheme?.flagBorderRadius;
 
-    final shouldRenderAlpha2Badge = effectiveForceAlpha2 ||
-        (effectiveWindowsFallback &&
-            defaultTargetPlatform == TargetPlatform.windows);
-
-    Widget child;
-    if (shouldRenderAlpha2Badge) {
-      final badgeRadius = effectiveShape == CountryFlagShape.circle
-          ? null
-          : (effectiveBorderRadius ??
-              BorderRadius.circular(effectiveSize * 0.22));
-      child = Container(
-        width: width ?? effectiveSize * 1.35,
-        height: height ?? effectiveSize,
-        padding: padding,
-        alignment: Alignment.center,
-        decoration: BoxDecoration(
-          color: effectiveBackgroundColor ??
-              theme.colorScheme.secondaryContainer,
-          border: effectiveBorder ??
-              Border.all(
-                color: theme.colorScheme.outlineVariant,
-                width: 0.75,
-              ),
-          boxShadow: boxShadow,
-          shape: effectiveShape == CountryFlagShape.circle
-              ? BoxShape.circle
-              : BoxShape.rectangle,
-          borderRadius: badgeRadius,
-        ),
-        child: Text(
-          country.alpha2,
-          style: textStyle ??
-              TextStyle(
-                fontSize: effectiveSize * 0.45,
-                fontWeight: FontWeight.w700,
-                letterSpacing: 0.4,
-                color: theme.colorScheme.onSecondaryContainer,
-                height: 1.0,
-              ),
-        ),
-      );
+    final CountryFlagDisplayMode resolvedMode;
+    if (effectiveForceAlpha2) {
+      resolvedMode = CountryFlagDisplayMode.alpha2Badge;
     } else {
-      final emoji = Text(
-        country.flagEmoji,
-        style: textStyle ?? TextStyle(fontSize: effectiveSize, height: 1.1),
-      );
-
-      child = switch (effectiveShape) {
-        CountryFlagShape.plain => (width != null || height != null || padding != null)
-            ? Container(
-                width: width,
-                height: height,
-                padding: padding,
-                alignment: Alignment.center,
-                child: emoji,
-              )
-            : emoji,
-        CountryFlagShape.circle => Container(
-            width: width ?? effectiveSize * 1.5,
-            height: height ?? effectiveSize * 1.5,
-            padding: padding,
-            alignment: Alignment.center,
-            decoration: BoxDecoration(
-              color: effectiveBackgroundColor ??
-                  theme.colorScheme.surfaceContainerLow,
-              border: effectiveBorder,
-              boxShadow: boxShadow,
-              shape: BoxShape.circle,
-            ),
-            child: emoji,
-          ),
-        CountryFlagShape.roundedRectangle => Container(
-            width: width,
-            height: height,
-            padding: padding ??
-                EdgeInsets.symmetric(
-                  horizontal: effectiveSize * 0.25,
-                  vertical: effectiveSize * 0.12,
-                ),
-            alignment: Alignment.center,
-            decoration: BoxDecoration(
-              color: effectiveBackgroundColor ??
-                  theme.colorScheme.surfaceContainerLow,
-              border: effectiveBorder,
-              boxShadow: boxShadow,
-              borderRadius: effectiveBorderRadius ??
-                  BorderRadius.circular(effectiveSize * 0.25),
-            ),
-            child: emoji,
-          ),
+      final requestedMode = displayMode ??
+          countryTheme?.flagDisplayMode ??
+          CountryFlagDisplayMode.vector;
+      resolvedMode = switch (requestedMode) {
+        CountryFlagDisplayMode.vector => CountryFlagDisplayMode.vector,
+        CountryFlagDisplayMode.alpha2Badge =>
+          CountryFlagDisplayMode.alpha2Badge,
+        CountryFlagDisplayMode.emojiWithVectorFallback =>
+          _platformLacksReliableFlagEmoji
+              ? CountryFlagDisplayMode.vector
+              : CountryFlagDisplayMode.emoji,
+        CountryFlagDisplayMode.emoji =>
+          (effectiveWindowsFallback &&
+                  defaultTargetPlatform == TargetPlatform.windows)
+              ? CountryFlagDisplayMode.alpha2Badge
+              : CountryFlagDisplayMode.emoji,
       };
     }
+
+    final child = switch (resolvedMode) {
+      CountryFlagDisplayMode.vector => _buildVectorFlag(
+          theme,
+          effectiveSize,
+          effectiveShape,
+          effectiveBackgroundColor,
+          effectiveBorder,
+          effectiveBorderRadius,
+        ),
+      CountryFlagDisplayMode.alpha2Badge => _buildAlpha2Badge(
+          theme,
+          effectiveSize,
+          effectiveShape,
+          effectiveBackgroundColor,
+          effectiveBorder,
+          effectiveBorderRadius,
+        ),
+      CountryFlagDisplayMode.emoji ||
+      CountryFlagDisplayMode.emojiWithVectorFallback =>
+        _buildEmojiFlag(
+          theme,
+          effectiveSize,
+          effectiveShape,
+          effectiveBackgroundColor,
+          effectiveBorder,
+          effectiveBorderRadius,
+        ),
+    };
 
     return wrapSemantics(child);
   }

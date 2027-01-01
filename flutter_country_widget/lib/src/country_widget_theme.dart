@@ -122,6 +122,7 @@ class CountryWidgetTheme extends ThemeExtension<CountryWidgetTheme> {
     this.favoriteCountries,
     this.excludedCountries,
     this.pickerMode,
+    this.flagDisplayMode,
     this.flagShape,
     this.flagSize,
     this.flagBackgroundColor,
@@ -172,6 +173,10 @@ class CountryWidgetTheme extends ThemeExtension<CountryWidgetTheme> {
   /// Default presentation mode for picker fields ([CountryPickerMode.bottomSheet]
   /// or [CountryPickerMode.dialog]).
   final CountryPickerMode? pickerMode;
+
+  /// Default rendering mode for [CountryFlag] (defaults to
+  /// [CountryFlagDisplayMode.vector] for full Web/Desktop/Mobile support).
+  final CountryFlagDisplayMode? flagDisplayMode;
 
   /// Default visual shape for [CountryFlag].
   final CountryFlagShape? flagShape;
@@ -307,6 +312,7 @@ class CountryWidgetTheme extends ThemeExtension<CountryWidgetTheme> {
     Iterable<Country>? favoriteCountries,
     Iterable<Country>? excludedCountries,
     CountryPickerMode? pickerMode,
+    CountryFlagDisplayMode? flagDisplayMode,
     CountryFlagShape? flagShape,
     double? flagSize,
     Color? flagBackgroundColor,
@@ -351,6 +357,7 @@ class CountryWidgetTheme extends ThemeExtension<CountryWidgetTheme> {
       favoriteCountries: favoriteCountries ?? this.favoriteCountries,
       excludedCountries: excludedCountries ?? this.excludedCountries,
       pickerMode: pickerMode ?? this.pickerMode,
+      flagDisplayMode: flagDisplayMode ?? this.flagDisplayMode,
       flagShape: flagShape ?? this.flagShape,
       flagSize: flagSize ?? this.flagSize,
       flagBackgroundColor: flagBackgroundColor ?? this.flagBackgroundColor,
@@ -405,6 +412,7 @@ class CountryWidgetTheme extends ThemeExtension<CountryWidgetTheme> {
       favoriteCountries: t < 0.5 ? favoriteCountries : other.favoriteCountries,
       excludedCountries: t < 0.5 ? excludedCountries : other.excludedCountries,
       pickerMode: t < 0.5 ? pickerMode : other.pickerMode,
+      flagDisplayMode: t < 0.5 ? flagDisplayMode : other.flagDisplayMode,
       flagShape: t < 0.5 ? flagShape : other.flagShape,
       flagSize: _lerpDouble(flagSize, other.flagSize, t),
       flagBackgroundColor:

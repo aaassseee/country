@@ -108,7 +108,8 @@ void main() {
   });
 
   group('CountryFlag', () {
-    testWidgets('renders emoji or alpha-2 badge with accessible semantics',
+    testWidgets(
+        'renders crisp vector flag by default, plus emoji and alpha-2 modes',
         (tester) async {
       final semanticsHandle = tester.ensureSemantics();
 
@@ -118,9 +119,10 @@ void main() {
           home: Scaffold(
             body: Column(
               children: [
+                CountryFlag(country: Countries.usa),
                 CountryFlag(
                   country: Countries.hkg,
-                  useAlpha2BadgeOnWindows: false,
+                  displayMode: CountryFlagDisplayMode.emoji,
                 ),
                 CountryFlag(
                   country: Countries.jpn,
@@ -133,8 +135,11 @@ void main() {
         ),
       );
 
+      // Default mode renders vector SVG flag (works on Web, Desktop & Mobile).
+      expect(find.byKey(const Key('svgFlag')), findsOneWidget);
       expect(find.text(Countries.hkg.flagEmoji), findsOneWidget);
       expect(find.text('JP'), findsOneWidget);
+      expect(find.bySemanticsLabel('United States'), findsOneWidget);
       expect(find.bySemanticsLabel('Hong Kong'), findsOneWidget);
       expect(find.bySemanticsLabel('Japan'), findsOneWidget);
 

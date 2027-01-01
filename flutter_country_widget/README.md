@@ -162,10 +162,13 @@ CountryDropdownMenu(
 
 ### CountryFlag, CountryChip & CountryChipList
 
-`CountryFlag` renders emoji flags with accessible screen-reader labels,
-custom `builder` hook (e.g. for SVG flags), shaped containers, and automatic
-ISO alpha-2 badge fallback on Windows. `CountryChip` adapts between `Chip`,
-`ActionChip`, `FilterChip`, and `InputChip`.
+`CountryFlag` renders crisp, full-color binary-SVG vector flags across **Web,
+Windows, macOS, Linux, Android, and iOS** by default
+(`CountryFlagDisplayMode.vector`), with accessible screen-reader labels,
+shaped containers (`plain`, `circle`, `roundedRectangle`), optional
+`displayMode` (`vector`, `emoji`, `emojiWithVectorFallback`, `alpha2Badge`),
+and a custom `builder` hook. `CountryChip` adapts between `Chip`, `ActionChip`,
+`FilterChip`, and `InputChip`.
 
 When displaying large selections (up to all 249 countries), use
 `CountryChipList`:
