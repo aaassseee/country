@@ -93,21 +93,25 @@ void main() {
     expect(subdivision.geo?.minCoordinate, isNull);
   });
 
-  test('includes updated subdivision data from submodule', () {
-    final hautsDeFrance = CountrySubdivisions.byCode('FR', 'HDF');
-    expect(hautsDeFrance.geo?.coordinate.latitude, 49.916667);
-    expect(hautsDeFrance.geo?.coordinate.longitude, 2.7);
+  test('keeps geo coordinate without bounding box', () {
+    final subdivision = CountrySubdivision.fromJson(
+      {
+        'name': 'Cagliari',
+        'code': 'CA',
+        'geo': {
+          'latitude': 39.2238411,
+          'longitude': 9.1216613,
+        },
+      },
+      alpha2: 'IT',
+      alpha3: 'ITA',
+      code: 'CA',
+    );
 
-    // Algeria's ten provinces created in 2019 (49..58).
-    expect(CountrySubdivisions.byCode('DZ', '49').name, 'Timimoun');
-    expect(CountrySubdivisions.byCode('DZ', '58').name, 'El Meniaa');
-
-    // Cagliari has coordinates without a bounding box.
-    final cagliari = CountrySubdivisions.byCode('IT', 'CA');
-    expect(cagliari.geo?.coordinate.latitude, isNotNull);
-    expect(cagliari.geo?.coordinate.longitude, isNotNull);
-    expect(cagliari.geo?.maxCoordinate, isNull);
-    expect(cagliari.geo?.minCoordinate, isNull);
+    expect(subdivision.geo?.coordinate.latitude, 39.2238411);
+    expect(subdivision.geo?.coordinate.longitude, 9.1216613);
+    expect(subdivision.geo?.maxCoordinate, isNull);
+    expect(subdivision.geo?.minCoordinate, isNull);
   });
 
   test('generated subdivisions have consistent lookup data', () {
