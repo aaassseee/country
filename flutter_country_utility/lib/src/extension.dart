@@ -1,7 +1,8 @@
 import 'dart:ui';
 
-import 'package:collection/collection.dart';
 import 'package:country/country.dart';
+
+import 'country_utils.dart';
 
 extension CountryExtension on Country {
   @Deprecated('function name deprecated, use isoLocalizedShortName instead')
@@ -161,9 +162,14 @@ extension CountryExtension on Country {
     return false;
   }
 
+  static final RegExp _addressTokenPattern = RegExp(
+    r'\{\{(?:recipient|street|city|region_short|region|postalcode|country)\}\}',
+  );
+
   /// Formats [phoneNumber] into an E.164 international phone string
   /// (e.g. `'+85291234567'`, `'+447911123456'`), or returns `null` if no digits
-  /// are present.
+  /// are present or if [phoneNumber] begins with a `+` calling code for a
+  /// different country.
   ///
   /// Strips formatting characters, handles an existing leading `+$countryCode`,
   /// and removes a leading [normalizedNationalPrefix] when applicable.
@@ -179,27 +185,29 @@ extension CountryExtension on Country {
     }
 
     if (hasPlus) {
-      if (digits.startsWith(countryCode)) {
-        final national = digits.substring(countryCode.length);
-        return national.isEmpty ? null : '+$countryCode$national';
+      if (!digits.startsWith(countryCode)) {
+        return null;
       }
-      return '+$countryCode$digits';
+      digits = digits.substring(countryCode.length);
+      if (digits.isEmpty) {
+        return null;
+      }
+    } else {
+      final intlPrefix = normalizedInternationalPrefix;
+      if (intlPrefix != null &&
+          digits.startsWith('$intlPrefix$countryCode') &&
+          digits.length > intlPrefix.length + countryCode.length) {
+        digits = digits.substring(intlPrefix.length + countryCode.length);
+      }
     }
 
-    final intlPrefix = normalizedInternationalPrefix;
-    if (intlPrefix != null &&
-        digits.startsWith('$intlPrefix$countryCode') &&
-        digits.length > intlPrefix.length + countryCode.length) {
-      digits = digits.substring(intlPrefix.length + countryCode.length);
-    } else {
-      final trunk = normalizedNationalPrefix;
-      if (trunk != null && digits.startsWith(trunk)) {
-        final strippedLength = digits.length - trunk.length;
-        if (strippedLength > 0 &&
-            (nationalNumberLengths.isEmpty ||
-                nationalNumberLengths.contains(strippedLength))) {
-          digits = digits.substring(trunk.length);
-        }
+    final trunk = normalizedNationalPrefix;
+    if (trunk != null && digits.startsWith(trunk)) {
+      final strippedLength = digits.length - trunk.length;
+      if (strippedLength > 0 &&
+          (nationalNumberLengths.isEmpty ||
+              nationalNumberLengths.contains(strippedLength))) {
+        digits = digits.substring(trunk.length);
       }
     }
 
@@ -209,11 +217,14 @@ extension CountryExtension on Country {
   String _extractNationalDigits(String phoneNumber) {
     final trimmed = phoneNumber.trim();
     final hasPlus = trimmed.startsWith('+');
-    var digits = trimmed.replaceAll(RegExp(r'\D'), '');
+    final digits = trimmed.replaceAll(RegExp(r'\D'), '');
     if (digits.isEmpty) {
       return '';
     }
-    if (hasPlus && digits.startsWith(countryCode)) {
+    if (hasPlus) {
+      if (!digits.startsWith(countryCode)) {
+        return '';
+      }
       return digits.substring(countryCode.length);
     }
     final intlPrefix = normalizedInternationalPrefix;
@@ -259,16 +270,26 @@ extension CountryExtension on Country {
       '{{country}}': resolvedCountry.trim(),
     };
 
-    var rendered = template;
-    replacements.forEach((token, value) {
-      rendered = rendered.replaceAll(token, value);
-    });
-
-    final lines = rendered
-        .split('\n')
-        .map((line) => line.replaceAll(RegExp(r'[ \t]+'), ' ').trim())
-        .where((line) => line.isNotEmpty)
-        .toList();
+    final lines = <String>[];
+    for (final rawLine in template.split('\n')) {
+      var hadToken = false;
+      var hadNonEmptyToken = false;
+      final rendered = rawLine.replaceAllMapped(_addressTokenPattern, (match) {
+        hadToken = true;
+        final value = replacements[match.group(0)] ?? '';
+        if (value.isNotEmpty) {
+          hadNonEmptyToken = true;
+        }
+        return value;
+      });
+      if (hadToken && !hadNonEmptyToken) {
+        continue;
+      }
+      final cleaned = rendered.replaceAll(RegExp(r'[ \t]+'), ' ').trim();
+      if (cleaned.isNotEmpty) {
+        lines.add(cleaned);
+      }
+    }
 
     return lines.join('\n');
   }
@@ -315,9 +336,11 @@ extension CountryExtension on Country {
 }
 
 extension LocaleExtension on Locale {
-  /// Quick way to convert locale to country.
-  Country? get toCountry => Countries.values
-      .firstWhereOrNull((country) => country.alpha2 == countryCode);
+  /// Quick way to convert locale to country (O(1), case-insensitive).
+  Country? get toCountry {
+    final code = countryCode;
+    return code == null ? null : CountryUtils.fromAlpha2(code);
+  }
 
   /// Returns `true` if this locale's [countryCode] matches [country.alpha2]
   /// (case-insensitive).

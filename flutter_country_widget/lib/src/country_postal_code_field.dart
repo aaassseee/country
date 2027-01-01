@@ -11,10 +11,10 @@ typedef CountryOptionalHelperTextBuilder = String? Function(
 );
 
 /// A postal/ZIP code [TextFormField] bound to a [Country] that automatically
-/// validates input against [Country.postalCodeFormat], adapts when a country
-/// does not use postal codes, and inherits message defaults from
-/// [CountryWidgetTheme].
-class CountryPostalCodeField extends StatelessWidget {
+/// validates input against [Country.postalCodeFormat], re-validates when
+/// [country] changes, adapts when a country does not use postal codes, and
+/// inherits message defaults from [CountryWidgetTheme].
+class CountryPostalCodeField extends StatefulWidget {
   /// Creates a [CountryPostalCodeField] for [country].
   const CountryPostalCodeField({
     super.key,
@@ -29,6 +29,7 @@ class CountryPostalCodeField extends StatelessWidget {
     this.readOnly = false,
     this.autofocus = false,
     this.validateFormat = true,
+    this.isRequired = true,
     this.caseSensitiveValidation = false,
     this.hideWhenNotRequired = false,
     this.autoUppercase = true,
@@ -43,8 +44,13 @@ class CountryPostalCodeField extends StatelessWidget {
     this.keyboardType,
     this.textInputAction,
     this.textAlign = TextAlign.start,
+    this.textAlignVertical,
+    this.textDirection,
     this.maxLength,
     this.cursorColor,
+    this.cursorWidth = 2.0,
+    this.cursorHeight,
+    this.cursorRadius,
     this.onTap,
     this.onEditingComplete,
     this.onFieldSubmitted,
@@ -55,6 +61,7 @@ class CountryPostalCodeField extends StatelessWidget {
     this.scrollPadding = const EdgeInsets.all(20),
     this.buildCounter,
     this.mouseCursor,
+    this.locale,
   });
 
   /// Country whose postal code rules govern this field.
@@ -92,11 +99,18 @@ class CountryPostalCodeField extends StatelessWidget {
   /// [Country.postalCode] is `true`.
   final bool validateFormat;
 
+  /// When `true` (default) and [validateFormat] is `true`, requires a non-empty
+  /// value for countries where [Country.postalCode] is `true`.
+  ///
+  /// Set to `false` to validate format only when the user enters a non-empty
+  /// value.
+  final bool isRequired;
+
   /// Whether postal code regex validation should be case-sensitive.
   final bool caseSensitiveValidation;
 
-  /// When `true` and [Country.postalCode] is `false`, renders
-  /// [SizedBox.shrink] instead of an input field.
+  /// When `true` and [Country.postalCode] is `false`, hides the text field
+  /// while still notifying [onSaved] with `''` on `Form.save()`.
   final bool hideWhenNotRequired;
 
   /// When `true` (default), automatically uppercases entered letters (helpful
@@ -104,15 +118,17 @@ class CountryPostalCodeField extends StatelessWidget {
   final bool autoUppercase;
 
   /// Whether to automatically display helper text when [Country.postalCode] is
-  /// `false` and [decoration.helperText] is `null`.
+  /// `false` and neither [InputDecoration.helperText] nor
+  /// [InputDecoration.helper] is set.
   final bool showOptionalHelperText;
 
   /// Custom helper text generator for countries where [Country.postalCode] is
   /// `false`.
   final CountryOptionalHelperTextBuilder? optionalHelperTextBuilder;
 
-  /// Error message shown when [Country.postalCode] is `true` and the input is
-  /// empty. Falls back to [CountryWidgetTheme.postalCodeRequiredMessage].
+  /// Error message shown when [Country.postalCode] is `true`, [isRequired] is
+  /// `true`, and the input is empty. Falls back to
+  /// [CountryWidgetTheme.postalCodeRequiredMessage].
   final String? requiredMessage;
 
   /// Error message shown when the input fails [Country.postalCodeFormat].
@@ -134,11 +150,26 @@ class CountryPostalCodeField extends StatelessWidget {
   /// Horizontal text alignment inside the postal code input.
   final TextAlign textAlign;
 
+  /// Vertical text alignment inside the postal code input.
+  final TextAlignVertical? textAlignVertical;
+
+  /// Text direction for the postal code input.
+  final TextDirection? textDirection;
+
   /// Optional maximum character length.
   final int? maxLength;
 
   /// Cursor color.
   final Color? cursorColor;
+
+  /// Cursor width.
+  final double cursorWidth;
+
+  /// Cursor height.
+  final double? cursorHeight;
+
+  /// Cursor radius.
+  final Radius? cursorRadius;
 
   /// Called when the field is tapped.
   final GestureTapCallback? onTap;
@@ -170,89 +201,178 @@ class CountryPostalCodeField extends StatelessWidget {
   /// Mouse cursor for the field.
   final MouseCursor? mouseCursor;
 
+  /// Optional [Locale] override for default optional helper text.
+  final Locale? locale;
+
+  @override
+  State<CountryPostalCodeField> createState() => _CountryPostalCodeFieldState();
+}
+
+class _CountryPostalCodeFieldState extends State<CountryPostalCodeField> {
+  static const _upperCaseFormatter = _UpperCaseTextFormatter();
+
+  final GlobalKey<FormFieldState<String>> _fieldKey =
+      GlobalKey<FormFieldState<String>>();
+
+  @override
+  void didUpdateWidget(covariant CountryPostalCodeField oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    final rulesChanged = widget.country.alpha2 != oldWidget.country.alpha2 ||
+        widget.validateFormat != oldWidget.validateFormat ||
+        widget.isRequired != oldWidget.isRequired ||
+        widget.caseSensitiveValidation != oldWidget.caseSensitiveValidation;
+    if (rulesChanged) {
+      final fieldState = _fieldKey.currentState;
+      if (fieldState != null &&
+          (fieldState.hasError ||
+              widget.autovalidateMode == AutovalidateMode.always ||
+              widget.autovalidateMode == AutovalidateMode.onUserInteraction)) {
+        WidgetsBinding.instance.addPostFrameCallback((_) {
+          if (!mounted) return;
+          _fieldKey.currentState?.validate();
+        });
+      }
+    }
+  }
+
   String? _validate(BuildContext context, String? value) {
     final trimmed = value?.trim() ?? '';
-    if (validateFormat && country.postalCode) {
+    if (widget.validateFormat && widget.country.postalCode) {
       final countryTheme = CountryWidgetTheme.maybeOf(context);
       if (trimmed.isEmpty) {
-        return requiredMessage ??
-            countryTheme?.postalCodeRequiredMessage ??
-            'Postal code is required';
-      }
-      if (!country.isValidPostalCode(
+        if (widget.isRequired) {
+          return widget.requiredMessage ??
+              countryTheme?.postalCodeRequiredMessage ??
+              'Postal code is required';
+        }
+      } else if (!widget.country.isValidPostalCode(
         trimmed,
-        caseSensitive: caseSensitiveValidation,
+        caseSensitive: widget.caseSensitiveValidation,
       )) {
-        return invalidFormatMessage ??
+        return widget.invalidFormatMessage ??
             countryTheme?.invalidPostalCodeMessage ??
             'Invalid postal code';
       }
     }
-    return validator?.call(value);
+    return widget.validator?.call(value);
   }
 
   @override
   Widget build(BuildContext context) {
-    if (hideWhenNotRequired && !country.postalCode) {
-      return const SizedBox.shrink();
+    if (widget.hideWhenNotRequired && !widget.country.postalCode) {
+      return Offstage(
+        offstage: true,
+        child: FormField<String>(
+          initialValue: '',
+          onSaved: (_) => widget.onSaved?.call(''),
+          builder: (_) => const SizedBox.shrink(),
+        ),
+      );
     }
 
-    final helperText = decoration.helperText ??
-        (!country.postalCode && showOptionalHelperText
-            ? (optionalHelperTextBuilder != null
-                ? optionalHelperTextBuilder!(context, country)
-                : 'Optional for ${country.alpha2}')
-            : null);
+    final effectiveLocale = widget.locale ?? context.currentLocale;
+    final helperText = (widget.decoration.helper == null &&
+            widget.decoration.helperText == null &&
+            !widget.country.postalCode &&
+            widget.showOptionalHelperText)
+        ? (widget.optionalHelperTextBuilder != null
+            ? widget.optionalHelperTextBuilder!(context, widget.country)
+            : 'Optional for ${widget.country.isoLocalizedShortNameOrDefault(effectiveLocale)}')
+        : null;
+
+    final effectiveDecoration = helperText != null
+        ? widget.decoration.copyWith(helperText: helperText)
+        : widget.decoration;
 
     final formatters = <TextInputFormatter>[
-      if (autoUppercase) _UpperCaseTextFormatter(),
-      ...?inputFormatters,
+      if (widget.autoUppercase) _upperCaseFormatter,
+      ...?widget.inputFormatters,
     ];
 
+    final effectiveInitialValue = widget.controller == null
+        ? (widget.autoUppercase
+            ? widget.initialValue?.toUpperCase()
+            : widget.initialValue)
+        : null;
+
     return TextFormField(
-      controller: controller,
-      initialValue: controller == null ? initialValue : null,
-      focusNode: focusNode,
-      enabled: enabled,
-      readOnly: readOnly,
-      autofocus: autofocus,
-      keyboardType: keyboardType,
-      autovalidateMode: autovalidateMode,
-      textInputAction: textInputAction,
-      textAlign: textAlign,
-      maxLength: maxLength,
-      cursorColor: cursorColor,
-      textCapitalization: autoUppercase
+      key: _fieldKey,
+      controller: widget.controller,
+      initialValue: effectiveInitialValue,
+      focusNode: widget.focusNode,
+      enabled: widget.enabled,
+      readOnly: widget.readOnly,
+      autofocus: widget.autofocus,
+      keyboardType: widget.keyboardType,
+      autovalidateMode: widget.autovalidateMode,
+      textInputAction: widget.textInputAction,
+      textAlign: widget.textAlign,
+      textAlignVertical: widget.textAlignVertical,
+      textDirection: widget.textDirection,
+      maxLength: widget.maxLength,
+      cursorColor: widget.cursorColor,
+      cursorWidth: widget.cursorWidth,
+      cursorHeight: widget.cursorHeight,
+      cursorRadius: widget.cursorRadius,
+      textCapitalization: widget.autoUppercase
           ? TextCapitalization.characters
           : TextCapitalization.none,
       inputFormatters: formatters.isEmpty ? null : formatters,
-      style: style,
-      autofillHints: autofillHints,
-      enableInteractiveSelection: enableInteractiveSelection,
-      scrollPadding: scrollPadding,
-      buildCounter: buildCounter,
-      mouseCursor: mouseCursor,
-      decoration: decoration.copyWith(helperText: helperText),
-      onTap: onTap,
-      onEditingComplete: onEditingComplete,
-      onChanged: onChanged,
-      onSaved: onSaved,
-      onFieldSubmitted: onFieldSubmitted,
+      style: widget.style,
+      autofillHints: widget.autofillHints,
+      enableInteractiveSelection: widget.enableInteractiveSelection,
+      scrollPadding: widget.scrollPadding,
+      buildCounter: widget.buildCounter,
+      mouseCursor: widget.mouseCursor,
+      decoration: effectiveDecoration,
+      onTap: widget.onTap,
+      onEditingComplete: widget.onEditingComplete,
+      onChanged: widget.onChanged,
+      onSaved: widget.onSaved,
+      onFieldSubmitted: widget.onFieldSubmitted,
       validator: (value) => _validate(context, value),
     );
   }
 }
 
 class _UpperCaseTextFormatter extends TextInputFormatter {
+  const _UpperCaseTextFormatter();
+
   @override
   TextEditingValue formatEditUpdate(
     TextEditingValue oldValue,
     TextEditingValue newValue,
   ) {
-    final upper = newValue.text.toUpperCase();
-    if (upper == newValue.text) {
+    // Avoid disrupting active IME composition (e.g. CJK / swipe keyboards).
+    if (newValue.composing.isValid && !newValue.composing.isCollapsed) {
       return newValue;
     }
-    return newValue.copyWith(text: upper);
+
+    final text = newValue.text;
+    final upper = text.toUpperCase();
+    if (upper == text) {
+      return newValue;
+    }
+
+    if (upper.length == text.length) {
+      return newValue.copyWith(text: upper);
+    }
+
+    int mapOffset(int offset) {
+      if (offset < 0) return offset;
+      final clamped = offset.clamp(0, text.length);
+      return text.substring(0, clamped).toUpperCase().length;
+    }
+
+    return TextEditingValue(
+      text: upper,
+      selection: TextSelection(
+        baseOffset: mapOffset(newValue.selection.baseOffset),
+        extentOffset: mapOffset(newValue.selection.extentOffset),
+        affinity: newValue.selection.affinity,
+        isDirectional: newValue.selection.isDirectional,
+      ),
+      composing: TextRange.empty,
+    );
   }
 }

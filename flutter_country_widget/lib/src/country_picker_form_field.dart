@@ -26,237 +26,471 @@ class CountryPickerFormField extends FormField<Country> {
     super.validator,
     super.autovalidateMode,
     super.enabled = true,
-    ValueChanged<Country?>? onChanged,
-    Iterable<Country> selectableCountries = Countries.values,
-    Iterable<Country>? favoriteCountries,
-    Iterable<Country>? excludedCountries,
-    CountryPickerMode? pickerMode,
-    CountryPickerLauncher? pickerLauncher,
-    String? pickerTitle,
-    Widget? pickerTitleWidget,
-    bool showSearch = true,
-    bool autofocusSearch = false,
-    String? searchHintText,
-    InputDecoration? searchDecoration,
-    CountrySearchFieldBuilder? searchFieldBuilder,
-    String? favoriteSectionTitle,
-    String? allSectionTitle,
-    bool showSectionHeaders = true,
-    CountryPickerItemBuilder? pickerItemBuilder,
-    CountryWidgetBuilder? pickerTitleBuilder,
-    CountryWidgetBuilder? pickerSubtitleBuilder,
-    WidgetBuilder? pickerEmptyBuilder,
-    CountryFilterMatcher? filterMatcher,
-    Comparator<Country>? comparator,
-    Color? pickerBackgroundColor,
-    ShapeBorder? pickerShape,
-    double pickerInitialChildSize = 0.75,
-    double pickerMaxWidth = 480,
-    double pickerMaxHeight = 600,
-    InputDecoration decoration = const InputDecoration(),
-    String? hintText,
-    TextStyle? hintStyle,
-    TextStyle? selectedTextStyle,
-    WidgetBuilder? placeholderBuilder,
-    bool showFlag = true,
-    double flagSize = 20,
-    CountryFlagShape? flagShape,
-    CountryFlagBuilder? flagBuilder,
-    bool showCallingCode = false,
-    bool showCurrencyCode = false,
-    bool showAlpha2 = false,
-    bool allowClear = false,
-    bool sortByName = true,
-    Widget? trailingIcon,
-    Widget? clearIcon,
-    String clearTooltip = 'Clear selection',
-    BorderRadius? borderRadius,
-    FocusNode? focusNode,
-    bool autofocus = false,
-    MouseCursor? mouseCursor,
-    CountryWidgetBuilder? selectedBuilder,
-    Locale? locale,
+    super.restorationId,
+    this.onChanged,
+    this.selectableCountries = Countries.values,
+    this.favoriteCountries,
+    this.excludedCountries,
+    this.pickerMode,
+    this.pickerLauncher,
+    this.pickerTitle,
+    this.pickerTitleWidget,
+    this.showSearch = true,
+    this.autofocusSearch = false,
+    this.searchHintText,
+    this.searchDecoration,
+    this.searchFieldBuilder,
+    this.favoriteSectionTitle,
+    this.allSectionTitle,
+    this.showSectionHeaders = true,
+    this.pickerItemBuilder,
+    this.pickerTitleBuilder,
+    this.pickerSubtitleBuilder,
+    this.pickerEmptyBuilder,
+    this.filterMatcher,
+    this.comparator,
+    this.pickerBackgroundColor,
+    this.pickerShape,
+    this.pickerInitialChildSize = 0.75,
+    this.pickerMaxWidth = 480,
+    this.pickerMaxHeight = 600,
+    this.decoration = const InputDecoration(),
+    this.hintText,
+    this.hintStyle,
+    this.selectedTextStyle,
+    this.placeholderBuilder,
+    this.showFlag = true,
+    this.flagSize,
+    this.flagShape,
+    this.flagDisplayMode,
+    this.flagBuilder,
+    this.showCallingCode = false,
+    this.showCurrencyCode = false,
+    this.showAlpha2 = false,
+    this.allowClear = false,
+    this.sortByName = true,
+    this.trailingIcon,
+    this.clearIcon,
+    this.clearTooltip = 'Clear selection',
+    this.borderRadius,
+    this.focusNode,
+    this.autofocus = false,
+    this.mouseCursor,
+    this.selectedBuilder,
+    this.locale,
   }) : super(
-          builder: (field) {
-            final context = field.context;
-            final theme = Theme.of(context);
-            final countryTheme = CountryWidgetTheme.maybeOf(context);
-            final effectiveLocale = locale ?? context.currentLocale;
-            final effectiveMode = pickerMode ??
-                countryTheme?.pickerMode ??
-                CountryPickerMode.bottomSheet;
-            final selected = field.value;
+          builder: (field) =>
+              (field as _CountryPickerFormFieldState)._buildField(field.context),
+        );
 
-            Future<void> openPicker() async {
-              if (!enabled) return;
-              final Country? picked;
-              if (pickerLauncher != null) {
-                picked = await pickerLauncher(context, selected);
-              } else if (effectiveMode == CountryPickerMode.bottomSheet) {
-                picked = await showCountryPickerBottomSheet(
-                  context: context,
-                  selectableCountries: selectableCountries,
-                  favoriteCountries: favoriteCountries,
-                  excludedCountries: excludedCountries,
-                  selectedCountry: selected,
-                  title: pickerTitle,
-                  titleWidget: pickerTitleWidget,
-                  sortByName: sortByName,
-                  comparator: comparator,
-                  filterMatcher: filterMatcher,
-                  showSearch: showSearch,
-                  autofocusSearch: autofocusSearch,
-                  searchHintText: searchHintText,
-                  searchDecoration: searchDecoration,
-                  searchFieldBuilder: searchFieldBuilder,
-                  favoriteSectionTitle: favoriteSectionTitle,
-                  allSectionTitle: allSectionTitle,
-                  showSectionHeaders: showSectionHeaders,
-                  showFlag: showFlag,
-                  flagShape: flagShape,
-                  flagBuilder: flagBuilder,
-                  showCallingCode: showCallingCode,
-                  showCurrencyCode: showCurrencyCode,
-                  showAlpha2: showAlpha2,
-                  itemBuilder: pickerItemBuilder,
-                  titleBuilder: pickerTitleBuilder,
-                  subtitleBuilder: pickerSubtitleBuilder,
-                  emptyBuilder: pickerEmptyBuilder,
-                  backgroundColor: pickerBackgroundColor,
-                  shape: pickerShape,
-                  initialChildSize: pickerInitialChildSize,
-                  locale: effectiveLocale,
-                );
-              } else {
-                picked = await showCountryPickerDialog(
-                  context: context,
-                  selectableCountries: selectableCountries,
-                  favoriteCountries: favoriteCountries,
-                  excludedCountries: excludedCountries,
-                  selectedCountry: selected,
-                  title: pickerTitle ?? 'Select country',
-                  titleWidget: pickerTitleWidget,
-                  sortByName: sortByName,
-                  comparator: comparator,
-                  filterMatcher: filterMatcher,
-                  showSearch: showSearch,
-                  autofocusSearch: autofocusSearch,
-                  searchHintText: searchHintText,
-                  searchDecoration: searchDecoration,
-                  searchFieldBuilder: searchFieldBuilder,
-                  favoriteSectionTitle: favoriteSectionTitle,
-                  allSectionTitle: allSectionTitle,
-                  showSectionHeaders: showSectionHeaders,
-                  showFlag: showFlag,
-                  flagShape: flagShape,
-                  flagBuilder: flagBuilder,
-                  showCallingCode: showCallingCode,
-                  showCurrencyCode: showCurrencyCode,
-                  showAlpha2: showAlpha2,
-                  itemBuilder: pickerItemBuilder,
-                  titleBuilder: pickerTitleBuilder,
-                  subtitleBuilder: pickerSubtitleBuilder,
-                  emptyBuilder: pickerEmptyBuilder,
-                  backgroundColor: pickerBackgroundColor,
-                  shape: pickerShape,
-                  maxWidth: pickerMaxWidth,
-                  maxHeight: pickerMaxHeight,
-                  locale: effectiveLocale,
-                );
-              }
+  /// Called when the selected country changes.
+  final ValueChanged<Country?>? onChanged;
 
-              if (!field.mounted) return;
-              if (picked != null) {
-                field.didChange(picked);
-                onChanged?.call(picked);
-              }
-            }
+  /// Pool of selectable countries.
+  final Iterable<Country> selectableCountries;
 
-            final effectiveDecoration = decoration
-                .applyDefaults(theme.inputDecorationTheme)
-                .copyWith(
-                  errorText: field.errorText,
-                  enabled: enabled,
-                  suffixIcon: decoration.suffixIcon ??
-                      Row(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          if (allowClear && selected != null && enabled)
-                            IconButton(
-                              icon: clearIcon ??
-                                  const Icon(Icons.clear, size: 20),
-                              tooltip: clearTooltip,
-                              onPressed: () {
-                                field.didChange(null);
-                                onChanged?.call(null);
-                              },
-                            ),
-                          Padding(
-                            padding: const EdgeInsetsDirectional.only(end: 12),
-                            child: trailingIcon ??
-                                const Icon(Icons.arrow_drop_down),
-                          ),
-                        ],
-                      ),
-                );
+  /// Countries pinned at the top of the picker.
+  final Iterable<Country>? favoriteCountries;
 
-            Widget content;
-            if (selected == null) {
-              content = placeholderBuilder != null
-                  ? placeholderBuilder(context)
-                  : Text(
-                      hintText ?? decoration.hintText ?? '',
-                      style: hintStyle ??
-                          theme.textTheme.bodyLarge?.copyWith(
-                            color: theme.hintColor,
-                          ),
-                      overflow: TextOverflow.ellipsis,
-                    );
-            } else if (selectedBuilder != null) {
-              content = selectedBuilder(context, selected);
-            } else {
-              final suffixParts = <String>[
-                if (showAlpha2) selected.alpha2,
-                if (showCallingCode) selected.dialCode,
-                if (showCurrencyCode) selected.currencyCode,
-              ];
-              final text = suffixParts.isEmpty
-                  ? selected.isoLocalizedShortNameOrDefault(effectiveLocale)
-                  : '${selected.isoLocalizedShortNameOrDefault(effectiveLocale)} (${suffixParts.join(' · ')})';
-              content = Row(
+  /// Countries excluded from selection.
+  final Iterable<Country>? excludedCountries;
+
+  /// Presentation mode for the picker ([CountryPickerMode.bottomSheet] or
+  /// [CountryPickerMode.dialog]).
+  final CountryPickerMode? pickerMode;
+
+  /// Custom picker launcher replacing the built-in sheet/dialog.
+  final CountryPickerLauncher? pickerLauncher;
+
+  /// Optional title for the picker sheet/dialog.
+  final String? pickerTitle;
+
+  /// Optional custom title widget for the picker sheet/dialog.
+  final Widget? pickerTitleWidget;
+
+  /// Whether to show the search bar inside the picker.
+  final bool showSearch;
+
+  /// Whether to autofocus the search bar inside the picker.
+  final bool autofocusSearch;
+
+  /// Placeholder text inside the picker search input.
+  final String? searchHintText;
+
+  /// Custom decoration for the picker search input.
+  final InputDecoration? searchDecoration;
+
+  /// Custom search field builder for the picker.
+  final CountrySearchFieldBuilder? searchFieldBuilder;
+
+  /// Section header shown above favorite countries.
+  final String? favoriteSectionTitle;
+
+  /// Section header shown above remaining countries.
+  final String? allSectionTitle;
+
+  /// Whether to display section headers when favorites are present.
+  final bool showSectionHeaders;
+
+  /// Custom row builder for the picker.
+  final CountryPickerItemBuilder? pickerItemBuilder;
+
+  /// Custom title builder for default picker rows.
+  final CountryWidgetBuilder? pickerTitleBuilder;
+
+  /// Custom subtitle builder for default picker rows.
+  final CountryWidgetBuilder? pickerSubtitleBuilder;
+
+  /// Custom empty-state builder for the picker.
+  final WidgetBuilder? pickerEmptyBuilder;
+
+  /// Custom search filter predicate for the picker.
+  final CountryFilterMatcher? filterMatcher;
+
+  /// Custom comparator for sorting countries in the picker.
+  final Comparator<Country>? comparator;
+
+  /// Background color for the picker sheet/dialog.
+  final Color? pickerBackgroundColor;
+
+  /// Shape for the picker sheet/dialog.
+  final ShapeBorder? pickerShape;
+
+  /// Initial height ratio for bottom-sheet mode.
+  final double pickerInitialChildSize;
+
+  /// Maximum width for dialog mode.
+  final double pickerMaxWidth;
+
+  /// Maximum height for dialog mode.
+  final double pickerMaxHeight;
+
+  /// Decoration applied to the [InputDecorator].
+  final InputDecoration decoration;
+
+  /// Optional hint text when no country is selected.
+  final String? hintText;
+
+  /// Optional text style for [hintText].
+  final TextStyle? hintStyle;
+
+  /// Optional text style for the selected country label.
+  final TextStyle? selectedTextStyle;
+
+  /// Custom placeholder widget when no country is selected.
+  final WidgetBuilder? placeholderBuilder;
+
+  /// Whether to show [CountryFlag] next to the selected country.
+  final bool showFlag;
+
+  /// Size of the flag. Falls back to [CountryWidgetTheme.flagSize] or `20`.
+  final double? flagSize;
+
+  /// Shape override for the embedded [CountryFlag].
+  final CountryFlagShape? flagShape;
+
+  /// Display mode override for the embedded [CountryFlag].
+  final CountryFlagDisplayMode? flagDisplayMode;
+
+  /// Custom flag widget builder.
+  final CountryFlagBuilder? flagBuilder;
+
+  /// Whether to show the international calling code.
+  final bool showCallingCode;
+
+  /// Whether to show the ISO 4217 currency code.
+  final bool showCurrencyCode;
+
+  /// Whether to show the ISO 3166-1 alpha-2 code.
+  final bool showAlpha2;
+
+  /// Whether to display a clear button when a country is selected.
+  final bool allowClear;
+
+  /// Whether to sort countries alphabetically by localized short name.
+  final bool sortByName;
+
+  /// Custom trailing dropdown icon.
+  final Widget? trailingIcon;
+
+  /// Custom clear icon when [allowClear] is `true`.
+  final Widget? clearIcon;
+
+  /// Tooltip for the clear icon button.
+  final String clearTooltip;
+
+  /// Ink splash border radius.
+  final BorderRadius? borderRadius;
+
+  /// Optional [FocusNode] for keyboard focus management.
+  final FocusNode? focusNode;
+
+  /// Whether this field should autofocus.
+  final bool autofocus;
+
+  /// Optional mouse cursor.
+  final MouseCursor? mouseCursor;
+
+  /// Custom builder for the selected country display.
+  final CountryWidgetBuilder? selectedBuilder;
+
+  /// Optional [Locale] override.
+  final Locale? locale;
+
+  @override
+  FormFieldState<Country> createState() => _CountryPickerFormFieldState();
+}
+
+class _CountryPickerFormFieldState extends FormFieldState<Country> {
+  FocusNode? _internalFocusNode;
+
+  FocusNode get _effectiveFocusNode => widget.focusNode ?? _internalFocusNode!;
+
+  @override
+  CountryPickerFormField get widget => super.widget as CountryPickerFormField;
+
+  @override
+  void initState() {
+    super.initState();
+    if (widget.focusNode == null) {
+      _internalFocusNode = FocusNode();
+    }
+    _effectiveFocusNode.addListener(_handleFocusChanged);
+  }
+
+  @override
+  void didUpdateWidget(covariant CountryPickerFormField oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (widget.focusNode != oldWidget.focusNode) {
+      (oldWidget.focusNode ?? _internalFocusNode)
+          ?.removeListener(_handleFocusChanged);
+      if (oldWidget.focusNode == null) {
+        _internalFocusNode?.dispose();
+        _internalFocusNode = null;
+      }
+      if (widget.focusNode == null) {
+        _internalFocusNode = FocusNode();
+      }
+      _effectiveFocusNode.addListener(_handleFocusChanged);
+    }
+
+    if (widget.initialValue?.alpha2 != oldWidget.initialValue?.alpha2) {
+      setValue(widget.initialValue);
+    }
+  }
+
+  @override
+  void dispose() {
+    _effectiveFocusNode.removeListener(_handleFocusChanged);
+    _internalFocusNode?.dispose();
+    super.dispose();
+  }
+
+  void _handleFocusChanged() {
+    if (mounted) {
+      setState(() {});
+    }
+  }
+
+  Future<void> _openPicker() async {
+    if (!widget.enabled) return;
+    FocusManager.instance.primaryFocus?.unfocus();
+    _effectiveFocusNode.requestFocus();
+
+    final countryTheme = CountryWidgetTheme.maybeOf(context);
+    final effectiveLocale = widget.locale ?? context.currentLocale;
+    final effectiveMode = widget.pickerMode ??
+        countryTheme?.pickerMode ??
+        CountryPickerMode.bottomSheet;
+    final selected = value;
+
+    final Country? picked;
+    if (widget.pickerLauncher != null) {
+      picked = await widget.pickerLauncher!(context, selected);
+    } else if (effectiveMode == CountryPickerMode.bottomSheet) {
+      picked = await showCountryPickerBottomSheet(
+        context: context,
+        selectableCountries: widget.selectableCountries,
+        favoriteCountries: widget.favoriteCountries,
+        excludedCountries: widget.excludedCountries,
+        selectedCountry: selected,
+        title: widget.pickerTitle,
+        titleWidget: widget.pickerTitleWidget,
+        sortByName: widget.sortByName,
+        comparator: widget.comparator,
+        filterMatcher: widget.filterMatcher,
+        showSearch: widget.showSearch,
+        autofocusSearch: widget.autofocusSearch,
+        searchHintText: widget.searchHintText,
+        searchDecoration: widget.searchDecoration,
+        searchFieldBuilder: widget.searchFieldBuilder,
+        favoriteSectionTitle: widget.favoriteSectionTitle,
+        allSectionTitle: widget.allSectionTitle,
+        showSectionHeaders: widget.showSectionHeaders,
+        showFlag: widget.showFlag,
+        flagSize: widget.flagSize,
+        flagShape: widget.flagShape,
+        flagBuilder: widget.flagBuilder,
+        showCallingCode: widget.showCallingCode,
+        showCurrencyCode: widget.showCurrencyCode,
+        showAlpha2: widget.showAlpha2,
+        itemBuilder: widget.pickerItemBuilder,
+        titleBuilder: widget.pickerTitleBuilder,
+        subtitleBuilder: widget.pickerSubtitleBuilder,
+        emptyBuilder: widget.pickerEmptyBuilder,
+        backgroundColor: widget.pickerBackgroundColor,
+        shape: widget.pickerShape,
+        initialChildSize: widget.pickerInitialChildSize,
+        locale: effectiveLocale,
+      );
+    } else {
+      picked = await showCountryPickerDialog(
+        context: context,
+        selectableCountries: widget.selectableCountries,
+        favoriteCountries: widget.favoriteCountries,
+        excludedCountries: widget.excludedCountries,
+        selectedCountry: selected,
+        title: widget.pickerTitle,
+        titleWidget: widget.pickerTitleWidget,
+        sortByName: widget.sortByName,
+        comparator: widget.comparator,
+        filterMatcher: widget.filterMatcher,
+        showSearch: widget.showSearch,
+        autofocusSearch: widget.autofocusSearch,
+        searchHintText: widget.searchHintText,
+        searchDecoration: widget.searchDecoration,
+        searchFieldBuilder: widget.searchFieldBuilder,
+        favoriteSectionTitle: widget.favoriteSectionTitle,
+        allSectionTitle: widget.allSectionTitle,
+        showSectionHeaders: widget.showSectionHeaders,
+        showFlag: widget.showFlag,
+        flagSize: widget.flagSize,
+        flagShape: widget.flagShape,
+        flagBuilder: widget.flagBuilder,
+        showCallingCode: widget.showCallingCode,
+        showCurrencyCode: widget.showCurrencyCode,
+        showAlpha2: widget.showAlpha2,
+        itemBuilder: widget.pickerItemBuilder,
+        titleBuilder: widget.pickerTitleBuilder,
+        subtitleBuilder: widget.pickerSubtitleBuilder,
+        emptyBuilder: widget.pickerEmptyBuilder,
+        backgroundColor: widget.pickerBackgroundColor,
+        shape: widget.pickerShape,
+        maxWidth: widget.pickerMaxWidth,
+        maxHeight: widget.pickerMaxHeight,
+        locale: effectiveLocale,
+      );
+    }
+
+    if (!mounted) return;
+    if (picked != null) {
+      didChange(picked);
+      widget.onChanged?.call(picked);
+    }
+  }
+
+  Widget _buildField(BuildContext context) {
+    final theme = Theme.of(context);
+    final countryTheme = CountryWidgetTheme.maybeOf(context);
+    final effectiveLocale = widget.locale ?? context.currentLocale;
+    final selected = value;
+    final hasCustomPlaceholder =
+        selected == null && widget.placeholderBuilder != null;
+    final effectiveHintText =
+        hasCustomPlaceholder ? null : (widget.hintText ?? widget.decoration.hintText);
+
+    final effectiveDecoration = widget.decoration
+        .applyDefaults(theme.inputDecorationTheme)
+        .copyWith(
+          errorText: errorText,
+          enabled: widget.enabled,
+          hintText: effectiveHintText,
+          hintStyle: widget.hintStyle ?? widget.decoration.hintStyle,
+          suffixIcon: widget.decoration.suffixIcon ??
+              Row(
+                mainAxisSize: MainAxisSize.min,
                 children: [
-                  if (showFlag) ...[
-                    CountryFlag(
-                      country: selected,
-                      size: flagSize,
-                      shape: flagShape,
-                      builder: flagBuilder,
+                  if (widget.allowClear && selected != null && widget.enabled)
+                    IconButton(
+                      icon: widget.clearIcon ??
+                          const Icon(Icons.clear, size: 20),
+                      tooltip: widget.clearTooltip,
+                      onPressed: () {
+                        didChange(null);
+                        widget.onChanged?.call(null);
+                      },
                     ),
-                    const SizedBox(width: 8),
-                  ],
-                  Expanded(
-                    child: Text(
-                      text,
-                      style: selectedTextStyle ?? theme.textTheme.bodyLarge,
-                      overflow: TextOverflow.ellipsis,
-                    ),
+                  Padding(
+                    padding: const EdgeInsetsDirectional.only(end: 12),
+                    child:
+                        widget.trailingIcon ?? const Icon(Icons.arrow_drop_down),
                   ),
                 ],
-              );
-            }
+              ),
+        );
 
-            return InkWell(
-              onTap: enabled ? openPicker : null,
-              focusNode: focusNode,
-              autofocus: autofocus,
-              mouseCursor: mouseCursor,
-              borderRadius: borderRadius ?? BorderRadius.circular(4),
-              child: InputDecorator(
-                decoration: effectiveDecoration,
-                isEmpty: selected == null,
-                child: content,
+    Widget content;
+    if (selected == null) {
+      content = hasCustomPlaceholder
+          ? widget.placeholderBuilder!(context)
+          : IgnorePointer(
+              child: Text(
+                '',
+                style: widget.selectedTextStyle ?? theme.textTheme.bodyLarge,
               ),
             );
-          },
-        );
+    } else if (widget.selectedBuilder != null) {
+      content = widget.selectedBuilder!(context, selected);
+    } else {
+      final suffixParts = <String>[
+        if (widget.showAlpha2) selected.alpha2,
+        if (widget.showCallingCode) selected.dialCode,
+        if (widget.showCurrencyCode) selected.currencyCode,
+      ];
+      final text = suffixParts.isEmpty
+          ? selected.isoLocalizedShortNameOrDefault(effectiveLocale)
+          : '${selected.isoLocalizedShortNameOrDefault(effectiveLocale)} (${suffixParts.join(' · ')})';
+      content = Row(
+        children: [
+          if (widget.showFlag) ...[
+            CountryFlag(
+              country: selected,
+              size: widget.flagSize ?? countryTheme?.flagSize ?? 20,
+              shape: widget.flagShape,
+              displayMode: widget.flagDisplayMode,
+              includeSemantics: false,
+              locale: effectiveLocale,
+              builder: widget.flagBuilder,
+            ),
+            const SizedBox(width: 8),
+          ],
+          Expanded(
+            child: Text(
+              text,
+              style: widget.selectedTextStyle ?? theme.textTheme.bodyLarge,
+              overflow: TextOverflow.ellipsis,
+            ),
+          ),
+        ],
+      );
+    }
+
+    return Semantics(
+      button: true,
+      enabled: widget.enabled,
+      child: InkWell(
+        onTap: widget.enabled ? _openPicker : null,
+        focusNode: _effectiveFocusNode,
+        autofocus: widget.autofocus,
+        mouseCursor: widget.mouseCursor,
+        borderRadius: widget.borderRadius ?? BorderRadius.circular(4),
+        child: InputDecorator(
+          decoration: effectiveDecoration,
+          isEmpty: selected == null && !hasCustomPlaceholder,
+          isFocused: _effectiveFocusNode.hasFocus,
+          child: content,
+        ),
+      ),
+    );
+  }
 }

@@ -406,8 +406,11 @@ class CountryWidgetTheme extends ThemeExtension<CountryWidgetTheme> {
   }
 
   @override
-  CountryWidgetTheme lerp(covariant CountryWidgetTheme? other, double t) {
-    if (other == null) return this;
+  CountryWidgetTheme lerp(
+    ThemeExtension<CountryWidgetTheme>? other,
+    double t,
+  ) {
+    if (other is! CountryWidgetTheme) return this;
     return CountryWidgetTheme(
       favoriteCountries: t < 0.5 ? favoriteCountries : other.favoriteCountries,
       excludedCountries: t < 0.5 ? excludedCountries : other.excludedCountries,
@@ -478,11 +481,125 @@ class CountryWidgetTheme extends ThemeExtension<CountryWidgetTheme> {
       comparator: t < 0.5 ? comparator : other.comparator,
     );
   }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    return other is CountryWidgetTheme &&
+        _countryIterablesEqual(favoriteCountries, other.favoriteCountries) &&
+        _countryIterablesEqual(excludedCountries, other.excludedCountries) &&
+        pickerMode == other.pickerMode &&
+        flagDisplayMode == other.flagDisplayMode &&
+        flagShape == other.flagShape &&
+        flagSize == other.flagSize &&
+        flagBackgroundColor == other.flagBackgroundColor &&
+        flagBorder == other.flagBorder &&
+        flagBorderRadius == other.flagBorderRadius &&
+        forceAlpha2Badge == other.forceAlpha2Badge &&
+        useAlpha2BadgeOnWindows == other.useAlpha2BadgeOnWindows &&
+        flagBuilder == other.flagBuilder &&
+        searchHintText == other.searchHintText &&
+        searchDecoration == other.searchDecoration &&
+        searchFieldBuilder == other.searchFieldBuilder &&
+        searchPadding == other.searchPadding &&
+        searchTextStyle == other.searchTextStyle &&
+        emptyResultsText == other.emptyResultsText &&
+        emptyBuilder == other.emptyBuilder &&
+        favoriteSectionTitle == other.favoriteSectionTitle &&
+        allSectionTitle == other.allSectionTitle &&
+        sectionHeaderStyle == other.sectionHeaderStyle &&
+        sectionHeaderBuilder == other.sectionHeaderBuilder &&
+        pickerTitleStyle == other.pickerTitleStyle &&
+        itemTitleStyle == other.itemTitleStyle &&
+        itemSubtitleStyle == other.itemSubtitleStyle &&
+        itemTrailingStyle == other.itemTrailingStyle &&
+        selectedTileColor == other.selectedTileColor &&
+        tileColor == other.tileColor &&
+        selectedIcon == other.selectedIcon &&
+        itemContentPadding == other.itemContentPadding &&
+        pickerBackgroundColor == other.pickerBackgroundColor &&
+        pickerShape == other.pickerShape &&
+        showDragHandle == other.showDragHandle &&
+        confirmButtonText == other.confirmButtonText &&
+        confirmButtonStyle == other.confirmButtonStyle &&
+        clearAllText == other.clearAllText &&
+        selectAllText == other.selectAllText &&
+        invalidPhoneLengthMessage == other.invalidPhoneLengthMessage &&
+        postalCodeRequiredMessage == other.postalCodeRequiredMessage &&
+        invalidPostalCodeMessage == other.invalidPostalCodeMessage &&
+        filterMatcher == other.filterMatcher &&
+        comparator == other.comparator;
+  }
+
+  @override
+  int get hashCode => Object.hashAll([
+        _hashCountryIterable(favoriteCountries),
+        _hashCountryIterable(excludedCountries),
+        pickerMode,
+        flagDisplayMode,
+        flagShape,
+        flagSize,
+        flagBackgroundColor,
+        flagBorder,
+        flagBorderRadius,
+        forceAlpha2Badge,
+        useAlpha2BadgeOnWindows,
+        flagBuilder,
+        searchHintText,
+        searchDecoration,
+        searchFieldBuilder,
+        searchPadding,
+        searchTextStyle,
+        emptyResultsText,
+        emptyBuilder,
+        favoriteSectionTitle,
+        allSectionTitle,
+        sectionHeaderStyle,
+        sectionHeaderBuilder,
+        pickerTitleStyle,
+        itemTitleStyle,
+        itemSubtitleStyle,
+        itemTrailingStyle,
+        selectedTileColor,
+        tileColor,
+        selectedIcon,
+        itemContentPadding,
+        pickerBackgroundColor,
+        pickerShape,
+        showDragHandle,
+        confirmButtonText,
+        confirmButtonStyle,
+        clearAllText,
+        selectAllText,
+        invalidPhoneLengthMessage,
+        postalCodeRequiredMessage,
+        invalidPostalCodeMessage,
+        filterMatcher,
+        comparator,
+      ]);
+}
+
+bool _countryIterablesEqual(Iterable<Country>? a, Iterable<Country>? b) {
+  if (identical(a, b)) return true;
+  if (a == null || b == null) return false;
+  final iterA = a.iterator;
+  final iterB = b.iterator;
+  while (true) {
+    final hasA = iterA.moveNext();
+    final hasB = iterB.moveNext();
+    if (hasA != hasB) return false;
+    if (!hasA) return true;
+    if (iterA.current.alpha2 != iterB.current.alpha2) return false;
+  }
+}
+
+int _hashCountryIterable(Iterable<Country>? countries) {
+  if (countries == null) return 0;
+  return Object.hashAll([for (final c in countries) c.alpha2]);
 }
 
 double? _lerpDouble(double? a, double? b, double t) {
-  if (a == null && b == null) return null;
-  final start = a ?? 0.0;
-  final end = b ?? 0.0;
-  return start + (end - start) * t;
+  if (a == b) return a;
+  if (a == null || b == null) return t < 0.5 ? a : b;
+  return a + (b - a) * t;
 }

@@ -53,8 +53,15 @@ class _CountryExampleState extends State<CountryExample> {
   }
 
   void _updateSelectedCountry(Country value) {
-    setState(() => _selectedCountry = value);
-    _phoneCountryController.value = value;
+    setState(() {
+      _selectedCountry = value;
+      if (_phoneNumber != null) {
+        _phoneNumber = _phoneNumber!.copyWith(country: value);
+      }
+    });
+    if (_phoneCountryController.value.alpha2 != value.alpha2) {
+      _phoneCountryController.value = value;
+    }
   }
 
   @override
@@ -91,6 +98,7 @@ class _CountryExampleState extends State<CountryExample> {
                 labelText: 'Phone number',
                 border: OutlineInputBorder(),
               ),
+              onCountryChanged: _updateSelectedCountry,
               onChanged: (value) => setState(() => _phoneNumber = value),
             ),
             if (_phoneNumber?.e164 != null)
@@ -132,9 +140,8 @@ class _CountryExampleState extends State<CountryExample> {
                       title: 'Select destinations',
                       initialSelectedCountries: _shippingCountries,
                     );
-                    if (picked != null) {
-                      setState(() => _shippingCountries = picked);
-                    }
+                    if (!mounted || picked == null) return;
+                    setState(() => _shippingCountries = picked);
                   },
                   child: const Text('Edit'),
                 ),

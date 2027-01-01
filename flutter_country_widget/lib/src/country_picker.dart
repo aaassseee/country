@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_country_utility/flutter_country_utility.dart';
 
 import 'country_flag.dart';
+import 'country_resolution_utils.dart';
 import 'country_widget_theme.dart';
 
 /// A searchable, high-performance country picker widget that can be embedded
@@ -261,6 +262,12 @@ final class _CountryEntry extends _PickerEntry {
 class _CountryPickerState extends State<CountryPicker> {
   TextEditingController? _internalController;
   String _query = '';
+  List<Country> _sortedCountries = const [];
+  List<_PickerEntry> _entries = const [];
+  Map<String, String> _labelCache = const {};
+  Locale? _cachedLocale;
+  CountryWidgetTheme? _cachedTheme;
+  bool _cacheValid = false;
 
   TextEditingController get _effectiveSearchController =>
       widget.searchController ?? _internalController!;
@@ -273,33 +280,86 @@ class _CountryPickerState extends State<CountryPicker> {
     } else {
       _query = widget.searchController!.text;
     }
+    _effectiveSearchController.addListener(_handleSearchControllerChanged);
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final locale = widget.locale ?? context.currentLocale;
+    final countryTheme = CountryWidgetTheme.maybeOf(context);
+    if (!_cacheValid ||
+        _cachedLocale != locale ||
+        _cachedTheme != countryTheme) {
+      _rebuildCountryCache(locale, countryTheme);
+    }
   }
 
   @override
   void didUpdateWidget(covariant CountryPicker oldWidget) {
     super.didUpdateWidget(oldWidget);
+    var queryChanged = false;
     if (widget.searchController != oldWidget.searchController) {
+      (oldWidget.searchController ?? _internalController)
+          ?.removeListener(_handleSearchControllerChanged);
       if (oldWidget.searchController == null) {
         _internalController?.dispose();
         _internalController = null;
       }
       if (widget.searchController == null) {
         _internalController = TextEditingController(text: _query);
-      } else {
+      } else if (_query != widget.searchController!.text) {
         _query = widget.searchController!.text;
+        queryChanged = true;
       }
+      _effectiveSearchController.addListener(_handleSearchControllerChanged);
+    }
+
+    final needsCacheRebuild =
+        widget.selectableCountries != oldWidget.selectableCountries ||
+            widget.favoriteCountries != oldWidget.favoriteCountries ||
+            widget.excludedCountries != oldWidget.excludedCountries ||
+            widget.sortByName != oldWidget.sortByName ||
+            widget.comparator != oldWidget.comparator ||
+            widget.filterMatcher != oldWidget.filterMatcher ||
+            widget.favoriteSectionTitle != oldWidget.favoriteSectionTitle ||
+            widget.allSectionTitle != oldWidget.allSectionTitle ||
+            widget.showSectionHeaders != oldWidget.showSectionHeaders ||
+            widget.locale != oldWidget.locale;
+
+    if (needsCacheRebuild) {
+      _cacheValid = false;
+      final locale = widget.locale ?? context.currentLocale;
+      final countryTheme = CountryWidgetTheme.maybeOf(context);
+      _rebuildCountryCache(locale, countryTheme);
+    } else if (queryChanged) {
+      _recomputeEntries();
     }
   }
 
   @override
   void dispose() {
+    _effectiveSearchController.removeListener(_handleSearchControllerChanged);
     _internalController?.dispose();
     super.dispose();
   }
 
+  void _handleSearchControllerChanged() {
+    final text = _effectiveSearchController.text;
+    if (text != _query) {
+      setState(() {
+        _query = text;
+        _recomputeEntries();
+      });
+    }
+  }
+
   void _updateQuery(String value) {
     if (_query != value) {
-      setState(() => _query = value);
+      setState(() {
+        _query = value;
+        _recomputeEntries();
+      });
     }
     widget.onSearchChanged?.call(value);
   }
@@ -309,32 +369,49 @@ class _CountryPickerState extends State<CountryPicker> {
     _updateQuery('');
   }
 
-  List<_PickerEntry> _buildEntries(
-    Locale locale,
-    CountryWidgetTheme? countryTheme,
-  ) {
-    final excluded =
-        widget.excludedCountries ?? countryTheme?.excludedCountries ?? const [];
-    final favoritesPool =
-        widget.favoriteCountries ?? countryTheme?.favoriteCountries ?? const [];
-    final comparator = widget.comparator ?? countryTheme?.comparator;
-    final matcher = widget.filterMatcher ?? countryTheme?.filterMatcher;
+  void _rebuildCountryCache(Locale locale, CountryWidgetTheme? countryTheme) {
+    final base = resolveCountryList(
+      selectableCountries: widget.selectableCountries,
+      excludedCountries: widget.excludedCountries,
+      favoriteCountries: widget.favoriteCountries,
+      sortByName: widget.sortByName,
+      comparator: widget.comparator,
+      locale: locale,
+      countryTheme: countryTheme,
+      applyFavorites: false,
+    );
 
-    var base = widget.selectableCountries.exclude(excluded);
-    if (comparator != null) {
-      base = List<Country>.of(base)..sort(comparator);
-    } else if (widget.sortByName) {
-      base = base.sortedByName(locale);
-    }
+    final labels = <String, String>{
+      for (final country in base)
+        country.alpha2: country.isoLocalizedShortNameOrDefault(locale),
+    };
+
+    _sortedCountries = base;
+    _labelCache = labels;
+    _cachedLocale = locale;
+    _cachedTheme = countryTheme;
+    _cacheValid = true;
+    _recomputeEntries();
+  }
+
+  void _recomputeEntries() {
+    final locale = _cachedLocale ?? context.currentLocale;
+    final countryTheme = _cachedTheme;
+    final matcher = widget.filterMatcher ?? countryTheme?.filterMatcher;
 
     if (_query.trim().isNotEmpty) {
       final matches = matcher != null
-          ? base.where((c) => matcher(c, _query, locale)).toList()
-          : base.search(_query, locale: locale);
-      return [for (final country in matches) _CountryEntry(country)];
+          ? _sortedCountries
+              .where((c) => matcher(c, _query, locale))
+              .toList(growable: false)
+          : _sortedCountries.search(_query, locale: locale);
+      _entries = [for (final country in matches) _CountryEntry(country)];
+      return;
     }
 
-    final availableAlpha2 = {for (final c in base) c.alpha2};
+    final favoritesPool =
+        widget.favoriteCountries ?? countryTheme?.favoriteCountries ?? const [];
+    final availableAlpha2 = {for (final c in _sortedCountries) c.alpha2};
     final favSet = <String>{};
     final favorites = <Country>[];
     for (final fav in favoritesPool) {
@@ -344,11 +421,12 @@ class _CountryPickerState extends State<CountryPicker> {
     }
 
     if (favorites.isEmpty) {
-      return [for (final country in base) _CountryEntry(country)];
+      _entries = [for (final country in _sortedCountries) _CountryEntry(country)];
+      return;
     }
 
     final remaining = [
-      for (final country in base)
+      for (final country in _sortedCountries)
         if (!favSet.contains(country.alpha2)) country,
     ];
 
@@ -359,7 +437,7 @@ class _CountryPickerState extends State<CountryPicker> {
         countryTheme?.allSectionTitle ??
         'All countries';
 
-    return [
+    _entries = [
       if (widget.showSectionHeaders && favTitle.isNotEmpty)
         _SectionHeaderEntry(favTitle),
       for (final country in favorites) _CountryEntry(country),
@@ -419,13 +497,16 @@ class _CountryPickerState extends State<CountryPicker> {
               country: country,
               size: widget.flagSize,
               shape: widget.flagShape,
+              includeSemantics: false,
+              locale: locale,
               builder: widget.flagBuilder,
             )
           : null,
       title: widget.titleBuilder != null
           ? widget.titleBuilder!(context, country)
           : Text(
-              country.isoLocalizedShortNameOrDefault(locale),
+              _labelCache[country.alpha2] ??
+                  country.isoLocalizedShortNameOrDefault(locale),
               style: widget.itemTitleStyle ?? countryTheme?.itemTitleStyle,
             ),
       subtitle: widget.subtitleBuilder != null
@@ -497,9 +578,8 @@ class _CountryPickerState extends State<CountryPicker> {
   @override
   Widget build(BuildContext context) {
     final countryTheme = CountryWidgetTheme.maybeOf(context);
-    final locale = widget.locale ?? context.currentLocale;
-    final theme = Theme.of(context);
-    final entries = _buildEntries(locale, countryTheme);
+    final locale = _cachedLocale ?? widget.locale ?? context.currentLocale;
+    final entries = _entries;
 
     final effectiveSearchBuilder =
         widget.searchFieldBuilder ?? countryTheme?.searchFieldBuilder;
@@ -517,18 +597,13 @@ class _CountryPickerState extends State<CountryPicker> {
 
     final Widget listWidget;
     if (entries.isEmpty) {
-      listWidget = effectiveEmptyBuilder?.call(context) ??
-          Center(
-            child: Padding(
-              padding: const EdgeInsets.all(24),
-              child: Text(
-                effectiveEmptyText,
-                style: theme.textTheme.bodyLarge?.copyWith(
-                  color: theme.colorScheme.onSurfaceVariant,
-                ),
-              ),
-            ),
-          );
+      listWidget = buildCountryPickerEmptyState(
+        context: context,
+        emptyText: effectiveEmptyText,
+        emptyBuilder: effectiveEmptyBuilder,
+        scrollController: widget.scrollController,
+        shrinkWrap: widget.shrinkWrap,
+      );
     } else if (widget.separatorBuilder != null) {
       listWidget = ListView.separated(
         controller: widget.scrollController,
@@ -553,7 +628,7 @@ class _CountryPickerState extends State<CountryPicker> {
     }
 
     return Column(
-      mainAxisSize: MainAxisSize.min,
+      mainAxisSize: widget.shrinkWrap ? MainAxisSize.min : MainAxisSize.max,
       children: [
         if (widget.header != null) widget.header!,
         if (widget.showSearch)
@@ -572,28 +647,14 @@ class _CountryPickerState extends State<CountryPicker> {
                     autofocus: widget.autofocusSearch,
                     style:
                         widget.searchTextStyle ?? countryTheme?.searchTextStyle,
-                    decoration: (widget.searchDecoration ??
-                            countryTheme?.searchDecoration ??
-                            const InputDecoration(
-                              prefixIcon: Icon(Icons.search),
-                              border: OutlineInputBorder(),
-                              isDense: true,
-                            ))
-                        .copyWith(
-                      hintText: (widget.searchDecoration ??
-                                  countryTheme?.searchDecoration)
-                              ?.hintText ??
-                          effectiveSearchHint,
-                      suffixIcon: (widget.searchDecoration ??
-                                  countryTheme?.searchDecoration)
-                              ?.suffixIcon ??
-                          (_query.isEmpty
-                              ? null
-                              : IconButton(
-                                  icon: const Icon(Icons.clear),
-                                  tooltip: widget.clearSearchTooltip,
-                                  onPressed: _clearQuery,
-                                )),
+                    decoration: buildCountrySearchDecoration(
+                      widgetDecoration: widget.searchDecoration,
+                      themeDecoration: countryTheme?.searchDecoration,
+                      widgetHintText: widget.searchHintText,
+                      fallbackHintText: effectiveSearchHint,
+                      query: _query,
+                      clearTooltip: widget.clearSearchTooltip,
+                      onClear: _clearQuery,
                     ),
                     onChanged: _updateQuery,
                   ),
@@ -669,6 +730,10 @@ Future<Country?> showCountryPickerBottomSheet({
   double maxChildSize = 0.95,
 }) {
   final countryTheme = CountryWidgetTheme.maybeOf(context);
+  final capturedThemes = InheritedTheme.capture(
+    from: context,
+    to: Navigator.of(context, rootNavigator: useRootNavigator).context,
+  );
   return showModalBottomSheet<Country>(
     context: context,
     isScrollControlled: true,
@@ -683,81 +748,88 @@ Future<Country?> showCountryPickerBottomSheet({
     clipBehavior: clipBehavior,
     useRootNavigator: useRootNavigator,
     builder: (sheetContext) {
-      return DraggableScrollableSheet(
-        expand: false,
-        initialChildSize: initialChildSize,
-        minChildSize: minChildSize,
-        maxChildSize: maxChildSize,
-        builder: (context, scrollController) {
-          return Column(
-            children: [
-              if (titleWidget != null)
-                Padding(padding: titlePadding, child: titleWidget)
-              else if (title != null)
-                Padding(
-                  padding: titlePadding,
-                  child: Align(
-                    alignment: AlignmentDirectional.centerStart,
-                    child: Text(
-                      title,
-                      style: titleStyle ??
-                          countryTheme?.pickerTitleStyle ??
-                          Theme.of(context).textTheme.titleLarge,
+      return capturedThemes.wrap(
+        Padding(
+          padding: EdgeInsets.only(
+            bottom: MediaQuery.viewInsetsOf(sheetContext).bottom,
+          ),
+          child: DraggableScrollableSheet(
+            expand: false,
+            initialChildSize: initialChildSize,
+            minChildSize: minChildSize,
+            maxChildSize: maxChildSize,
+            builder: (context, scrollController) {
+              return Column(
+                children: [
+                  if (titleWidget != null)
+                    Padding(padding: titlePadding, child: titleWidget)
+                  else if (title != null)
+                    Padding(
+                      padding: titlePadding,
+                      child: Align(
+                        alignment: AlignmentDirectional.centerStart,
+                        child: Text(
+                          title,
+                          style: titleStyle ??
+                              countryTheme?.pickerTitleStyle ??
+                              Theme.of(context).textTheme.titleLarge,
+                        ),
+                      ),
+                    ),
+                  Expanded(
+                    child: CountryPicker(
+                      selectableCountries: selectableCountries,
+                      favoriteCountries: favoriteCountries,
+                      excludedCountries: excludedCountries,
+                      selectedCountry: selectedCountry,
+                      sortByName: sortByName,
+                      comparator: comparator,
+                      filterMatcher: filterMatcher,
+                      showSearch: showSearch,
+                      autofocusSearch: autofocusSearch,
+                      searchHintText: searchHintText,
+                      searchDecoration: searchDecoration,
+                      searchFieldBuilder: searchFieldBuilder,
+                      searchPadding: searchPadding,
+                      header: header,
+                      footer: footer,
+                      favoriteSectionTitle: favoriteSectionTitle,
+                      allSectionTitle: allSectionTitle,
+                      showSectionHeaders: showSectionHeaders,
+                      sectionHeaderStyle: sectionHeaderStyle,
+                      sectionHeaderBuilder: sectionHeaderBuilder,
+                      showFlag: showFlag,
+                      flagSize: flagSize,
+                      flagShape: flagShape,
+                      flagBuilder: flagBuilder,
+                      showCallingCode: showCallingCode,
+                      showCurrencyCode: showCurrencyCode,
+                      showAlpha2: showAlpha2,
+                      itemBuilder: itemBuilder,
+                      titleBuilder: titleBuilder,
+                      subtitleBuilder: subtitleBuilder,
+                      trailingBuilder: trailingBuilder,
+                      itemTitleStyle: itemTitleStyle,
+                      itemSubtitleStyle: itemSubtitleStyle,
+                      itemTrailingStyle: itemTrailingStyle,
+                      selectedIcon: selectedIcon,
+                      selectedTileColor: selectedTileColor,
+                      tileColor: tileColor,
+                      itemContentPadding: itemContentPadding,
+                      separatorBuilder: separatorBuilder,
+                      emptyText: emptyText,
+                      emptyBuilder: emptyBuilder,
+                      scrollController: scrollController,
+                      locale: locale,
+                      onSelected: (country) =>
+                          Navigator.of(sheetContext).pop(country),
                     ),
                   ),
-                ),
-              Expanded(
-                child: CountryPicker(
-                  selectableCountries: selectableCountries,
-                  favoriteCountries: favoriteCountries,
-                  excludedCountries: excludedCountries,
-                  selectedCountry: selectedCountry,
-                  sortByName: sortByName,
-                  comparator: comparator,
-                  filterMatcher: filterMatcher,
-                  showSearch: showSearch,
-                  autofocusSearch: autofocusSearch,
-                  searchHintText: searchHintText,
-                  searchDecoration: searchDecoration,
-                  searchFieldBuilder: searchFieldBuilder,
-                  searchPadding: searchPadding,
-                  header: header,
-                  footer: footer,
-                  favoriteSectionTitle: favoriteSectionTitle,
-                  allSectionTitle: allSectionTitle,
-                  showSectionHeaders: showSectionHeaders,
-                  sectionHeaderStyle: sectionHeaderStyle,
-                  sectionHeaderBuilder: sectionHeaderBuilder,
-                  showFlag: showFlag,
-                  flagSize: flagSize,
-                  flagShape: flagShape,
-                  flagBuilder: flagBuilder,
-                  showCallingCode: showCallingCode,
-                  showCurrencyCode: showCurrencyCode,
-                  showAlpha2: showAlpha2,
-                  itemBuilder: itemBuilder,
-                  titleBuilder: titleBuilder,
-                  subtitleBuilder: subtitleBuilder,
-                  trailingBuilder: trailingBuilder,
-                  itemTitleStyle: itemTitleStyle,
-                  itemSubtitleStyle: itemSubtitleStyle,
-                  itemTrailingStyle: itemTrailingStyle,
-                  selectedIcon: selectedIcon,
-                  selectedTileColor: selectedTileColor,
-                  tileColor: tileColor,
-                  itemContentPadding: itemContentPadding,
-                  separatorBuilder: separatorBuilder,
-                  emptyText: emptyText,
-                  emptyBuilder: emptyBuilder,
-                  scrollController: scrollController,
-                  locale: locale,
-                  onSelected: (country) =>
-                      Navigator.of(sheetContext).pop(country),
-                ),
-              ),
-            ],
-          );
-        },
+                ],
+              );
+            },
+          ),
+        ),
       );
     },
   );
@@ -825,102 +897,109 @@ Future<Country?> showCountryPickerDialog({
   double maxHeight = 600,
 }) {
   final countryTheme = CountryWidgetTheme.maybeOf(context);
+  final capturedThemes = InheritedTheme.capture(
+    from: context,
+    to: Navigator.of(context, rootNavigator: useRootNavigator).context,
+  );
   return showDialog<Country>(
     context: context,
     barrierDismissible: barrierDismissible,
     barrierColor: barrierColor,
     useRootNavigator: useRootNavigator,
     builder: (dialogContext) {
-      return Dialog(
-        backgroundColor: backgroundColor ?? countryTheme?.pickerBackgroundColor,
-        elevation: elevation,
-        shape: shape ?? countryTheme?.pickerShape,
-        insetPadding: insetPadding,
-        clipBehavior: Clip.antiAlias,
-        child: ConstrainedBox(
-          constraints: BoxConstraints(
-            maxWidth: maxWidth,
-            maxHeight: maxHeight,
-          ),
-          child: Column(
-            children: [
-              if (titleWidget != null || title != null || showCloseButton)
-                Padding(
-                  padding: const EdgeInsets.fromLTRB(16, 12, 8, 4),
-                  child: Row(
-                    children: [
-                      Expanded(
-                        child: titleWidget ??
-                            (title != null
-                                ? Text(
-                                    title,
-                                    style: titleStyle ??
-                                        countryTheme?.pickerTitleStyle ??
-                                        Theme.of(dialogContext)
-                                            .textTheme
-                                            .titleLarge,
-                                  )
-                                : const SizedBox.shrink()),
-                      ),
-                      if (showCloseButton)
-                        IconButton(
-                          icon: closeIcon ?? const Icon(Icons.close),
-                          tooltip: MaterialLocalizations.of(dialogContext)
-                              .closeButtonTooltip,
-                          onPressed: () => Navigator.of(dialogContext).pop(),
+      return capturedThemes.wrap(
+        Dialog(
+          backgroundColor:
+              backgroundColor ?? countryTheme?.pickerBackgroundColor,
+          elevation: elevation,
+          shape: shape ?? countryTheme?.pickerShape,
+          insetPadding: insetPadding,
+          clipBehavior: Clip.antiAlias,
+          child: ConstrainedBox(
+            constraints: BoxConstraints(
+              maxWidth: maxWidth,
+              maxHeight: maxHeight,
+            ),
+            child: Column(
+              children: [
+                if (titleWidget != null || title != null || showCloseButton)
+                  Padding(
+                    padding: const EdgeInsetsDirectional.fromSTEB(16, 12, 8, 4),
+                    child: Row(
+                      children: [
+                        Expanded(
+                          child: titleWidget ??
+                              (title != null
+                                  ? Text(
+                                      title,
+                                      style: titleStyle ??
+                                          countryTheme?.pickerTitleStyle ??
+                                          Theme.of(dialogContext)
+                                              .textTheme
+                                              .titleLarge,
+                                    )
+                                  : const SizedBox.shrink()),
                         ),
-                    ],
+                        if (showCloseButton)
+                          IconButton(
+                            icon: closeIcon ?? const Icon(Icons.close),
+                            tooltip: MaterialLocalizations.of(dialogContext)
+                                .closeButtonTooltip,
+                            onPressed: () => Navigator.of(dialogContext).pop(),
+                          ),
+                      ],
+                    ),
+                  ),
+                Expanded(
+                  child: CountryPicker(
+                    selectableCountries: selectableCountries,
+                    favoriteCountries: favoriteCountries,
+                    excludedCountries: excludedCountries,
+                    selectedCountry: selectedCountry,
+                    sortByName: sortByName,
+                    comparator: comparator,
+                    filterMatcher: filterMatcher,
+                    showSearch: showSearch,
+                    autofocusSearch: autofocusSearch,
+                    searchHintText: searchHintText,
+                    searchDecoration: searchDecoration,
+                    searchFieldBuilder: searchFieldBuilder,
+                    searchPadding: searchPadding,
+                    header: header,
+                    footer: footer,
+                    favoriteSectionTitle: favoriteSectionTitle,
+                    allSectionTitle: allSectionTitle,
+                    showSectionHeaders: showSectionHeaders,
+                    sectionHeaderStyle: sectionHeaderStyle,
+                    sectionHeaderBuilder: sectionHeaderBuilder,
+                    showFlag: showFlag,
+                    flagSize: flagSize,
+                    flagShape: flagShape,
+                    flagBuilder: flagBuilder,
+                    showCallingCode: showCallingCode,
+                    showCurrencyCode: showCurrencyCode,
+                    showAlpha2: showAlpha2,
+                    itemBuilder: itemBuilder,
+                    titleBuilder: titleBuilder,
+                    subtitleBuilder: subtitleBuilder,
+                    trailingBuilder: trailingBuilder,
+                    itemTitleStyle: itemTitleStyle,
+                    itemSubtitleStyle: itemSubtitleStyle,
+                    itemTrailingStyle: itemTrailingStyle,
+                    selectedIcon: selectedIcon,
+                    selectedTileColor: selectedTileColor,
+                    tileColor: tileColor,
+                    itemContentPadding: itemContentPadding,
+                    separatorBuilder: separatorBuilder,
+                    emptyText: emptyText,
+                    emptyBuilder: emptyBuilder,
+                    locale: locale,
+                    onSelected: (country) =>
+                        Navigator.of(dialogContext).pop(country),
                   ),
                 ),
-              Expanded(
-                child: CountryPicker(
-                  selectableCountries: selectableCountries,
-                  favoriteCountries: favoriteCountries,
-                  excludedCountries: excludedCountries,
-                  selectedCountry: selectedCountry,
-                  sortByName: sortByName,
-                  comparator: comparator,
-                  filterMatcher: filterMatcher,
-                  showSearch: showSearch,
-                  autofocusSearch: autofocusSearch,
-                  searchHintText: searchHintText,
-                  searchDecoration: searchDecoration,
-                  searchFieldBuilder: searchFieldBuilder,
-                  searchPadding: searchPadding,
-                  header: header,
-                  footer: footer,
-                  favoriteSectionTitle: favoriteSectionTitle,
-                  allSectionTitle: allSectionTitle,
-                  showSectionHeaders: showSectionHeaders,
-                  sectionHeaderStyle: sectionHeaderStyle,
-                  sectionHeaderBuilder: sectionHeaderBuilder,
-                  showFlag: showFlag,
-                  flagSize: flagSize,
-                  flagShape: flagShape,
-                  flagBuilder: flagBuilder,
-                  showCallingCode: showCallingCode,
-                  showCurrencyCode: showCurrencyCode,
-                  showAlpha2: showAlpha2,
-                  itemBuilder: itemBuilder,
-                  titleBuilder: titleBuilder,
-                  subtitleBuilder: subtitleBuilder,
-                  trailingBuilder: trailingBuilder,
-                  itemTitleStyle: itemTitleStyle,
-                  itemSubtitleStyle: itemSubtitleStyle,
-                  itemTrailingStyle: itemTrailingStyle,
-                  selectedIcon: selectedIcon,
-                  selectedTileColor: selectedTileColor,
-                  tileColor: tileColor,
-                  itemContentPadding: itemContentPadding,
-                  separatorBuilder: separatorBuilder,
-                  emptyText: emptyText,
-                  emptyBuilder: emptyBuilder,
-                  locale: locale,
-                  onSelected: (country) =>
-                      Navigator.of(dialogContext).pop(country),
-                ),
-              ),
-            ],
+              ],
+            ),
           ),
         ),
       );

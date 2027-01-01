@@ -5,6 +5,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_country_utility/flutter_country_utility.dart';
 
 import 'country_flag.dart';
+import 'country_resolution_utils.dart';
 import 'country_widget_theme.dart';
 import 'widget.dart';
 
@@ -33,8 +34,9 @@ class CountryDropdownMenu extends StatefulWidget {
     this.onSelected,
     this.type = CountryDropDownButtonType.name,
     this.showFlag = true,
-    this.flagSize = 20,
+    this.flagSize,
     this.flagShape,
+    this.flagDisplayMode,
     this.flagBuilder,
     this.sortByName = true,
     this.comparator,
@@ -95,11 +97,15 @@ class CountryDropdownMenu extends StatefulWidget {
   /// Whether to render [CountryFlag] as the leading icon of each menu entry.
   final bool showFlag;
 
-  /// Size of the embedded [CountryFlag].
-  final double flagSize;
+  /// Size of the embedded [CountryFlag]. Falls back to
+  /// [CountryWidgetTheme.flagSize] or `20`.
+  final double? flagSize;
 
   /// Shape override for the embedded [CountryFlag].
   final CountryFlagShape? flagShape;
+
+  /// Display mode override for the embedded [CountryFlag].
+  final CountryFlagDisplayMode? flagDisplayMode;
 
   /// Custom flag widget builder.
   final CountryFlagBuilder? flagBuilder;
@@ -231,11 +237,6 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
   String _query = '';
   int _highlightedIndex = -1;
 
-  // Measured geometry when the overlay opens.
-  double _triggerWidth = 0;
-  bool _openAbove = false;
-  double _maxOverlayHeight = 320;
-
   TextEditingController get _effectiveController =>
       widget.controller ?? _internalController!;
 
@@ -251,6 +252,7 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
     if (widget.focusNode == null) {
       _internalFocusNode = FocusNode();
     }
+    _effectiveFocusNode.addListener(_handleFocusChanged);
   }
 
   @override
@@ -262,7 +264,9 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
         _cachedLocale != locale ||
         _cachedTheme != countryTheme) {
       _rebuildCountryCache(locale, countryTheme);
-      _syncControllerTextForSelection();
+      if (!_isOpen) {
+        _syncControllerTextForSelection(deferIfExternal: true);
+      }
     }
   }
 
@@ -270,7 +274,9 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
   void didUpdateWidget(covariant CountryDropdownMenu oldWidget) {
     super.didUpdateWidget(oldWidget);
 
+    var controllerChanged = false;
     if (widget.controller != oldWidget.controller) {
+      controllerChanged = true;
       if (oldWidget.controller == null) {
         _internalController?.dispose();
         _internalController = null;
@@ -281,6 +287,8 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
     }
 
     if (widget.focusNode != oldWidget.focusNode) {
+      (oldWidget.focusNode ?? _internalFocusNode)
+          ?.removeListener(_handleFocusChanged);
       if (oldWidget.focusNode == null) {
         _internalFocusNode?.dispose();
         _internalFocusNode = null;
@@ -288,6 +296,7 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
       if (widget.focusNode == null) {
         _internalFocusNode = FocusNode();
       }
+      _effectiveFocusNode.addListener(_handleFocusChanged);
     }
 
     final needsCacheRebuild =
@@ -296,6 +305,7 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
             widget.excludedCountries != oldWidget.excludedCountries ||
             widget.sortByName != oldWidget.sortByName ||
             widget.comparator != oldWidget.comparator ||
+            widget.filterMatcher != oldWidget.filterMatcher ||
             widget.type != oldWidget.type ||
             widget.locale != oldWidget.locale ||
             widget.labelBuilder != oldWidget.labelBuilder ||
@@ -308,18 +318,37 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
       _rebuildCountryCache(locale, countryTheme);
     }
 
-    if (widget.initialSelection?.alpha2 != oldWidget.initialSelection?.alpha2) {
+    final selectionChanged =
+        widget.initialSelection?.alpha2 != oldWidget.initialSelection?.alpha2;
+    if (selectionChanged) {
       _selectedCountry = widget.initialSelection;
-      _syncControllerTextForSelection();
+    }
+    if (selectionChanged || controllerChanged) {
+      _syncControllerTextForSelection(deferIfExternal: true);
+    }
+
+    if (!widget.enabled && _isOpen) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted && _isOpen && !widget.enabled) {
+          _closeMenu();
+        }
+      });
     }
   }
 
   @override
   void dispose() {
+    _effectiveFocusNode.removeListener(_handleFocusChanged);
     _scrollController.dispose();
     _internalController?.dispose();
     _internalFocusNode?.dispose();
     super.dispose();
+  }
+
+  void _handleFocusChanged() {
+    if (!_effectiveFocusNode.hasFocus && _isOpen && widget.requestFocusOnTap) {
+      _closeMenu();
+    }
   }
 
   String _computeLabel(Country country, Locale locale) {
@@ -340,21 +369,15 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
   }
 
   void _rebuildCountryCache(Locale locale, CountryWidgetTheme? countryTheme) {
-    final excluded =
-        widget.excludedCountries ?? countryTheme?.excludedCountries ?? const [];
-    final favorites =
-        widget.favoriteCountries ?? countryTheme?.favoriteCountries ?? const [];
-    final comparator = widget.comparator ?? countryTheme?.comparator;
-
-    var countries = widget.selectableCountries.exclude(excluded);
-    if (comparator != null) {
-      countries = List<Country>.of(countries)..sort(comparator);
-    } else if (widget.sortByName) {
-      countries = countries.sortedByName(locale);
-    }
-    if (favorites.isNotEmpty) {
-      countries = countries.prioritize(favorites);
-    }
+    final countries = resolveCountryList(
+      selectableCountries: widget.selectableCountries,
+      excludedCountries: widget.excludedCountries,
+      favoriteCountries: widget.favoriteCountries,
+      sortByName: widget.sortByName,
+      comparator: widget.comparator,
+      locale: locale,
+      countryTheme: countryTheme,
+    );
 
     final labels = <String, String>{};
     if (widget.entryBuilder == null) {
@@ -371,18 +394,33 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
     _recomputeVisibleCountries();
   }
 
-  void _syncControllerTextForSelection() {
+  void _syncControllerTextForSelection({bool deferIfExternal = false}) {
     final selected = _selectedCountry;
+    final TextEditingValue targetValue;
     if (selected == null) {
-      return;
-    }
-    final label = _labelCache[selected.alpha2] ??
-        _computeLabel(selected, _cachedLocale ?? context.currentLocale);
-    if (_effectiveController.text != label) {
-      _effectiveController.value = TextEditingValue(
+      targetValue = TextEditingValue.empty;
+    } else {
+      final label = _labelCache[selected.alpha2] ??
+          _computeLabel(selected, _cachedLocale ?? context.currentLocale);
+      targetValue = TextEditingValue(
         text: label,
         selection: TextSelection.collapsed(offset: label.length),
       );
+    }
+
+    if (_effectiveController.text == targetValue.text) {
+      return;
+    }
+
+    if (deferIfExternal && widget.controller != null) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (!mounted || _isOpen) return;
+        if (_effectiveController.text != targetValue.text) {
+          _effectiveController.value = targetValue;
+        }
+      });
+    } else {
+      _effectiveController.value = targetValue;
     }
   }
 
@@ -411,45 +449,32 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
     }
   }
 
-  void _measureAndOpen() {
+  bool _isEntryEnabled(BuildContext context, Country country) {
+    if (widget.entryBuilder == null) return true;
+    return widget.entryBuilder!(context, country).enabled;
+  }
+
+  int _findNextEnabledIndex(int start, int step) {
+    final len = _visibleCountries.length;
+    if (len == 0) return -1;
+    var index = start;
+    for (var i = 0; i < len; i++) {
+      index = (index + step + len) % len;
+      if (_isEntryEnabled(context, _visibleCountries[index])) {
+        return index;
+      }
+    }
+    return -1;
+  }
+
+  void _openMenu({bool resetFilter = true}) {
     if (!widget.enabled) return;
 
-    final renderBox =
-        _triggerKey.currentContext?.findRenderObject() as RenderBox?;
-    final mediaQuery = MediaQuery.of(context);
-    final screenHeight = mediaQuery.size.height;
-    final viewInsets = mediaQuery.viewInsets;
-    final padding = mediaQuery.padding;
-    final desiredHeight = widget.menuHeight ?? 320.0;
-
-    if (renderBox != null && renderBox.hasSize) {
-      final topLeft = renderBox.localToGlobal(Offset.zero);
-      final size = renderBox.size;
-      _triggerWidth = widget.width ?? size.width;
-
-      final spaceBelow = screenHeight -
-          viewInsets.bottom -
-          padding.bottom -
-          (topLeft.dy + size.height) -
-          8;
-      final spaceAbove = topLeft.dy - padding.top - 8;
-
-      if (spaceBelow >= desiredHeight || spaceBelow >= spaceAbove) {
-        _openAbove = false;
-        _maxOverlayHeight = math.max(96.0, math.min(desiredHeight, spaceBelow));
-      } else {
-        _openAbove = true;
-        _maxOverlayHeight = math.max(96.0, math.min(desiredHeight, spaceAbove));
-      }
-    } else {
-      _triggerWidth = widget.width ?? 240;
-      _openAbove = false;
-      _maxOverlayHeight = desiredHeight;
+    if (resetFilter) {
+      _isFiltering = false;
+      _query = '';
+      _recomputeVisibleCountries();
     }
-
-    _isFiltering = false;
-    _query = '';
-    _recomputeVisibleCountries();
 
     setState(() => _isOpen = true);
     _overlayController.show();
@@ -472,7 +497,7 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
       _isFiltering = false;
       _query = '';
     });
-    if (restoreSelectionText && _selectedCountry != null) {
+    if (restoreSelectionText) {
       _syncControllerTextForSelection();
     }
   }
@@ -484,7 +509,7 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
       if (widget.requestFocusOnTap) {
         _effectiveFocusNode.requestFocus();
       }
-      _measureAndOpen();
+      _openMenu();
     }
   }
 
@@ -500,29 +525,75 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
     widget.onSelected?.call(country);
   }
 
+  int? _findSearchHighlightIndex(String text) {
+    final trimmed = text.trim();
+    if (trimmed.isEmpty || _visibleCountries.isEmpty) return null;
+
+    if (widget.searchCallback != null) {
+      final locale = _cachedLocale ?? context.currentLocale;
+      final entries = <DropdownMenuEntry<Country>>[
+        for (final country in _visibleCountries)
+          widget.entryBuilder != null
+              ? widget.entryBuilder!(context, country)
+              : DropdownMenuEntry<Country>(
+                  value: country,
+                  label: _labelCache[country.alpha2] ??
+                      _computeLabel(country, locale),
+                ),
+      ];
+      final idx = widget.searchCallback!(entries, text);
+      if (idx != null && idx >= 0 && idx < _visibleCountries.length) {
+        return idx;
+      }
+      return null;
+    }
+
+    final locale = _cachedLocale ?? context.currentLocale;
+    final matcher = widget.filterMatcher ?? _cachedTheme?.filterMatcher;
+    final idx = _visibleCountries.indexWhere((c) {
+      if (!_isEntryEnabled(context, c)) return false;
+      return matcher != null
+          ? matcher(c, text, locale)
+          : c.matchesQuery(text, locale: locale);
+    });
+    return idx >= 0 ? idx : null;
+  }
+
   void _handleTextChanged(String text) {
+    if (!widget.enabled) return;
+
+    final wasClosed = !_isOpen;
+    int? scrollTarget;
+
     setState(() {
       _query = text;
       _isFiltering = true;
       _recomputeVisibleCountries();
-      if (!widget.enableFilter && widget.enableSearch && text.trim().isNotEmpty) {
-        final idx = _visibleCountries.indexWhere(
-          (c) => c.matchesQuery(text, locale: _cachedLocale),
-        );
-        if (idx >= 0) {
+      if (!widget.enableFilter && widget.enableSearch) {
+        final idx = _findSearchHighlightIndex(text);
+        if (idx != null) {
           _highlightedIndex = idx;
-          _scrollToIndex(idx);
+          scrollTarget = idx;
         }
+      }
+      if (wasClosed) {
+        _isOpen = true;
       }
     });
 
-    if (!_isOpen && widget.enabled) {
-      _measureAndOpen();
-      setState(() {
-        _query = text;
-        _isFiltering = true;
-        _recomputeVisibleCountries();
-      });
+    if (wasClosed) {
+      _overlayController.show();
+    }
+
+    if (scrollTarget != null) {
+      final target = scrollTarget!;
+      if (_scrollController.hasClients) {
+        _scrollToIndex(target);
+      } else {
+        WidgetsBinding.instance.addPostFrameCallback((_) {
+          if (mounted) _scrollToIndex(target);
+        });
+      }
     }
   }
 
@@ -539,6 +610,18 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
     }
   }
 
+  void _selectHighlightedIfEnabled() {
+    if (!_isOpen ||
+        _highlightedIndex < 0 ||
+        _highlightedIndex >= _visibleCountries.length) {
+      return;
+    }
+    final country = _visibleCountries[_highlightedIndex];
+    if (_isEntryEnabled(context, country)) {
+      _selectCountry(country);
+    }
+  }
+
   KeyEventResult _handleKeyEvent(FocusNode node, KeyEvent event) {
     if (event is! KeyDownEvent && event is! KeyRepeatEvent) {
       return KeyEventResult.ignored;
@@ -551,27 +634,24 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
 
     if (event.logicalKey == LogicalKeyboardKey.arrowDown) {
       if (!_isOpen) {
-        _measureAndOpen();
+        _openMenu();
         return KeyEventResult.handled;
       }
-      if (_visibleCountries.isNotEmpty) {
-        setState(() {
-          _highlightedIndex =
-              (_highlightedIndex + 1) % _visibleCountries.length;
-        });
-        _scrollToIndex(_highlightedIndex);
+      final next = _findNextEnabledIndex(_highlightedIndex, 1);
+      if (next >= 0) {
+        setState(() => _highlightedIndex = next);
+        _scrollToIndex(next);
       }
       return KeyEventResult.handled;
     }
 
     if (event.logicalKey == LogicalKeyboardKey.arrowUp && _isOpen) {
-      if (_visibleCountries.isNotEmpty) {
-        setState(() {
-          _highlightedIndex = _highlightedIndex <= 0
-              ? _visibleCountries.length - 1
-              : _highlightedIndex - 1;
-        });
-        _scrollToIndex(_highlightedIndex);
+      final start =
+          _highlightedIndex < 0 ? _visibleCountries.length : _highlightedIndex;
+      final prev = _findNextEnabledIndex(start, -1);
+      if (prev >= 0) {
+        setState(() => _highlightedIndex = prev);
+        _scrollToIndex(prev);
       }
       return KeyEventResult.handled;
     }
@@ -580,7 +660,7 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
         _isOpen &&
         _highlightedIndex >= 0 &&
         _highlightedIndex < _visibleCountries.length) {
-      _selectCountry(_visibleCountries[_highlightedIndex]);
+      _selectHighlightedIfEnabled();
       return KeyEventResult.handled;
     }
 
@@ -590,12 +670,10 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
   Widget _buildOverlay(BuildContext context) {
     final theme = Theme.of(context);
     final countryTheme = CountryWidgetTheme.maybeOf(context);
-    final menuStyle =
-        widget.menuStyle ?? theme.dropdownMenuTheme.menuStyle;
-    final backgroundColor =
-        menuStyle?.backgroundColor?.resolve(const {}) ??
-            countryTheme?.pickerBackgroundColor ??
-            theme.colorScheme.surfaceContainer;
+    final menuStyle = widget.menuStyle ?? theme.dropdownMenuTheme.menuStyle;
+    final backgroundColor = menuStyle?.backgroundColor?.resolve(const {}) ??
+        countryTheme?.pickerBackgroundColor ??
+        theme.colorScheme.surfaceContainer;
     final elevation = menuStyle?.elevation?.resolve(const {}) ?? 3.0;
     final shape = menuStyle?.shape?.resolve(const {}) ??
         countryTheme?.pickerShape ??
@@ -607,25 +685,74 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
         'No countries found';
     final emptyBuilder = widget.emptyBuilder ?? countryTheme?.emptyBuilder;
 
+    final screenSize = MediaQuery.sizeOf(context);
+    final viewInsets = MediaQuery.viewInsetsOf(context);
+    final padding = MediaQuery.paddingOf(context);
+    final desiredHeight = widget.menuHeight ?? 320.0;
+    final renderBox =
+        _triggerKey.currentContext?.findRenderObject() as RenderBox?;
+
+    double triggerWidth;
+    bool openAbove;
+    double maxOverlayHeight;
+    if (renderBox != null && renderBox.hasSize) {
+      final topLeft = renderBox.localToGlobal(Offset.zero);
+      final size = renderBox.size;
+      triggerWidth = widget.width ?? size.width;
+
+      final spaceBelow = math.max(
+        0.0,
+        screenSize.height -
+            viewInsets.bottom -
+            padding.bottom -
+            (topLeft.dy + size.height) -
+            8,
+      );
+      final spaceAbove = math.max(0.0, topLeft.dy - padding.top - 8);
+
+      if (spaceBelow >= desiredHeight || spaceBelow >= spaceAbove) {
+        openAbove = false;
+        maxOverlayHeight = math.min(desiredHeight, spaceBelow);
+      } else {
+        openAbove = true;
+        maxOverlayHeight = math.min(desiredHeight, spaceAbove);
+      }
+    } else {
+      triggerWidth = widget.width ?? 240;
+      openAbove = false;
+      maxOverlayHeight = desiredHeight;
+    }
+
+    final isRtl = Directionality.of(context) == TextDirection.rtl;
     final offset = widget.alignmentOffset ?? Offset.zero;
-    final followerOffset = _openAbove
+    final followerOffset = openAbove
         ? Offset(offset.dx, -4 + offset.dy)
         : Offset(offset.dx, 4 + offset.dy);
 
     final count = _visibleCountries.length;
     const verticalPadding = 8.0;
     final listHeight = count == 0
-        ? math.min(_maxOverlayHeight, 72.0)
-        : math.min(_maxOverlayHeight, count * widget.itemExtent + verticalPadding);
+        ? math.min(maxOverlayHeight, 72.0)
+        : math.min(
+            maxOverlayHeight,
+            count * widget.itemExtent + verticalPadding,
+          );
+
+    final targetAnchor = openAbove
+        ? (isRtl ? Alignment.topRight : Alignment.topLeft)
+        : (isRtl ? Alignment.bottomRight : Alignment.bottomLeft);
+    final followerAnchor = openAbove
+        ? (isRtl ? Alignment.bottomRight : Alignment.bottomLeft)
+        : (isRtl ? Alignment.topRight : Alignment.topLeft);
 
     return CompositedTransformFollower(
       link: _layerLink,
       showWhenUnlinked: false,
-      targetAnchor: _openAbove ? Alignment.topLeft : Alignment.bottomLeft,
-      followerAnchor: _openAbove ? Alignment.bottomLeft : Alignment.topLeft,
+      targetAnchor: targetAnchor,
+      followerAnchor: followerAnchor,
       offset: followerOffset,
       child: Align(
-        alignment: _openAbove ? Alignment.bottomLeft : Alignment.topLeft,
+        alignment: followerAnchor,
         child: TapRegion(
           groupId: _tapRegionGroupId,
           onTapOutside: (_) {
@@ -633,7 +760,7 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
             _effectiveFocusNode.unfocus();
           },
           child: SizedBox(
-            width: _triggerWidth > 0 ? _triggerWidth : null,
+            width: triggerWidth > 0 ? triggerWidth : null,
             child: Material(
               color: backgroundColor,
               elevation: elevation,
@@ -663,8 +790,11 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
                           padding: const EdgeInsets.symmetric(vertical: 4),
                           itemExtent: widget.itemExtent,
                           itemCount: count,
-                          itemBuilder: (context, index) =>
-                              _buildMenuItem(context, _visibleCountries[index], index),
+                          itemBuilder: (context, index) => _buildMenuItem(
+                            context,
+                            _visibleCountries[index],
+                            index,
+                          ),
                         ),
                       ),
                     ),
@@ -677,6 +807,7 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
 
   Widget _buildMenuItem(BuildContext context, Country country, int index) {
     final theme = Theme.of(context);
+    final countryTheme = CountryWidgetTheme.maybeOf(context);
     final isSelected = _selectedCountry?.alpha2 == country.alpha2;
     final isHighlighted = index == _highlightedIndex;
 
@@ -698,8 +829,8 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
       );
     }
 
-    final label = _labelCache[country.alpha2] ??
-        _computeLabel(country, _cachedLocale ?? context.currentLocale);
+    final locale = _cachedLocale ?? context.currentLocale;
+    final label = _labelCache[country.alpha2] ?? _computeLabel(country, locale);
 
     return _MenuRow(
       enabled: true,
@@ -708,8 +839,11 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
       leading: widget.showFlag
           ? CountryFlag(
               country: country,
-              size: widget.flagSize,
+              size: widget.flagSize ?? countryTheme?.flagSize ?? 20,
               shape: widget.flagShape,
+              displayMode: widget.flagDisplayMode,
+              includeSemantics: false,
+              locale: locale,
               builder: widget.flagBuilder,
             )
           : null,
@@ -728,7 +862,10 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final isReadOnly =
+        !widget.requestFocusOnTap || (!widget.enableFilter && !widget.enableSearch);
     final effectiveTrailing = IconButton(
+      tooltip: _isOpen ? 'Close menu' : 'Open menu',
       icon: _isOpen
           ? (widget.selectedTrailingIcon ?? const Icon(Icons.arrow_drop_up))
           : (widget.trailingIcon ?? const Icon(Icons.arrow_drop_down)),
@@ -757,6 +894,8 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
             : baseDecoration.applyDefaults(theme.inputDecorationTheme);
 
     Widget field = Focus(
+      canRequestFocus: false,
+      skipTraversal: true,
       onKeyEvent: _handleKeyEvent,
       child: TapRegion(
         groupId: _tapRegionGroupId,
@@ -770,15 +909,18 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
               controller: _effectiveController,
               focusNode: _effectiveFocusNode,
               enabled: widget.enabled,
-              readOnly: !widget.requestFocusOnTap || !widget.enableFilter,
+              readOnly: isReadOnly,
               style: widget.textStyle,
               textAlign: widget.textAlign,
               decoration: decoration,
               onTap: () {
                 if (!_isOpen) {
-                  _measureAndOpen();
+                  _openMenu();
+                } else if (isReadOnly) {
+                  _closeMenu();
                 }
               },
+              onSubmitted: (_) => _selectHighlightedIfEnabled(),
               onChanged: widget.enableFilter || widget.enableSearch
                   ? _handleTextChanged
                   : null,
@@ -829,34 +971,40 @@ class _MenuRow extends StatelessWidget {
       tileColor = null;
     }
 
-    return InkWell(
-      onTap: enabled ? onTap : null,
-      child: ColoredBox(
-        color: tileColor ?? Colors.transparent,
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 12),
-          child: Row(
-            children: [
-              if (leading != null) ...[
-                leading!,
-                const SizedBox(width: 12),
-              ],
-              Expanded(
-                child: DefaultTextStyle(
-                  style: (theme.textTheme.bodyLarge ?? const TextStyle())
-                      .copyWith(
-                    color: enabled
-                        ? theme.colorScheme.onSurface
-                        : theme.disabledColor,
+    return Semantics(
+      button: true,
+      enabled: enabled,
+      selected: selected,
+      child: InkWell(
+        canRequestFocus: false,
+        onTap: enabled ? onTap : null,
+        child: ColoredBox(
+          color: tileColor ?? Colors.transparent,
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 12),
+            child: Row(
+              children: [
+                if (leading != null) ...[
+                  leading!,
+                  const SizedBox(width: 12),
+                ],
+                Expanded(
+                  child: DefaultTextStyle(
+                    style: (theme.textTheme.bodyLarge ?? const TextStyle())
+                        .copyWith(
+                      color: enabled
+                          ? theme.colorScheme.onSurface
+                          : theme.disabledColor,
+                    ),
+                    child: title,
                   ),
-                  child: title,
                 ),
-              ),
-              if (trailing != null) ...[
-                const SizedBox(width: 8),
-                trailing!,
+                if (trailing != null) ...[
+                  const SizedBox(width: 8),
+                  trailing!,
+                ],
               ],
-            ],
+            ),
           ),
         ),
       ),

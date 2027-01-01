@@ -47,11 +47,13 @@ class CountryChipList extends StatefulWidget {
     this.initiallyExpanded = false,
     this.onOverflowPressed,
     this.overflowChipBuilder,
+    this.overflowLabelBuilder,
     this.collapseLabel = 'Show less',
     this.labelType = CountryChipLabelType.name,
     this.showFlag = true,
     this.flagSize = 16,
     this.flagShape,
+    this.flagDisplayMode,
     this.forceAlpha2Badge,
     this.flagBuilder,
     this.chipBuilder,
@@ -67,13 +69,19 @@ class CountryChipList extends StatefulWidget {
     this.labelStyle,
     this.spacing = 8,
     this.runSpacing = 8,
-    this.height = 44,
+    this.height = kMinInteractiveDimension,
     this.padding,
     this.scrollController,
     this.physics,
     this.emptyBuilder,
     this.locale,
-  });
+  })  : assert(
+          maxVisibleChips == null || maxVisibleChips >= 0,
+          'maxVisibleChips must be non-negative',
+        ),
+        assert(height > 0, 'height must be positive'),
+        assert(spacing >= 0, 'spacing must be non-negative'),
+        assert(runSpacing >= 0, 'runSpacing must be non-negative');
 
   /// Countries to display as chips.
   final Iterable<Country> countries;
@@ -103,6 +111,9 @@ class CountryChipList extends StatefulWidget {
   /// Custom builder for the `+N more` / `Show less` overflow chip.
   final CountryChipOverflowBuilder? overflowChipBuilder;
 
+  /// Optional localized label builder for the default `+N more` overflow chip.
+  final String Function(int remaining)? overflowLabelBuilder;
+
   /// Label shown on the collapse chip when expanded in wrap mode.
   final String collapseLabel;
 
@@ -117,6 +128,9 @@ class CountryChipList extends StatefulWidget {
 
   /// Optional flag shape override.
   final CountryFlagShape? flagShape;
+
+  /// Optional flag display mode override.
+  final CountryFlagDisplayMode? flagDisplayMode;
 
   /// Optional alpha-2 badge override.
   final bool? forceAlpha2Badge;
@@ -217,25 +231,27 @@ class _CountryChipListState extends State<CountryChipList> {
   Widget _buildChip(
     BuildContext context,
     Country country,
+    String keyId,
     Locale locale,
     Set<String>? selectedSet,
   ) {
     if (widget.chipBuilder != null) {
       return KeyedSubtree(
-        key: ValueKey<String>(country.alpha2),
+        key: ValueKey<String>(keyId),
         child: widget.chipBuilder!(context, country),
       );
     }
 
     final isSelected = selectedSet?.contains(country.alpha2) ?? false;
     return CountryChip(
-      key: ValueKey<String>(country.alpha2),
+      key: ValueKey<String>(keyId),
       country: country,
       labelType: widget.labelType,
       precomputedLabel: _labelFor(country, locale),
       showFlag: widget.showFlag,
       flagSize: widget.flagSize,
       flagShape: widget.flagShape,
+      flagDisplayMode: widget.flagDisplayMode,
       forceAlpha2Badge: widget.forceAlpha2Badge,
       flagBuilder: widget.flagBuilder,
       selected: isSelected,
@@ -256,6 +272,18 @@ class _CountryChipListState extends State<CountryChipList> {
     );
   }
 
+  List<String> _buildUniqueKeys(List<Country> countries) {
+    final counts = <String, int>{};
+    return [
+      for (final country in countries)
+        () {
+          final count = counts[country.alpha2] ?? 0;
+          counts[country.alpha2] = count + 1;
+          return count == 0 ? country.alpha2 : '${country.alpha2}#$count';
+        }(),
+    ];
+  }
+
   @override
   Widget build(BuildContext context) {
     final list = widget.countries is List<Country>
@@ -270,28 +298,58 @@ class _CountryChipListState extends State<CountryChipList> {
     final selectedSet = widget.selectedCountries == null
         ? null
         : {for (final c in widget.selectedCountries!) c.alpha2};
+    final keys = _buildUniqueKeys(list);
 
     if (widget.layout == CountryChipListLayout.horizontal) {
-      return RepaintBoundary(
+      final resolvedPadding =
+          widget.padding?.resolve(Directionality.of(context));
+      final textScale = MediaQuery.textScalerOf(context).scale(1.0);
+      final effectiveHeight =
+          textScale > 1.0 ? widget.height * textScale : widget.height;
+      Widget strip = RepaintBoundary(
         child: SizedBox(
-          height: widget.height,
+          height: effectiveHeight,
           child: ListView.separated(
             controller: widget.scrollController,
             physics: widget.physics,
-            padding: widget.padding,
+            padding: resolvedPadding == null
+                ? null
+                : EdgeInsets.only(
+                    left: resolvedPadding.left,
+                    right: resolvedPadding.right,
+                  ),
             scrollDirection: Axis.horizontal,
             itemCount: list.length,
             separatorBuilder: (_, __) => SizedBox(width: widget.spacing),
-            itemBuilder: (context, index) =>
-                _buildChip(context, list[index], locale, selectedSet),
+            itemBuilder: (context, index) => _buildChip(
+              context,
+              list[index],
+              keys[index],
+              locale,
+              selectedSet,
+            ),
           ),
         ),
       );
+      if (resolvedPadding != null &&
+          (resolvedPadding.top != 0 || resolvedPadding.bottom != 0)) {
+        strip = Padding(
+          padding: EdgeInsets.only(
+            top: resolvedPadding.top,
+            bottom: resolvedPadding.bottom,
+          ),
+          child: strip,
+        );
+      }
+      return strip;
     }
 
     final cap = widget.maxVisibleChips;
     final hasOverflow = cap != null && list.length > cap;
-    final showAll = !hasOverflow || _expanded;
+    final canExpandInline =
+        widget.expandable && widget.onOverflowPressed == null;
+    final effectiveExpanded = canExpandInline && _expanded;
+    final showAll = !hasOverflow || effectiveExpanded;
     final visibleCount = showAll ? list.length : cap;
     final remaining = list.length - visibleCount;
 
@@ -309,19 +367,21 @@ class _CountryChipListState extends State<CountryChipList> {
         overflowChip = widget.overflowChipBuilder!(
           context,
           remaining,
-          _expanded,
+          effectiveExpanded,
           handleOverflowTap,
         );
-      } else if (_expanded && widget.expandable) {
+      } else if (effectiveExpanded) {
         overflowChip = ActionChip(
           key: const ValueKey<String>('__country_chip_collapse__'),
           label: Text(widget.collapseLabel),
           onPressed: handleOverflowTap,
         );
-      } else {
+      } else if (remaining > 0) {
         overflowChip = ActionChip(
           key: const ValueKey<String>('__country_chip_overflow__'),
-          label: Text('+$remaining more'),
+          label: Text(
+            widget.overflowLabelBuilder?.call(remaining) ?? '+$remaining more',
+          ),
           onPressed: (widget.onOverflowPressed != null || widget.expandable)
               ? handleOverflowTap
               : null,
@@ -335,7 +395,7 @@ class _CountryChipListState extends State<CountryChipList> {
         runSpacing: widget.runSpacing,
         children: [
           for (var i = 0; i < visibleCount; i++)
-            _buildChip(context, list[i], locale, selectedSet),
+            _buildChip(context, list[i], keys[i], locale, selectedSet),
           if (overflowChip != null) overflowChip,
         ],
       ),

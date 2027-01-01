@@ -12,10 +12,12 @@ extension CountryIterableExtension on Iterable<Country> {
   /// [locale] (case-insensitive, falling back to [Country.isoShortName]).
   List<Country> sortedByName([Locale? locale]) {
     final list = toList();
-    list.sort((a, b) => a
-        .isoLocalizedShortNameOrDefault(locale)
-        .toLowerCase()
-        .compareTo(b.isoLocalizedShortNameOrDefault(locale).toLowerCase()));
+    final sortKeys = <String, String>{
+      for (final country in list)
+        country.alpha2:
+            country.isoLocalizedShortNameOrDefault(locale).toLowerCase(),
+    };
+    list.sort((a, b) => sortKeys[a.alpha2]!.compareTo(sortKeys[b.alpha2]!));
     return list;
   }
 
@@ -23,10 +25,12 @@ extension CountryIterableExtension on Iterable<Country> {
   /// code), breaking ties by [Country.alpha2].
   List<Country> sortedByCallingCode() {
     final list = toList();
+    final codeKeys = <String, int>{
+      for (final country in list)
+        country.alpha2: int.tryParse(country.countryCode) ?? 0,
+    };
     list.sort((a, b) {
-      final aCode = int.tryParse(a.countryCode) ?? 0;
-      final bCode = int.tryParse(b.countryCode) ?? 0;
-      final cmp = aCode.compareTo(bCode);
+      final cmp = codeKeys[a.alpha2]!.compareTo(codeKeys[b.alpha2]!);
       return cmp != 0 ? cmp : a.alpha2.compareTo(b.alpha2);
     });
     return list;
@@ -161,7 +165,9 @@ extension CountryIterableExtension on Iterable<Country> {
     final result = <String, List<Country>>{};
     for (final country in sorted) {
       final name = country.isoLocalizedShortNameOrDefault(locale).trim();
-      final key = name.isEmpty ? '#' : name.substring(0, 1).toUpperCase();
+      final key = name.isEmpty
+          ? '#'
+          : String.fromCharCode(name.runes.first).toUpperCase();
       result.putIfAbsent(key, () => <Country>[]).add(country);
     }
     return result;

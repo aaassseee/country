@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_country_utility/flutter_country_utility.dart';
 
 import 'country_flag.dart';
+import 'country_resolution_utils.dart';
 import 'country_widget_theme.dart';
 
 /// A builder to customize dropdown buttons.
@@ -112,7 +113,8 @@ class CountryDropdownButton extends StatefulWidget {
         locale: locale,
         initialCountry: initialCountry,
         itemBuilder: (context, country) {
-          final effectiveLocale = locale ?? Localizations.maybeLocaleOf(context);
+          final effectiveLocale = locale ?? context.currentLocale;
+          final countryTheme = CountryWidgetTheme.maybeOf(context);
           final labelText = switch (type) {
             CountryDropDownButtonType.name =>
               country.isoLocalizedShortNameOrDefault(effectiveLocale),
@@ -121,8 +123,10 @@ class CountryDropdownButton extends StatefulWidget {
             CountryDropDownButtonType.currency => country.currencyCode,
           };
 
+          final labelWidget = Text(labelText, overflow: TextOverflow.ellipsis);
+
           if (!showFlagEmoji) {
-            return Text(labelText);
+            return labelWidget;
           }
 
           return Row(
@@ -130,16 +134,15 @@ class CountryDropdownButton extends StatefulWidget {
             children: [
               CountryFlag(
                 country: country,
-                size: flagSize ?? 20,
+                size: flagSize ?? countryTheme?.flagSize ?? 20,
                 shape: flagShape,
                 displayMode: flagDisplayMode,
-                includeSemantics: false,
+                includeSemantics: type != CountryDropDownButtonType.name,
+                locale: effectiveLocale,
                 builder: flagBuilder,
               ),
               const SizedBox(width: 8),
-              Flexible(
-                child: Text(labelText, overflow: TextOverflow.ellipsis),
-              ),
+              if (isExpanded) Flexible(child: labelWidget) else labelWidget,
             ],
           );
         },
@@ -271,6 +274,10 @@ class CountryDropdownButton extends StatefulWidget {
 
 class _CountryDropdownButtonState extends State<CountryDropdownButton> {
   Country? selectedCountry;
+  List<Country> _resolvedCountries = const [];
+  Locale? _cachedLocale;
+  CountryWidgetTheme? _cachedTheme;
+  bool _cacheValid = false;
 
   @override
   void initState() {
@@ -279,43 +286,67 @@ class _CountryDropdownButtonState extends State<CountryDropdownButton> {
   }
 
   @override
-  void didUpdateWidget(covariant CountryDropdownButton oldWidget) {
-    super.didUpdateWidget(oldWidget);
-    if (widget.initialCountry != oldWidget.initialCountry) {
-      selectedCountry = widget.initialCountry;
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final locale = widget.locale ?? context.currentLocale;
+    final countryTheme = CountryWidgetTheme.maybeOf(context);
+    if (!_cacheValid ||
+        _cachedLocale != locale ||
+        _cachedTheme != countryTheme) {
+      _rebuildCountries(locale, countryTheme);
     }
   }
 
-  List<Country> _resolveCountries(BuildContext context) {
-    final countryTheme = CountryWidgetTheme.maybeOf(context);
-    final effectiveLocale = widget.locale ?? context.currentLocale;
-    final effectiveExcluded =
-        widget.excludedCountries ?? countryTheme?.excludedCountries ?? const [];
-    final effectiveFavorites =
-        widget.favoriteCountries ?? countryTheme?.favoriteCountries ?? const [];
-    final effectiveComparator = widget.comparator ?? countryTheme?.comparator;
+  @override
+  void didUpdateWidget(covariant CountryDropdownButton oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (widget.initialCountry?.alpha2 != oldWidget.initialCountry?.alpha2) {
+      selectedCountry = widget.initialCountry;
+    }
+    final needsRebuild =
+        widget.selectableCountries != oldWidget.selectableCountries ||
+            widget.favoriteCountries != oldWidget.favoriteCountries ||
+            widget.excludedCountries != oldWidget.excludedCountries ||
+            widget.sortByName != oldWidget.sortByName ||
+            widget.comparator != oldWidget.comparator ||
+            widget.locale != oldWidget.locale;
+    if (needsRebuild) {
+      _cacheValid = false;
+      final locale = widget.locale ?? context.currentLocale;
+      final countryTheme = CountryWidgetTheme.maybeOf(context);
+      _rebuildCountries(locale, countryTheme);
+    }
+  }
 
-    var countries = widget.selectableCountries.exclude(effectiveExcluded);
-    if (effectiveComparator != null) {
-      countries = List<Country>.of(countries)..sort(effectiveComparator);
-    } else if (widget.sortByName) {
-      countries = countries.sortedByName(effectiveLocale);
-    }
-    if (effectiveFavorites.isNotEmpty) {
-      countries = countries.prioritize(effectiveFavorites);
-    }
-    return countries;
+  void _rebuildCountries(Locale locale, CountryWidgetTheme? countryTheme) {
+    _resolvedCountries = resolveCountryList(
+      selectableCountries: widget.selectableCountries,
+      excludedCountries: widget.excludedCountries,
+      favoriteCountries: widget.favoriteCountries,
+      sortByName: widget.sortByName,
+      comparator: widget.comparator,
+      locale: locale,
+      countryTheme: countryTheme,
+    );
+    _cachedLocale = locale;
+    _cachedTheme = countryTheme;
+    _cacheValid = true;
   }
 
   @override
   Widget build(BuildContext context) {
     final onChanged = widget.onChanged;
     final selectedItemBuilder = widget.selectedItemBuilder;
-    final countries = _resolveCountries(context);
-    final effectiveValue = selectedCountry != null &&
-            countries.any((c) => c.alpha2 == selectedCountry!.alpha2)
-        ? selectedCountry
-        : null;
+    final countries = _resolvedCountries;
+    Country? effectiveValue;
+    if (selectedCountry != null) {
+      for (final country in countries) {
+        if (country.alpha2 == selectedCountry!.alpha2) {
+          effectiveValue = country;
+          break;
+        }
+      }
+    }
 
     return DropdownButton<Country>(
       items: [

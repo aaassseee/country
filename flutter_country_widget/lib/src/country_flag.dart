@@ -58,8 +58,11 @@ class CountryFlag extends StatelessWidget {
     this.textStyle,
     this.semanticLabel,
     this.includeSemantics = true,
+    this.locale,
     this.builder,
-  });
+  })  : assert(size == null || size > 0, 'size must be positive'),
+        assert(width == null || width >= 0, 'width must be non-negative'),
+        assert(height == null || height >= 0, 'height must be non-negative');
 
   /// The country whose flag should be displayed.
   final Country country;
@@ -105,8 +108,10 @@ class CountryFlag extends StatelessWidget {
   /// Forces rendering a styled ISO alpha-2 code badge instead of a flag.
   final bool? forceAlpha2Badge;
 
-  /// Legacy option: when [displayMode] is [CountryFlagDisplayMode.emoji] and
-  /// this is `true`, falls back to an alpha-2 badge on [TargetPlatform.windows].
+  /// Legacy option: only consulted when [displayMode] is
+  /// [CountryFlagDisplayMode.emoji] (ignored in [CountryFlagDisplayMode.vector]
+  /// mode). When `true`, falls back to an alpha-2 badge on
+  /// [TargetPlatform.windows].
   final bool? useAlpha2BadgeOnWindows;
 
   /// Custom text style for emoji or alpha-2 badge labels.
@@ -114,14 +119,19 @@ class CountryFlag extends StatelessWidget {
 
   /// Overrides the accessibility label announced by screen readers.
   ///
-  /// Defaults to the localized country name from [BuildContext].
+  /// Defaults to the localized country name resolved with [locale] or
+  /// [BuildContext].
   final String? semanticLabel;
 
   /// Whether to wrap the flag in a [Semantics] node.
   ///
   /// Set to `false` when the flag is decorative inside a parent widget that
-  /// already exposes the country name (such as [CountryChip]).
+  /// already exposes the country name (such as [CountryChip]). When `false`,
+  /// inner text/emoji nodes are wrapped in [ExcludeSemantics].
   final bool includeSemantics;
+
+  /// Optional [Locale] override used when resolving the default [semanticLabel].
+  final Locale? locale;
 
   /// Completely custom flag renderer (e.g. custom SVG or image assets), still
   /// wrapped in accessible [Semantics] when [includeSemantics] is `true`.
@@ -140,42 +150,50 @@ class CountryFlag extends StatelessWidget {
     BoxBorder? effectiveBorder,
     BorderRadiusGeometry? effectiveBorderRadius,
   ) {
-    final badgeRadius = effectiveShape == CountryFlagShape.circle
-        ? null
-        : (effectiveBorderRadius ??
-            BorderRadius.circular(effectiveSize * 0.22));
+    final resolvedBorder = effectiveBorder ??
+        Border.all(
+          color: theme.colorScheme.outlineVariant,
+          width: 0.75,
+        );
+    final canUseBorderRadius =
+        effectiveShape != CountryFlagShape.circle && resolvedBorder.isUniform;
+    final badgeRadius = canUseBorderRadius
+        ? (effectiveBorderRadius ??
+            BorderRadius.circular(effectiveSize * 0.22))
+        : null;
     return Container(
       width: width ??
           (effectiveShape == CountryFlagShape.circle
               ? effectiveSize
               : effectiveSize * 1.35),
       height: height ?? effectiveSize,
-      padding: padding,
+      padding: padding ?? const EdgeInsets.symmetric(horizontal: 2),
       alignment: Alignment.center,
       decoration: BoxDecoration(
         color:
             effectiveBackgroundColor ?? theme.colorScheme.secondaryContainer,
-        border: effectiveBorder ??
-            Border.all(
-              color: theme.colorScheme.outlineVariant,
-              width: 0.75,
-            ),
+        border: resolvedBorder,
         boxShadow: boxShadow,
         shape: effectiveShape == CountryFlagShape.circle
             ? BoxShape.circle
             : BoxShape.rectangle,
         borderRadius: badgeRadius,
       ),
-      child: Text(
-        country.alpha2,
-        style: textStyle ??
-            TextStyle(
-              fontSize: effectiveSize * 0.45,
-              fontWeight: FontWeight.w700,
-              letterSpacing: 0.4,
-              color: theme.colorScheme.onSecondaryContainer,
-              height: 1.0,
-            ),
+      child: FittedBox(
+        fit: BoxFit.scaleDown,
+        child: Text(
+          country.alpha2,
+          maxLines: 1,
+          softWrap: false,
+          style: textStyle ??
+              TextStyle(
+                fontSize: effectiveSize * 0.45,
+                fontWeight: FontWeight.w700,
+                letterSpacing: 0.4,
+                color: theme.colorScheme.onSecondaryContainer,
+                height: 1.0,
+              ),
+        ),
       ),
     );
   }
@@ -188,20 +206,22 @@ class CountryFlag extends StatelessWidget {
     BoxBorder? effectiveBorder,
     BorderRadiusGeometry? effectiveBorderRadius,
   ) {
+    if (cf.FlagCode.fromCountryCode(country.alpha2) == null) {
+      return _buildAlpha2Badge(
+        theme,
+        effectiveSize,
+        effectiveShape,
+        effectiveBackgroundColor,
+        effectiveBorder,
+        effectiveBorderRadius,
+      );
+    }
+
     final flagWidth = width ??
         (effectiveShape == CountryFlagShape.circle
             ? effectiveSize
             : effectiveSize * 4 / 3);
     final flagHeight = height ?? effectiveSize;
-
-    final fallback = _buildAlpha2Badge(
-      theme,
-      effectiveSize,
-      effectiveShape,
-      effectiveBackgroundColor,
-      effectiveBorder,
-      effectiveBorderRadius,
-    );
 
     final rawFlag = cf.CountryFlag.fromCountryCode(
       country.alpha2,
@@ -210,11 +230,11 @@ class CountryFlag extends StatelessWidget {
         height: flagHeight,
         shape: const cf.Rectangle(),
       ),
-      fallback: fallback,
     );
 
     final BorderRadiusGeometry? clipRadius = switch (effectiveShape) {
-      CountryFlagShape.plain => effectiveBorderRadius ?? BorderRadius.circular(2),
+      CountryFlagShape.plain =>
+        effectiveBorderRadius ?? BorderRadius.circular(2),
       CountryFlagShape.circle => null,
       CountryFlagShape.roundedRectangle =>
         effectiveBorderRadius ?? BorderRadius.circular(effectiveSize * 0.22),
@@ -240,22 +260,25 @@ class CountryFlag extends StatelessWidget {
       );
     }
 
+    final isCircle = effectiveShape == CountryFlagShape.circle;
+    final decorationRadius =
+        (!isCircle && (effectiveBorder == null || effectiveBorder.isUniform))
+            ? clipRadius
+            : null;
+
     return Container(
+      width: flagWidth,
+      height: flagHeight,
       padding: padding,
+      alignment: Alignment.center,
       decoration: BoxDecoration(
         color: effectiveBackgroundColor,
         border: effectiveBorder,
         boxShadow: boxShadow,
-        shape: effectiveShape == CountryFlagShape.circle
-            ? BoxShape.circle
-            : BoxShape.rectangle,
-        borderRadius: clipRadius,
+        shape: isCircle ? BoxShape.circle : BoxShape.rectangle,
+        borderRadius: decorationRadius,
       ),
-      child: SizedBox(
-        width: flagWidth,
-        height: flagHeight,
-        child: clipped,
-      ),
+      child: clipped,
     );
   }
 
@@ -267,22 +290,45 @@ class CountryFlag extends StatelessWidget {
     BoxBorder? effectiveBorder,
     BorderRadiusGeometry? effectiveBorderRadius,
   ) {
-    final emoji = Text(
-      country.flagEmoji,
-      style: textStyle ?? TextStyle(fontSize: effectiveSize, height: 1.1),
+    final emoji = FittedBox(
+      fit: BoxFit.scaleDown,
+      child: Text(
+        country.flagEmoji,
+        maxLines: 1,
+        softWrap: false,
+        style: textStyle ?? TextStyle(fontSize: effectiveSize, height: 1.1),
+      ),
     );
 
+    final canUseBorderRadius =
+        effectiveBorder == null || effectiveBorder.isUniform;
+
     return switch (effectiveShape) {
-      CountryFlagShape.plain =>
-        (width != null || height != null || padding != null)
-            ? Container(
-                width: width,
-                height: height,
-                padding: padding,
-                alignment: Alignment.center,
-                child: emoji,
-              )
-            : emoji,
+      CountryFlagShape.plain => (width != null ||
+              height != null ||
+              padding != null ||
+              effectiveBackgroundColor != null ||
+              effectiveBorder != null ||
+              boxShadow != null)
+          ? Container(
+              width: width,
+              height: height,
+              padding: padding,
+              alignment: Alignment.center,
+              decoration: (effectiveBackgroundColor != null ||
+                      effectiveBorder != null ||
+                      boxShadow != null)
+                  ? BoxDecoration(
+                      color: effectiveBackgroundColor,
+                      border: effectiveBorder,
+                      boxShadow: boxShadow,
+                      borderRadius:
+                          canUseBorderRadius ? effectiveBorderRadius : null,
+                    )
+                  : null,
+              child: emoji,
+            )
+          : emoji,
       CountryFlagShape.circle => Container(
           width: width ?? effectiveSize * 1.5,
           height: height ?? effectiveSize * 1.5,
@@ -311,8 +357,10 @@ class CountryFlag extends StatelessWidget {
                 theme.colorScheme.surfaceContainerLow,
             border: effectiveBorder,
             boxShadow: boxShadow,
-            borderRadius: effectiveBorderRadius ??
-                BorderRadius.circular(effectiveSize * 0.25),
+            borderRadius: canUseBorderRadius
+                ? (effectiveBorderRadius ??
+                    BorderRadius.circular(effectiveSize * 0.25))
+                : null,
           ),
           child: emoji,
         ),
@@ -327,9 +375,12 @@ class CountryFlag extends StatelessWidget {
 
     Widget wrapSemantics(Widget widget) {
       if (!includeSemantics) {
-        return widget;
+        return ExcludeSemantics(child: widget);
       }
-      final label = semanticLabel ?? context.localizedCountryName(country);
+      final label = semanticLabel ??
+          country.isoLocalizedShortNameOrDefault(
+            locale ?? context.currentLocale,
+          );
       return Semantics(
         label: label,
         excludeSemantics: true,

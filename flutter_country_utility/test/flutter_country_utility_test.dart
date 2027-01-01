@@ -97,9 +97,14 @@ void main() {
       expect(Countries.hkg.formatE164('9123 4567'), '+85291234567');
       expect(Countries.hkg.formatE164('+852 9123 4567'), '+85291234567');
       expect(Countries.gbr.formatE164('07911 123456'), '+447911123456');
+      expect(Countries.gbr.formatE164('+44 (0) 7911 123456'), '+447911123456');
+      expect(Countries.gbr.isValidNationalNumberLength('+44 (0) 7911 123456'),
+          isTrue);
       expect(Countries.deu.formatE164('030 12345678'), '+493012345678');
       expect(Countries.usa.formatE164('1 (415) 555-0123'), '+14155550123');
       expect(Countries.usa.formatE164('(415) 555-0123'), '+14155550123');
+      expect(Countries.usa.formatE164('+44 7911 123456'), isNull);
+      expect(Countries.usa.isValidNationalNumberLength('+852 1234567'), isFalse);
       expect(Countries.usa.formatE164('   '), isNull);
     });
 
@@ -124,6 +129,21 @@ void main() {
         includeCountry: false,
       );
       expect(deAddress, 'Unter den Linden 1\n10117 Berlin');
+
+      // Japanese template drops '〒{{postalcode}}' line when postalCode is omitted
+      final jpNoPostal = Countries.jpn.formatAddress(
+        city: 'Shibuya',
+        includeCountry: false,
+      );
+      expect(jpNoPostal, 'Shibuya');
+
+      // Single-pass replacement prevents token injection from user values
+      final injected = Countries.usa.formatAddress(
+        recipient: '{{city}}',
+        city: 'Boston',
+        includeCountry: false,
+      );
+      expect(injected, '{{city}}\nBoston');
     });
 
     test('matchesQuery matches codes, names, calling code, currency, emoji', () {
@@ -142,6 +162,8 @@ void main() {
   group('LocaleExtension', () {
     test('toCountry and matchesCountry', () {
       expect(const Locale('zh', 'HK').toCountry, Countries.hkg);
+      expect(const Locale('en', 'us').toCountry, Countries.usa);
+      expect(const Locale('en').toCountry, isNull);
       expect(const Locale('en', 'US').matchesCountry(Countries.usa), isTrue);
       expect(const Locale('en', 'us').matchesCountry(Countries.usa), isTrue);
       expect(const Locale('en').matchesCountry(Countries.usa), isFalse);
