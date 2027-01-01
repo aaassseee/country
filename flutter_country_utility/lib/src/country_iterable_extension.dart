@@ -9,7 +9,8 @@ import 'extension.dart';
 /// for `Iterable<Country>`.
 extension CountryIterableExtension on Iterable<Country> {
   /// Returns a new list sorted alphabetically by localized short name for
-  /// [locale] (case-insensitive, falling back to [Country.isoShortName]).
+  /// [locale] (case-insensitive, falling back to [Country.isoShortName]),
+  /// breaking ties by [Country.alpha2].
   List<Country> sortedByName([Locale? locale]) {
     final list = toList();
     final sortKeys = <String, String>{
@@ -17,7 +18,10 @@ extension CountryIterableExtension on Iterable<Country> {
         country.alpha2:
             country.isoLocalizedShortNameOrDefault(locale).toLowerCase(),
     };
-    list.sort((a, b) => sortKeys[a.alpha2]!.compareTo(sortKeys[b.alpha2]!));
+    list.sort((a, b) {
+      final cmp = sortKeys[a.alpha2]!.compareTo(sortKeys[b.alpha2]!);
+      return cmp != 0 ? cmp : a.alpha2.compareTo(b.alpha2);
+    });
     return list;
   }
 
@@ -40,18 +44,23 @@ extension CountryIterableExtension on Iterable<Country> {
   /// order and only including those present in `this`), followed by the
   /// remaining countries without duplicates.
   List<Country> prioritize(Iterable<Country> favorites) {
-    final availableAlpha2 = {for (final c in this) c.alpha2};
+    final source = toList(growable: false);
+    final byAlpha2 = <String, Country>{};
+    for (final country in source) {
+      byAlpha2.putIfAbsent(country.alpha2, () => country);
+    }
+
     final prioritizedAlpha2 = <String>{};
     final result = <Country>[];
 
     for (final fav in favorites) {
-      if (availableAlpha2.contains(fav.alpha2) &&
-          prioritizedAlpha2.add(fav.alpha2)) {
-        result.add(fav);
+      final existing = byAlpha2[fav.alpha2];
+      if (existing != null && prioritizedAlpha2.add(fav.alpha2)) {
+        result.add(existing);
       }
     }
 
-    for (final country in this) {
+    for (final country in source) {
       if (prioritizedAlpha2.add(country.alpha2)) {
         result.add(country);
       }

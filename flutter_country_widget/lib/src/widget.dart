@@ -276,7 +276,10 @@ class _CountryDropdownButtonState extends State<CountryDropdownButton> {
   Country? selectedCountry;
   List<Country> _resolvedCountries = const [];
   Locale? _cachedLocale;
-  CountryWidgetTheme? _cachedTheme;
+  List<String> _cachedSelectable = const [];
+  List<String> _cachedExcluded = const [];
+  List<String> _cachedFavorites = const [];
+  Comparator<Country>? _cachedComparator;
   bool _cacheValid = false;
 
   @override
@@ -288,13 +291,7 @@ class _CountryDropdownButtonState extends State<CountryDropdownButton> {
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    final locale = widget.locale ?? context.currentLocale;
-    final countryTheme = CountryWidgetTheme.maybeOf(context);
-    if (!_cacheValid ||
-        _cachedLocale != locale ||
-        _cachedTheme != countryTheme) {
-      _rebuildCountries(locale, countryTheme);
-    }
+    _syncCountryCacheIfNeeded();
   }
 
   @override
@@ -303,22 +300,33 @@ class _CountryDropdownButtonState extends State<CountryDropdownButton> {
     if (widget.initialCountry?.alpha2 != oldWidget.initialCountry?.alpha2) {
       selectedCountry = widget.initialCountry;
     }
-    final needsRebuild =
-        widget.selectableCountries != oldWidget.selectableCountries ||
-            widget.favoriteCountries != oldWidget.favoriteCountries ||
-            widget.excludedCountries != oldWidget.excludedCountries ||
-            widget.sortByName != oldWidget.sortByName ||
-            widget.comparator != oldWidget.comparator ||
-            widget.locale != oldWidget.locale;
-    if (needsRebuild) {
-      _cacheValid = false;
-      final locale = widget.locale ?? context.currentLocale;
-      final countryTheme = CountryWidgetTheme.maybeOf(context);
-      _rebuildCountries(locale, countryTheme);
-    }
+    _syncCountryCacheIfNeeded(
+      forceRebuild: widget.sortByName != oldWidget.sortByName,
+    );
   }
 
-  void _rebuildCountries(Locale locale, CountryWidgetTheme? countryTheme) {
+  void _syncCountryCacheIfNeeded({bool forceRebuild = false}) {
+    final locale = widget.locale ?? context.currentLocale;
+    final countryTheme = CountryWidgetTheme.maybeOf(context);
+    final nextSelectable = snapshotAlpha2(widget.selectableCountries);
+    final nextExcluded = snapshotAlpha2(
+      widget.excludedCountries ?? countryTheme?.excludedCountries,
+    );
+    final nextFavorites = snapshotAlpha2(
+      widget.favoriteCountries ?? countryTheme?.favoriteCountries,
+    );
+    final nextComparator = widget.comparator ?? countryTheme?.comparator;
+
+    final changed = forceRebuild ||
+        !_cacheValid ||
+        _cachedLocale != locale ||
+        _cachedComparator != nextComparator ||
+        !alpha2ListsEqual(_cachedSelectable, nextSelectable) ||
+        !alpha2ListsEqual(_cachedExcluded, nextExcluded) ||
+        !alpha2ListsEqual(_cachedFavorites, nextFavorites);
+
+    if (!changed) return;
+
     _resolvedCountries = resolveCountryList(
       selectableCountries: widget.selectableCountries,
       excludedCountries: widget.excludedCountries,
@@ -329,7 +337,10 @@ class _CountryDropdownButtonState extends State<CountryDropdownButton> {
       countryTheme: countryTheme,
     );
     _cachedLocale = locale;
-    _cachedTheme = countryTheme;
+    _cachedSelectable = nextSelectable;
+    _cachedExcluded = nextExcluded;
+    _cachedFavorites = nextFavorites;
+    _cachedComparator = nextComparator;
     _cacheValid = true;
   }
 

@@ -428,7 +428,12 @@ class _CountryPhoneNumberFieldState extends State<CountryPhoneNumberField> {
           ?.removeListener(_handleCountryControllerChanged);
       widget.countryController?.addListener(_handleCountryControllerChanged);
       if (widget.countryController != null) {
-        _country = widget.countryController!.value;
+        final next = widget.countryController!.value;
+        final countryChanged = next.alpha2 != _country?.alpha2;
+        _country = next;
+        if (countryChanged) {
+          _revalidateForCountryChange();
+        }
       }
     }
     if (widget.controller != oldWidget.controller) {
@@ -456,7 +461,8 @@ class _CountryPhoneNumberFieldState extends State<CountryPhoneNumberField> {
     if (fieldState == null) return;
     final shouldRevalidate = fieldState.hasError ||
         widget.autovalidateMode == AutovalidateMode.always ||
-        widget.autovalidateMode == AutovalidateMode.onUserInteraction;
+        (widget.autovalidateMode == AutovalidateMode.onUserInteraction &&
+            _effectiveController.text.isNotEmpty);
     if (shouldRevalidate) {
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (!mounted) return;
@@ -535,6 +541,7 @@ class _CountryPhoneNumberFieldState extends State<CountryPhoneNumberField> {
         showFlag: widget.showFlag,
         flagSize: widget.flagSize,
         flagShape: widget.flagShape,
+        flagDisplayMode: widget.flagDisplayMode,
         flagBuilder: widget.flagBuilder,
         showCallingCode: true,
         locale: effectiveLocale,
@@ -561,6 +568,7 @@ class _CountryPhoneNumberFieldState extends State<CountryPhoneNumberField> {
         showFlag: widget.showFlag,
         flagSize: widget.flagSize,
         flagShape: widget.flagShape,
+        flagDisplayMode: widget.flagDisplayMode,
         flagBuilder: widget.flagBuilder,
         showCallingCode: true,
         locale: effectiveLocale,
@@ -576,8 +584,9 @@ class _CountryPhoneNumberFieldState extends State<CountryPhoneNumberField> {
 
   void _handleTextChanged(String rawText) {
     var text = rawText;
-    if (widget.autoDetectCountryFromPaste && text.trimLeft().startsWith('+')) {
-      final trimmed = text.trimLeft();
+    final trimmed = text.trimLeft();
+    if (widget.autoDetectCountryFromPaste &&
+        (trimmed.startsWith('+') || trimmed.startsWith('(+'))) {
       final digits = trimmed.replaceAll(RegExp(r'\D'), '');
       // Wait for at least 4 digits on +1 numbers so NANP area-code
       // disambiguation (e.g. +1 242 Bahamas) can run without hijacking typing.
@@ -590,17 +599,28 @@ class _CountryPhoneNumberFieldState extends State<CountryPhoneNumberField> {
             allowed.any((c) => c.alpha2 == detected.alpha2)) {
           final codePattern = detected.countryCode.split('').join(r'[\s\-]*');
           final prefixRegex = RegExp(
-            '^\\+\\s*(?:\\($codePattern\\)|$codePattern)[\\s\\-]*',
+            '^(?:\\(\\s*\\+\\s*$codePattern\\s*\\)|\\+\\s*(?:\\(\\s*$codePattern\\s*\\)|$codePattern))[\\s\\-]*',
           );
           final match = prefixRegex.firstMatch(trimmed);
           if (match != null) {
             final remainder = trimmed.substring(match.end);
             text = remainder;
+            final countryChanged = detected.alpha2 != _country?.alpha2;
+            if (countryChanged) {
+              setState(() => _country = detected);
+            }
             _effectiveController.value = TextEditingValue(
               text: remainder,
               selection: TextSelection.collapsed(offset: remainder.length),
             );
-            _setCountry(detected);
+            if (countryChanged) {
+              if (widget.countryController != null &&
+                  widget.countryController!.value.alpha2 != detected.alpha2) {
+                widget.countryController!.value = detected;
+              }
+              widget.onCountryChanged?.call(detected);
+              _revalidateForCountryChange();
+            }
           }
         }
       }

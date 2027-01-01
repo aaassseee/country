@@ -219,6 +219,10 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
   final GlobalKey _triggerKey = GlobalKey();
   final Object _tapRegionGroupId = Object();
   final ScrollController _scrollController = ScrollController();
+  final FocusNode _trailingIconFocusNode = FocusNode(
+    canRequestFocus: false,
+    skipTraversal: true,
+  );
 
   TextEditingController? _internalController;
   FocusNode? _internalFocusNode;
@@ -229,7 +233,11 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
   List<Country> _visibleCountries = const [];
 
   Locale? _cachedLocale;
-  CountryWidgetTheme? _cachedTheme;
+  List<String> _cachedSelectable = const [];
+  List<String> _cachedExcluded = const [];
+  List<String> _cachedFavorites = const [];
+  Comparator<Country>? _cachedComparator;
+  CountryFilterMatcher? _cachedFilterMatcher;
   bool _cacheValid = false;
 
   bool _isOpen = false;
@@ -258,15 +266,9 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    final locale = widget.locale ?? context.currentLocale;
-    final countryTheme = CountryWidgetTheme.maybeOf(context);
-    if (!_cacheValid ||
-        _cachedLocale != locale ||
-        _cachedTheme != countryTheme) {
-      _rebuildCountryCache(locale, countryTheme);
-      if (!_isOpen) {
-        _syncControllerTextForSelection(deferIfExternal: true);
-      }
+    final rebuilt = _syncCountryCacheIfNeeded();
+    if (rebuilt && !_isOpen) {
+      _syncControllerTextForSelection(deferIfExternal: true);
     }
   }
 
@@ -299,23 +301,14 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
       _effectiveFocusNode.addListener(_handleFocusChanged);
     }
 
-    final needsCacheRebuild =
-        widget.selectableCountries != oldWidget.selectableCountries ||
-            widget.favoriteCountries != oldWidget.favoriteCountries ||
-            widget.excludedCountries != oldWidget.excludedCountries ||
-            widget.sortByName != oldWidget.sortByName ||
-            widget.comparator != oldWidget.comparator ||
-            widget.filterMatcher != oldWidget.filterMatcher ||
-            widget.type != oldWidget.type ||
-            widget.locale != oldWidget.locale ||
-            widget.labelBuilder != oldWidget.labelBuilder ||
-            widget.entryBuilder != oldWidget.entryBuilder;
+    final forceCacheRebuild = widget.sortByName != oldWidget.sortByName ||
+        widget.type != oldWidget.type ||
+        widget.labelBuilder != oldWidget.labelBuilder ||
+        widget.entryBuilder != oldWidget.entryBuilder;
 
-    if (needsCacheRebuild) {
-      _cacheValid = false;
-      final locale = widget.locale ?? context.currentLocale;
-      final countryTheme = CountryWidgetTheme.maybeOf(context);
-      _rebuildCountryCache(locale, countryTheme);
+    final rebuilt = _syncCountryCacheIfNeeded(forceRebuild: forceCacheRebuild);
+    if (!rebuilt && widget.enableFilter != oldWidget.enableFilter) {
+      _recomputeVisibleCountries();
     }
 
     final selectionChanged =
@@ -323,7 +316,7 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
     if (selectionChanged) {
       _selectedCountry = widget.initialSelection;
     }
-    if (selectionChanged || controllerChanged) {
+    if (selectionChanged || controllerChanged || (rebuilt && !_isOpen)) {
       _syncControllerTextForSelection(deferIfExternal: true);
     }
 
@@ -339,6 +332,7 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
   @override
   void dispose() {
     _effectiveFocusNode.removeListener(_handleFocusChanged);
+    _trailingIconFocusNode.dispose();
     _scrollController.dispose();
     _internalController?.dispose();
     _internalFocusNode?.dispose();
@@ -346,29 +340,36 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
   }
 
   void _handleFocusChanged() {
-    if (!_effectiveFocusNode.hasFocus && _isOpen && widget.requestFocusOnTap) {
+    if (!_effectiveFocusNode.hasFocus && _isOpen) {
       _closeMenu();
     }
   }
 
-  String _computeLabel(Country country, Locale locale) {
-    if (widget.entryBuilder != null) {
-      return widget.entryBuilder!(context, country).label;
-    }
-    if (widget.labelBuilder != null) {
-      return widget.labelBuilder!(context, country);
-    }
-    return switch (widget.type) {
-      CountryDropDownButtonType.name =>
-        country.isoLocalizedShortNameOrDefault(locale),
-      CountryDropDownButtonType.callingCode =>
-        '${country.dialCode} ${country.isoLocalizedShortNameOrDefault(locale)}',
-      CountryDropDownButtonType.currency =>
-        '${country.currencyCode} · ${country.isoLocalizedShortNameOrDefault(locale)}',
-    };
-  }
+  bool _syncCountryCacheIfNeeded({bool forceRebuild = false}) {
+    final locale = widget.locale ?? context.currentLocale;
+    final countryTheme = CountryWidgetTheme.maybeOf(context);
+    final nextSelectable = snapshotAlpha2(widget.selectableCountries);
+    final nextExcluded = snapshotAlpha2(
+      widget.excludedCountries ?? countryTheme?.excludedCountries,
+    );
+    final nextFavorites = snapshotAlpha2(
+      widget.favoriteCountries ?? countryTheme?.favoriteCountries,
+    );
+    final nextComparator = widget.comparator ?? countryTheme?.comparator;
+    final nextFilterMatcher =
+        widget.filterMatcher ?? countryTheme?.filterMatcher;
 
-  void _rebuildCountryCache(Locale locale, CountryWidgetTheme? countryTheme) {
+    final changed = forceRebuild ||
+        !_cacheValid ||
+        _cachedLocale != locale ||
+        _cachedComparator != nextComparator ||
+        _cachedFilterMatcher != nextFilterMatcher ||
+        !alpha2ListsEqual(_cachedSelectable, nextSelectable) ||
+        !alpha2ListsEqual(_cachedExcluded, nextExcluded) ||
+        !alpha2ListsEqual(_cachedFavorites, nextFavorites);
+
+    if (!changed) return false;
+
     final countries = resolveCountryList(
       selectableCountries: widget.selectableCountries,
       excludedCountries: widget.excludedCountries,
@@ -389,12 +390,42 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
     _sortedCountries = countries;
     _labelCache = labels;
     _cachedLocale = locale;
-    _cachedTheme = countryTheme;
+    _cachedSelectable = nextSelectable;
+    _cachedExcluded = nextExcluded;
+    _cachedFavorites = nextFavorites;
+    _cachedComparator = nextComparator;
+    _cachedFilterMatcher = nextFilterMatcher;
     _cacheValid = true;
     _recomputeVisibleCountries();
+    return true;
+  }
+
+  String _computeLabel(Country country, Locale locale) {
+    if (widget.entryBuilder != null) {
+      return widget.entryBuilder!(context, country).label;
+    }
+    if (widget.labelBuilder != null) {
+      return widget.labelBuilder!(context, country);
+    }
+    return switch (widget.type) {
+      CountryDropDownButtonType.name =>
+        country.isoLocalizedShortNameOrDefault(locale),
+      CountryDropDownButtonType.callingCode =>
+        '${country.dialCode} ${country.isoLocalizedShortNameOrDefault(locale)}',
+      CountryDropDownButtonType.currency =>
+        '${country.currencyCode} · ${country.isoLocalizedShortNameOrDefault(locale)}',
+    };
   }
 
   void _syncControllerTextForSelection({bool deferIfExternal = false}) {
+    if (deferIfExternal && widget.controller != null) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (!mounted || _isOpen) return;
+        _syncControllerTextForSelection();
+      });
+      return;
+    }
+
     final selected = _selectedCountry;
     final TextEditingValue targetValue;
     if (selected == null) {
@@ -408,18 +439,7 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
       );
     }
 
-    if (_effectiveController.text == targetValue.text) {
-      return;
-    }
-
-    if (deferIfExternal && widget.controller != null) {
-      WidgetsBinding.instance.addPostFrameCallback((_) {
-        if (!mounted || _isOpen) return;
-        if (_effectiveController.text != targetValue.text) {
-          _effectiveController.value = targetValue;
-        }
-      });
-    } else {
+    if (_effectiveController.text != targetValue.text) {
       _effectiveController.value = targetValue;
     }
   }
@@ -429,7 +449,7 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
       _visibleCountries = _sortedCountries;
     } else {
       final locale = _cachedLocale ?? context.currentLocale;
-      final matcher = widget.filterMatcher ?? _cachedTheme?.filterMatcher;
+      final matcher = _cachedFilterMatcher;
       if (matcher != null) {
         _visibleCountries = _sortedCountries
             .where((c) => matcher(c, _query, locale))
@@ -549,7 +569,7 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
     }
 
     final locale = _cachedLocale ?? context.currentLocale;
-    final matcher = widget.filterMatcher ?? _cachedTheme?.filterMatcher;
+    final matcher = _cachedFilterMatcher;
     final idx = _visibleCountries.indexWhere((c) {
       if (!_isEntryEnabled(context, c)) return false;
       return matcher != null
@@ -569,9 +589,10 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
       _query = text;
       _isFiltering = true;
       _recomputeVisibleCountries();
-      if (!widget.enableFilter && widget.enableSearch) {
-        final idx = _findSearchHighlightIndex(text);
-        if (idx != null) {
+      if (widget.enableSearch && text.trim().isNotEmpty) {
+        final idx = _findSearchHighlightIndex(text) ??
+            _findNextEnabledIndex(-1, 1);
+        if (idx >= 0) {
           _highlightedIndex = idx;
           scrollTarget = idx;
         }
@@ -656,7 +677,8 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
       return KeyEventResult.handled;
     }
 
-    if (event.logicalKey == LogicalKeyboardKey.enter &&
+    if ((event.logicalKey == LogicalKeyboardKey.enter ||
+            event.logicalKey == LogicalKeyboardKey.numpadEnter) &&
         _isOpen &&
         _highlightedIndex >= 0 &&
         _highlightedIndex < _visibleCountries.length) {
@@ -865,6 +887,7 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
     final isReadOnly =
         !widget.requestFocusOnTap || (!widget.enableFilter && !widget.enableSearch);
     final effectiveTrailing = IconButton(
+      focusNode: _trailingIconFocusNode,
       tooltip: _isOpen ? 'Close menu' : 'Open menu',
       icon: _isOpen
           ? (widget.selectedTrailingIcon ?? const Icon(Icons.arrow_drop_up))
@@ -906,6 +929,7 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
             overlayChildBuilder: _buildOverlay,
             child: TextField(
               key: _triggerKey,
+              groupId: _tapRegionGroupId,
               controller: _effectiveController,
               focusNode: _effectiveFocusNode,
               enabled: widget.enabled,
@@ -913,6 +937,7 @@ class _CountryDropdownMenuState extends State<CountryDropdownMenu> {
               style: widget.textStyle,
               textAlign: widget.textAlign,
               decoration: decoration,
+              onTapOutside: (_) {},
               onTap: () {
                 if (!_isOpen) {
                   _openMenu();

@@ -221,12 +221,22 @@ class _CountryPostalCodeFieldState extends State<CountryPostalCodeField> {
         widget.validateFormat != oldWidget.validateFormat ||
         widget.isRequired != oldWidget.isRequired ||
         widget.caseSensitiveValidation != oldWidget.caseSensitiveValidation;
-    if (rulesChanged) {
+    final becameVisibleWithControllerText = oldWidget.hideWhenNotRequired &&
+        !oldWidget.country.postalCode &&
+        widget.country.postalCode &&
+        widget.autovalidateMode == AutovalidateMode.onUserInteraction &&
+        (widget.controller?.text.isNotEmpty ?? false);
+
+    if (rulesChanged || becameVisibleWithControllerText) {
       final fieldState = _fieldKey.currentState;
-      if (fieldState != null &&
-          (fieldState.hasError ||
-              widget.autovalidateMode == AutovalidateMode.always ||
-              widget.autovalidateMode == AutovalidateMode.onUserInteraction)) {
+      final shouldRevalidate = becameVisibleWithControllerText ||
+          (fieldState != null &&
+              (fieldState.hasError ||
+                  widget.autovalidateMode == AutovalidateMode.always ||
+                  (widget.autovalidateMode ==
+                          AutovalidateMode.onUserInteraction &&
+                      (fieldState.value?.isNotEmpty ?? false))));
+      if (shouldRevalidate) {
         WidgetsBinding.instance.addPostFrameCallback((_) {
           if (!mounted) return;
           _fieldKey.currentState?.validate();

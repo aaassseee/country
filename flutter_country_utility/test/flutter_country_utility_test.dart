@@ -97,9 +97,15 @@ void main() {
       expect(Countries.hkg.formatE164('9123 4567'), '+85291234567');
       expect(Countries.hkg.formatE164('+852 9123 4567'), '+85291234567');
       expect(Countries.gbr.formatE164('07911 123456'), '+447911123456');
+      expect(Countries.gbr.formatE164('0044 7911 123456'), '+447911123456');
+      expect(Countries.gbr.formatE164('0044'), isNull);
+      expect(Countries.gbr.formatE164('+44 0'), isNull);
       expect(Countries.gbr.formatE164('+44 (0) 7911 123456'), '+447911123456');
       expect(Countries.gbr.isValidNationalNumberLength('+44 (0) 7911 123456'),
           isTrue);
+      // Countries with non-0 trunk prefix & consecutive lengths must keep valid E.164 digits
+      expect(Countries.ukr.formatE164('+380 800 500 123'), '+380800500123');
+      expect(Countries.lbr.formatE164('+231 22 123 456'), '+23122123456');
       expect(Countries.deu.formatE164('030 12345678'), '+493012345678');
       expect(Countries.usa.formatE164('1 (415) 555-0123'), '+14155550123');
       expect(Countries.usa.formatE164('(415) 555-0123'), '+14155550123');
@@ -144,6 +150,23 @@ void main() {
         includeCountry: false,
       );
       expect(injected, '{{city}}\nBoston');
+
+      // Symmetric fallback: regionShort fills {{region}} on fallback/non-short templates
+      final hkAddress = Countries.hkg.formatAddress(
+        city: 'Kowloon',
+        regionShort: 'KLN',
+        includeCountry: false,
+      );
+      expect(hkAddress, 'Kowloon KLN');
+
+      // Whitespace-only regionShort does not shadow region
+      final usWhitespaceRegionShort = Countries.usa.formatAddress(
+        city: 'Austin',
+        region: 'Texas',
+        regionShort: '   ',
+        includeCountry: false,
+      );
+      expect(usWhitespaceRegionShort, 'Austin Texas');
     });
 
     test('matchesQuery matches codes, names, calling code, currency, emoji', () {
@@ -251,6 +274,8 @@ void main() {
       expect(CountryUtils.fromCoordinate(35.6762, 139.6503), Countries.jpn);
       // London coordinates -> UK
       expect(CountryUtils.fromCoordinate(51.5074, -0.1278), Countries.gbr);
+      // Ocean coordinate returns null
+      expect(CountryUtils.fromCoordinate(0.0, -140.0), isNull);
       // Nearest to Tokyo
       expect(CountryUtils.nearestTo(35.6762, 139.6503), Countries.jpn);
       expect(

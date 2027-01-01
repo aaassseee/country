@@ -115,6 +115,10 @@ typedef CountryMultiPickerChipBuilder = Widget Function(
 ///
 /// Every parameter passed directly to an individual widget overrides the
 /// corresponding value from [CountryWidgetTheme].
+///
+/// For optimal [operator ==] stability across rebuilds, prefer `const` widgets
+/// for [selectedIcon] and top-level/static function tear-offs for builder and
+/// callback properties.
 @immutable
 class CountryWidgetTheme extends ThemeExtension<CountryWidgetTheme> {
   /// Creates a [CountryWidgetTheme].
@@ -162,7 +166,7 @@ class CountryWidgetTheme extends ThemeExtension<CountryWidgetTheme> {
     this.invalidPostalCodeMessage,
     this.filterMatcher,
     this.comparator,
-  });
+  }) : assert(flagSize == null || flagSize > 0, 'flagSize must be positive');
 
   /// Default pinned favorite countries across pickers and dropdowns.
   final Iterable<Country>? favoriteCountries;

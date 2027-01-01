@@ -197,13 +197,13 @@ class CountryChip extends StatelessWidget {
   /// Optional locale override for localized country names.
   final Locale? locale;
 
-  String _resolveLabel(BuildContext context) {
+  String _resolveLabel(BuildContext context, Locale? effectiveLocale) {
     if (precomputedLabel != null) {
       return precomputedLabel!;
     }
     return switch (labelType) {
       CountryChipLabelType.name => country.isoLocalizedShortNameOrDefault(
-          locale ?? context.currentLocale,
+          effectiveLocale ?? context.currentLocale,
         ),
       CountryChipLabelType.callingCode => country.dialCode,
       CountryChipLabelType.currency => country.currencyCode,
@@ -214,9 +214,14 @@ class CountryChip extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final effectiveLocale = locale ?? context.currentLocale;
     final flagNeedsSemantics =
         labelBuilder == null && labelType != CountryChipLabelType.name;
+    final needsLocale = (avatar == null && showFlag && flagNeedsSemantics) ||
+        (labelBuilder == null &&
+            precomputedLabel == null &&
+            labelType == CountryChipLabelType.name);
+    final effectiveLocale =
+        needsLocale ? (locale ?? context.currentLocale) : locale;
     final effectiveAvatar = avatar ??
         (showFlag
             ? CountryFlag(
@@ -232,7 +237,7 @@ class CountryChip extends StatelessWidget {
             : null);
     final label = labelBuilder != null
         ? labelBuilder!(context, country)
-        : Text(_resolveLabel(context));
+        : Text(_resolveLabel(context, effectiveLocale));
 
     if (onDeleted != null) {
       return InputChip(

@@ -3,6 +3,24 @@ import 'package:flutter_country_utility/flutter_country_utility.dart';
 
 import 'country_widget_theme.dart';
 
+/// Captures an immutable snapshot of [Country.alpha2] codes for change
+/// detection even when callers mutate a [List<Country>] in place.
+List<String> snapshotAlpha2(Iterable<Country>? countries) {
+  if (countries == null) return const [];
+  return [for (final c in countries) c.alpha2];
+}
+
+/// Returns `true` if two [Country.alpha2] snapshots have identical elements in
+/// the same order.
+bool alpha2ListsEqual(List<String> a, List<String> b) {
+  if (identical(a, b)) return true;
+  if (a.length != b.length) return false;
+  for (var i = 0; i < a.length; i++) {
+    if (a[i] != b[i]) return false;
+  }
+  return true;
+}
+
 /// Resolves, deduplicates (by [Country.alpha2]), excludes, sorts, and
 /// optionally prioritizes a country list.
 List<Country> resolveCountryList({
@@ -75,6 +93,10 @@ InputDecoration buildCountrySearchDecoration({
               tooltip: clearTooltip,
               onPressed: onClear,
             ));
+
+  if (baseDecoration.hint != null) {
+    return baseDecoration.copyWith(suffixIcon: effectiveSuffix);
+  }
 
   return baseDecoration.copyWith(
     hintText: effectiveHint,

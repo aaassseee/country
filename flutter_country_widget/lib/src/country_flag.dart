@@ -137,6 +137,20 @@ class CountryFlag extends StatelessWidget {
   /// wrapped in accessible [Semantics] when [includeSemantics] is `true`.
   final CountryFlagBuilder? builder;
 
+  static final Map<String, bool> _hasVectorFlagCache = <String, bool>{};
+
+  static bool _hasVectorFlag(String alpha2) {
+    return _hasVectorFlagCache.putIfAbsent(
+      alpha2,
+      () => cf.FlagCode.fromCountryCode(alpha2) != null,
+    );
+  }
+
+  static BoxBorder? _safeCircleBorder(BoxBorder? border) {
+    if (border == null || border.isUniform) return border;
+    return Border.fromBorderSide(border.top);
+  }
+
   static bool get _platformLacksReliableFlagEmoji =>
       kIsWeb ||
       defaultTargetPlatform == TargetPlatform.windows ||
@@ -150,22 +164,20 @@ class CountryFlag extends StatelessWidget {
     BoxBorder? effectiveBorder,
     BorderRadiusGeometry? effectiveBorderRadius,
   ) {
-    final resolvedBorder = effectiveBorder ??
+    final isCircle = effectiveShape == CountryFlagShape.circle;
+    final rawBorder = effectiveBorder ??
         Border.all(
           color: theme.colorScheme.outlineVariant,
           width: 0.75,
         );
-    final canUseBorderRadius =
-        effectiveShape != CountryFlagShape.circle && resolvedBorder.isUniform;
+    final resolvedBorder = isCircle ? _safeCircleBorder(rawBorder) : rawBorder;
+    final canUseBorderRadius = !isCircle && (resolvedBorder?.isUniform ?? true);
     final badgeRadius = canUseBorderRadius
         ? (effectiveBorderRadius ??
             BorderRadius.circular(effectiveSize * 0.22))
         : null;
     return Container(
-      width: width ??
-          (effectiveShape == CountryFlagShape.circle
-              ? effectiveSize
-              : effectiveSize * 1.35),
+      width: width ?? (isCircle ? effectiveSize : effectiveSize * 1.35),
       height: height ?? effectiveSize,
       padding: padding ?? const EdgeInsets.symmetric(horizontal: 2),
       alignment: Alignment.center,
@@ -174,9 +186,7 @@ class CountryFlag extends StatelessWidget {
             effectiveBackgroundColor ?? theme.colorScheme.secondaryContainer,
         border: resolvedBorder,
         boxShadow: boxShadow,
-        shape: effectiveShape == CountryFlagShape.circle
-            ? BoxShape.circle
-            : BoxShape.rectangle,
+        shape: isCircle ? BoxShape.circle : BoxShape.rectangle,
         borderRadius: badgeRadius,
       ),
       child: FittedBox(
@@ -206,7 +216,7 @@ class CountryFlag extends StatelessWidget {
     BoxBorder? effectiveBorder,
     BorderRadiusGeometry? effectiveBorderRadius,
   ) {
-    if (cf.FlagCode.fromCountryCode(country.alpha2) == null) {
+    if (!_hasVectorFlag(country.alpha2)) {
       return _buildAlpha2Badge(
         theme,
         effectiveSize,
@@ -217,10 +227,9 @@ class CountryFlag extends StatelessWidget {
       );
     }
 
-    final flagWidth = width ??
-        (effectiveShape == CountryFlagShape.circle
-            ? effectiveSize
-            : effectiveSize * 4 / 3);
+    final isCircle = effectiveShape == CountryFlagShape.circle;
+    final flagWidth =
+        width ?? (isCircle ? effectiveSize : effectiveSize * 4 / 3);
     final flagHeight = height ?? effectiveSize;
 
     final rawFlag = cf.CountryFlag.fromCountryCode(
@@ -232,6 +241,12 @@ class CountryFlag extends StatelessWidget {
       ),
     );
 
+    final hasDecoration = effectiveBackgroundColor != null ||
+        effectiveBorder != null ||
+        boxShadow != null;
+    final resolvedBorder =
+        isCircle ? _safeCircleBorder(effectiveBorder) : effectiveBorder;
+
     final BorderRadiusGeometry? clipRadius = switch (effectiveShape) {
       CountryFlagShape.plain =>
         effectiveBorderRadius ?? BorderRadius.circular(2),
@@ -240,44 +255,50 @@ class CountryFlag extends StatelessWidget {
         effectiveBorderRadius ?? BorderRadius.circular(effectiveSize * 0.22),
     };
 
-    final Widget clipped = effectiveShape == CountryFlagShape.circle
-        ? ClipOval(child: rawFlag)
-        : ClipRRect(
-            borderRadius: clipRadius!,
-            child: rawFlag,
-          );
+    final decorationRadius = (!isCircle &&
+            hasDecoration &&
+            (resolvedBorder == null || resolvedBorder.isUniform))
+        ? clipRadius
+        : null;
+    final effectiveClipRadius =
+        (!isCircle && hasDecoration && decorationRadius == null)
+            ? BorderRadius.zero
+            : clipRadius;
 
-    final needsWrapper = padding != null ||
-        effectiveBackgroundColor != null ||
-        effectiveBorder != null ||
-        boxShadow != null;
+    final Widget clipped = isCircle
+        ? AspectRatio(
+            aspectRatio: 1,
+            child: ClipOval(child: rawFlag),
+          )
+        : (effectiveClipRadius == BorderRadius.zero
+            ? rawFlag
+            : ClipRRect(
+                borderRadius: effectiveClipRadius!,
+                child: rawFlag,
+              ));
 
-    if (!needsWrapper) {
+    if (!hasDecoration && padding == null) {
       return SizedBox(
         width: flagWidth,
         height: flagHeight,
-        child: clipped,
+        child: isCircle ? Center(child: clipped) : clipped,
       );
     }
-
-    final isCircle = effectiveShape == CountryFlagShape.circle;
-    final decorationRadius =
-        (!isCircle && (effectiveBorder == null || effectiveBorder.isUniform))
-            ? clipRadius
-            : null;
 
     return Container(
       width: flagWidth,
       height: flagHeight,
       padding: padding,
       alignment: Alignment.center,
-      decoration: BoxDecoration(
-        color: effectiveBackgroundColor,
-        border: effectiveBorder,
-        boxShadow: boxShadow,
-        shape: isCircle ? BoxShape.circle : BoxShape.rectangle,
-        borderRadius: decorationRadius,
-      ),
+      decoration: hasDecoration
+          ? BoxDecoration(
+              color: effectiveBackgroundColor,
+              border: resolvedBorder,
+              boxShadow: boxShadow,
+              shape: isCircle ? BoxShape.circle : BoxShape.rectangle,
+              borderRadius: decorationRadius,
+            )
+          : null,
       child: clipped,
     );
   }
@@ -337,7 +358,7 @@ class CountryFlag extends StatelessWidget {
           decoration: BoxDecoration(
             color: effectiveBackgroundColor ??
                 theme.colorScheme.surfaceContainerLow,
-            border: effectiveBorder,
+            border: _safeCircleBorder(effectiveBorder),
             boxShadow: boxShadow,
             shape: BoxShape.circle,
           ),

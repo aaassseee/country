@@ -3,6 +3,7 @@ import 'package:flutter_country_utility/flutter_country_utility.dart';
 
 import 'country_chip.dart';
 import 'country_flag.dart';
+import 'country_resolution_utils.dart';
 import 'country_widget_theme.dart';
 
 /// Layout strategies supported by [CountryChipList].
@@ -204,11 +205,23 @@ class _CountryChipListState extends State<CountryChipList> {
   late bool _expanded;
   Locale? _cachedLocale;
   final Map<String, String> _labelCache = <String, String>{};
+  List<String> _cachedKeySource = const [];
+  List<String> _cachedHorizontalKeys = const [];
 
   @override
   void initState() {
     super.initState();
     _expanded = widget.initiallyExpanded;
+  }
+
+  @override
+  void didUpdateWidget(covariant CountryChipList oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (!widget.expandable ||
+        (widget.maxVisibleChips != null &&
+            widget.countries.length <= widget.maxVisibleChips!)) {
+      _expanded = false;
+    }
   }
 
   String _labelFor(Country country, Locale locale) {
@@ -272,16 +285,25 @@ class _CountryChipListState extends State<CountryChipList> {
     );
   }
 
-  List<String> _buildUniqueKeys(List<Country> countries) {
+  List<String> _buildUniqueKeys(List<Country> countries, int count) {
     final counts = <String, int>{};
-    return [
-      for (final country in countries)
-        () {
-          final count = counts[country.alpha2] ?? 0;
-          counts[country.alpha2] = count + 1;
-          return count == 0 ? country.alpha2 : '${country.alpha2}#$count';
-        }(),
-    ];
+    final result = List<String>.filled(count, '');
+    for (var i = 0; i < count; i++) {
+      final alpha2 = countries[i].alpha2;
+      final occ = counts[alpha2] ?? 0;
+      counts[alpha2] = occ + 1;
+      result[i] = occ == 0 ? alpha2 : '$alpha2#$occ';
+    }
+    return result;
+  }
+
+  List<String> _getHorizontalKeys(List<Country> list) {
+    final snapshot = snapshotAlpha2(list);
+    if (!alpha2ListsEqual(_cachedKeySource, snapshot)) {
+      _cachedKeySource = snapshot;
+      _cachedHorizontalKeys = _buildUniqueKeys(list, list.length);
+    }
+    return _cachedHorizontalKeys;
   }
 
   @override
@@ -298,12 +320,12 @@ class _CountryChipListState extends State<CountryChipList> {
     final selectedSet = widget.selectedCountries == null
         ? null
         : {for (final c in widget.selectedCountries!) c.alpha2};
-    final keys = _buildUniqueKeys(list);
 
     if (widget.layout == CountryChipListLayout.horizontal) {
+      final keys = _getHorizontalKeys(list);
       final resolvedPadding =
           widget.padding?.resolve(Directionality.of(context));
-      final textScale = MediaQuery.textScalerOf(context).scale(1.0);
+      final textScale = MediaQuery.textScalerOf(context).scale(14.0) / 14.0;
       final effectiveHeight =
           textScale > 1.0 ? widget.height * textScale : widget.height;
       Widget strip = RepaintBoundary(
@@ -352,6 +374,7 @@ class _CountryChipListState extends State<CountryChipList> {
     final showAll = !hasOverflow || effectiveExpanded;
     final visibleCount = showAll ? list.length : cap;
     final remaining = list.length - visibleCount;
+    final keys = _buildUniqueKeys(list, visibleCount);
 
     void handleOverflowTap() {
       if (widget.onOverflowPressed != null) {

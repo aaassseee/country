@@ -1,3 +1,5 @@
+import 'dart:ui' show PointerDeviceKind;
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_country_widget/flutter_country_widget.dart';
@@ -1302,6 +1304,289 @@ void main() {
         ),
       );
       expect(tester.takeException(), isNull);
+    });
+  });
+
+  group('Second-pass regressions', () {
+    testWidgets(
+      'CountryDropdownMenu desktop mouse click selects item, trailing button toggles cleanly, and Enter selects top filtered match',
+      (tester) async {
+        Country? selected;
+
+        await tester.pumpWidget(
+          MaterialApp(
+            locale: const Locale('en', 'US'),
+            home: Scaffold(
+              body: CountryDropdownMenu(
+                selectableCountries: const [
+                  Countries.hkg,
+                  Countries.jpn,
+                  Countries.usa,
+                ],
+                onSelected: (value) => selected = value,
+              ),
+            ),
+          ),
+        );
+
+        // Open via trailing toggle button
+        await tester.tap(
+          find.byIcon(Icons.arrow_drop_down),
+          kind: PointerDeviceKind.mouse,
+        );
+        await tester.pumpAndSettle();
+        expect(find.text('Japan'), findsOneWidget);
+
+        // Click menu item with desktop mouse pointer (must not close on PointerDown before onTap)
+        await tester.tap(
+          find.text('Japan'),
+          kind: PointerDeviceKind.mouse,
+        );
+        await tester.pumpAndSettle();
+        expect(selected, Countries.jpn);
+
+        // Open and close via trailing toggle button without double-toggling
+        await tester.tap(
+          find.byIcon(Icons.arrow_drop_down),
+          kind: PointerDeviceKind.mouse,
+        );
+        await tester.pumpAndSettle();
+        expect(find.byIcon(Icons.arrow_drop_up), findsOneWidget);
+
+        await tester.tap(
+          find.byIcon(Icons.arrow_drop_up),
+          kind: PointerDeviceKind.mouse,
+        );
+        await tester.pumpAndSettle();
+        expect(find.byIcon(Icons.arrow_drop_down), findsOneWidget);
+
+        // Default enableFilter + enableSearch highlights top match for Enter
+        await tester.enterText(find.byType(TextField), 'hong');
+        await tester.pump();
+        await tester.sendKeyEvent(LogicalKeyboardKey.enter);
+        await tester.pumpAndSettle();
+        expect(selected, Countries.hkg);
+      },
+      variant: TargetPlatformVariant.only(TargetPlatform.windows),
+    );
+
+    testWidgets(
+        'modal bottom sheets opened from dark AppBar do not leak white IconTheme into sheet surface',
+        (tester) async {
+      List<Country>? multiResult;
+
+      await tester.pumpWidget(
+        MaterialApp(
+          theme: ThemeData.light(useMaterial3: true),
+          locale: const Locale('en', 'US'),
+          home: Scaffold(
+            appBar: AppBar(
+              backgroundColor: Colors.black,
+              foregroundColor: Colors.white,
+              actions: [
+                Builder(
+                  builder: (context) => IconButton(
+                    icon: const Icon(Icons.public),
+                    onPressed: () async {
+                      multiResult = await showCountryMultiPickerBottomSheet(
+                        context: context,
+                        selectableCountries: const [Countries.hkg, Countries.jpn],
+                        title: 'Pick',
+                      );
+                    },
+                  ),
+                ),
+              ],
+            ),
+            body: const SizedBox.shrink(),
+          ),
+        ),
+      );
+
+      await tester.tap(find.byIcon(Icons.public));
+      await tester.pumpAndSettle();
+
+      // Search icon inside the light sheet must NOT inherit white AppBar IconTheme
+      final searchIconContext = tester.element(find.byIcon(Icons.search));
+      expect(IconTheme.of(searchIconContext).color, isNot(Colors.white));
+
+      await tester.tap(find.text('Japan'));
+      await tester.pump();
+      await tester.tap(find.text('Done'));
+      await tester.pumpAndSettle();
+      expect(multiResult, [Countries.jpn]);
+    });
+
+    testWidgets(
+        'CountryFlag circle handles non-square dimensions and multi-color non-uniform border without throwing',
+        (tester) async {
+      await tester.pumpWidget(
+        const MaterialApp(
+          home: Scaffold(
+            body: Row(
+              children: [
+                CountryFlag(
+                  country: Countries.jpn,
+                  shape: CountryFlagShape.circle,
+                  width: 48,
+                  height: 24,
+                  border: Border(
+                    top: BorderSide(color: Colors.red, width: 2),
+                    bottom: BorderSide(color: Colors.blue, width: 2),
+                  ),
+                ),
+                CountryFlag(
+                  country: Countries.usa,
+                  displayMode: CountryFlagDisplayMode.alpha2Badge,
+                  shape: CountryFlagShape.circle,
+                  border: Border(
+                    top: BorderSide(color: Colors.red, width: 2),
+                    bottom: BorderSide(color: Colors.blue, width: 2),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      );
+      expect(tester.takeException(), isNull);
+    });
+
+    testWidgets(
+        'CountryDropdownButton detects in-place List mutations on excludedCountries',
+        (tester) async {
+      final excluded = <Country>[];
+      late StateSetter setLocalState;
+
+      await tester.pumpWidget(
+        MaterialApp(
+          home: Scaffold(
+            body: StatefulBuilder(
+              builder: (context, setState) {
+                setLocalState = setState;
+                return CountryDropdownButton(
+                  selectableCountries: const [Countries.hkg, Countries.jpn],
+                  excludedCountries: excluded,
+                  initialCountry: Countries.hkg,
+                  onChanged: (_) {},
+                  itemBuilder: (context, country) => Text(country.alpha2),
+                );
+              },
+            ),
+          ),
+        ),
+      );
+
+      expect(find.text('HK'), findsOneWidget);
+      setLocalState(() => excluded.add(Countries.hkg));
+      await tester.pump();
+      expect(find.text('HK'), findsNothing);
+    });
+
+    testWidgets(
+        'CountryPickerFormField clears stale validation error when initialValue updates',
+        (tester) async {
+      final formKey = GlobalKey<FormState>();
+      Country? value;
+      late StateSetter setLocalState;
+
+      await tester.pumpWidget(
+        MaterialApp(
+          locale: const Locale('en', 'US'),
+          home: Scaffold(
+            body: StatefulBuilder(
+              builder: (context, setState) {
+                setLocalState = setState;
+                return Form(
+                  key: formKey,
+                  child: CountryPickerFormField(
+                    initialValue: value,
+                    validator: (c) => c == null ? 'Required country' : null,
+                  ),
+                );
+              },
+            ),
+          ),
+        ),
+      );
+
+      expect(formKey.currentState!.validate(), isFalse);
+      await tester.pump();
+      expect(find.text('Required country'), findsOneWidget);
+
+      setLocalState(() => value = Countries.jpn);
+      await tester.pumpAndSettle();
+      expect(find.text('Required country'), findsNothing);
+      expect(find.text('Japan'), findsOneWidget);
+    });
+
+    testWidgets(
+        'CountryPhoneNumberField (+852) paste has no error flash under onUserInteraction and empty country change does not prematurely error',
+        (tester) async {
+      final controller = TextEditingController();
+      final countryController = ValueNotifier<Country>(Countries.usa);
+      addTearDown(() {
+        controller.dispose();
+        countryController.dispose();
+      });
+
+      await tester.pumpWidget(
+        MaterialApp(
+          locale: const Locale('en', 'US'),
+          home: Scaffold(
+            body: Form(
+              child: CountryPhoneNumberField(
+                controller: controller,
+                countryController: countryController,
+                validateLength: true,
+                autovalidateMode: AutovalidateMode.onUserInteraction,
+                validator: (p) => (p == null || p.isEmpty) ? 'Phone required' : null,
+              ),
+            ),
+          ),
+        ),
+      );
+
+      // Changing country before typing must NOT show required error
+      countryController.value = Countries.gbr;
+      await tester.pumpAndSettle();
+      expect(find.text('Phone required'), findsNothing);
+
+      // Pasting (+852) 9123 4567 must switch to HK with zero error even on frame 1
+      await tester.enterText(find.byType(TextFormField), '(+852) 9123 4567');
+      await tester.pump();
+      expect(find.text('Invalid phone number length'), findsNothing);
+      expect(find.text('+852'), findsOneWidget);
+      expect(controller.text, '9123 4567');
+    });
+
+    testWidgets(
+        'CountryPostalCodeField onUserInteraction does not flag untouched empty field on country change',
+        (tester) async {
+      Country activeCountry = Countries.usa;
+      late StateSetter setLocalState;
+
+      await tester.pumpWidget(
+        MaterialApp(
+          home: Scaffold(
+            body: StatefulBuilder(
+              builder: (context, setState) {
+                setLocalState = setState;
+                return Form(
+                  child: CountryPostalCodeField(
+                    country: activeCountry,
+                    autovalidateMode: AutovalidateMode.onUserInteraction,
+                  ),
+                );
+              },
+            ),
+          ),
+        ),
+      );
+
+      setLocalState(() => activeCountry = Countries.gbr);
+      await tester.pumpAndSettle();
+      expect(find.text('Postal code is required'), findsNothing);
     });
   });
 }

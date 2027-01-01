@@ -23,9 +23,17 @@ abstract final class CountryUtils {
 
   static final Map<String, List<Country>> _byCurrencyCode = _buildCurrencyMap();
 
+  static final RegExp _numericCodePattern = RegExp(r'^\d{1,3}$');
+  static final RegExp _callingCodeStripPattern = RegExp(r'[\s\-()]');
+  static final RegExp _phoneStripPattern = RegExp(r'[\s\-().]');
+  static final RegExp _digitsOnlyPattern = RegExp(r'^\d+$');
+
   static final List<Country> _nanpCountries = [
     for (final country in Countries.values)
-      if (country.nanpPrefix != null && country.nanpPrefix!.isNotEmpty) country,
+      if (country.countryCode == '1' &&
+          country.nanpPrefix != null &&
+          country.nanpPrefix!.startsWith('1'))
+        country,
   ]..sort((a, b) => b.nanpPrefix!.length.compareTo(a.nanpPrefix!.length));
 
   static final List<String> _callingCodesByLengthDesc =
@@ -86,7 +94,7 @@ abstract final class CountryUtils {
   /// resolves to `'004'`, Afghanistan).
   static Country? fromNumber(String number) {
     final normalized = number.trim();
-    if (normalized.isEmpty || !RegExp(r'^\d{1,3}$').hasMatch(normalized)) {
+    if (normalized.isEmpty || !_numericCodePattern.hasMatch(normalized)) {
       return null;
     }
     return _byNumber[normalized.padLeft(3, '0')];
@@ -129,7 +137,7 @@ abstract final class CountryUtils {
   /// Returns all countries sharing [callingCode] (accepts optional leading `+`
   /// or `00`, e.g. `'+1'`, `'852'`, `'0044'`).
   static List<Country> fromCallingCode(String callingCode) {
-    var normalized = callingCode.trim().replaceAll(RegExp(r'[\s\-()]'), '');
+    var normalized = callingCode.trim().replaceAll(_callingCodeStripPattern, '');
     if (normalized.startsWith('+')) {
       normalized = normalized.substring(1);
     } else if (normalized.startsWith('00')) {
@@ -144,13 +152,13 @@ abstract final class CountryUtils {
   /// Uses longest calling-code prefix matching and NANP area-code prefixes
   /// (`nanpPrefix`) to disambiguate Caribbean/North American `+1` numbers.
   static Country? fromPhoneNumber(String phoneNumber) {
-    var cleaned = phoneNumber.trim().replaceAll(RegExp(r'[\s\-().]'), '');
+    var cleaned = phoneNumber.trim().replaceAll(_phoneStripPattern, '');
     if (cleaned.startsWith('+')) {
       cleaned = cleaned.substring(1);
     } else if (cleaned.startsWith('00')) {
       cleaned = cleaned.substring(2);
     }
-    if (cleaned.isEmpty || !RegExp(r'^\d+$').hasMatch(cleaned)) {
+    if (cleaned.isEmpty || !_digitsOnlyPattern.hasMatch(cleaned)) {
       return null;
     }
 
@@ -372,29 +380,34 @@ abstract final class CountryUtils {
     final contains = <Country>[];
 
     for (final country in countries) {
-      if (!country.matchesQuery(trimmed, locale: locale)) {
-        continue;
-      }
-
-      final localized =
-          country.isoLocalizedShortNameOrDefault(locale).toLowerCase();
+      final localizedName =
+          country.isoLocalizedShortNameOrNull(locale)?.toLowerCase();
       final shortName = country.isoShortName.toLowerCase();
 
-      if (trimmed == country.flagEmoji ||
+      final isExact = trimmed == country.flagEmoji ||
           country.alpha2.toLowerCase() == normalized ||
           country.alpha3.toLowerCase() == normalized ||
           country.number == normalized ||
           country.countryCode == normalized ||
           country.dialCode == normalized ||
-          localized == normalized ||
-          shortName == normalized) {
+          country.currencyCode.toLowerCase() == normalized ||
+          localizedName == normalized ||
+          shortName == normalized;
+
+      if (isExact) {
         exact.add(country);
-      } else if (localized.startsWith(normalized) ||
+        continue;
+      }
+
+      if ((localizedName != null && localizedName.startsWith(normalized)) ||
           shortName.startsWith(normalized) ||
           country.unofficialNames
               .any((alias) => alias.toLowerCase().startsWith(normalized))) {
         prefix.add(country);
-      } else {
+        continue;
+      }
+
+      if (country.matchesQuery(trimmed, locale: locale)) {
         contains.add(country);
       }
     }

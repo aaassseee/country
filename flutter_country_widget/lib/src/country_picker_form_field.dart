@@ -276,6 +276,15 @@ class _CountryPickerFormFieldState extends FormFieldState<Country> {
 
     if (widget.initialValue?.alpha2 != oldWidget.initialValue?.alpha2) {
       setValue(widget.initialValue);
+      final shouldRevalidate = hasError ||
+          widget.autovalidateMode == AutovalidateMode.always ||
+          (widget.autovalidateMode == AutovalidateMode.onUserInteraction &&
+              widget.initialValue != null);
+      if (shouldRevalidate) {
+        WidgetsBinding.instance.addPostFrameCallback((_) {
+          if (mounted) validate();
+        });
+      }
     }
   }
 
@@ -294,8 +303,9 @@ class _CountryPickerFormFieldState extends FormFieldState<Country> {
 
   Future<void> _openPicker() async {
     if (!widget.enabled) return;
-    FocusManager.instance.primaryFocus?.unfocus();
-    _effectiveFocusNode.requestFocus();
+    if (!_effectiveFocusNode.hasFocus) {
+      _effectiveFocusNode.requestFocus();
+    }
 
     final countryTheme = CountryWidgetTheme.maybeOf(context);
     final effectiveLocale = widget.locale ?? context.currentLocale;
@@ -330,6 +340,7 @@ class _CountryPickerFormFieldState extends FormFieldState<Country> {
         showFlag: widget.showFlag,
         flagSize: widget.flagSize,
         flagShape: widget.flagShape,
+        flagDisplayMode: widget.flagDisplayMode,
         flagBuilder: widget.flagBuilder,
         showCallingCode: widget.showCallingCode,
         showCurrencyCode: widget.showCurrencyCode,
@@ -366,6 +377,7 @@ class _CountryPickerFormFieldState extends FormFieldState<Country> {
         showFlag: widget.showFlag,
         flagSize: widget.flagSize,
         flagShape: widget.flagShape,
+        flagDisplayMode: widget.flagDisplayMode,
         flagBuilder: widget.flagBuilder,
         showCallingCode: widget.showCallingCode,
         showCurrencyCode: widget.showCurrencyCode,
@@ -467,7 +479,10 @@ class _CountryPickerFormFieldState extends FormFieldState<Country> {
           Expanded(
             child: Text(
               text,
-              style: widget.selectedTextStyle ?? theme.textTheme.bodyLarge,
+              style: (widget.selectedTextStyle ?? theme.textTheme.bodyLarge)
+                  ?.copyWith(
+                color: widget.enabled ? null : theme.disabledColor,
+              ),
               overflow: TextOverflow.ellipsis,
             ),
           ),

@@ -138,6 +138,12 @@ extension CountryExtension on Country {
     return regex.hasMatch(trimmed);
   }
 
+  static final RegExp _addressTokenPattern = RegExp(
+    r'\{\{(?:recipient|street|city|region_short|region|postalcode|country)\}\}',
+  );
+  static final RegExp _nonDigitsPattern = RegExp(r'\D');
+  static final RegExp _whitespacePattern = RegExp(r'[ \t]+');
+
   /// Validates whether [phoneNumber] has a valid national significant number
   /// length according to [nationalNumberLengths].
   ///
@@ -145,7 +151,7 @@ extension CountryExtension on Country {
   /// `+$countryCode`, and optional leading [normalizedNationalPrefix].
   bool isValidNationalNumberLength(String phoneNumber) {
     final digits = _extractNationalDigits(phoneNumber);
-    if (digits.isEmpty) {
+    if (digits == null || digits.isEmpty) {
       return false;
     }
     if (nationalNumberLengths.isEmpty) {
@@ -154,17 +160,13 @@ extension CountryExtension on Country {
     if (nationalNumberLengths.contains(digits.length)) {
       return true;
     }
-    final trunk = normalizedNationalPrefix;
-    if (trunk != null && digits.startsWith(trunk)) {
+    final trunk = normalizedNationalPrefix?.replaceAll(_nonDigitsPattern, '');
+    if (trunk != null && trunk.isNotEmpty && digits.startsWith(trunk)) {
       final withoutTrunk = digits.substring(trunk.length);
       return nationalNumberLengths.contains(withoutTrunk.length);
     }
     return false;
   }
-
-  static final RegExp _addressTokenPattern = RegExp(
-    r'\{\{(?:recipient|street|city|region_short|region|postalcode|country)\}\}',
-  );
 
   /// Formats [phoneNumber] into an E.164 international phone string
   /// (e.g. `'+85291234567'`, `'+447911123456'`), or returns `null` if no digits
@@ -175,36 +177,21 @@ extension CountryExtension on Country {
   /// and removes a leading [normalizedNationalPrefix] when applicable.
   String? formatE164(String phoneNumber) {
     final trimmed = phoneNumber.trim();
-    if (trimmed.isEmpty) {
-      return null;
-    }
     final hasPlus = trimmed.startsWith('+');
-    var digits = trimmed.replaceAll(RegExp(r'\D'), '');
-    if (digits.isEmpty) {
+    var digits = _extractNationalDigits(trimmed);
+    if (digits == null || digits.isEmpty) {
       return null;
     }
 
-    if (hasPlus) {
-      if (!digits.startsWith(countryCode)) {
-        return null;
-      }
-      digits = digits.substring(countryCode.length);
-      if (digits.isEmpty) {
-        return null;
-      }
-    } else {
-      final intlPrefix = normalizedInternationalPrefix;
-      if (intlPrefix != null &&
-          digits.startsWith('$intlPrefix$countryCode') &&
-          digits.length > intlPrefix.length + countryCode.length) {
-        digits = digits.substring(intlPrefix.length + countryCode.length);
-      }
-    }
-
-    final trunk = normalizedNationalPrefix;
-    if (trunk != null && digits.startsWith(trunk)) {
+    final trunk = normalizedNationalPrefix?.replaceAll(_nonDigitsPattern, '');
+    if (trunk != null && trunk.isNotEmpty && digits.startsWith(trunk)) {
       final strippedLength = digits.length - trunk.length;
-      if (strippedLength > 0 &&
+      if (strippedLength == 0) {
+        return null;
+      }
+      final shouldStripTrunk =
+          !hasPlus || trunk == '0' || !nationalNumberLengths.contains(digits.length);
+      if (shouldStripTrunk &&
           (nationalNumberLengths.isEmpty ||
               nationalNumberLengths.contains(strippedLength))) {
         digits = digits.substring(trunk.length);
@@ -214,24 +201,30 @@ extension CountryExtension on Country {
     return digits.isEmpty ? null : '+$countryCode$digits';
   }
 
-  String _extractNationalDigits(String phoneNumber) {
+  String? _extractNationalDigits(String phoneNumber) {
     final trimmed = phoneNumber.trim();
+    if (trimmed.isEmpty) {
+      return null;
+    }
     final hasPlus = trimmed.startsWith('+');
-    final digits = trimmed.replaceAll(RegExp(r'\D'), '');
+    final digits = trimmed.replaceAll(_nonDigitsPattern, '');
     if (digits.isEmpty) {
-      return '';
+      return null;
     }
     if (hasPlus) {
       if (!digits.startsWith(countryCode)) {
-        return '';
+        return null;
       }
-      return digits.substring(countryCode.length);
+      final national = digits.substring(countryCode.length);
+      return national.isEmpty ? null : national;
     }
-    final intlPrefix = normalizedInternationalPrefix;
+    final intlPrefix =
+        normalizedInternationalPrefix?.replaceAll(_nonDigitsPattern, '');
     if (intlPrefix != null &&
-        digits.startsWith('$intlPrefix$countryCode') &&
-        digits.length > intlPrefix.length + countryCode.length) {
-      return digits.substring(intlPrefix.length + countryCode.length);
+        intlPrefix.isNotEmpty &&
+        digits.startsWith('$intlPrefix$countryCode')) {
+      final national = digits.substring(intlPrefix.length + countryCode.length);
+      return national.isEmpty ? null : national;
     }
     return digits;
   }
@@ -260,12 +253,17 @@ extension CountryExtension on Country {
         ? (countryName ?? isoLocalizedShortNameOrDefault(locale))
         : '';
 
+    final trimmedRegion = region?.trim() ?? '';
+    final trimmedRegionShort = regionShort?.trim() ?? '';
+
     final replacements = <String, String>{
       '{{recipient}}': recipient?.trim() ?? '',
       '{{street}}': street?.trim() ?? '',
       '{{city}}': city?.trim() ?? '',
-      '{{region}}': region?.trim() ?? '',
-      '{{region_short}}': (regionShort ?? region)?.trim() ?? '',
+      '{{region}}':
+          trimmedRegion.isNotEmpty ? trimmedRegion : trimmedRegionShort,
+      '{{region_short}}':
+          trimmedRegionShort.isNotEmpty ? trimmedRegionShort : trimmedRegion,
       '{{postalcode}}': postalCode?.trim() ?? '',
       '{{country}}': resolvedCountry.trim(),
     };
@@ -285,7 +283,7 @@ extension CountryExtension on Country {
       if (hadToken && !hadNonEmptyToken) {
         continue;
       }
-      final cleaned = rendered.replaceAll(RegExp(r'[ \t]+'), ' ').trim();
+      final cleaned = rendered.replaceAll(_whitespacePattern, ' ').trim();
       if (cleaned.isNotEmpty) {
         lines.add(cleaned);
       }
