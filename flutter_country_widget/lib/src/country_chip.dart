@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_country_utility/flutter_country_utility.dart';
 
 import 'country_flag.dart';
+import 'country_widget_theme.dart';
 
 /// Pre-defined label formats for [CountryChip].
 enum CountryChipLabelType {
@@ -37,18 +38,39 @@ class CountryChip extends StatelessWidget {
     this.labelType = CountryChipLabelType.name,
     this.showFlag = true,
     this.flagSize = 16,
+    this.flagShape,
+    this.forceAlpha2Badge,
+    this.flagBuilder,
+    this.avatar,
     this.selected = false,
+    this.isEnabled = true,
     this.onPressed,
     this.onSelected,
     this.onDeleted,
     this.deleteIcon,
+    this.deleteIconColor,
+    this.deleteButtonTooltipMessage,
     this.labelBuilder,
     this.backgroundColor,
     this.selectedColor,
+    this.disabledColor,
+    this.shadowColor,
+    this.surfaceTintColor,
+    this.checkmarkColor,
+    this.showCheckmark,
+    this.elevation,
+    this.pressElevation,
     this.side,
     this.shape,
     this.padding,
+    this.labelPadding,
     this.labelStyle,
+    this.visualDensity,
+    this.materialTapTargetSize,
+    this.tooltip,
+    this.clipBehavior = Clip.none,
+    this.avatarBoxConstraints,
+    this.deleteIconBoxConstraints,
     this.locale,
   });
 
@@ -58,16 +80,31 @@ class CountryChip extends StatelessWidget {
   /// Label format used when [labelBuilder] is `null`.
   final CountryChipLabelType labelType;
 
-  /// Whether to show [CountryFlag] as the chip avatar.
+  /// Whether to show [CountryFlag] as the chip avatar (when [avatar] is `null`).
   final bool showFlag;
 
   /// Flag size when [showFlag] is `true`.
   final double flagSize;
 
+  /// Optional shape override for the embedded [CountryFlag].
+  final CountryFlagShape? flagShape;
+
+  /// Optional alpha-2 badge override for the embedded [CountryFlag].
+  final bool? forceAlpha2Badge;
+
+  /// Optional custom flag widget builder.
+  final CountryFlagBuilder? flagBuilder;
+
+  /// Optional custom avatar widget replacing the flag entirely.
+  final Widget? avatar;
+
   /// Whether the chip is currently selected (used with [onSelected] or [onDeleted]).
   final bool selected;
 
-  /// Called when the chip is tapped as an [ActionChip].
+  /// Whether the chip is enabled for interaction.
+  final bool isEnabled;
+
+  /// Called when the chip is tapped as an [ActionChip] or [InputChip].
   final VoidCallback? onPressed;
 
   /// Called when the chip's selection toggles as a [FilterChip].
@@ -79,14 +116,41 @@ class CountryChip extends StatelessWidget {
   /// Custom delete icon widget when [onDeleted] is provided.
   final Widget? deleteIcon;
 
+  /// Color of the delete icon when [onDeleted] is provided.
+  final Color? deleteIconColor;
+
+  /// Tooltip message shown for the delete button.
+  final String? deleteButtonTooltipMessage;
+
   /// Custom label widget builder overriding [labelType].
-  final Widget Function(BuildContext context, Country country)? labelBuilder;
+  final CountryWidgetBuilder? labelBuilder;
 
   /// Background color of the chip.
   final Color? backgroundColor;
 
   /// Background color when [selected] is `true`.
   final Color? selectedColor;
+
+  /// Background color when [isEnabled] is `false`.
+  final Color? disabledColor;
+
+  /// Shadow color of the chip.
+  final Color? shadowColor;
+
+  /// Surface tint color of the chip.
+  final Color? surfaceTintColor;
+
+  /// Checkmark color for [FilterChip] / [InputChip].
+  final Color? checkmarkColor;
+
+  /// Whether to display a checkmark when [selected] is `true`.
+  final bool? showCheckmark;
+
+  /// Resting elevation of the chip.
+  final double? elevation;
+
+  /// Elevation when pressed.
+  final double? pressElevation;
 
   /// Border side of the chip.
   final BorderSide? side;
@@ -97,8 +161,29 @@ class CountryChip extends StatelessWidget {
   /// Inner padding of the chip.
   final EdgeInsetsGeometry? padding;
 
+  /// Padding around the label.
+  final EdgeInsetsGeometry? labelPadding;
+
   /// Text style applied to the label.
   final TextStyle? labelStyle;
+
+  /// Visual density of the chip.
+  final VisualDensity? visualDensity;
+
+  /// Tap target size of the chip.
+  final MaterialTapTargetSize? materialTapTargetSize;
+
+  /// Optional tooltip shown on long-press / hover.
+  final String? tooltip;
+
+  /// Clip behavior of the chip.
+  final Clip clipBehavior;
+
+  /// Constraints for the chip avatar.
+  final BoxConstraints? avatarBoxConstraints;
+
+  /// Constraints for the delete icon.
+  final BoxConstraints? deleteIconBoxConstraints;
 
   /// Optional locale override for localized country names.
   final Locale? locale;
@@ -117,66 +202,122 @@ class CountryChip extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final avatar = showFlag
-        ? CountryFlag(country: country, size: flagSize)
-        : null;
+    final effectiveAvatar = avatar ??
+        (showFlag
+            ? CountryFlag(
+                country: country,
+                size: flagSize,
+                shape: flagShape,
+                forceAlpha2Badge: forceAlpha2Badge,
+                builder: flagBuilder,
+              )
+            : null);
     final label = labelBuilder != null
         ? labelBuilder!(context, country)
         : Text(_resolveLabel(context));
 
     if (onSelected != null) {
       return FilterChip(
-        avatar: avatar,
+        avatar: effectiveAvatar,
         label: label,
         selected: selected,
-        onSelected: onSelected,
+        onSelected: isEnabled ? onSelected : null,
         backgroundColor: backgroundColor,
         selectedColor: selectedColor,
+        disabledColor: disabledColor,
+        shadowColor: shadowColor,
+        surfaceTintColor: surfaceTintColor,
+        checkmarkColor: checkmarkColor,
+        showCheckmark: showCheckmark,
+        elevation: elevation,
+        pressElevation: pressElevation,
         side: side,
         shape: shape,
         padding: padding,
+        labelPadding: labelPadding,
         labelStyle: labelStyle,
+        visualDensity: visualDensity,
+        materialTapTargetSize: materialTapTargetSize,
+        tooltip: tooltip,
+        clipBehavior: clipBehavior,
+        avatarBoxConstraints: avatarBoxConstraints,
       );
     }
 
     if (onDeleted != null) {
       return InputChip(
-        avatar: avatar,
+        avatar: effectiveAvatar,
         label: label,
         selected: selected,
-        onPressed: onPressed,
-        onDeleted: onDeleted,
+        isEnabled: isEnabled,
+        onPressed: isEnabled ? onPressed : null,
+        onDeleted: isEnabled ? onDeleted : null,
         deleteIcon: deleteIcon,
+        deleteIconColor: deleteIconColor,
+        deleteButtonTooltipMessage: deleteButtonTooltipMessage,
         backgroundColor: backgroundColor,
         selectedColor: selectedColor,
+        disabledColor: disabledColor,
+        shadowColor: shadowColor,
+        surfaceTintColor: surfaceTintColor,
+        checkmarkColor: checkmarkColor,
+        showCheckmark: showCheckmark,
+        elevation: elevation,
+        pressElevation: pressElevation,
         side: side,
         shape: shape,
         padding: padding,
+        labelPadding: labelPadding,
         labelStyle: labelStyle,
+        visualDensity: visualDensity,
+        materialTapTargetSize: materialTapTargetSize,
+        tooltip: tooltip,
+        clipBehavior: clipBehavior,
+        avatarBoxConstraints: avatarBoxConstraints,
+        deleteIconBoxConstraints: deleteIconBoxConstraints,
       );
     }
 
     if (onPressed != null) {
       return ActionChip(
-        avatar: avatar,
+        avatar: effectiveAvatar,
         label: label,
-        onPressed: onPressed,
+        onPressed: isEnabled ? onPressed : null,
         backgroundColor: backgroundColor,
+        disabledColor: disabledColor,
+        shadowColor: shadowColor,
+        surfaceTintColor: surfaceTintColor,
+        elevation: elevation,
+        pressElevation: pressElevation,
         side: side,
         shape: shape,
         padding: padding,
+        labelPadding: labelPadding,
         labelStyle: labelStyle,
+        visualDensity: visualDensity,
+        materialTapTargetSize: materialTapTargetSize,
+        tooltip: tooltip,
+        clipBehavior: clipBehavior,
+        avatarBoxConstraints: avatarBoxConstraints,
       );
     }
 
     return Chip(
-      avatar: avatar,
+      avatar: effectiveAvatar,
       label: label,
       backgroundColor: backgroundColor,
+      shadowColor: shadowColor,
+      surfaceTintColor: surfaceTintColor,
+      elevation: elevation,
       side: side,
       shape: shape,
       padding: padding,
+      labelPadding: labelPadding,
       labelStyle: labelStyle,
+      visualDensity: visualDensity,
+      materialTapTargetSize: materialTapTargetSize,
+      clipBehavior: clipBehavior,
+      avatarBoxConstraints: avatarBoxConstraints,
     );
   }
 }

@@ -2,22 +2,35 @@ import 'package:flutter/material.dart';
 import 'package:flutter_country_utility/flutter_country_utility.dart';
 
 import 'country_flag.dart';
+import 'country_widget_theme.dart';
 import 'widget.dart';
 
+/// Builder for creating a custom [DropdownMenuEntry] for a [Country].
+typedef CountryDropdownMenuEntryBuilder = DropdownMenuEntry<Country> Function(
+  BuildContext context,
+  Country country,
+);
+
 /// A Material 3 [DropdownMenu] for selecting and filtering countries with
-/// built-in search, favorite prioritization, and localized display names.
+/// built-in search, favorite prioritization, custom entry/flag builders,
+/// custom filtering/sorting, and [CountryWidgetTheme] support.
 class CountryDropdownMenu extends StatelessWidget {
   /// Creates a [CountryDropdownMenu].
   const CountryDropdownMenu({
     super.key,
     this.selectableCountries = Countries.values,
-    this.favoriteCountries = const [],
-    this.excludedCountries = const [],
+    this.favoriteCountries,
+    this.excludedCountries,
     this.initialSelection,
     this.onSelected,
     this.type = CountryDropDownButtonType.name,
     this.showFlag = true,
+    this.flagSize = 20,
+    this.flagShape,
+    this.flagBuilder,
     this.sortByName = true,
+    this.comparator,
+    this.filterMatcher,
     this.enableFilter = true,
     this.enableSearch = true,
     this.requestFocusOnTap = true,
@@ -32,10 +45,17 @@ class CountryDropdownMenu extends StatelessWidget {
     this.focusNode,
     this.leadingIcon,
     this.trailingIcon,
+    this.selectedTrailingIcon,
+    this.textStyle,
+    this.textAlign = TextAlign.start,
     this.inputDecorationTheme,
     this.menuStyle,
     this.expandedInsets,
+    this.alignmentOffset,
+    this.closeBehavior = DropdownMenuCloseBehavior.all,
+    this.searchCallback,
     this.labelBuilder,
+    this.entryBuilder,
     this.locale,
   });
 
@@ -43,10 +63,14 @@ class CountryDropdownMenu extends StatelessWidget {
   final Iterable<Country> selectableCountries;
 
   /// Countries pinned at the top of the menu.
-  final Iterable<Country> favoriteCountries;
+  ///
+  /// Falls back to [CountryWidgetTheme.favoriteCountries].
+  final Iterable<Country>? favoriteCountries;
 
   /// Countries excluded from selection.
-  final Iterable<Country> excludedCountries;
+  ///
+  /// Falls back to [CountryWidgetTheme.excludedCountries].
+  final Iterable<Country>? excludedCountries;
 
   /// Initially selected country.
   final Country? initialSelection;
@@ -54,14 +78,30 @@ class CountryDropdownMenu extends StatelessWidget {
   /// Called when a country is selected from the menu.
   final ValueChanged<Country?>? onSelected;
 
-  /// Pre-defined label format when [labelBuilder] is `null`.
+  /// Pre-defined label format when [labelBuilder] and [entryBuilder] are `null`.
   final CountryDropDownButtonType type;
 
   /// Whether to render [CountryFlag] as the leading icon of each menu entry.
   final bool showFlag;
 
-  /// Whether to sort countries alphabetically by localized short name.
+  /// Size of the embedded [CountryFlag].
+  final double flagSize;
+
+  /// Shape override for the embedded [CountryFlag].
+  final CountryFlagShape? flagShape;
+
+  /// Custom flag widget builder.
+  final CountryFlagBuilder? flagBuilder;
+
+  /// Whether to sort countries alphabetically by localized short name when no
+  /// [comparator] is provided.
   final bool sortByName;
+
+  /// Custom country comparator overriding alphabetical sorting.
+  final Comparator<Country>? comparator;
+
+  /// Custom search predicate overriding [CountryExtension.matchesQuery].
+  final CountryFilterMatcher? filterMatcher;
 
   /// Whether typing filters the dropdown entries.
   final bool enableFilter;
@@ -105,6 +145,15 @@ class CountryDropdownMenu extends StatelessWidget {
   /// Optional trailing icon inside the text field.
   final Widget? trailingIcon;
 
+  /// Optional trailing icon shown while the menu is open.
+  final Widget? selectedTrailingIcon;
+
+  /// Text style for the text input field.
+  final TextStyle? textStyle;
+
+  /// Horizontal text alignment inside the input field.
+  final TextAlign textAlign;
+
   /// Custom [InputDecorationTheme] for the text field.
   final InputDecorationTheme? inputDecorationTheme;
 
@@ -114,8 +163,20 @@ class CountryDropdownMenu extends StatelessWidget {
   /// Optional expanded insets for filling available width.
   final EdgeInsetsGeometry? expandedInsets;
 
+  /// Optional alignment offset for the overlay menu.
+  final Offset? alignmentOffset;
+
+  /// Controls how menus close when an entry is selected.
+  final DropdownMenuCloseBehavior closeBehavior;
+
+  /// Custom search callback passed to [DropdownMenu.searchCallback].
+  final SearchCallback<Country>? searchCallback;
+
   /// Custom text label generator for each [Country] entry.
-  final String Function(BuildContext context, Country country)? labelBuilder;
+  final CountryLabelBuilder? labelBuilder;
+
+  /// Full entry builder overriding the default [DropdownMenuEntry] creation.
+  final CountryDropdownMenuEntryBuilder? entryBuilder;
 
   /// Optional [Locale] override.
   final Locale? locale;
@@ -136,13 +197,23 @@ class CountryDropdownMenu extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final countryTheme = CountryWidgetTheme.maybeOf(context);
     final effectiveLocale = locale ?? context.currentLocale;
-    var countries = selectableCountries.exclude(excludedCountries);
-    if (sortByName) {
+    final effectiveExcluded =
+        excludedCountries ?? countryTheme?.excludedCountries ?? const [];
+    final effectiveFavorites =
+        favoriteCountries ?? countryTheme?.favoriteCountries ?? const [];
+    final effectiveComparator = comparator ?? countryTheme?.comparator;
+    final effectiveMatcher = filterMatcher ?? countryTheme?.filterMatcher;
+
+    var countries = selectableCountries.exclude(effectiveExcluded);
+    if (effectiveComparator != null) {
+      countries = List<Country>.of(countries)..sort(effectiveComparator);
+    } else if (sortByName) {
       countries = countries.sortedByName(effectiveLocale);
     }
-    if (favoriteCountries.isNotEmpty) {
-      countries = countries.prioritize(favoriteCountries);
+    if (effectiveFavorites.isNotEmpty) {
+      countries = countries.prioritize(effectiveFavorites);
     }
 
     return DropdownMenu<Country>(
@@ -162,27 +233,43 @@ class CountryDropdownMenu extends StatelessWidget {
       focusNode: focusNode,
       leadingIcon: leadingIcon,
       trailingIcon: trailingIcon,
+      selectedTrailingIcon: selectedTrailingIcon,
+      textStyle: textStyle,
+      textAlign: textAlign,
       inputDecorationTheme: inputDecorationTheme,
       menuStyle: menuStyle,
       expandedInsets: expandedInsets,
+      alignmentOffset: alignmentOffset,
+      closeBehavior: closeBehavior,
+      searchCallback: searchCallback,
       filterCallback: (entries, filter) {
         final trimmed = filter.trim();
         if (trimmed.isEmpty) {
           return entries;
         }
-        return entries
-            .where((entry) =>
-                entry.value.matchesQuery(trimmed, locale: effectiveLocale))
-            .toList();
+        return entries.where((entry) {
+          if (effectiveMatcher != null) {
+            return effectiveMatcher(entry.value, trimmed, effectiveLocale);
+          }
+          return entry.value.matchesQuery(trimmed, locale: effectiveLocale);
+        }).toList();
       },
       dropdownMenuEntries: [
         for (final country in countries)
-          DropdownMenuEntry<Country>(
-            value: country,
-            label: _entryLabel(context, country, effectiveLocale),
-            leadingIcon:
-                showFlag ? CountryFlag(country: country, size: 20) : null,
-          ),
+          entryBuilder != null
+              ? entryBuilder!(context, country)
+              : DropdownMenuEntry<Country>(
+                  value: country,
+                  label: _entryLabel(context, country, effectiveLocale),
+                  leadingIcon: showFlag
+                      ? CountryFlag(
+                          country: country,
+                          size: flagSize,
+                          shape: flagShape,
+                          builder: flagBuilder,
+                        )
+                      : null,
+                ),
       ],
     );
   }

@@ -68,9 +68,42 @@ void main() {
         ),
       );
 
-      expect(find.text('Hong Kong'), findsAtLeastNWidgets(1));
+      expect(find.text('Hong Kong'), findsOneWidget);
       expect(find.text('852'), findsOneWidget);
       expect(find.text('HKD'), findsOneWidget);
+    });
+
+    testWidgets(
+        'CountryDropdownButton syncs updated initialCountry and respects disabled state',
+        (tester) async {
+      await tester.pumpWidget(
+        MaterialApp(
+          home: Scaffold(
+            body: CountryDropdownButton(
+              selectableCountries: const [Countries.hkg, Countries.jpn],
+              initialCountry: Countries.hkg,
+              disabledHint: const Text('Disabled'),
+              itemBuilder: (context, country) => Text(country.alpha2),
+            ),
+          ),
+        ),
+      );
+
+      expect(find.text('HK'), findsOneWidget);
+
+      await tester.pumpWidget(
+        MaterialApp(
+          home: Scaffold(
+            body: CountryDropdownButton(
+              selectableCountries: const [Countries.hkg, Countries.jpn],
+              initialCountry: Countries.jpn,
+              itemBuilder: (context, country) => Text(country.alpha2),
+            ),
+          ),
+        ),
+      );
+
+      expect(find.text('JP'), findsOneWidget);
     });
   });
 
@@ -104,6 +137,28 @@ void main() {
       expect(find.text('JP'), findsOneWidget);
       expect(find.bySemanticsLabel('Hong Kong'), findsOneWidget);
       expect(find.bySemanticsLabel('Japan'), findsOneWidget);
+
+      semanticsHandle.dispose();
+    });
+
+    testWidgets('supports custom flag builder with Semantics preserved',
+        (tester) async {
+      final semanticsHandle = tester.ensureSemantics();
+
+      await tester.pumpWidget(
+        MaterialApp(
+          locale: const Locale('en', 'US'),
+          home: Scaffold(
+            body: CountryFlag(
+              country: Countries.deu,
+              builder: (context, country) => Text('SVG:${country.alpha3}'),
+            ),
+          ),
+        ),
+      );
+
+      expect(find.text('SVG:DEU'), findsOneWidget);
+      expect(find.bySemanticsLabel('Germany'), findsOneWidget);
 
       semanticsHandle.dispose();
     });
@@ -209,6 +264,58 @@ void main() {
       await tester.enterText(find.byType(TextField), 'zzzzzz');
       await tester.pump();
       expect(find.text('No countries found'), findsOneWidget);
+    });
+
+    testWidgets(
+        'supports granular builders, header/footer, custom matcher & comparator',
+        (tester) async {
+      await tester.pumpWidget(
+        MaterialApp(
+          locale: const Locale('en', 'US'),
+          home: Scaffold(
+            body: CountryPicker(
+              selectableCountries: const [Countries.jpn, Countries.hkg],
+              favoriteCountries: const [Countries.jpn],
+              header: const Text('PICKER HEADER'),
+              footer: const Text('PICKER FOOTER'),
+              sectionHeaderBuilder: (context, title) => Text('SEC:$title'),
+              searchFieldBuilder: (context, controller, onChanged, onClear) =>
+                  TextField(
+                key: const Key('custom-search'),
+                controller: controller,
+                onChanged: onChanged,
+              ),
+              flagBuilder: (context, country) => Text('F:${country.alpha2}'),
+              titleBuilder: (context, country) => Text('T:${country.alpha3}'),
+              subtitleBuilder: (context, country) =>
+                  Text('S:${country.currencyCode}'),
+              trailingBuilder: (context, country, isSelected) =>
+                  Text('R:${country.dialCode}'),
+              filterMatcher: (country, query, locale) =>
+                  country.currencyCode.toLowerCase() == query.toLowerCase(),
+              emptyText: 'Nothing matched!',
+              onSelected: (_) {},
+            ),
+          ),
+        ),
+      );
+
+      expect(find.text('PICKER HEADER'), findsOneWidget);
+      expect(find.text('PICKER FOOTER'), findsOneWidget);
+      expect(find.text('SEC:Popular'), findsOneWidget);
+      expect(find.text('F:JP'), findsOneWidget);
+      expect(find.text('T:JPN'), findsOneWidget);
+      expect(find.text('S:JPY'), findsOneWidget);
+      expect(find.text('R:+81'), findsOneWidget);
+
+      await tester.enterText(find.byKey(const Key('custom-search')), 'hkd');
+      await tester.pump();
+      expect(find.text('T:HKG'), findsOneWidget);
+      expect(find.text('T:JPN'), findsNothing);
+
+      await tester.enterText(find.byKey(const Key('custom-search')), 'xyz');
+      await tester.pump();
+      expect(find.text('Nothing matched!'), findsOneWidget);
     });
 
     testWidgets('showCountryPickerBottomSheet returns picked country',
@@ -317,6 +424,53 @@ void main() {
 
       expect(confirmed, [Countries.hkg, Countries.jpn]);
     });
+
+    testWidgets(
+        'supports custom itemBuilder, chipBuilder, summary & confirm builders',
+        (tester) async {
+      List<Country>? confirmed;
+
+      await tester.pumpWidget(
+        MaterialApp(
+          locale: const Locale('en', 'US'),
+          home: Scaffold(
+            body: CountryMultiPicker(
+              selectableCountries: const [Countries.hkg, Countries.jpn],
+              initialSelectedCountries: const [Countries.hkg],
+              selectionSummaryBuilder: (context, selected, max) =>
+                  Text('COUNT=${selected.length}'),
+              chipBuilder: (context, country, onRemove) => TextButton(
+                onPressed: onRemove,
+                child: Text('CHIP:${country.alpha2}'),
+              ),
+              itemBuilder: (context, country, isSelected, isDisabled, onToggle) =>
+                  ListTile(
+                title: Text('ROW:${country.alpha2}:$isSelected'),
+                onTap: onToggle,
+              ),
+              confirmButtonBuilder: (context, selected, onConfirm) =>
+                  ElevatedButton(
+                onPressed: onConfirm,
+                child: Text('SAVE (${selected.length})'),
+              ),
+              onConfirm: (list) => confirmed = list,
+            ),
+          ),
+        ),
+      );
+
+      expect(find.text('COUNT=1'), findsOneWidget);
+      expect(find.text('CHIP:HK'), findsOneWidget);
+      expect(find.text('ROW:HK:true'), findsOneWidget);
+
+      await tester.tap(find.text('ROW:JP:false'));
+      await tester.pump();
+      expect(find.text('COUNT=2'), findsOneWidget);
+
+      await tester.tap(find.text('SAVE (2)'));
+      await tester.pump();
+      expect(confirmed, [Countries.hkg, Countries.jpn]);
+    });
   });
 
   group('CountryPickerFormField', () {
@@ -362,6 +516,30 @@ void main() {
       await tester.pump();
       expect(latest, isNull);
     });
+
+    testWidgets('supports custom pickerLauncher and placeholderBuilder',
+        (tester) async {
+      Country? selected;
+
+      await tester.pumpWidget(
+        MaterialApp(
+          locale: const Locale('en', 'US'),
+          home: Scaffold(
+            body: CountryPickerFormField(
+              placeholderBuilder: (_) => const Text('Tap to launch custom'),
+              pickerLauncher: (context, current) async => Countries.deu,
+              onChanged: (value) => selected = value,
+            ),
+          ),
+        ),
+      );
+
+      await tester.tap(find.text('Tap to launch custom'));
+      await tester.pumpAndSettle();
+
+      expect(selected, Countries.deu);
+      expect(find.text('Germany'), findsOneWidget);
+    });
   });
 
   group('CountryDropdownMenu', () {
@@ -391,6 +569,26 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(selected, Countries.jpn);
+    });
+
+    testWidgets('supports custom entryBuilder', (tester) async {
+      await tester.pumpWidget(
+        MaterialApp(
+          locale: const Locale('en', 'US'),
+          home: Scaffold(
+            body: CountryDropdownMenu(
+              selectableCountries: const [Countries.hkg],
+              initialSelection: Countries.hkg,
+              entryBuilder: (context, country) => DropdownMenuEntry<Country>(
+                value: country,
+                label: 'CUSTOM-${country.alpha3}',
+              ),
+            ),
+          ),
+        ),
+      );
+
+      expect(find.text('CUSTOM-HKG'), findsAtLeastNWidgets(1));
     });
   });
 
@@ -436,6 +634,34 @@ void main() {
       expect(phone?.isValidLength, isTrue);
       expect(formKey.currentState!.validate(), isTrue);
     });
+
+    testWidgets('supports countryController and custom prefixBuilder',
+        (tester) async {
+      final countryController = ValueNotifier<Country>(Countries.usa);
+      addTearDown(countryController.dispose);
+
+      await tester.pumpWidget(
+        MaterialApp(
+          locale: const Locale('en', 'US'),
+          home: Scaffold(
+            body: CountryPhoneNumberField(
+              countryController: countryController,
+              prefixBuilder: (context, country, onTap) => TextButton(
+                onPressed: onTap,
+                child: Text('PREFIX:${country.alpha2}'),
+              ),
+            ),
+          ),
+        ),
+      );
+
+      expect(find.text('PREFIX:US'), findsOneWidget);
+
+      // Programmatically update country via controller
+      countryController.value = Countries.jpn;
+      await tester.pump();
+      expect(find.text('PREFIX:JP'), findsOneWidget);
+    });
   });
 
   group('CountryPostalCodeField', () {
@@ -473,6 +699,19 @@ void main() {
       expect(lastValue, 'SW1A 1AA');
       expect(formKey.currentState!.validate(), isTrue);
 
+      // Custom optional helper text
+      await tester.pumpWidget(
+        MaterialApp(
+          home: Scaffold(
+            body: CountryPostalCodeField(
+              country: Countries.hkg,
+              optionalHelperTextBuilder: (_, c) => 'No postcode in ${c.alpha2}',
+            ),
+          ),
+        ),
+      );
+      expect(find.text('No postcode in HK'), findsOneWidget);
+
       // Hide when country doesn't use postal codes (Hong Kong)
       await tester.pumpWidget(
         const MaterialApp(
@@ -486,6 +725,77 @@ void main() {
       );
 
       expect(find.byType(TextFormField), findsNothing);
+    });
+  });
+
+  group('CountryWidgetTheme', () {
+    testWidgets('propagates theme defaults across widgets and supports lerp',
+        (tester) async {
+      final formKey = GlobalKey<FormState>();
+
+      const themeA = CountryWidgetTheme(
+        favoriteCountries: [Countries.jpn],
+        excludedCountries: [Countries.usa],
+        emptyResultsText: 'Custom empty from theme',
+        invalidPhoneLengthMessage: 'Bad phone length from theme',
+        postalCodeRequiredMessage: 'ZIP needed from theme',
+        flagSize: 20,
+      );
+      final themeB = themeA.copyWith(flagSize: 30);
+      expect(themeA.lerp(themeB, 0.5).flagSize, closeTo(25, 0.001));
+
+      await tester.pumpWidget(
+        MaterialApp(
+          locale: const Locale('en', 'US'),
+          theme: ThemeData(extensions: const [themeA]),
+          home: Scaffold(
+            body: Form(
+              key: formKey,
+              child: Column(
+                children: [
+                  CountryPhoneNumberField(
+                    initialCountry: Countries.hkg,
+                    initialNumber: '123',
+                    validateLength: true,
+                  ),
+                  const CountryPostalCodeField(country: Countries.usa),
+                  Expanded(
+                    child: CountryPicker(
+                      selectableCountries: const [
+                        Countries.hkg,
+                        Countries.jpn,
+                        Countries.usa,
+                      ],
+                      onSelected: (_) {},
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      );
+
+      // Excluded USA from theme should not appear; JPN favorite section should appear
+      expect(find.text('Popular'), findsOneWidget);
+      expect(find.text('United States'), findsNothing);
+
+      // Trigger form validation to verify theme messages
+      expect(formKey.currentState!.validate(), isFalse);
+      await tester.pump();
+      expect(find.text('Bad phone length from theme'), findsOneWidget);
+      expect(find.text('ZIP needed from theme'), findsOneWidget);
+
+      // Verify emptyResultsText from theme
+      await tester.enterText(
+        find.descendant(
+          of: find.byType(CountryPicker),
+          matching: find.byType(TextField),
+        ),
+        'zzzzzz',
+      );
+      await tester.pump();
+      expect(find.text('Custom empty from theme'), findsOneWidget);
     });
   });
 }

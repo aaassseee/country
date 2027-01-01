@@ -1,6 +1,6 @@
 # flutter_country_widget
 
-Flutter pre-defined widgets for [country](https://pub.dartlang.org/packages/country),
+Flutter pre-defined, highly customizable widgets for [country](https://pub.dartlang.org/packages/country),
 generated country class by using [countries](https://github.com/countries/countries).
 
 This package re-exports `package:flutter_country_utility/flutter_country_utility.dart`,
@@ -35,9 +35,39 @@ dependencies:
 
 [![pub package](https://img.shields.io/pub/v/flutter_country_widget.svg)](https://pub.dartlang.org/packages/flutter_country_widget)
 
+## App-Wide Customization (`CountryWidgetTheme`)
+
+Configure defaults once in `ThemeData.extensions` and every widget in
+`flutter_country_widget` inherits them automatically, while still allowing
+per-widget overrides:
+
+```dart
+MaterialApp(
+  theme: ThemeData(
+    useMaterial3: true,
+    extensions: [
+      CountryWidgetTheme(
+        favoriteCountries: const [Countries.usa, Countries.gbr, Countries.hkg],
+        excludedCountries: const [Countries.ata],
+        flagShape: CountryFlagShape.roundedRectangle,
+        pickerMode: CountryPickerMode.bottomSheet,
+        searchHintText: 'Find a country...',
+        // Optional: plug in SVG or custom asset flags globally
+        // flagBuilder: (context, country) => MySvgFlag(country.alpha2),
+      ),
+    ],
+  ),
+)
+```
+
 ## Widgets
 
 ### Searchable Country Picker (Bottom Sheet, Dialog, or Embedded)
+
+Customize as little or as much as you want with `flagBuilder`, `titleBuilder`,
+`subtitleBuilder`, `trailingBuilder`, `itemBuilder`, `searchFieldBuilder`,
+`sectionHeaderBuilder`, `separatorBuilder`, `emptyBuilder`, `header`, `footer`,
+`filterMatcher`, and `comparator`.
 
 ```dart
 final Country? picked = await showCountryPickerBottomSheet(
@@ -45,6 +75,7 @@ final Country? picked = await showCountryPickerBottomSheet(
   title: 'Select country',
   favoriteCountries: const [Countries.usa, Countries.gbr, Countries.hkg],
   showCallingCode: true,
+  subtitleBuilder: (context, country) => Text(country.currencyCode),
 );
 
 final Country? pickedFromDialog = await showCountryPickerDialog(
@@ -54,6 +85,9 @@ final Country? pickedFromDialog = await showCountryPickerDialog(
 ```
 
 ### Multi-Select Country Picker
+
+Supports `maxSelections`, `chipBuilder`, `selectionSummaryBuilder`,
+`itemBuilder`, `confirmButtonBuilder`, and bottom-sheet/dialog helpers.
 
 ```dart
 final List<Country>? shippingZones = await showCountryMultiPickerBottomSheet(
@@ -66,8 +100,8 @@ final List<Country>? shippingZones = await showCountryMultiPickerBottomSheet(
 
 ### CountryPickerFormField
 
-Drop-in `FormField<Country>` with `validator`, `onSaved`, `allowClear`, and
-bottom-sheet or dialog selection.
+Drop-in `FormField<Country>` with `validator`, `onSaved`, `allowClear`,
+`placeholderBuilder`, `selectedBuilder`, and custom `pickerLauncher` hook.
 
 ```dart
 CountryPickerFormField(
@@ -81,14 +115,16 @@ CountryPickerFormField(
 
 ### CountryPhoneNumberField
 
-International phone input with a searchable dial-code selector, automatic
-country detection when pasting `+`-prefixed numbers, E.164 output, and optional
-national length validation.
+International phone input with a searchable dial-code selector, optional
+programmatic `countryController` (`ValueNotifier<Country>`), custom
+`prefixBuilder` / `pickerLauncher`, automatic country detection when pasting
+`+`-prefixed numbers, E.164 output, and optional national length validation.
 
 ```dart
+final phoneCountry = ValueNotifier<Country>(Countries.usa);
+
 CountryPhoneNumberField(
-  initialCountry: Countries.usa,
-  favoriteCountries: const [Countries.usa, Countries.gbr, Countries.hkg],
+  countryController: phoneCountry,
   validateLength: true,
   onChanged: (CountryPhoneNumber phone) {
     debugPrint('${phone.e164} (valid: ${phone.isValidLength})');
@@ -99,8 +135,8 @@ CountryPhoneNumberField(
 ### CountryPostalCodeField
 
 Validates postal/ZIP codes automatically against `country.postalCodeFormat`,
-auto-uppercases alphanumeric codes, and hides or marks optional for countries
-without postal codes.
+auto-uppercases alphanumeric codes, supports custom `optionalHelperTextBuilder`,
+and hides or marks optional for countries without postal codes.
 
 ```dart
 CountryPostalCodeField(
@@ -112,7 +148,9 @@ CountryPostalCodeField(
 
 ### CountryDropdownMenu (Material 3)
 
-Filterable Material 3 `DropdownMenu<Country>` with favorite prioritization.
+Filterable Material 3 `DropdownMenu<Country>` with favorite prioritization,
+custom `entryBuilder`, `labelBuilder`, `flagBuilder`, `filterMatcher`, and
+`comparator`.
 
 ```dart
 CountryDropdownMenu(
@@ -124,9 +162,10 @@ CountryDropdownMenu(
 
 ### CountryFlag & CountryChip
 
-`CountryFlag` renders emoji flags with accessible screen-reader labels and
-automatic ISO alpha-2 badge fallback on Windows. `CountryChip` adapts between
-`Chip`, `ActionChip`, `FilterChip`, and `InputChip`.
+`CountryFlag` renders emoji flags with accessible screen-reader labels,
+custom `builder` hook (e.g. for SVG flags), shaped containers, and automatic
+ISO alpha-2 badge fallback on Windows. `CountryChip` adapts between `Chip`,
+`ActionChip`, `FilterChip`, and `InputChip`.
 
 ```dart
 const CountryFlag(
@@ -145,7 +184,8 @@ CountryChip(
 ### CountryDropdownButton & CountryDropdownButton.predefined
 
 Pre-defined layouts are selected with `CountryDropDownButtonType`: `name`,
-`callingCode` or `currency`.
+`callingCode` or `currency`, with optional `favoriteCountries`,
+`excludedCountries`, `sortByName`, `showPlusSign`, and `flagBuilder`.
 
 ```dart
 CountryDropdownButton.predefined(

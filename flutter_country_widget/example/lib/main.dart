@@ -15,6 +15,17 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorSchemeSeed: Colors.blue,
         useMaterial3: true,
+        extensions: const [
+          CountryWidgetTheme(
+            favoriteCountries: [
+              Countries.usa,
+              Countries.gbr,
+              Countries.hkg,
+              Countries.jpn,
+            ],
+            flagShape: CountryFlagShape.roundedRectangle,
+          ),
+        ],
       ),
       home: const CountryExample(),
     );
@@ -30,9 +41,21 @@ class CountryExample extends StatefulWidget {
 
 class _CountryExampleState extends State<CountryExample> {
   final _formKey = GlobalKey<FormState>();
+  final _phoneCountryController = ValueNotifier<Country>(Countries.usa);
   Country _selectedCountry = Countries.usa;
   CountryPhoneNumber? _phoneNumber;
   List<Country> _shippingCountries = [Countries.usa, Countries.gbr];
+
+  @override
+  void dispose() {
+    _phoneCountryController.dispose();
+    super.dispose();
+  }
+
+  void _updateSelectedCountry(Country value) {
+    setState(() => _selectedCountry = value);
+    _phoneCountryController.value = value;
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -45,29 +68,24 @@ class _CountryExampleState extends State<CountryExample> {
           children: [
             CountryPickerFormField(
               initialValue: _selectedCountry,
-              favoriteCountries: const [
-                Countries.usa,
-                Countries.gbr,
-                Countries.hkg,
-                Countries.jpn,
-              ],
               decoration: const InputDecoration(
                 labelText: 'Country (searchable picker)',
                 border: OutlineInputBorder(),
               ),
               allowClear: true,
+              pickerSubtitleBuilder: (context, country) =>
+                  Text('${country.alpha2} · ${country.currencyCode}'),
               validator: (value) =>
                   value == null ? 'Please select a country' : null,
               onChanged: (value) {
                 if (value != null) {
-                  setState(() => _selectedCountry = value);
+                  _updateSelectedCountry(value);
                 }
               },
             ),
             const SizedBox(height: 16),
             CountryPhoneNumberField(
-              initialCountry: _selectedCountry,
-              favoriteCountries: const [Countries.usa, Countries.hkg],
+              countryController: _phoneCountryController,
               validateLength: true,
               decoration: const InputDecoration(
                 labelText: 'Phone number',
@@ -92,11 +110,10 @@ class _CountryExampleState extends State<CountryExample> {
             CountryDropdownMenu(
               label: const Text('Material 3 DropdownMenu'),
               initialSelection: _selectedCountry,
-              favoriteCountries: const [Countries.usa, Countries.hkg],
               expandedInsets: EdgeInsets.zero,
               onSelected: (value) {
                 if (value != null) {
-                  setState(() => _selectedCountry = value);
+                  _updateSelectedCountry(value);
                 }
               },
             ),

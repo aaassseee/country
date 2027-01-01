@@ -2,9 +2,18 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_country_utility/flutter_country_utility.dart';
 
+import 'country_widget_theme.dart';
+
+/// Builder returning optional helper text for a country without postal codes.
+typedef CountryOptionalHelperTextBuilder = String? Function(
+  BuildContext context,
+  Country country,
+);
+
 /// A postal/ZIP code [TextFormField] bound to a [Country] that automatically
-/// validates input against [Country.postalCodeFormat] and adapts when a country
-/// does not use postal codes.
+/// validates input against [Country.postalCodeFormat], adapts when a country
+/// does not use postal codes, and inherits message defaults from
+/// [CountryWidgetTheme].
 class CountryPostalCodeField extends StatelessWidget {
   /// Creates a [CountryPostalCodeField] for [country].
   const CountryPostalCodeField({
@@ -17,19 +26,35 @@ class CountryPostalCodeField extends StatelessWidget {
     this.validator,
     this.autovalidateMode,
     this.enabled = true,
+    this.readOnly = false,
+    this.autofocus = false,
     this.validateFormat = true,
+    this.caseSensitiveValidation = false,
     this.hideWhenNotRequired = false,
     this.autoUppercase = true,
-    this.requiredMessage = 'Postal code is required',
-    this.invalidFormatMessage = 'Invalid postal code',
+    this.showOptionalHelperText = true,
+    this.optionalHelperTextBuilder,
+    this.requiredMessage,
+    this.invalidFormatMessage,
     this.decoration = const InputDecoration(
       labelText: 'Postal code',
     ),
     this.focusNode,
+    this.keyboardType,
     this.textInputAction,
+    this.textAlign = TextAlign.start,
+    this.maxLength,
+    this.cursorColor,
+    this.onTap,
+    this.onEditingComplete,
     this.onFieldSubmitted,
+    this.inputFormatters,
     this.style,
     this.autofillHints = const [AutofillHints.postalCode],
+    this.enableInteractiveSelection,
+    this.scrollPadding = const EdgeInsets.all(20),
+    this.buildCounter,
+    this.mouseCursor,
   });
 
   /// Country whose postal code rules govern this field.
@@ -56,10 +81,19 @@ class CountryPostalCodeField extends StatelessWidget {
   /// Whether the text field is enabled.
   final bool enabled;
 
-  /// When `true` (default), validates non-empty input against
+  /// Whether the text field is read-only.
+  final bool readOnly;
+
+  /// Whether the text field should autofocus.
+  final bool autofocus;
+
+  /// When `true` (default), validates input against
   /// [CountryExtension.isValidPostalCode] for countries where
   /// [Country.postalCode] is `true`.
   final bool validateFormat;
+
+  /// Whether postal code regex validation should be case-sensitive.
+  final bool caseSensitiveValidation;
 
   /// When `true` and [Country.postalCode] is `false`, renders
   /// [SizedBox.shrink] instead of an input field.
@@ -69,12 +103,21 @@ class CountryPostalCodeField extends StatelessWidget {
   /// for alphanumeric postal codes such as UK and Canada).
   final bool autoUppercase;
 
+  /// Whether to automatically display helper text when [Country.postalCode] is
+  /// `false` and [decoration.helperText] is `null`.
+  final bool showOptionalHelperText;
+
+  /// Custom helper text generator for countries where [Country.postalCode] is
+  /// `false`.
+  final CountryOptionalHelperTextBuilder? optionalHelperTextBuilder;
+
   /// Error message shown when [Country.postalCode] is `true` and the input is
-  /// empty.
-  final String requiredMessage;
+  /// empty. Falls back to [CountryWidgetTheme.postalCodeRequiredMessage].
+  final String? requiredMessage;
 
   /// Error message shown when the input fails [Country.postalCodeFormat].
-  final String invalidFormatMessage;
+  /// Falls back to [CountryWidgetTheme.invalidPostalCodeMessage].
+  final String? invalidFormatMessage;
 
   /// Decoration applied to the [TextFormField].
   final InputDecoration decoration;
@@ -82,11 +125,32 @@ class CountryPostalCodeField extends StatelessWidget {
   /// Optional [FocusNode].
   final FocusNode? focusNode;
 
+  /// Optional keyboard type override (e.g. [TextInputType.number]).
+  final TextInputType? keyboardType;
+
   /// Action button shown on the software keyboard.
   final TextInputAction? textInputAction;
 
+  /// Horizontal text alignment inside the postal code input.
+  final TextAlign textAlign;
+
+  /// Optional maximum character length.
+  final int? maxLength;
+
+  /// Cursor color.
+  final Color? cursorColor;
+
+  /// Called when the field is tapped.
+  final GestureTapCallback? onTap;
+
+  /// Called when editing is completed.
+  final VoidCallback? onEditingComplete;
+
   /// Called when the user submits the field.
   final ValueChanged<String>? onFieldSubmitted;
+
+  /// Optional custom [TextInputFormatter]s applied after auto-uppercasing.
+  final List<TextInputFormatter>? inputFormatters;
 
   /// Optional text style.
   final TextStyle? style;
@@ -94,14 +158,34 @@ class CountryPostalCodeField extends StatelessWidget {
   /// Autofill hints for the postal code input.
   final Iterable<String>? autofillHints;
 
-  String? _validate(String? value) {
+  /// Whether interactive selection is enabled.
+  final bool? enableInteractiveSelection;
+
+  /// Padding used when scrolling the field into view.
+  final EdgeInsets scrollPadding;
+
+  /// Optional custom character counter builder.
+  final InputCounterWidgetBuilder? buildCounter;
+
+  /// Mouse cursor for the field.
+  final MouseCursor? mouseCursor;
+
+  String? _validate(BuildContext context, String? value) {
     final trimmed = value?.trim() ?? '';
     if (validateFormat && country.postalCode) {
+      final countryTheme = CountryWidgetTheme.maybeOf(context);
       if (trimmed.isEmpty) {
-        return requiredMessage;
+        return requiredMessage ??
+            countryTheme?.postalCodeRequiredMessage ??
+            'Postal code is required';
       }
-      if (!country.isValidPostalCode(trimmed)) {
-        return invalidFormatMessage;
+      if (!country.isValidPostalCode(
+        trimmed,
+        caseSensitive: caseSensitiveValidation,
+      )) {
+        return invalidFormatMessage ??
+            countryTheme?.invalidPostalCodeMessage ??
+            'Invalid postal code';
       }
     }
     return validator?.call(value);
@@ -113,27 +197,48 @@ class CountryPostalCodeField extends StatelessWidget {
       return const SizedBox.shrink();
     }
 
+    final helperText = decoration.helperText ??
+        (!country.postalCode && showOptionalHelperText
+            ? (optionalHelperTextBuilder != null
+                ? optionalHelperTextBuilder!(context, country)
+                : 'Optional for ${country.alpha2}')
+            : null);
+
+    final formatters = <TextInputFormatter>[
+      if (autoUppercase) _UpperCaseTextFormatter(),
+      ...?inputFormatters,
+    ];
+
     return TextFormField(
       controller: controller,
       initialValue: controller == null ? initialValue : null,
       focusNode: focusNode,
       enabled: enabled,
+      readOnly: readOnly,
+      autofocus: autofocus,
+      keyboardType: keyboardType,
       autovalidateMode: autovalidateMode,
       textInputAction: textInputAction,
+      textAlign: textAlign,
+      maxLength: maxLength,
+      cursorColor: cursorColor,
       textCapitalization: autoUppercase
           ? TextCapitalization.characters
           : TextCapitalization.none,
-      inputFormatters: autoUppercase ? [_UpperCaseTextFormatter()] : null,
+      inputFormatters: formatters.isEmpty ? null : formatters,
       style: style,
       autofillHints: autofillHints,
-      decoration: decoration.copyWith(
-        helperText: decoration.helperText ??
-            (!country.postalCode ? 'Optional for ${country.alpha2}' : null),
-      ),
+      enableInteractiveSelection: enableInteractiveSelection,
+      scrollPadding: scrollPadding,
+      buildCounter: buildCounter,
+      mouseCursor: mouseCursor,
+      decoration: decoration.copyWith(helperText: helperText),
+      onTap: onTap,
+      onEditingComplete: onEditingComplete,
       onChanged: onChanged,
       onSaved: onSaved,
       onFieldSubmitted: onFieldSubmitted,
-      validator: _validate,
+      validator: (value) => _validate(context, value),
     );
   }
 }

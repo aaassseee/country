@@ -8,4 +8,5 @@ export 'src/country_phone_number_field.dart';
 export 'src/country_picker.dart';
 export 'src/country_picker_form_field.dart';
 export 'src/country_postal_code_field.dart';
+export 'src/country_widget_theme.dart';
 export 'src/widget.dart';

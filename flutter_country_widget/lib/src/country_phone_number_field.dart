@@ -5,6 +5,7 @@ import 'package:flutter_country_utility/flutter_country_utility.dart';
 import 'country_flag.dart';
 import 'country_picker.dart';
 import 'country_picker_form_field.dart';
+import 'country_widget_theme.dart';
 
 /// Value object representing an international phone number composed of a
 /// [country] and a [nationalNumber].
@@ -61,46 +62,91 @@ class CountryPhoneNumber {
 }
 
 /// An international phone number [TextFormField] with an interactive searchable
-/// country dial-code selector, optional E.164 auto-detection on paste, and
-/// optional national length validation.
+/// country dial-code selector, optional programmatic [countryController],
+/// custom [prefixBuilder] / [pickerLauncher], E.164 auto-detection on paste,
+/// optional national length validation, and [CountryWidgetTheme] support.
 class CountryPhoneNumberField extends StatefulWidget {
   /// Creates a [CountryPhoneNumberField].
   const CountryPhoneNumberField({
     super.key,
     this.initialCountry,
+    this.countryController,
     this.initialNumber,
     this.controller,
     this.selectableCountries = Countries.values,
-    this.favoriteCountries = const [],
-    this.excludedCountries = const [],
-    this.pickerMode = CountryPickerMode.bottomSheet,
+    this.favoriteCountries,
+    this.excludedCountries,
+    this.pickerMode,
+    this.pickerLauncher,
     this.pickerTitle,
-    this.searchHintText = 'Search country, code, or dial code',
+    this.pickerTitleWidget,
+    this.showSearch = true,
+    this.autofocusSearch = false,
+    this.searchHintText,
+    this.searchDecoration,
+    this.searchFieldBuilder,
+    this.pickerItemBuilder,
+    this.filterMatcher,
+    this.comparator,
+    this.pickerBackgroundColor,
+    this.pickerShape,
     this.onChanged,
     this.onCountryChanged,
     this.onSaved,
     this.validator,
     this.validateLength = false,
-    this.invalidLengthMessage = 'Invalid phone number length',
+    this.invalidLengthMessage,
     this.autoDetectCountryFromPaste = true,
     this.showFlag = true,
+    this.flagSize = 20,
+    this.flagShape,
+    this.flagBuilder,
+    this.showDialCode = true,
+    this.showDropdownIcon = true,
+    this.dropdownIcon,
+    this.showDivider = true,
+    this.dividerColor,
+    this.prefixPadding = const EdgeInsetsDirectional.fromSTEB(12, 8, 8, 8),
+    this.dialCodeStyle,
+    this.prefixBuilder,
     this.enabled = true,
+    this.readOnly = false,
+    this.autofocus = false,
     this.autovalidateMode,
     this.decoration = const InputDecoration(
       labelText: 'Phone number',
     ),
     this.focusNode,
+    this.keyboardType = TextInputType.phone,
     this.textInputAction,
+    this.textAlign = TextAlign.start,
+    this.textAlignVertical,
+    this.textDirection,
+    this.maxLength,
+    this.cursorColor,
+    this.cursorWidth = 2.0,
+    this.cursorHeight,
+    this.cursorRadius,
+    this.onTap,
+    this.onEditingComplete,
     this.onFieldSubmitted,
     this.inputFormatters,
     this.style,
     this.autofillHints = const [AutofillHints.telephoneNumberNational],
+    this.enableInteractiveSelection,
+    this.scrollPadding = const EdgeInsets.all(20),
+    this.buildCounter,
+    this.mouseCursor,
     this.locale,
   });
 
-  /// Initial selected country. Defaults to the current context's country or
-  /// [Countries.usa] if unavailable.
+  /// Initial selected country. Defaults to [countryController]'s value, the
+  /// current context's country, or [Countries.usa].
   final Country? initialCountry;
+
+  /// Optional [ValueNotifier] for reading and programmatically updating the
+  /// selected country from outside this widget.
+  final ValueNotifier<Country>? countryController;
 
   /// Initial national phone number text (ignored when [controller] is provided).
   final String? initialNumber;
@@ -112,19 +158,52 @@ class CountryPhoneNumberField extends StatefulWidget {
   final Iterable<Country> selectableCountries;
 
   /// Countries pinned at the top of the country picker.
-  final Iterable<Country> favoriteCountries;
+  final Iterable<Country>? favoriteCountries;
 
   /// Countries excluded from selection.
-  final Iterable<Country> excludedCountries;
+  final Iterable<Country>? excludedCountries;
 
   /// Presentation mode for the country picker.
-  final CountryPickerMode pickerMode;
+  final CountryPickerMode? pickerMode;
+
+  /// Custom picker launcher replacing the built-in bottom sheet / dialog.
+  final CountryPickerLauncher? pickerLauncher;
 
   /// Optional title for the country picker sheet/dialog.
   final String? pickerTitle;
 
+  /// Optional custom title widget for the country picker sheet/dialog.
+  final Widget? pickerTitleWidget;
+
+  /// Whether to show the search bar inside the picker.
+  final bool showSearch;
+
+  /// Whether to autofocus the search bar inside the picker.
+  final bool autofocusSearch;
+
   /// Placeholder text inside the country picker search input.
-  final String searchHintText;
+  final String? searchHintText;
+
+  /// Custom decoration for the picker search input.
+  final InputDecoration? searchDecoration;
+
+  /// Custom search field builder for the picker.
+  final CountrySearchFieldBuilder? searchFieldBuilder;
+
+  /// Custom row builder for the picker.
+  final CountryPickerItemBuilder? pickerItemBuilder;
+
+  /// Custom filter matcher for the picker.
+  final CountryFilterMatcher? filterMatcher;
+
+  /// Custom comparator for sorting countries in the picker.
+  final Comparator<Country>? comparator;
+
+  /// Background color for the picker sheet/dialog.
+  final Color? pickerBackgroundColor;
+
+  /// Shape for the picker sheet/dialog.
+  final ShapeBorder? pickerShape;
 
   /// Called whenever the country or phone number changes.
   final ValueChanged<CountryPhoneNumber>? onChanged;
@@ -143,7 +222,7 @@ class CountryPhoneNumberField extends StatefulWidget {
   final bool validateLength;
 
   /// Error message shown when [validateLength] fails.
-  final String invalidLengthMessage;
+  final String? invalidLengthMessage;
 
   /// When `true`, pasting or entering a `+`-prefixed international number
   /// automatically detects the country and strips the dial code prefix.
@@ -152,8 +231,47 @@ class CountryPhoneNumberField extends StatefulWidget {
   /// Whether to show [CountryFlag] next to the dial code prefix button.
   final bool showFlag;
 
+  /// Flag size inside the default prefix button.
+  final double flagSize;
+
+  /// Flag shape inside the default prefix button.
+  final CountryFlagShape? flagShape;
+
+  /// Custom flag widget builder.
+  final CountryFlagBuilder? flagBuilder;
+
+  /// Whether to show the dial code (e.g. `+1`) inside the default prefix button.
+  final bool showDialCode;
+
+  /// Whether to show the dropdown chevron inside the default prefix button.
+  final bool showDropdownIcon;
+
+  /// Custom dropdown icon inside the default prefix button.
+  final Widget? dropdownIcon;
+
+  /// Whether to show the vertical divider separating the prefix from the input.
+  final bool showDivider;
+
+  /// Color of the vertical divider inside the default prefix button.
+  final Color? dividerColor;
+
+  /// Padding around the default prefix button.
+  final EdgeInsetsGeometry prefixPadding;
+
+  /// Text style for the dial code inside the default prefix button.
+  final TextStyle? dialCodeStyle;
+
+  /// Completely replaces the default interactive prefix button.
+  final CountryPhonePrefixBuilder? prefixBuilder;
+
   /// Whether the field and country selector are enabled.
   final bool enabled;
+
+  /// Whether the text input is read-only.
+  final bool readOnly;
+
+  /// Whether the text input should autofocus.
+  final bool autofocus;
 
   /// Controls automatic validation of the underlying [TextFormField].
   final AutovalidateMode? autovalidateMode;
@@ -164,8 +282,41 @@ class CountryPhoneNumberField extends StatefulWidget {
   /// Optional [FocusNode] for the text input.
   final FocusNode? focusNode;
 
+  /// Keyboard type for the text input. Defaults to [TextInputType.phone].
+  final TextInputType keyboardType;
+
   /// Action button shown on the software keyboard.
   final TextInputAction? textInputAction;
+
+  /// Horizontal text alignment inside the phone input.
+  final TextAlign textAlign;
+
+  /// Vertical text alignment inside the phone input.
+  final TextAlignVertical? textAlignVertical;
+
+  /// Text direction for the phone input.
+  final TextDirection? textDirection;
+
+  /// Optional maximum character length for the phone input.
+  final int? maxLength;
+
+  /// Cursor color for the phone input.
+  final Color? cursorColor;
+
+  /// Cursor width for the phone input.
+  final double cursorWidth;
+
+  /// Cursor height for the phone input.
+  final double? cursorHeight;
+
+  /// Cursor radius for the phone input.
+  final Radius? cursorRadius;
+
+  /// Called when the phone text input is tapped.
+  final GestureTapCallback? onTap;
+
+  /// Called when editing is completed.
+  final VoidCallback? onEditingComplete;
 
   /// Called when the user submits the field.
   final ValueChanged<CountryPhoneNumber>? onFieldSubmitted;
@@ -179,6 +330,18 @@ class CountryPhoneNumberField extends StatefulWidget {
 
   /// Autofill hints for the phone number input.
   final Iterable<String>? autofillHints;
+
+  /// Whether interactive text selection is enabled.
+  final bool? enableInteractiveSelection;
+
+  /// Padding used when scrolling the input into view.
+  final EdgeInsets scrollPadding;
+
+  /// Optional custom character counter builder.
+  final InputCounterWidgetBuilder? buildCounter;
+
+  /// Mouse cursor for the phone input.
+  final MouseCursor? mouseCursor;
 
   /// Optional [Locale] override.
   final Locale? locale;
@@ -195,8 +358,12 @@ class _CountryPhoneNumberFieldState extends State<CountryPhoneNumberField> {
   TextEditingController get _effectiveController =>
       widget.controller ?? _internalController!;
 
-  List<Country> get _allowedCountries =>
-      widget.selectableCountries.exclude(widget.excludedCountries);
+  List<Country> _allowedCountries(BuildContext context) {
+    final countryTheme = CountryWidgetTheme.maybeOf(context);
+    final excluded =
+        widget.excludedCountries ?? countryTheme?.excludedCountries ?? const [];
+    return widget.selectableCountries.exclude(excluded);
+  }
 
   @override
   void initState() {
@@ -204,16 +371,18 @@ class _CountryPhoneNumberFieldState extends State<CountryPhoneNumberField> {
     if (widget.controller == null) {
       _internalController = TextEditingController(text: widget.initialNumber);
     }
-    _country = widget.initialCountry;
+    _country = widget.countryController?.value ?? widget.initialCountry;
+    widget.countryController?.addListener(_handleCountryControllerChanged);
   }
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
     if (_country == null) {
-      final allowed = _allowedCountries;
+      final allowed = _allowedCountries(context);
       final candidate = context.currentCountry;
-      if (candidate != null && allowed.any((c) => c.alpha2 == candidate.alpha2)) {
+      if (candidate != null &&
+          allowed.any((c) => c.alpha2 == candidate.alpha2)) {
         _country = candidate;
       } else if (allowed.any((c) => c.alpha2 == Countries.usa.alpha2)) {
         _country = Countries.usa;
@@ -226,9 +395,49 @@ class _CountryPhoneNumberFieldState extends State<CountryPhoneNumberField> {
   }
 
   @override
+  void didUpdateWidget(covariant CountryPhoneNumberField oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (widget.countryController != oldWidget.countryController) {
+      oldWidget.countryController
+          ?.removeListener(_handleCountryControllerChanged);
+      widget.countryController?.addListener(_handleCountryControllerChanged);
+      if (widget.countryController != null) {
+        _country = widget.countryController!.value;
+      }
+    }
+    if (widget.controller != oldWidget.controller) {
+      if (oldWidget.controller == null) {
+        _internalController?.dispose();
+        _internalController = null;
+      }
+      if (widget.controller == null) {
+        _internalController = TextEditingController(text: widget.initialNumber);
+      }
+    }
+  }
+
+  @override
   void dispose() {
+    widget.countryController?.removeListener(_handleCountryControllerChanged);
     _internalController?.dispose();
     super.dispose();
+  }
+
+  void _handleCountryControllerChanged() {
+    final next = widget.countryController?.value;
+    if (next != null && next.alpha2 != _country?.alpha2) {
+      setState(() => _country = next);
+    }
+  }
+
+  void _setCountry(Country next) {
+    if (next.alpha2 == _country?.alpha2) return;
+    setState(() => _country = next);
+    if (widget.countryController != null &&
+        widget.countryController!.value.alpha2 != next.alpha2) {
+      widget.countryController!.value = next;
+    }
+    widget.onCountryChanged?.call(next);
   }
 
   CountryPhoneNumber _currentValue([String? overrideText]) {
@@ -239,10 +448,17 @@ class _CountryPhoneNumberFieldState extends State<CountryPhoneNumberField> {
   }
 
   Future<void> _pickCountry() async {
-    if (!widget.enabled) return;
+    if (!widget.enabled || widget.readOnly) return;
+    final countryTheme = CountryWidgetTheme.maybeOf(context);
     final effectiveLocale = widget.locale ?? context.currentLocale;
+    final effectiveMode = widget.pickerMode ??
+        countryTheme?.pickerMode ??
+        CountryPickerMode.bottomSheet;
+
     final Country? picked;
-    if (widget.pickerMode == CountryPickerMode.bottomSheet) {
+    if (widget.pickerLauncher != null) {
+      picked = await widget.pickerLauncher!(context, _country);
+    } else if (effectiveMode == CountryPickerMode.bottomSheet) {
       picked = await showCountryPickerBottomSheet(
         context: context,
         selectableCountries: widget.selectableCountries,
@@ -250,8 +466,20 @@ class _CountryPhoneNumberFieldState extends State<CountryPhoneNumberField> {
         excludedCountries: widget.excludedCountries,
         selectedCountry: _country,
         title: widget.pickerTitle,
+        titleWidget: widget.pickerTitleWidget,
+        showSearch: widget.showSearch,
+        autofocusSearch: widget.autofocusSearch,
         searchHintText: widget.searchHintText,
+        searchDecoration: widget.searchDecoration,
+        searchFieldBuilder: widget.searchFieldBuilder,
+        itemBuilder: widget.pickerItemBuilder,
+        filterMatcher: widget.filterMatcher,
+        comparator: widget.comparator,
+        backgroundColor: widget.pickerBackgroundColor,
+        shape: widget.pickerShape,
         showFlag: widget.showFlag,
+        flagShape: widget.flagShape,
+        flagBuilder: widget.flagBuilder,
         showCallingCode: true,
         locale: effectiveLocale,
       );
@@ -263,8 +491,20 @@ class _CountryPhoneNumberFieldState extends State<CountryPhoneNumberField> {
         excludedCountries: widget.excludedCountries,
         selectedCountry: _country,
         title: widget.pickerTitle ?? 'Select country',
+        titleWidget: widget.pickerTitleWidget,
+        showSearch: widget.showSearch,
+        autofocusSearch: widget.autofocusSearch,
         searchHintText: widget.searchHintText,
+        searchDecoration: widget.searchDecoration,
+        searchFieldBuilder: widget.searchFieldBuilder,
+        itemBuilder: widget.pickerItemBuilder,
+        filterMatcher: widget.filterMatcher,
+        comparator: widget.comparator,
+        backgroundColor: widget.pickerBackgroundColor,
+        shape: widget.pickerShape,
         showFlag: widget.showFlag,
+        flagShape: widget.flagShape,
+        flagBuilder: widget.flagBuilder,
         showCallingCode: true,
         locale: effectiveLocale,
       );
@@ -272,8 +512,7 @@ class _CountryPhoneNumberFieldState extends State<CountryPhoneNumberField> {
 
     if (!mounted) return;
     if (picked != null && picked.alpha2 != _country?.alpha2) {
-      setState(() => _country = picked);
-      widget.onCountryChanged?.call(picked);
+      _setCountry(picked);
       widget.onChanged?.call(_currentValue());
     }
   }
@@ -283,15 +522,13 @@ class _CountryPhoneNumberFieldState extends State<CountryPhoneNumberField> {
     if (widget.autoDetectCountryFromPaste && text.trimLeft().startsWith('+')) {
       final trimmed = text.trimLeft();
       final detected = CountryUtils.fromPhoneNumber(trimmed);
+      final allowed = _allowedCountries(context);
       if (detected != null &&
           trimmed.length > detected.dialCode.length &&
-          _allowedCountries.any((c) => c.alpha2 == detected.alpha2)) {
+          allowed.any((c) => c.alpha2 == detected.alpha2)) {
         final remainder =
             trimmed.substring(detected.dialCode.length).trimLeft();
-        if (detected.alpha2 != _country?.alpha2) {
-          setState(() => _country = detected);
-          widget.onCountryChanged?.call(detected);
-        }
+        _setCountry(detected);
         text = remainder;
         _effectiveController.value = TextEditingValue(
           text: remainder,
@@ -305,10 +542,11 @@ class _CountryPhoneNumberFieldState extends State<CountryPhoneNumberField> {
 
   String? _validate(String? text) {
     final value = _currentValue(text ?? '');
-    if (widget.validateLength &&
-        !value.isEmpty &&
-        !value.isValidLength) {
-      return widget.invalidLengthMessage;
+    if (widget.validateLength && !value.isEmpty && !value.isValidLength) {
+      final countryTheme = CountryWidgetTheme.maybeOf(context);
+      return widget.invalidLengthMessage ??
+          countryTheme?.invalidPhoneLengthMessage ??
+          'Invalid phone number length';
     }
     return widget.validator?.call(value);
   }
@@ -317,56 +555,89 @@ class _CountryPhoneNumberFieldState extends State<CountryPhoneNumberField> {
   Widget build(BuildContext context) {
     final country = _country ?? Countries.usa;
     final theme = Theme.of(context);
+    final canPick = widget.enabled && !widget.readOnly;
 
-    final prefixButton = InkWell(
-      onTap: widget.enabled ? _pickCountry : null,
-      borderRadius: BorderRadius.circular(4),
-      child: Padding(
-        padding: const EdgeInsetsDirectional.fromSTEB(12, 8, 8, 8),
-        child: Row(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            if (widget.showFlag) ...[
-              CountryFlag(country: country, size: 20),
-              const SizedBox(width: 6),
-            ],
-            Text(
-              country.dialCode,
-              style: widget.style ?? theme.textTheme.bodyLarge,
+    final Widget prefixButton = widget.prefixBuilder != null
+        ? widget.prefixBuilder!(context, country, canPick ? _pickCountry : null)
+        : InkWell(
+            onTap: canPick ? _pickCountry : null,
+            borderRadius: BorderRadius.circular(4),
+            child: Padding(
+              padding: widget.prefixPadding,
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  if (widget.showFlag) ...[
+                    CountryFlag(
+                      country: country,
+                      size: widget.flagSize,
+                      shape: widget.flagShape,
+                      builder: widget.flagBuilder,
+                    ),
+                    if (widget.showDialCode) const SizedBox(width: 6),
+                  ],
+                  if (widget.showDialCode)
+                    Text(
+                      country.dialCode,
+                      style: widget.dialCodeStyle ??
+                          widget.style ??
+                          theme.textTheme.bodyLarge,
+                    ),
+                  if (widget.showDropdownIcon) ...[
+                    const SizedBox(width: 2),
+                    widget.dropdownIcon ??
+                        Icon(
+                          Icons.arrow_drop_down,
+                          size: 20,
+                          color: canPick
+                              ? theme.colorScheme.onSurfaceVariant
+                              : theme.disabledColor,
+                        ),
+                  ],
+                  if (widget.showDivider) ...[
+                    const SizedBox(width: 6),
+                    Container(
+                      width: 1,
+                      height: 20,
+                      color: widget.dividerColor ??
+                          theme.colorScheme.outlineVariant,
+                    ),
+                  ],
+                ],
+              ),
             ),
-            const SizedBox(width: 2),
-            Icon(
-              Icons.arrow_drop_down,
-              size: 20,
-              color: widget.enabled
-                  ? theme.colorScheme.onSurfaceVariant
-                  : theme.disabledColor,
-            ),
-            const SizedBox(width: 6),
-            Container(
-              width: 1,
-              height: 20,
-              color: theme.colorScheme.outlineVariant,
-            ),
-          ],
-        ),
-      ),
-    );
+          );
 
     return TextFormField(
       controller: _effectiveController,
       focusNode: widget.focusNode,
       enabled: widget.enabled,
-      keyboardType: TextInputType.phone,
+      readOnly: widget.readOnly,
+      autofocus: widget.autofocus,
+      keyboardType: widget.keyboardType,
       textInputAction: widget.textInputAction,
+      textAlign: widget.textAlign,
+      textAlignVertical: widget.textAlignVertical,
+      textDirection: widget.textDirection,
+      maxLength: widget.maxLength,
+      cursorColor: widget.cursorColor,
+      cursorWidth: widget.cursorWidth,
+      cursorHeight: widget.cursorHeight,
+      cursorRadius: widget.cursorRadius,
       autovalidateMode: widget.autovalidateMode,
       style: widget.style,
       autofillHints: widget.autofillHints,
+      enableInteractiveSelection: widget.enableInteractiveSelection,
+      scrollPadding: widget.scrollPadding,
+      buildCounter: widget.buildCounter,
+      mouseCursor: widget.mouseCursor,
       inputFormatters: widget.inputFormatters ??
           [FilteringTextInputFormatter.allow(RegExp(r'[\d+\-\s()]'))],
       decoration: widget.decoration.copyWith(
         prefixIcon: prefixButton,
       ),
+      onTap: widget.onTap,
+      onEditingComplete: widget.onEditingComplete,
       onChanged: _handleTextChanged,
       onSaved: (text) => widget.onSaved?.call(_currentValue(text ?? '')),
       onFieldSubmitted: (text) =>

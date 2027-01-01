@@ -3,32 +3,70 @@ import 'package:flutter_country_utility/flutter_country_utility.dart';
 
 import 'country_chip.dart';
 import 'country_flag.dart';
+import 'country_widget_theme.dart';
 
 /// A searchable multi-select country picker supporting pinned favorites,
-/// selected country chips, optional selection limits, and select-all / clear
-/// actions.
+/// selected country chips, optional selection limits, custom row/chip/confirm
+/// builders, and [CountryWidgetTheme] defaults.
 class CountryMultiPicker extends StatefulWidget {
   /// Creates a [CountryMultiPicker].
   const CountryMultiPicker({
     super.key,
     this.selectableCountries = Countries.values,
-    this.favoriteCountries = const [],
-    this.excludedCountries = const [],
+    this.favoriteCountries,
+    this.excludedCountries,
     this.initialSelectedCountries = const [],
     this.onSelectionChanged,
     this.onConfirm,
     this.maxSelections,
     this.sortByName = true,
+    this.comparator,
+    this.filterMatcher,
     this.showSearch = true,
+    this.autofocusSearch = false,
+    this.searchController,
+    this.searchFocusNode,
+    this.onSearchChanged,
+    this.searchHintText,
+    this.searchDecoration,
+    this.searchFieldBuilder,
+    this.searchPadding,
+    this.searchTextStyle,
+    this.clearSearchTooltip = 'Clear search',
+    this.header,
+    this.footer,
     this.showSelectedChips = true,
+    this.selectedChipsHeight = 44,
+    this.chipBuilder,
     this.showSelectAllActions = true,
+    this.selectionSummaryBuilder,
     this.showFlag = true,
+    this.flagSize,
+    this.flagShape,
+    this.flagBuilder,
     this.showCallingCode = false,
     this.showCurrencyCode = false,
-    this.searchHintText = 'Search country, code, or dial code',
-    this.confirmButtonText = 'Done',
-    this.clearAllText = 'Clear',
-    this.selectAllText = 'Select all',
+    this.showAlpha2 = false,
+    this.itemBuilder,
+    this.titleBuilder,
+    this.subtitleBuilder,
+    this.itemTitleStyle,
+    this.itemSubtitleStyle,
+    this.activeColor,
+    this.checkColor,
+    this.checkboxShape,
+    this.controlAffinity = ListTileControlAffinity.platform,
+    this.itemContentPadding,
+    this.separatorBuilder,
+    this.listPadding,
+    this.physics,
+    this.emptyText,
+    this.emptyBuilder,
+    this.confirmButtonText,
+    this.confirmButtonStyle,
+    this.confirmButtonBuilder,
+    this.clearAllText,
+    this.selectAllText,
     this.scrollController,
     this.locale,
   });
@@ -36,11 +74,11 @@ class CountryMultiPicker extends StatefulWidget {
   /// Pool of selectable countries.
   final Iterable<Country> selectableCountries;
 
-  /// Countries pinned at the top of the list when no search query is active.
-  final Iterable<Country> favoriteCountries;
+  /// Countries pinned at the top of the list.
+  final Iterable<Country>? favoriteCountries;
 
   /// Countries excluded from selection.
-  final Iterable<Country> excludedCountries;
+  final Iterable<Country>? excludedCountries;
 
   /// Initially selected countries.
   final Iterable<Country> initialSelectedCountries;
@@ -55,20 +93,81 @@ class CountryMultiPicker extends StatefulWidget {
   /// Optional maximum number of selectable countries.
   final int? maxSelections;
 
-  /// Whether to sort countries alphabetically by localized short name.
+  /// Whether to sort countries alphabetically by localized short name when no
+  /// [comparator] is provided.
   final bool sortByName;
+
+  /// Custom country comparator overriding alphabetical sorting.
+  final Comparator<Country>? comparator;
+
+  /// Custom search predicate overriding [CountryExtension.matchesQuery].
+  final CountryFilterMatcher? filterMatcher;
 
   /// Whether to display the search input.
   final bool showSearch;
 
+  /// Whether the search input should request focus automatically.
+  final bool autofocusSearch;
+
+  /// Optional external [TextEditingController] for the search input.
+  final TextEditingController? searchController;
+
+  /// Optional [FocusNode] for the search input.
+  final FocusNode? searchFocusNode;
+
+  /// Called whenever the search query changes.
+  final ValueChanged<String>? onSearchChanged;
+
+  /// Search field placeholder text.
+  final String? searchHintText;
+
+  /// Optional custom [InputDecoration] for the search input.
+  final InputDecoration? searchDecoration;
+
+  /// Builder completely replacing the default search bar.
+  final CountrySearchFieldBuilder? searchFieldBuilder;
+
+  /// Outer padding around the default search bar.
+  final EdgeInsetsGeometry? searchPadding;
+
+  /// Text style for the default search input.
+  final TextStyle? searchTextStyle;
+
+  /// Tooltip for the clear-search icon button.
+  final String clearSearchTooltip;
+
+  /// Optional widget rendered above the search bar and list.
+  final Widget? header;
+
+  /// Optional widget rendered below the list (above the confirm button).
+  final Widget? footer;
+
   /// Whether to display a horizontal chip strip of selected countries.
   final bool showSelectedChips;
 
-  /// Whether to show Select All / Clear action buttons.
+  /// Height of the selected chips horizontal strip.
+  final double selectedChipsHeight;
+
+  /// Custom builder for each selected country chip.
+  final CountryMultiPickerChipBuilder? chipBuilder;
+
+  /// Whether to show Select All / Clear action buttons and summary counter.
   final bool showSelectAllActions;
+
+  /// Custom builder for the selection summary text (e.g. `2 selected`).
+  final CountryMultiPickerSummaryBuilder? selectionSummaryBuilder;
 
   /// Whether to render [CountryFlag] on each row.
   final bool showFlag;
+
+  /// Size of the embedded [CountryFlag].
+  final double? flagSize;
+
+  /// Shape of the embedded [CountryFlag].
+  final CountryFlagShape? flagShape;
+
+  /// Custom flag widget builder.
+  final CountryFlagBuilder? flagBuilder;
 
   /// Whether to show dial codes on each row.
   final bool showCallingCode;
@@ -76,17 +175,68 @@ class CountryMultiPicker extends StatefulWidget {
   /// Whether to show currency codes on each row.
   final bool showCurrencyCode;
 
-  /// Search field placeholder text.
-  final String searchHintText;
+  /// Whether to show ISO alpha-2 codes on each row.
+  final bool showAlpha2;
+
+  /// Full row builder replacing the default [CheckboxListTile].
+  final CountryMultiPickerItemBuilder? itemBuilder;
+
+  /// Custom title builder for default rows.
+  final CountryWidgetBuilder? titleBuilder;
+
+  /// Custom subtitle builder for default rows.
+  final CountryWidgetBuilder? subtitleBuilder;
+
+  /// Text style for default row titles.
+  final TextStyle? itemTitleStyle;
+
+  /// Text style for default row subtitles.
+  final TextStyle? itemSubtitleStyle;
+
+  /// Active color of the checkbox.
+  final Color? activeColor;
+
+  /// Check icon color inside the checkbox.
+  final Color? checkColor;
+
+  /// Shape of the checkbox.
+  final OutlinedBorder? checkboxShape;
+
+  /// Position of the checkbox relative to the label.
+  final ListTileControlAffinity controlAffinity;
+
+  /// Content padding for default rows.
+  final EdgeInsetsGeometry? itemContentPadding;
+
+  /// Optional separator builder between list rows.
+  final IndexedWidgetBuilder? separatorBuilder;
+
+  /// Padding around the scrollable list.
+  final EdgeInsetsGeometry? listPadding;
+
+  /// Scroll physics for the list.
+  final ScrollPhysics? physics;
+
+  /// Simple empty-state text override.
+  final String? emptyText;
+
+  /// Custom empty-state widget builder.
+  final WidgetBuilder? emptyBuilder;
 
   /// Label for the confirm button when [onConfirm] is provided.
-  final String confirmButtonText;
+  final String? confirmButtonText;
+
+  /// Style for the default confirm [FilledButton].
+  final ButtonStyle? confirmButtonStyle;
+
+  /// Builder completely replacing the default confirm button bar.
+  final CountryMultiPickerConfirmBuilder? confirmButtonBuilder;
 
   /// Label for the clear-selection action.
-  final String clearAllText;
+  final String? clearAllText;
 
   /// Label for the select-all action.
-  final String selectAllText;
+  final String? selectAllText;
 
   /// Optional [ScrollController] for bottom-sheet integration.
   final ScrollController? scrollController;
@@ -99,31 +249,78 @@ class CountryMultiPicker extends StatefulWidget {
 }
 
 class _CountryMultiPickerState extends State<CountryMultiPicker> {
-  final TextEditingController _searchController = TextEditingController();
+  TextEditingController? _internalController;
   late final Set<String> _selectedAlpha2;
   String _query = '';
+
+  TextEditingController get _effectiveSearchController =>
+      widget.searchController ?? _internalController!;
 
   @override
   void initState() {
     super.initState();
+    if (widget.searchController == null) {
+      _internalController = TextEditingController();
+    } else {
+      _query = widget.searchController!.text;
+    }
     _selectedAlpha2 = {
       for (final country in widget.initialSelectedCountries) country.alpha2,
     };
   }
 
   @override
+  void didUpdateWidget(covariant CountryMultiPicker oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (widget.searchController != oldWidget.searchController) {
+      if (oldWidget.searchController == null) {
+        _internalController?.dispose();
+        _internalController = null;
+      }
+      if (widget.searchController == null) {
+        _internalController = TextEditingController(text: _query);
+      } else {
+        _query = widget.searchController!.text;
+      }
+    }
+  }
+
+  @override
   void dispose() {
-    _searchController.dispose();
+    _internalController?.dispose();
     super.dispose();
   }
 
-  List<Country> _resolveSelectable(Locale locale) {
-    var list = widget.selectableCountries.exclude(widget.excludedCountries);
-    if (widget.sortByName) {
+  void _updateQuery(String value) {
+    if (_query != value) {
+      setState(() => _query = value);
+    }
+    widget.onSearchChanged?.call(value);
+  }
+
+  void _clearQuery() {
+    _effectiveSearchController.clear();
+    _updateQuery('');
+  }
+
+  List<Country> _resolveSelectable(
+    Locale locale,
+    CountryWidgetTheme? countryTheme,
+  ) {
+    final excluded =
+        widget.excludedCountries ?? countryTheme?.excludedCountries ?? const [];
+    final favorites =
+        widget.favoriteCountries ?? countryTheme?.favoriteCountries ?? const [];
+    final comparator = widget.comparator ?? countryTheme?.comparator;
+
+    var list = widget.selectableCountries.exclude(excluded);
+    if (comparator != null) {
+      list = List<Country>.of(list)..sort(comparator);
+    } else if (widget.sortByName) {
       list = list.sortedByName(locale);
     }
-    if (widget.favoriteCountries.isNotEmpty) {
-      list = list.prioritize(widget.favoriteCountries);
+    if (favorites.isNotEmpty) {
+      list = list.prioritize(favorites);
     }
     return list;
   }
@@ -152,58 +349,177 @@ class _CountryMultiPickerState extends State<CountryMultiPicker> {
     widget.onSelectionChanged?.call(_selectedCountries(allCountries));
   }
 
+  Widget _buildRow(
+    BuildContext context,
+    Country country,
+    List<Country> allCountries,
+    bool limitReached,
+    Locale locale,
+    CountryWidgetTheme? countryTheme,
+  ) {
+    final isSelected = _selectedAlpha2.contains(country.alpha2);
+    final isDisabled = !isSelected && limitReached;
+    final onToggle = isDisabled ? null : () => _toggle(country, allCountries);
+
+    if (widget.itemBuilder != null) {
+      return widget.itemBuilder!(
+        context,
+        country,
+        isSelected,
+        isDisabled,
+        onToggle,
+      );
+    }
+
+    final subtitleParts = <String>[
+      if (widget.showAlpha2) country.alpha2,
+      if (widget.showCallingCode) country.dialCode,
+      if (widget.showCurrencyCode) country.currencyCode,
+    ];
+
+    return CheckboxListTile(
+      value: isSelected,
+      enabled: !isDisabled,
+      activeColor: widget.activeColor,
+      checkColor: widget.checkColor,
+      checkboxShape: widget.checkboxShape,
+      controlAffinity: widget.controlAffinity,
+      contentPadding:
+          widget.itemContentPadding ?? countryTheme?.itemContentPadding,
+      secondary: widget.showFlag
+          ? CountryFlag(
+              country: country,
+              size: widget.flagSize,
+              shape: widget.flagShape,
+              builder: widget.flagBuilder,
+            )
+          : null,
+      title: widget.titleBuilder != null
+          ? widget.titleBuilder!(context, country)
+          : Text(
+              country.isoLocalizedShortNameOrDefault(locale),
+              style: widget.itemTitleStyle ?? countryTheme?.itemTitleStyle,
+            ),
+      subtitle: widget.subtitleBuilder != null
+          ? DefaultTextStyle.merge(
+              style:
+                  widget.itemSubtitleStyle ?? countryTheme?.itemSubtitleStyle,
+              child: widget.subtitleBuilder!(context, country),
+            )
+          : subtitleParts.isEmpty
+              ? null
+              : Text(
+                  subtitleParts.join(' · '),
+                  style: widget.itemSubtitleStyle ??
+                      countryTheme?.itemSubtitleStyle,
+                ),
+      onChanged: onToggle == null ? null : (_) => onToggle(),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
+    final countryTheme = CountryWidgetTheme.maybeOf(context);
     final locale = widget.locale ?? context.currentLocale;
     final theme = Theme.of(context);
-    final allCountries = _resolveSelectable(locale);
+    final allCountries = _resolveSelectable(locale, countryTheme);
+    final matcher = widget.filterMatcher ?? countryTheme?.filterMatcher;
     final visibleCountries = _query.trim().isEmpty
         ? allCountries
-        : allCountries.search(_query, locale: locale);
+        : (matcher != null
+            ? allCountries.where((c) => matcher(c, _query, locale)).toList()
+            : allCountries.search(_query, locale: locale));
     final selectedList = _selectedCountries(allCountries);
     final limitReached = widget.maxSelections != null &&
         _selectedAlpha2.length >= widget.maxSelections!;
 
+    final effectiveSearchBuilder =
+        widget.searchFieldBuilder ?? countryTheme?.searchFieldBuilder;
+    final effectiveSearchPadding = widget.searchPadding ??
+        countryTheme?.searchPadding ??
+        const EdgeInsets.fromLTRB(16, 8, 16, 4);
+    final effectiveSearchHint = widget.searchHintText ??
+        countryTheme?.searchHintText ??
+        'Search country, code, or dial code';
+    final effectiveEmptyBuilder =
+        widget.emptyBuilder ?? countryTheme?.emptyBuilder;
+    final effectiveEmptyText = widget.emptyText ??
+        countryTheme?.emptyResultsText ??
+        'No countries found';
+    final effectiveConfirmText =
+        widget.confirmButtonText ?? countryTheme?.confirmButtonText ?? 'Done';
+    final effectiveConfirmStyle =
+        widget.confirmButtonStyle ?? countryTheme?.confirmButtonStyle;
+    final effectiveSelectAllText =
+        widget.selectAllText ?? countryTheme?.selectAllText ?? 'Select all';
+    final effectiveClearAllText =
+        widget.clearAllText ?? countryTheme?.clearAllText ?? 'Clear';
+
     return Column(
       mainAxisSize: MainAxisSize.min,
       children: [
+        if (widget.header != null) widget.header!,
         if (widget.showSearch)
-          Padding(
-            padding: const EdgeInsets.fromLTRB(16, 8, 16, 4),
-            child: TextField(
-              controller: _searchController,
-              decoration: InputDecoration(
-                hintText: widget.searchHintText,
-                prefixIcon: const Icon(Icons.search),
-                suffixIcon: _query.isEmpty
-                    ? null
-                    : IconButton(
-                        icon: const Icon(Icons.clear),
-                        tooltip: 'Clear search',
-                        onPressed: () {
-                          _searchController.clear();
-                          setState(() => _query = '');
-                        },
-                      ),
-                border: const OutlineInputBorder(),
-                isDense: true,
-              ),
-              onChanged: (value) => setState(() => _query = value),
-            ),
-          ),
+          effectiveSearchBuilder != null
+              ? effectiveSearchBuilder(
+                  context,
+                  _effectiveSearchController,
+                  _updateQuery,
+                  _clearQuery,
+                )
+              : Padding(
+                  padding: effectiveSearchPadding,
+                  child: TextField(
+                    controller: _effectiveSearchController,
+                    focusNode: widget.searchFocusNode,
+                    autofocus: widget.autofocusSearch,
+                    style:
+                        widget.searchTextStyle ?? countryTheme?.searchTextStyle,
+                    decoration: (widget.searchDecoration ??
+                            countryTheme?.searchDecoration ??
+                            const InputDecoration(
+                              prefixIcon: Icon(Icons.search),
+                              border: OutlineInputBorder(),
+                              isDense: true,
+                            ))
+                        .copyWith(
+                      hintText: (widget.searchDecoration ??
+                                  countryTheme?.searchDecoration)
+                              ?.hintText ??
+                          effectiveSearchHint,
+                      suffixIcon: (widget.searchDecoration ??
+                                  countryTheme?.searchDecoration)
+                              ?.suffixIcon ??
+                          (_query.isEmpty
+                              ? null
+                              : IconButton(
+                                  icon: const Icon(Icons.clear),
+                                  tooltip: widget.clearSearchTooltip,
+                                  onPressed: _clearQuery,
+                                )),
+                    ),
+                    onChanged: _updateQuery,
+                  ),
+                ),
         if (widget.showSelectAllActions)
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 16),
             child: Row(
               children: [
-                Text(
-                  widget.maxSelections != null
-                      ? '${selectedList.length} / ${widget.maxSelections} selected'
-                      : '${selectedList.length} selected',
-                  style: theme.textTheme.labelMedium?.copyWith(
-                    color: theme.colorScheme.onSurfaceVariant,
-                  ),
-                ),
+                widget.selectionSummaryBuilder != null
+                    ? widget.selectionSummaryBuilder!(
+                        context,
+                        selectedList,
+                        widget.maxSelections,
+                      )
+                    : Text(
+                        widget.maxSelections != null
+                            ? '${selectedList.length} / ${widget.maxSelections} selected'
+                            : '${selectedList.length} selected',
+                        style: theme.textTheme.labelMedium?.copyWith(
+                          color: theme.colorScheme.onSurfaceVariant,
+                        ),
+                      ),
                 const Spacer(),
                 if (widget.maxSelections == null)
                   TextButton(
@@ -218,7 +534,7 @@ class _CountryMultiPickerState extends State<CountryMultiPicker> {
                             widget.onSelectionChanged
                                 ?.call(_selectedCountries(allCountries));
                           },
-                    child: Text(widget.selectAllText),
+                    child: Text(effectiveSelectAllText),
                   ),
                 TextButton(
                   onPressed: _selectedAlpha2.isEmpty
@@ -227,14 +543,14 @@ class _CountryMultiPickerState extends State<CountryMultiPicker> {
                           setState(_selectedAlpha2.clear);
                           widget.onSelectionChanged?.call(const []);
                         },
-                  child: Text(widget.clearAllText),
+                  child: Text(effectiveClearAllText),
                 ),
               ],
             ),
           ),
         if (widget.showSelectedChips && selectedList.isNotEmpty)
           SizedBox(
-            height: 44,
+            height: widget.selectedChipsHeight,
             child: ListView.separated(
               padding: const EdgeInsets.symmetric(horizontal: 16),
               scrollDirection: Axis.horizontal,
@@ -242,9 +558,18 @@ class _CountryMultiPickerState extends State<CountryMultiPicker> {
               separatorBuilder: (_, __) => const SizedBox(width: 8),
               itemBuilder: (context, index) {
                 final country = selectedList[index];
+                if (widget.chipBuilder != null) {
+                  return widget.chipBuilder!(
+                    context,
+                    country,
+                    () => _toggle(country, allCountries),
+                  );
+                }
                 return CountryChip(
                   country: country,
                   showFlag: widget.showFlag,
+                  flagShape: widget.flagShape,
+                  flagBuilder: widget.flagBuilder,
                   locale: locale,
                   onDeleted: () => _toggle(country, allCountries),
                 );
@@ -253,62 +578,70 @@ class _CountryMultiPickerState extends State<CountryMultiPicker> {
           ),
         Expanded(
           child: visibleCountries.isEmpty
-              ? Center(
-                  child: Padding(
-                    padding: const EdgeInsets.all(24),
-                    child: Text(
-                      'No countries found',
-                      style: theme.textTheme.bodyLarge?.copyWith(
-                        color: theme.colorScheme.onSurfaceVariant,
+              ? (effectiveEmptyBuilder?.call(context) ??
+                  Center(
+                    child: Padding(
+                      padding: const EdgeInsets.all(24),
+                      child: Text(
+                        effectiveEmptyText,
+                        style: theme.textTheme.bodyLarge?.copyWith(
+                          color: theme.colorScheme.onSurfaceVariant,
+                        ),
                       ),
                     ),
-                  ),
-                )
-              : ListView.builder(
-                  controller: widget.scrollController,
-                  itemCount: visibleCountries.length,
-                  itemBuilder: (context, index) {
-                    final country = visibleCountries[index];
-                    final isSelected =
-                        _selectedAlpha2.contains(country.alpha2);
-                    final isDisabled = !isSelected && limitReached;
-                    final subtitleParts = <String>[
-                      if (widget.showCallingCode) country.dialCode,
-                      if (widget.showCurrencyCode) country.currencyCode,
-                    ];
-
-                    return CheckboxListTile(
-                      value: isSelected,
-                      enabled: !isDisabled,
-                      secondary: widget.showFlag
-                          ? CountryFlag(country: country, size: 24)
-                          : null,
-                      title:
-                          Text(country.isoLocalizedShortNameOrDefault(locale)),
-                      subtitle: subtitleParts.isEmpty
-                          ? null
-                          : Text(subtitleParts.join(' · ')),
-                      onChanged: isDisabled
-                          ? null
-                          : (_) => _toggle(country, allCountries),
-                    );
-                  },
-                ),
+                  ))
+              : widget.separatorBuilder != null
+                  ? ListView.separated(
+                      controller: widget.scrollController,
+                      padding: widget.listPadding,
+                      physics: widget.physics,
+                      itemCount: visibleCountries.length,
+                      separatorBuilder: widget.separatorBuilder!,
+                      itemBuilder: (context, index) => _buildRow(
+                        context,
+                        visibleCountries[index],
+                        allCountries,
+                        limitReached,
+                        locale,
+                        countryTheme,
+                      ),
+                    )
+                  : ListView.builder(
+                      controller: widget.scrollController,
+                      padding: widget.listPadding,
+                      physics: widget.physics,
+                      itemCount: visibleCountries.length,
+                      itemBuilder: (context, index) => _buildRow(
+                        context,
+                        visibleCountries[index],
+                        allCountries,
+                        limitReached,
+                        locale,
+                        countryTheme,
+                      ),
+                    ),
         ),
+        if (widget.footer != null) widget.footer!,
         if (widget.onConfirm != null)
           SafeArea(
             top: false,
-            child: Padding(
-              padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
-              child: SizedBox(
-                width: double.infinity,
-                child: FilledButton(
-                  onPressed: () =>
-                      widget.onConfirm!(_selectedCountries(allCountries)),
-                  child: Text(widget.confirmButtonText),
-                ),
-              ),
-            ),
+            child: widget.confirmButtonBuilder != null
+                ? widget.confirmButtonBuilder!(
+                    context,
+                    selectedList,
+                    () => widget.onConfirm!(selectedList),
+                  )
+                : Padding(
+                    padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
+                    child: SizedBox(
+                      width: double.infinity,
+                      child: FilledButton(
+                        style: effectiveConfirmStyle,
+                        onPressed: () => widget.onConfirm!(selectedList),
+                        child: Text(effectiveConfirmText),
+                      ),
+                    ),
+                  ),
           ),
       ],
     );
@@ -320,30 +653,74 @@ class _CountryMultiPickerState extends State<CountryMultiPicker> {
 Future<List<Country>?> showCountryMultiPickerBottomSheet({
   required BuildContext context,
   Iterable<Country> selectableCountries = Countries.values,
-  Iterable<Country> favoriteCountries = const [],
-  Iterable<Country> excludedCountries = const [],
+  Iterable<Country>? favoriteCountries,
+  Iterable<Country>? excludedCountries,
   Iterable<Country> initialSelectedCountries = const [],
   String? title,
+  Widget? titleWidget,
+  TextStyle? titleStyle,
+  EdgeInsetsGeometry titlePadding = const EdgeInsets.fromLTRB(16, 0, 16, 8),
   int? maxSelections,
   bool sortByName = true,
+  Comparator<Country>? comparator,
+  CountryFilterMatcher? filterMatcher,
   bool showSearch = true,
+  bool autofocusSearch = false,
+  String? searchHintText,
+  InputDecoration? searchDecoration,
+  CountrySearchFieldBuilder? searchFieldBuilder,
+  Widget? header,
+  Widget? footer,
   bool showSelectedChips = true,
+  CountryMultiPickerChipBuilder? chipBuilder,
   bool showSelectAllActions = true,
+  CountryMultiPickerSummaryBuilder? selectionSummaryBuilder,
   bool showFlag = true,
+  double? flagSize,
+  CountryFlagShape? flagShape,
+  CountryFlagBuilder? flagBuilder,
   bool showCallingCode = false,
   bool showCurrencyCode = false,
-  String searchHintText = 'Search country, code, or dial code',
-  String confirmButtonText = 'Done',
+  bool showAlpha2 = false,
+  CountryMultiPickerItemBuilder? itemBuilder,
+  CountryWidgetBuilder? titleBuilder,
+  CountryWidgetBuilder? subtitleBuilder,
+  IndexedWidgetBuilder? separatorBuilder,
+  String? emptyText,
+  WidgetBuilder? emptyBuilder,
+  String? confirmButtonText,
+  ButtonStyle? confirmButtonStyle,
+  CountryMultiPickerConfirmBuilder? confirmButtonBuilder,
+  String? clearAllText,
+  String? selectAllText,
   Locale? locale,
+  Color? backgroundColor,
+  Color? barrierColor,
+  double? elevation,
+  ShapeBorder? shape,
+  Clip? clipBehavior,
+  bool isDismissible = true,
+  bool enableDrag = true,
+  bool? showDragHandle,
+  bool useRootNavigator = false,
   double initialChildSize = 0.8,
   double minChildSize = 0.45,
   double maxChildSize = 0.95,
 }) {
+  final countryTheme = CountryWidgetTheme.maybeOf(context);
   return showModalBottomSheet<List<Country>>(
     context: context,
     isScrollControlled: true,
     useSafeArea: true,
-    showDragHandle: true,
+    isDismissible: isDismissible,
+    enableDrag: enableDrag,
+    showDragHandle: showDragHandle ?? countryTheme?.showDragHandle ?? true,
+    backgroundColor: backgroundColor ?? countryTheme?.pickerBackgroundColor,
+    barrierColor: barrierColor,
+    elevation: elevation,
+    shape: shape ?? countryTheme?.pickerShape,
+    clipBehavior: clipBehavior,
+    useRootNavigator: useRootNavigator,
     builder: (sheetContext) {
       return DraggableScrollableSheet(
         expand: false,
@@ -353,14 +730,18 @@ Future<List<Country>?> showCountryMultiPickerBottomSheet({
         builder: (context, scrollController) {
           return Column(
             children: [
-              if (title != null)
+              if (titleWidget != null)
+                Padding(padding: titlePadding, child: titleWidget)
+              else if (title != null)
                 Padding(
-                  padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
+                  padding: titlePadding,
                   child: Align(
                     alignment: AlignmentDirectional.centerStart,
                     child: Text(
                       title,
-                      style: Theme.of(context).textTheme.titleLarge,
+                      style: titleStyle ??
+                          countryTheme?.pickerTitleStyle ??
+                          Theme.of(context).textTheme.titleLarge,
                     ),
                   ),
                 ),
@@ -372,14 +753,37 @@ Future<List<Country>?> showCountryMultiPickerBottomSheet({
                   initialSelectedCountries: initialSelectedCountries,
                   maxSelections: maxSelections,
                   sortByName: sortByName,
+                  comparator: comparator,
+                  filterMatcher: filterMatcher,
                   showSearch: showSearch,
+                  autofocusSearch: autofocusSearch,
+                  searchHintText: searchHintText,
+                  searchDecoration: searchDecoration,
+                  searchFieldBuilder: searchFieldBuilder,
+                  header: header,
+                  footer: footer,
                   showSelectedChips: showSelectedChips,
+                  chipBuilder: chipBuilder,
                   showSelectAllActions: showSelectAllActions,
+                  selectionSummaryBuilder: selectionSummaryBuilder,
                   showFlag: showFlag,
+                  flagSize: flagSize,
+                  flagShape: flagShape,
+                  flagBuilder: flagBuilder,
                   showCallingCode: showCallingCode,
                   showCurrencyCode: showCurrencyCode,
-                  searchHintText: searchHintText,
+                  showAlpha2: showAlpha2,
+                  itemBuilder: itemBuilder,
+                  titleBuilder: titleBuilder,
+                  subtitleBuilder: subtitleBuilder,
+                  separatorBuilder: separatorBuilder,
+                  emptyText: emptyText,
+                  emptyBuilder: emptyBuilder,
                   confirmButtonText: confirmButtonText,
+                  confirmButtonStyle: confirmButtonStyle,
+                  confirmButtonBuilder: confirmButtonBuilder,
+                  clearAllText: clearAllText,
+                  selectAllText: selectAllText,
                   scrollController: scrollController,
                   locale: locale,
                   onConfirm: (selected) =>
@@ -399,28 +803,70 @@ Future<List<Country>?> showCountryMultiPickerBottomSheet({
 Future<List<Country>?> showCountryMultiPickerDialog({
   required BuildContext context,
   Iterable<Country> selectableCountries = Countries.values,
-  Iterable<Country> favoriteCountries = const [],
-  Iterable<Country> excludedCountries = const [],
+  Iterable<Country>? favoriteCountries,
+  Iterable<Country>? excludedCountries,
   Iterable<Country> initialSelectedCountries = const [],
   String? title = 'Select countries',
+  Widget? titleWidget,
+  TextStyle? titleStyle,
+  bool showCloseButton = true,
+  Widget? closeIcon,
   int? maxSelections,
   bool sortByName = true,
+  Comparator<Country>? comparator,
+  CountryFilterMatcher? filterMatcher,
   bool showSearch = true,
+  bool autofocusSearch = false,
+  String? searchHintText,
+  InputDecoration? searchDecoration,
+  CountrySearchFieldBuilder? searchFieldBuilder,
+  Widget? header,
+  Widget? footer,
   bool showSelectedChips = true,
+  CountryMultiPickerChipBuilder? chipBuilder,
   bool showSelectAllActions = true,
+  CountryMultiPickerSummaryBuilder? selectionSummaryBuilder,
   bool showFlag = true,
+  double? flagSize,
+  CountryFlagShape? flagShape,
+  CountryFlagBuilder? flagBuilder,
   bool showCallingCode = false,
   bool showCurrencyCode = false,
-  String searchHintText = 'Search country, code, or dial code',
-  String confirmButtonText = 'Done',
+  bool showAlpha2 = false,
+  CountryMultiPickerItemBuilder? itemBuilder,
+  CountryWidgetBuilder? titleBuilder,
+  CountryWidgetBuilder? subtitleBuilder,
+  IndexedWidgetBuilder? separatorBuilder,
+  String? emptyText,
+  WidgetBuilder? emptyBuilder,
+  String? confirmButtonText,
+  ButtonStyle? confirmButtonStyle,
+  CountryMultiPickerConfirmBuilder? confirmButtonBuilder,
+  String? clearAllText,
+  String? selectAllText,
   Locale? locale,
+  Color? backgroundColor,
+  Color? barrierColor,
+  bool barrierDismissible = true,
+  double? elevation,
+  ShapeBorder? shape,
+  EdgeInsets? insetPadding,
+  bool useRootNavigator = true,
   double maxWidth = 480,
   double maxHeight = 620,
 }) {
+  final countryTheme = CountryWidgetTheme.maybeOf(context);
   return showDialog<List<Country>>(
     context: context,
+    barrierDismissible: barrierDismissible,
+    barrierColor: barrierColor,
+    useRootNavigator: useRootNavigator,
     builder: (dialogContext) {
       return Dialog(
+        backgroundColor: backgroundColor ?? countryTheme?.pickerBackgroundColor,
+        elevation: elevation,
+        shape: shape ?? countryTheme?.pickerShape,
+        insetPadding: insetPadding,
         clipBehavior: Clip.antiAlias,
         child: ConstrainedBox(
           constraints: BoxConstraints(
@@ -429,23 +875,31 @@ Future<List<Country>?> showCountryMultiPickerDialog({
           ),
           child: Column(
             children: [
-              if (title != null)
+              if (titleWidget != null || title != null || showCloseButton)
                 Padding(
                   padding: const EdgeInsets.fromLTRB(16, 12, 8, 4),
                   child: Row(
                     children: [
                       Expanded(
-                        child: Text(
-                          title,
-                          style: Theme.of(dialogContext).textTheme.titleLarge,
+                        child: titleWidget ??
+                            (title != null
+                                ? Text(
+                                    title,
+                                    style: titleStyle ??
+                                        countryTheme?.pickerTitleStyle ??
+                                        Theme.of(dialogContext)
+                                            .textTheme
+                                            .titleLarge,
+                                  )
+                                : const SizedBox.shrink()),
+                      ),
+                      if (showCloseButton)
+                        IconButton(
+                          icon: closeIcon ?? const Icon(Icons.close),
+                          tooltip: MaterialLocalizations.of(dialogContext)
+                              .closeButtonTooltip,
+                          onPressed: () => Navigator.of(dialogContext).pop(),
                         ),
-                      ),
-                      IconButton(
-                        icon: const Icon(Icons.close),
-                        tooltip: MaterialLocalizations.of(dialogContext)
-                            .closeButtonTooltip,
-                        onPressed: () => Navigator.of(dialogContext).pop(),
-                      ),
                     ],
                   ),
                 ),
@@ -457,14 +911,37 @@ Future<List<Country>?> showCountryMultiPickerDialog({
                   initialSelectedCountries: initialSelectedCountries,
                   maxSelections: maxSelections,
                   sortByName: sortByName,
+                  comparator: comparator,
+                  filterMatcher: filterMatcher,
                   showSearch: showSearch,
+                  autofocusSearch: autofocusSearch,
+                  searchHintText: searchHintText,
+                  searchDecoration: searchDecoration,
+                  searchFieldBuilder: searchFieldBuilder,
+                  header: header,
+                  footer: footer,
                   showSelectedChips: showSelectedChips,
+                  chipBuilder: chipBuilder,
                   showSelectAllActions: showSelectAllActions,
+                  selectionSummaryBuilder: selectionSummaryBuilder,
                   showFlag: showFlag,
+                  flagSize: flagSize,
+                  flagShape: flagShape,
+                  flagBuilder: flagBuilder,
                   showCallingCode: showCallingCode,
                   showCurrencyCode: showCurrencyCode,
-                  searchHintText: searchHintText,
+                  showAlpha2: showAlpha2,
+                  itemBuilder: itemBuilder,
+                  titleBuilder: titleBuilder,
+                  subtitleBuilder: subtitleBuilder,
+                  separatorBuilder: separatorBuilder,
+                  emptyText: emptyText,
+                  emptyBuilder: emptyBuilder,
                   confirmButtonText: confirmButtonText,
+                  confirmButtonStyle: confirmButtonStyle,
+                  confirmButtonBuilder: confirmButtonBuilder,
+                  clearAllText: clearAllText,
+                  selectAllText: selectAllText,
                   locale: locale,
                   onConfirm: (selected) =>
                       Navigator.of(dialogContext).pop(selected),
