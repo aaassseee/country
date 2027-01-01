@@ -1,6 +1,6 @@
 # flutter_country_widget
 
-Flutter pre-defined widget for [country](https://pub.dartlang.org/packages/country),
+Flutter pre-defined widgets for [country](https://pub.dartlang.org/packages/country),
 generated country class by using [countries](https://github.com/countries/countries).
 
 This package re-exports `package:flutter_country_utility/flutter_country_utility.dart`,
@@ -35,9 +35,114 @@ dependencies:
 
 [![pub package](https://img.shields.io/pub/v/flutter_country_widget.svg)](https://pub.dartlang.org/packages/flutter_country_widget)
 
-## API
+## Widgets
 
-### CountryDropdownButton.predefined
+### Searchable Country Picker (Bottom Sheet, Dialog, or Embedded)
+
+```dart
+final Country? picked = await showCountryPickerBottomSheet(
+  context: context,
+  title: 'Select country',
+  favoriteCountries: const [Countries.usa, Countries.gbr, Countries.hkg],
+  showCallingCode: true,
+);
+
+final Country? pickedFromDialog = await showCountryPickerDialog(
+  context: context,
+  favoriteCountries: const [Countries.usa, Countries.jpn],
+);
+```
+
+### Multi-Select Country Picker
+
+```dart
+final List<Country>? shippingZones = await showCountryMultiPickerBottomSheet(
+  context: context,
+  title: 'Shipping destinations',
+  initialSelectedCountries: selected,
+  maxSelections: 10,
+);
+```
+
+### CountryPickerFormField
+
+Drop-in `FormField<Country>` with `validator`, `onSaved`, `allowClear`, and
+bottom-sheet or dialog selection.
+
+```dart
+CountryPickerFormField(
+  decoration: const InputDecoration(labelText: 'Country'),
+  favoriteCountries: const [Countries.usa, Countries.gbr, Countries.hkg],
+  allowClear: true,
+  validator: (value) => value == null ? 'Please select a country' : null,
+  onChanged: (country) {},
+)
+```
+
+### CountryPhoneNumberField
+
+International phone input with a searchable dial-code selector, automatic
+country detection when pasting `+`-prefixed numbers, E.164 output, and optional
+national length validation.
+
+```dart
+CountryPhoneNumberField(
+  initialCountry: Countries.usa,
+  favoriteCountries: const [Countries.usa, Countries.gbr, Countries.hkg],
+  validateLength: true,
+  onChanged: (CountryPhoneNumber phone) {
+    debugPrint('${phone.e164} (valid: ${phone.isValidLength})');
+  },
+)
+```
+
+### CountryPostalCodeField
+
+Validates postal/ZIP codes automatically against `country.postalCodeFormat`,
+auto-uppercases alphanumeric codes, and hides or marks optional for countries
+without postal codes.
+
+```dart
+CountryPostalCodeField(
+  country: selectedCountry,
+  hideWhenNotRequired: false,
+  onChanged: (postalCode) {},
+)
+```
+
+### CountryDropdownMenu (Material 3)
+
+Filterable Material 3 `DropdownMenu<Country>` with favorite prioritization.
+
+```dart
+CountryDropdownMenu(
+  label: const Text('Country'),
+  favoriteCountries: const [Countries.usa, Countries.hkg, Countries.jpn],
+  onSelected: (country) {},
+)
+```
+
+### CountryFlag & CountryChip
+
+`CountryFlag` renders emoji flags with accessible screen-reader labels and
+automatic ISO alpha-2 badge fallback on Windows. `CountryChip` adapts between
+`Chip`, `ActionChip`, `FilterChip`, and `InputChip`.
+
+```dart
+const CountryFlag(
+  country: Countries.jpn,
+  size: 28,
+  shape: CountryFlagShape.circle,
+);
+
+CountryChip(
+  country: Countries.hkg,
+  labelType: CountryChipLabelType.currency,
+  onDeleted: () {},
+);
+```
+
+### CountryDropdownButton & CountryDropdownButton.predefined
 
 Pre-defined layouts are selected with `CountryDropDownButtonType`: `name`,
 `callingCode` or `currency`.
@@ -47,38 +152,7 @@ CountryDropdownButton.predefined(
   type: CountryDropDownButtonType.name,
   onChanged: (value) {},
   hint: const Text('Please select a country'),
-),
-
-CountryDropdownButton.predefined(
-  type: CountryDropDownButtonType.callingCode,
-  onChanged: (value) {},
-  hint: const Text('Phone code'),
-),
-
-CountryDropdownButton.predefined(
-  type: CountryDropDownButtonType.currency,
-  onChanged: (value) {},
-  hint: const Text('Currency'),
-),
-```
-
-- `showFlagEmoji` (default `true`): prefix each item with the flag emoji
-- `selectableCountries` (default `Countries.values`): restrict the selectable list
-- `initialCountry`: the country selected before any user interaction
-
-### CountryDropdownButton
-
-Build your own layout with `itemBuilder`.
-
-```dart
-CountryDropdownButton(
-  initialCountry: Countries.hkg,
-  onChanged: (value) {},
-  itemBuilder: (context, country) => Text(
-    '${country.flagEmoji} '
-    '${country.isoLocalizedShortName(Localizations.localeOf(context))}',
-  ),
-),
+)
 ```
 
 ## Maintainer

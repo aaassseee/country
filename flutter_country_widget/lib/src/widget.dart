@@ -189,7 +189,9 @@ class CountryDropdownButton extends StatefulWidget {
         itemBuilder: (context, country) => switch (type) {
           CountryDropDownButtonType.name => Text([
               if (showFlagEmoji) country.flagEmoji,
-              country.isoLocalizedShortName(Localizations.localeOf(context)),
+              country.isoLocalizedShortNameOrDefault(
+                Localizations.maybeLocaleOf(context),
+              ),
             ].join(' ')),
           CountryDropDownButtonType.callingCode => Text([
               if (showFlagEmoji) country.flagEmoji,

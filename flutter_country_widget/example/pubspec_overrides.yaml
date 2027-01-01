@@ -1,0 +1,3 @@
+dependency_overrides:
+  flutter_country_utility:
+    path: ../../flutter_country_utility

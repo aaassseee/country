@@ -6,44 +6,148 @@ void main() {
 }
 
 class MyApp extends StatelessWidget {
-  const MyApp({Key? key}) : super(key: key);
+  const MyApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter Demo',
+      title: 'flutter_country_widget Demo',
       theme: ThemeData(
-        primarySwatch: Colors.blue,
+        colorSchemeSeed: Colors.blue,
+        useMaterial3: true,
       ),
       home: const CountryExample(),
     );
   }
 }
 
-class CountryExample extends StatelessWidget {
+class CountryExample extends StatefulWidget {
   const CountryExample({super.key});
+
+  @override
+  State<CountryExample> createState() => _CountryExampleState();
+}
+
+class _CountryExampleState extends State<CountryExample> {
+  final _formKey = GlobalKey<FormState>();
+  Country _selectedCountry = Countries.usa;
+  CountryPhoneNumber? _phoneNumber;
+  List<Country> _shippingCountries = [Countries.usa, Countries.gbr];
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(),
-      body: Center(
-        child: Column(
+      appBar: AppBar(title: const Text('flutter_country_widget')),
+      body: Form(
+        key: _formKey,
+        child: ListView(
+          padding: const EdgeInsets.all(16),
           children: [
-            CountryDropdownButton.predefined(
-              type: CountryDropDownButtonType.name,
-              onChanged: (value) {},
-              hint: const Text('Please select a country'),
+            CountryPickerFormField(
+              initialValue: _selectedCountry,
+              favoriteCountries: const [
+                Countries.usa,
+                Countries.gbr,
+                Countries.hkg,
+                Countries.jpn,
+              ],
+              decoration: const InputDecoration(
+                labelText: 'Country (searchable picker)',
+                border: OutlineInputBorder(),
+              ),
+              allowClear: true,
+              validator: (value) =>
+                  value == null ? 'Please select a country' : null,
+              onChanged: (value) {
+                if (value != null) {
+                  setState(() => _selectedCountry = value);
+                }
+              },
             ),
-            CountryDropdownButton.predefined(
-              type: CountryDropDownButtonType.callingCode,
-              onChanged: (value) {},
-              hint: const Text('Phone code'),
+            const SizedBox(height: 16),
+            CountryPhoneNumberField(
+              initialCountry: _selectedCountry,
+              favoriteCountries: const [Countries.usa, Countries.hkg],
+              validateLength: true,
+              decoration: const InputDecoration(
+                labelText: 'Phone number',
+                border: OutlineInputBorder(),
+              ),
+              onChanged: (value) => setState(() => _phoneNumber = value),
             ),
-            CountryDropdownButton.predefined(
-              type: CountryDropDownButtonType.currency,
-              onChanged: (value) {},
-              hint: const Text('Currency'),
+            if (_phoneNumber?.e164 != null)
+              Padding(
+                padding: const EdgeInsets.only(top: 8),
+                child: Text('E.164: ${_phoneNumber!.e164}'),
+              ),
+            const SizedBox(height: 16),
+            CountryPostalCodeField(
+              country: _selectedCountry,
+              decoration: const InputDecoration(
+                labelText: 'Postal code',
+                border: OutlineInputBorder(),
+              ),
+            ),
+            const SizedBox(height: 16),
+            CountryDropdownMenu(
+              label: const Text('Material 3 DropdownMenu'),
+              initialSelection: _selectedCountry,
+              favoriteCountries: const [Countries.usa, Countries.hkg],
+              expandedInsets: EdgeInsets.zero,
+              onSelected: (value) {
+                if (value != null) {
+                  setState(() => _selectedCountry = value);
+                }
+              },
+            ),
+            const SizedBox(height: 20),
+            Row(
+              children: [
+                Text(
+                  'Shipping destinations',
+                  style: Theme.of(context).textTheme.titleMedium,
+                ),
+                const Spacer(),
+                TextButton(
+                  onPressed: () async {
+                    final picked = await showCountryMultiPickerBottomSheet(
+                      context: context,
+                      title: 'Select destinations',
+                      initialSelectedCountries: _shippingCountries,
+                    );
+                    if (picked != null) {
+                      setState(() => _shippingCountries = picked);
+                    }
+                  },
+                  child: const Text('Edit'),
+                ),
+              ],
+            ),
+            Wrap(
+              spacing: 8,
+              runSpacing: 8,
+              children: [
+                for (final country in _shippingCountries)
+                  CountryChip(
+                    country: country,
+                    onDeleted: () => setState(() {
+                      _shippingCountries =
+                          _shippingCountries.exclude([country]);
+                    }),
+                  ),
+              ],
+            ),
+            const SizedBox(height: 24),
+            FilledButton(
+              onPressed: () {
+                final valid = _formKey.currentState?.validate() ?? false;
+                ScaffoldMessenger.of(context).showSnackBar(
+                  SnackBar(
+                    content: Text(valid ? 'Form is valid!' : 'Fix form errors'),
+                  ),
+                );
+              },
+              child: const Text('Validate form'),
             ),
           ],
         ),
