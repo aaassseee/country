@@ -18,8 +18,8 @@ which it depends on.
 | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
 | [country](https://pub.dartlang.org/packages/country)                                 | [![pub package](https://img.shields.io/pub/v/country.svg)](https://pub.dartlang.org/packages/country)                                 | You need country data in a Dart or Flutter app                                  |
 | [country_subdivision](https://pub.dartlang.org/packages/country_subdivision)         | [![pub package](https://img.shields.io/pub/v/country_subdivision.svg)](https://pub.dartlang.org/packages/country_subdivision)         | You also need ISO 3166-2 subdivisions (states, provinces, ...)                  |
-| [flutter_country_utility](https://pub.dartlang.org/packages/flutter_country_utility) | [![pub package](https://img.shields.io/pub/v/flutter_country_utility.svg)](https://pub.dartlang.org/packages/flutter_country_utility) | You are in Flutter and need helpers, such as `isoLocalizedShortName`            |
-| **flutter_country_widget** (this package)                                            | [![pub package](https://img.shields.io/pub/v/flutter_country_widget.svg)](https://pub.dartlang.org/packages/flutter_country_widget)   | You are in Flutter and want ready-made widgets, such as `CountryDropdownButton` |
+| [flutter_country_utility](https://pub.dartlang.org/packages/flutter_country_utility) | [![pub package](https://img.shields.io/pub/v/flutter_country_utility.svg)](https://pub.dartlang.org/packages/flutter_country_utility) | You are in Flutter and need helpers (localized names, search, phone/postal/geo/VAT) |
+| **flutter_country_widget** (this package)                                            | [![pub package](https://img.shields.io/pub/v/flutter_country_widget.svg)](https://pub.dartlang.org/packages/flutter_country_widget)   | You are in Flutter and want ready-made country pickers, form fields, dropdowns, or flags |
 | [country_generator](https://pub.dartlang.org/packages/country_generator)             | [![pub package](https://img.shields.io/pub/v/country_generator.svg)](https://pub.dartlang.org/packages/country_generator)             | You want to generate the classes yourself (`dev_dependencies` only)             |
 
 ## Getting Started
@@ -50,6 +50,7 @@ MaterialApp(
         favoriteCountries: const [Countries.usa, Countries.gbr, Countries.hkg],
         excludedCountries: const [Countries.ata],
         flagShape: CountryFlagShape.roundedRectangle,
+        flagDisplayMode: CountryFlagDisplayMode.vector,
         pickerMode: CountryPickerMode.bottomSheet,
         searchHintText: 'Find a country...',
         // Optional: plug in SVG or custom asset flags globally
@@ -148,9 +149,10 @@ CountryPostalCodeField(
 
 ### CountryDropdownMenu (Material 3)
 
-Filterable Material 3 `DropdownMenu<Country>` with favorite prioritization,
-custom `entryBuilder`, `labelBuilder`, `flagBuilder`, `filterMatcher`, and
-`comparator`.
+Filterable Material 3 country dropdown backed by a virtualized `OverlayPortal`
+and `ListView.builder` with keyboard navigation, favorite prioritization,
+`itemExtent`, `emptyText`, `emptyBuilder`, custom `entryBuilder`,
+`labelBuilder`, `flagBuilder`, `filterMatcher`, and `comparator`.
 
 ```dart
 CountryDropdownMenu(
@@ -203,7 +205,8 @@ CountryChipList(
 
 Pre-defined layouts are selected with `CountryDropDownButtonType`: `name`,
 `callingCode` or `currency`, with optional `favoriteCountries`,
-`excludedCountries`, `sortByName`, `showPlusSign`, and `flagBuilder`.
+`excludedCountries`, `sortByName`, `showPlusSign`, `flagDisplayMode`, and
+`flagBuilder`.
 
 ```dart
 CountryDropdownButton.predefined(
