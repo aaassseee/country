@@ -16,24 +16,28 @@ using [countries](https://github.com/countries/countries).
   only when you need ISO 3166-2 subdivisions (states, provinces, ...). The
   subdivision data is no longer shipped inside `country`.
 - **[flutter_country_utility](flutter_country_utility)** - Flutter only. Adds
-  extension functions on the `country` classes, such as short names by locale.
-  It already depends on `country`, so `country` does not have to be added twice.
+  extension functions and utilities on the `country` classes, including
+  localized names, fast lookup/search (`CountryUtils`), phone/postal/address
+  formatting, geo distance, VAT, and iterable helpers. It already depends on
+  `country`, so `country` does not have to be added twice.
 - **[flutter_country_widget](flutter_country_widget)** - Flutter only. Provides
-  ready-made widgets such as `CountryDropdownButton`. It already depends on
-  `flutter_country_utility`.
+  ready-made, customizable widgets including searchable pickers, multi-picker,
+  phone and postal code form fields, `CountryDropdownMenu`, vector
+  `CountryFlag`, `CountryChipList`, `CountryDropdownButton`, and
+  `CountryWidgetTheme`. It already depends on `flutter_country_utility`.
 - **[country_generator](country_generator)** - only needed as a
   `dev_dependencies` entry when you want to generate the country or subdivision
   classes yourself from the `countries` data.
 
 ## Package
 
-| Package                                            | Pub                                                                                                                                   | Description                                                            | Use it when                                                         |
-| -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- | ------------------------------------------------------------------- |
-| [country](country)                                 | [![pub package](https://img.shields.io/pub/v/country.svg)](https://pub.dartlang.org/packages/country)                                 | Generated `Country` class and the `Countries` constant list            | You need country data in a Dart or Flutter app                      |
-| [country_subdivision](country_subdivision)         | [![pub package](https://img.shields.io/pub/v/country_subdivision.svg)](https://pub.dartlang.org/packages/country_subdivision)         | Generated ISO 3166-2 `CountrySubdivision` classes                      | You also need state / province data                                 |
-| [flutter_country_utility](flutter_country_utility) | [![pub package](https://img.shields.io/pub/v/flutter_country_utility.svg)](https://pub.dartlang.org/packages/flutter_country_utility) | Flutter extension functions on the `country` classes                   | You are in Flutter and need localized short names and other helpers |
-| [flutter_country_widget](flutter_country_widget)   | [![pub package](https://img.shields.io/pub/v/flutter_country_widget.svg)](https://pub.dartlang.org/packages/flutter_country_widget)   | Pre-defined Flutter widgets such as `CountryDropdownButton`            | You are in Flutter and want a ready-made country picker             |
-| [country_generator](country_generator)             | [![pub package](https://img.shields.io/pub/v/country_generator.svg)](https://pub.dartlang.org/packages/country_generator)             | `build_runner` generator producing the country and subdivision classes | You want to generate the classes yourself (`dev_dependencies` only) |
+| Package                                            | Pub                                                                                                                                   | Description                                                            | Use it when                                                                   |
+| -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| [country](country)                                 | [![pub package](https://img.shields.io/pub/v/country.svg)](https://pub.dartlang.org/packages/country)                                 | Generated `Country` class and the `Countries` constant list            | You need country data in a Dart or Flutter app                                |
+| [country_subdivision](country_subdivision)         | [![pub package](https://img.shields.io/pub/v/country_subdivision.svg)](https://pub.dartlang.org/packages/country_subdivision)         | Generated ISO 3166-2 `CountrySubdivision` classes                      | You also need state / province data                                           |
+| [flutter_country_utility](flutter_country_utility) | [![pub package](https://img.shields.io/pub/v/flutter_country_utility.svg)](https://pub.dartlang.org/packages/flutter_country_utility) | Flutter extensions and utilities (`CountryUtils`, phone/postal/geo/VAT) | You are in Flutter and need localized names, search, lookup, or other helpers |
+| [flutter_country_widget](flutter_country_widget)   | [![pub package](https://img.shields.io/pub/v/flutter_country_widget.svg)](https://pub.dartlang.org/packages/flutter_country_widget)   | Customizable Flutter widgets (pickers, form fields, dropdowns, flags)  | You are in Flutter and want ready-made country pickers, fields, or flags      |
+| [country_generator](country_generator)             | [![pub package](https://img.shields.io/pub/v/country_generator.svg)](https://pub.dartlang.org/packages/country_generator)             | `build_runner` generator producing the country and subdivision classes | You want to generate the classes yourself (`dev_dependencies` only)           |
 
 ## Install
 

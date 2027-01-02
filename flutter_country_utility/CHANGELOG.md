@@ -1,3 +1,26 @@
+## 6.2.0
+
+### Added
+
+- Added `CountryUtils` with O(1) lookups (`fromAlpha2`, `fromAlpha3`, `fromNumber`, `fromCode`, `fromFlagEmoji`, `fromCallingCode`, `fromCurrencyCode`, `fromLanguageCode`, `fromName`), NANP-aware `fromPhoneNumber`, flexible `parse`, `deviceCountry`, relevance-ranked `search`, and geographic lookups (`fromCoordinate`, `nearestTo`).
+- Added `BuildContextCountryExtension` (`currentLocale`, `currentCountry`, `localizedCountryName`).
+- Added `CountryExtension` helpers: `isoLocalizedShortNameOrDefault`, `dialCode`, `normalizedNationalPrefix`, `normalizedInternationalPrefix`, `usesMetric`, `usesImperial`, `primaryLocale`, `officialLocales`, `spokenLocales`, `postalCodeRegExp`, `isValidPostalCode`, `isValidNationalNumberLength`, `formatE164`, `formatAddress`, and `matchesQuery`.
+- Added `LocaleExtension.matchesCountry`.
+- Added geographic extensions: `CoordinateExtension.distanceTo`, `BoundingBoxExtension` (`contains`, `center`, with antimeridian support), and `CountryGeoExtension` (`distanceTo`, `containsCoordinate`).
+- Added VAT extensions: `VatRatesExtension` (`taxAmount`, `grossAmount`, `netFromGross`) and `CountryVatExtension` (`hasVat`, `calculateVat`, `addVat`).
+- Added `CountryIterableExtension` for composable sorting (`sortedByName`, `sortedByCallingCode`), prioritization (`prioritize`), exclusion (`exclude`), `search`, filtering (`whereContinent`, `whereRegion`, `whereWorldRegion`, `whereCurrency`, `whereLanguage`, `whereEuMember`, `whereEeaMember`, `whereEuVatMember`, `whereUnMember`, `whereG7Member`, `whereG20Member`), and grouping (`groupByContinent`, `groupByRegion`, `groupByFirstLetter`).
+
+### Changed
+
+- Updated `country` dependency constraint to `>=7.1.1 <8.0.0`.
+- Updated `LocaleExtension.toCountry` to use O(1) case-insensitive lookup.
+- Optimized `sortedByName` and `sortedByCallingCode` with precomputed sort keys and Unicode-safe `groupByFirstLetter`.
+- Improved phone parsing and `formatE164` handling for parenthesized `+` and international prefixes.
+
+### Docs
+
+- Updated `README.md`, `example/README.md`, and the example app to demonstrate search, prioritization, localized names, geo distance, and VAT helpers.
+
 ## 6.1.0
 
 * update dependencies
