@@ -66,7 +66,7 @@ const countryLTU = Country(
   addressFormat: null,
   vatRates: VatRates(
     standard: 21,
-    reduced: [5, 9],
+    reduced: [5, 12],
     superReduced: null,
     parking: null,
   ),

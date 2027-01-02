@@ -47,7 +47,7 @@ const countryGTM = Country(
   postalCode: true,
   postalCodeFormat: '\\d{5}',
   region: Region.americas,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'Central America',
   unLocode: 'GT',
   unMember: true,

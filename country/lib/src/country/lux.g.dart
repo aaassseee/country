@@ -60,7 +60,7 @@ const countryLUX = Country(
     standard: 17,
     reduced: [8, 14],
     superReduced: 3,
-    parking: 12,
+    parking: 14,
   ),
   nanpPrefix: null,
   eeaMember: true,

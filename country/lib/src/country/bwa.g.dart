@@ -47,7 +47,7 @@ const countryBWA = Country(
   postalCode: false,
   postalCodeFormat: null,
   region: Region.africa,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'Southern Africa',
   unLocode: 'BW',
   unMember: true,

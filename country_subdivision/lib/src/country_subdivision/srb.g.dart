@@ -1792,11 +1792,9 @@ const countrySubdivisionSRB25 = CountrySubdivision(
   unofficialNames: ['Kosovo'],
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
-          latitude: 44.016521, longitude: 21.005859),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 46.190032, longitude: 23.0063095),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 42.231503, longitude: 18.8385221)),
+          latitude: 42.733333, longitude: 21.166667),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'en': 'Kosovo',
     'ca': 'Districte de Kosovo',
@@ -1834,8 +1832,8 @@ const countrySubdivisionSRB26 = CountrySubdivision(
   name: 'Pec´',
   unofficialNames: ['Pec´'],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 43.5725, longitude: 19.8797222),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 42.65913, longitude: 20.28828),
       maxCoordinate: null,
       minCoordinate: null),
   translations: {
@@ -1868,8 +1866,8 @@ const countrySubdivisionSRB27 = CountrySubdivision(
   name: 'Prizren',
   unofficialNames: ['Prizren'],
   geo: CountrySubdivisionGeoData(
-      coordinate:
-          CountrySubdivisionCoordinate(latitude: 43.6930556, longitude: 19.28),
+      coordinate: CountrySubdivisionCoordinate(
+          latitude: 42.216667, longitude: 20.733333),
       maxCoordinate: null,
       minCoordinate: null),
   translations: {
@@ -1902,12 +1900,10 @@ const countrySubdivisionSRB28 = CountrySubdivision(
   name: 'Kosovska Mitrovica',
   unofficialNames: ['Kosovska Mitrovica'],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 44.9980615, longitude: 19.8087171),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.998271, longitude: 19.815715),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.9979345, longitude: 19.8018674)),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 42.9167, longitude: 20.6833),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'en': 'Kosovska Mitrovica',
     'ca': 'Districte de Kosovska Mitrovica',

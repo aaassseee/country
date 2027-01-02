@@ -61,7 +61,7 @@ const countryNGA = Country(
   worldRegion: WorldRegion.emea,
   addressFormat: null,
   vatRates: VatRates(
-    standard: 5,
+    standard: 7.5,
     reduced: [],
     superReduced: null,
     parking: null,

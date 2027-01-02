@@ -164,11 +164,11 @@ const countrySubdivisionDNK83 = CountrySubdivision(
   unofficialNames: ['South Denmark'],
   geo: CountrySubdivisionGeoData(
       coordinate:
-          CountrySubdivisionCoordinate(latitude: 56.26392, longitude: 9.501785),
+          CountrySubdivisionCoordinate(latitude: 55.349, longitude: 9.1292),
       maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 57.8794382, longitude: 15.1972813),
+          latitude: 55.942994, longitude: 10.956716),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 54.5591211, longitude: 8.072240899999999)),
+          latitude: 54.735297, longitude: 8.094005)),
   translations: {
     'no': 'Region Syddanmark',
     'ar': 'إقليم سيد دنمارك',

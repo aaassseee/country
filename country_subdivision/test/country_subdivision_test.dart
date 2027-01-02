@@ -74,11 +74,44 @@ void main() {
   });
 
   test('keeps partially available geo data', () {
-    // Hauts-de-France only provides a longitude in the source data.
-    final hautsDeFrance = CountrySubdivisions.byCode('FR', 'HDF');
+    final subdivision = CountrySubdivision.fromJson(
+      {
+        'name': 'Hauts-de-France',
+        'code': 'HDF',
+        'geo': {
+          'longitude': 2.81877,
+        },
+      },
+      alpha2: 'FR',
+      alpha3: 'FRA',
+      code: 'HDF',
+    );
 
-    expect(hautsDeFrance.geo?.coordinate.latitude, isNull);
-    expect(hautsDeFrance.geo?.coordinate.longitude, 2.81877);
+    expect(subdivision.geo?.coordinate.latitude, isNull);
+    expect(subdivision.geo?.coordinate.longitude, 2.81877);
+    expect(subdivision.geo?.maxCoordinate, isNull);
+    expect(subdivision.geo?.minCoordinate, isNull);
+  });
+
+  test('keeps geo coordinate without bounding box', () {
+    final subdivision = CountrySubdivision.fromJson(
+      {
+        'name': 'Cagliari',
+        'code': 'CA',
+        'geo': {
+          'latitude': 39.2238411,
+          'longitude': 9.1216613,
+        },
+      },
+      alpha2: 'IT',
+      alpha3: 'ITA',
+      code: 'CA',
+    );
+
+    expect(subdivision.geo?.coordinate.latitude, 39.2238411);
+    expect(subdivision.geo?.coordinate.longitude, 9.1216613);
+    expect(subdivision.geo?.maxCoordinate, isNull);
+    expect(subdivision.geo?.minCoordinate, isNull);
   });
 
   test('generated subdivisions have consistent lookup data', () {

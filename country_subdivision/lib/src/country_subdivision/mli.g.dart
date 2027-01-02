@@ -73,12 +73,10 @@ const countrySubdivisionMLI10 = CountrySubdivision(
   name: 'Région de Taoudénit',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: -15.7753392, longitude: -47.8138065),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: -15.7724352, longitude: -47.8095817),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: -15.7804757, longitude: -47.817425)),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 22.6783, longitude: -3.9836),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'ja': 'タウデニ州',
     'en': 'Taoudénit',

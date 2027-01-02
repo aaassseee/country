@@ -615,12 +615,9 @@ const countrySubdivisionMKD202 = CountrySubdivision(
   name: 'Vinica',
   unofficialNames: ['Vinica'],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 49.233083, longitude: 28.468217),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 49.27902, longitude: 28.5710879),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 49.190448, longitude: 28.3681799)),
+      coordinate: CountrySubdivisionCoordinate(latitude: 41.9, longitude: 22.5),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'ar': 'بلدية فينيتسا',
     'bg': 'Виница',
@@ -2722,10 +2719,8 @@ const countrySubdivisionMKD505 = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 41.3801216, longitude: 21.2435597),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 41.3801311, longitude: 21.2442461),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 41.3796977, longitude: 21.2435457)),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'ar': 'بلدية كروشيفو',
     'bg': 'Крушево',
@@ -2837,11 +2832,9 @@ const countrySubdivisionMKD507 = CountrySubdivision(
   unofficialNames: ['Novaci'],
   geo: CountrySubdivisionGeoData(
       coordinate:
-          CountrySubdivisionCoordinate(latitude: 45.18, longitude: 23.67),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.2153314, longitude: 23.6997415),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.1469974, longitude: 23.6471701)),
+          CountrySubdivisionCoordinate(latitude: 41.04, longitude: 21.45),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'bg': 'Новаци',
     'de': 'Opština Novaci',

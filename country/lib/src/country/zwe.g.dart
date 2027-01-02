@@ -47,7 +47,7 @@ const countryZWE = Country(
   postalCode: false,
   postalCodeFormat: null,
   region: Region.africa,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'Eastern Africa',
   unLocode: 'ZW',
   unMember: true,

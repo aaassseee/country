@@ -206,12 +206,9 @@ const countrySubdivisionGNQC = CountrySubdivision(
   name: 'Región Continental',
   unofficialNames: ['Región Continental'],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 51.2798759, longitude: 8.8744572),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 51.28056, longitude: 8.8745578),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 51.2798269, longitude: 8.873045399999999)),
+      coordinate: CountrySubdivisionCoordinate(latitude: 1.5, longitude: 10.5),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'en': 'Río Muni',
     'af': 'Rio Muni',
@@ -347,8 +344,7 @@ const countrySubdivisionGNQI = CountrySubdivision(
   name: 'Región Insular',
   unofficialNames: ['Región Insular'],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 49.662167, longitude: -125.746833),
+      coordinate: CountrySubdivisionCoordinate(latitude: 3.5, longitude: 8.7),
       maxCoordinate: null,
       minCoordinate: null),
   translations: {

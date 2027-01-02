@@ -363,12 +363,10 @@ const countrySubdivisionVENF = CountrySubdivision(
   name: 'Bolívar',
   unofficialNames: ['Bolívar'],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 28.6002894, longitude: 77.1857196),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 28.6005899, longitude: 77.1860916),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 28.5999888, longitude: 77.1853477)),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 8.1222, longitude: -63.5497),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'en': 'Bolívar',
     'ar': 'ولاية بوليفار',
@@ -1140,12 +1138,12 @@ const countrySubdivisionVENR = CountrySubdivision(
   name: 'Sucre',
   unofficialNames: ['Sucre'],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 10.4883092, longitude: -66.8201397),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 10.4729, longitude: -63.3542),
       maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 10.4915618, longitude: -66.8186636),
+          latitude: 10.76203, longitude: -61.845774),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 10.4846835, longitude: -66.8206768)),
+          latitude: 10.04206, longitude: -64.536082)),
   translations: {
     'en': 'Sucre',
     'ar': 'سوكري',

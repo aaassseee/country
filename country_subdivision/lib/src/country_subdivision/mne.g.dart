@@ -1350,11 +1350,9 @@ const countrySubdivisionMNE24 = CountrySubdivision(
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
-          latitude: 42.708678, longitude: 19.37439),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.558743, longitude: 20.352926),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 41.8297, longitude: 18.4337921)),
+          latitude: 42.365556, longitude: 19.331389),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {'en': 'Tuzi', 'ja': 'トゥジ'},
   type: 'municipality',
   comments: null,

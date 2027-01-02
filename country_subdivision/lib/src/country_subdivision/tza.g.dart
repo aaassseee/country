@@ -2070,12 +2070,9 @@ const countrySubdivisionTZA31 = CountrySubdivision(
   name: 'Songwe',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: -6.369028, longitude: 34.888822),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: -0.9843968000000001, longitude: 40.6398),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: -11.7612539, longitude: 29.34)),
+      coordinate: CountrySubdivisionCoordinate(latitude: -9.1, longitude: 32.9),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {'en': 'Songwe'},
   type: 'region',
   comments: null,

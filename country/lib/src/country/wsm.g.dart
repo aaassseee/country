@@ -47,7 +47,7 @@ const countryWSM = Country(
   postalCode: false,
   postalCodeFormat: null,
   region: Region.oceania,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'Polynesia',
   unLocode: 'WS',
   unMember: true,

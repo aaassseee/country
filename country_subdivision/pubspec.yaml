@@ -1,6 +1,6 @@
 name: country_subdivision
 description: Generated ISO 3166-2 country subdivision classes using countries.
-version: 0.1.0
+version: 0.1.1
 homepage: https://github.com/aaassseee/country
 repository: https://github.com/aaassseee/country/tree/master/country_subdivision
 issue_tracker: https://github.com/aaassseee/country/issues

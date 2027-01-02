@@ -58,7 +58,7 @@ const countryZAF = Country(
   postalCode: true,
   postalCodeFormat: '\\d{4}',
   region: Region.africa,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'Southern Africa',
   unLocode: 'ZA',
   unMember: true,

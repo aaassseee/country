@@ -3295,12 +3295,10 @@ const countrySubdivisionAZESA = CountrySubdivision(
   name: 'Säki City',
   unofficialNames: ['Säki City'],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 34.0489281, longitude: -111.0937311),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 37.0042599, longitude: -109.0452231),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 31.3321771, longitude: -114.8165909)),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 41.1919, longitude: 47.1706),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'en': 'Shaki',
     'ar': 'شكي',

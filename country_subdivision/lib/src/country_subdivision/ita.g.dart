@@ -1690,10 +1690,10 @@ const countrySubdivisionITAAG = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 37.3110897, longitude: 13.5765475),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 37.3402724, longitude: 13.6034021),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 37.74271, longitude: 14.03931),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 37.2960119, longitude: 13.5689481)),
+          latitude: 35.48924, longitude: 12.52613)),
   translations: {
     'ar': 'مقاطعة أغريجنتو',
     'bg': 'Агридженто',
@@ -1768,10 +1768,10 @@ const countrySubdivisionITAAL = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 44.9072727, longitude: 8.6116796),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.9397498, longitude: 8.6404936),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.8773148, longitude: 8.5540221)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.20452, longitude: 9.20594),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.48064, longitude: 8.11042)),
   translations: {
     'ar': 'مقاطعة ألساندريا',
     'be': 'правінцыя Алесандрыя',
@@ -1847,10 +1847,10 @@ const countrySubdivisionITAAN = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 43.6158299, longitude: 13.518915),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.6314669, longitude: 13.5498571),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 43.75152, longitude: 13.64697),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.532833, longitude: 13.4637957)),
+          latitude: 43.20609, longitude: 12.74649)),
   translations: {
     'ar': 'مقاطعة أنكونا',
     'be': 'Анкона',
@@ -1926,10 +1926,10 @@ const countrySubdivisionITAAP = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 42.8536043, longitude: 13.5749442),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 42.8681651, longitude: 13.6656375),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 43.07647, longitude: 13.90553),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 42.8376024, longitude: 13.552394)),
+          latitude: 42.68765, longitude: 13.19447)),
   translations: {
     'ar': 'مقاطعة أسكولي بيتشينو',
     'bg': 'Асколи Пичено',
@@ -2004,10 +2004,10 @@ const countrySubdivisionITAAQ = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 42.3498479, longitude: 13.3995091),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 42.388588, longitude: 13.4348911),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 42.60377, longitude: 14.22942),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 42.340926, longitude: 13.336641)),
+          latitude: 41.68691, longitude: 13.01199)),
   translations: {
     'ar': 'مقاطعة لاكويلا',
     'ca': 'Província de L’Aquila',
@@ -2076,10 +2076,10 @@ const countrySubdivisionITAAR = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 43.46328390000001, longitude: 11.8796336),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.4995733, longitude: 11.9240635),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.3514366, longitude: 11.8096337)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 43.87915, longitude: 12.35763),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 43.16025, longitude: 11.3975)),
   translations: {
     'ar': 'مقاطعة أريتسو',
     'bg': 'Арецо',
@@ -2157,10 +2157,10 @@ const countrySubdivisionITAAT = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 44.90075119999999, longitude: 8.2064257),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.9293241, longitude: 8.2637251),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.8644264, longitude: 8.1550091)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.13266, longitude: 8.49886),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.52173, longitude: 7.88671)),
   translations: {
     'ar': 'مقاطعة أستي',
     'bg': 'Асти',
@@ -2236,10 +2236,10 @@ const countrySubdivisionITAAV = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 40.914388, longitude: 14.7906121),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 40.9458888, longitude: 14.8314412),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 41.28906, longitude: 15.57794),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 40.8984426, longitude: 14.7588462)),
+          latitude: 40.71138, longitude: 14.57196)),
   translations: {
     'ar': 'مقاطعة أفيلينو',
     'bg': 'Авелино',
@@ -2314,10 +2314,10 @@ const countrySubdivisionITABA = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 41.1171432, longitude: 16.8718715),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 41.169568, longitude: 17.0333497),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 41.2352, longitude: 17.39888),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 41.0530106, longitude: 16.7307831)),
+          latitude: 40.69319, longitude: 16.19662)),
   translations: {
     'ar': 'مقاطعة باري',
     'be': 'правінцыя Бары',
@@ -2392,10 +2392,10 @@ const countrySubdivisionITABG = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 45.6982642, longitude: 9.6772698),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.7238489, longitude: 9.7136328),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.6625158, longitude: 9.620546299999999)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 46.09093, longitude: 10.26137),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.42426, longitude: 9.44776)),
   translations: {
     'ar': 'مقاطعة بيرغامو',
     'be': 'правінцыя Бергама',
@@ -2472,10 +2472,10 @@ const countrySubdivisionITABI = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 45.56288420000001, longitude: 8.0583397),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.5983864, longitude: 8.0935542),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.5427224, longitude: 8.0161269)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.75698, longitude: 8.29073),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.37823, longitude: 7.88017)),
   translations: {
     'ar': 'مقاطعة بييلا',
     'bg': 'Биела',
@@ -2549,10 +2549,10 @@ const countrySubdivisionITABL = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 46.1424635, longitude: 12.2167088),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 46.1715533, longitude: 12.2513991),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 46.6758, longitude: 12.76173),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 46.1237249, longitude: 12.1569421)),
+          latitude: 45.88057, longitude: 11.68075)),
   translations: {
     'ar': 'مقاطعة بلونو',
     'be': 'Правінцыя Белуна',
@@ -2628,10 +2628,10 @@ const countrySubdivisionITABN = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 41.1297613, longitude: 14.7826208),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 41.14756209999999, longitude: 14.8103246),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 41.48208, longitude: 15.14346),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 41.09835899999999, longitude: 14.7350548)),
+          latitude: 40.97274, longitude: 14.35658)),
   translations: {
     'ar': 'مقاطعة بينيفنتو',
     'bg': 'Беневенто',
@@ -2707,10 +2707,10 @@ const countrySubdivisionITABO = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 44.494887, longitude: 11.3426163),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.5561987, longitude: 11.4337169),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.4420377, longitude: 11.2296541)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.80416, longitude: 11.82455),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.0678, longitude: 10.80818)),
   translations: {
     'ar': 'مقاطعة بولونيا',
     'be': 'Правінцыя Балоння',
@@ -2787,10 +2787,10 @@ const countrySubdivisionITABR = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 40.6327278, longitude: 17.9417616),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 40.6814259, longitude: 17.9624638),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 40.89369, longitude: 18.09893),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 40.6030344, longitude: 17.9094458)),
+          latitude: 40.37958, longitude: 17.31558)),
   translations: {
     'ar': 'مقاطعة برينديزي',
     'be': 'Правінцыя Брындзізі',
@@ -2866,10 +2866,10 @@ const countrySubdivisionITABS = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 45.5415526, longitude: 10.2118019),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.5900636, longitude: 10.2999996),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.4971508, longitude: 10.1473578)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 46.35464, longitude: 10.8449),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.20306, longitude: 9.85669)),
   translations: {
     'ar': 'مقاطعة بريشا',
     'be': 'правінцыя Брэшыя',
@@ -3031,10 +3031,10 @@ const countrySubdivisionITABZ = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 46.4982953, longitude: 11.3547582),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 46.5154347, longitude: 11.3806479),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 47.08522, longitude: 12.46964),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 46.4630385, longitude: 11.3136675)),
+          latitude: 46.22389, longitude: 10.36916)),
   translations: {
     'af': 'Suid-Tirool',
     'ar': 'مقاطعة بولسانو',
@@ -3106,10 +3106,8 @@ const countrySubdivisionITACA = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 39.2238411, longitude: 9.1216613),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 39.26570299999999, longitude: 9.177219299999999),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 39.1851057, longitude: 9.079536700000002)),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'ar': 'مقاطعة كالياري',
     'bg': 'Каляри',
@@ -3183,10 +3181,10 @@ const countrySubdivisionITACB = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 41.5602544, longitude: 14.6627161),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 41.5741618, longitude: 14.6924148),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 42.07795, longitude: 15.15879),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 41.540825, longitude: 14.643634)),
+          latitude: 41.37013, longitude: 14.37935)),
   translations: {
     'ar': 'مقاطعة كامبوباسو',
     'bg': 'Кампобасо',
@@ -3261,10 +3259,10 @@ const countrySubdivisionITACE = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 41.0723484, longitude: 14.3311337),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 41.1125489, longitude: 14.3785483),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 41.49567, longitude: 14.53132),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 41.0487195, longitude: 14.2981427)),
+          latitude: 40.93683, longitude: 13.74366)),
   translations: {
     'ar': 'مقاطعة كازيرتا',
     'bg': 'Казерта',
@@ -3339,10 +3337,10 @@ const countrySubdivisionITACH = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 42.347886, longitude: 14.1635845),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 42.3962391, longitude: 14.2106223),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 42.44608, longitude: 14.76342),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 42.3265908, longitude: 14.1011205)),
+          latitude: 41.76571, longitude: 14.07355)),
   translations: {
     'ar': 'مقاطعة كييتي',
     'bg': 'Киети',
@@ -3419,10 +3417,10 @@ const countrySubdivisionITACL = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 37.4901115, longitude: 14.0628928),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 37.5120633, longitude: 14.0996924),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 37.73355, longitude: 14.47235),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 37.459473, longitude: 14.0140048)),
+          latitude: 37.00057, longitude: 13.64157)),
   translations: {
     'ar': 'مقاطعة كالتانيسيتا',
     'bg': 'Калтанисета',
@@ -3496,10 +3494,10 @@ const countrySubdivisionITACN = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 44.3844766, longitude: 7.5426711),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.4309618, longitude: 7.603918799999999),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.3532038, longitude: 7.508458699999999)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.85519, longitude: 8.26586),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.09079, longitude: 6.83573)),
   translations: {
     'ar': 'مقاطعة كونيو',
     'be': 'Кунеа',
@@ -3576,10 +3574,10 @@ const countrySubdivisionITACO = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 45.8080597, longitude: 9.0851765),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.8421882, longitude: 9.136950299999999),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.75888320000001, longitude: 9.033906100000001)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 46.23569, longitude: 9.44085),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.64803, longitude: 8.90003)),
   translations: {
     'ar': 'مقاطعة كومو',
     'be': 'правінцыя Кома',
@@ -3656,10 +3654,10 @@ const countrySubdivisionITACR = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 45.133249, longitude: 10.0226511),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.1569568, longitude: 10.0588677),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.1245891, longitude: 9.9863304)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.51204, longitude: 10.56605),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.91943, longitude: 9.4629)),
   translations: {
     'ar': 'مقاطعة كريمونا',
     'be': 'Крэмона',
@@ -3735,10 +3733,10 @@ const countrySubdivisionITACS = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 39.2982629, longitude: 16.2537357),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 39.3326104, longitude: 16.2850572),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 39.2769898, longitude: 16.2195601)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 40.13686, longitude: 17.01921),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 39.0469, longitude: 15.7458)),
   translations: {
     'ar': 'مقاطعة كوزنسا',
     'be': 'правінцыя Казенца',
@@ -3814,10 +3812,10 @@ const countrySubdivisionITACT = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 37.5078772, longitude: 15.0830304),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 37.560876, longitude: 15.1259294),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 37.4205463, longitude: 15.0290963)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 37.96323, longitude: 15.25994),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 37.0517, longitude: 14.35254)),
   translations: {
     'ar': 'مقاطعة كاتانيا',
     'be': 'Катанія',
@@ -3895,10 +3893,10 @@ const countrySubdivisionITACZ = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 38.90979189999999, longitude: 16.5876516),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 38.9497221, longitude: 16.6484891),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 39.19427, longitude: 16.90235),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 38.8153388, longitude: 16.5536698)),
+          latitude: 38.46509, longitude: 16.09688)),
   translations: {
     'ar': 'مقاطعة كاتنزارو',
     'bg': 'Катандзаро',
@@ -3965,10 +3963,10 @@ const countrySubdivisionITAEN = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 37.5655551, longitude: 14.2751913),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 37.5705528, longitude: 14.3051983),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 37.87597, longitude: 14.83562),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 37.5456653, longitude: 14.2629157)),
+          latitude: 37.29342, longitude: 14.06936)),
   translations: {
     'ar': 'مقاطعة إنا',
     'be': 'Энна',
@@ -4119,10 +4117,10 @@ const countrySubdivisionITAFE = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 44.8381237, longitude: 11.619787),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.8746839, longitude: 11.6641086),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.7977949, longitude: 11.5487829)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.98559, longitude: 12.3934),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.5507, longitude: 11.23489)),
   translations: {
     'af': 'Ferrara',
     'ar': 'مقاطعة فيرارا',
@@ -4198,10 +4196,10 @@ const countrySubdivisionITAFG = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 41.4621984, longitude: 15.5446302),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 41.4795093, longitude: 15.5835768),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 42.12454, longitude: 16.19305),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 41.4346673, longitude: 15.5183242)),
+          latitude: 41.05512, longitude: 14.93194)),
   translations: {
     'ar': 'مقاطعة فودجا',
     'bg': 'Фоджа',
@@ -4280,10 +4278,10 @@ const countrySubdivisionITAFI = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 43.7695604, longitude: 11.2558136),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.8329368, longitude: 11.3278993),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.7269795, longitude: 11.1540365)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.23493, longitude: 11.74739),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 43.45222, longitude: 10.7111)),
   translations: {
     'ar': 'مقاطعة فلورنسا',
     'be': 'правінцыя Фларэнцыя',
@@ -4360,10 +4358,10 @@ const countrySubdivisionITAFM = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 43.1588734, longitude: 13.7200884),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.1785854, longitude: 13.7617123),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 43.29225, longitude: 13.85349),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.1478961, longitude: 13.6938605)),
+          latitude: 42.88935, longitude: 13.21623)),
   translations: {
     'ar': 'مقاطعة فيرمو',
     'be': 'Правінцыя Ферма',
@@ -4438,10 +4436,10 @@ const countrySubdivisionITAFR = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 41.6396009, longitude: 13.3426341),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 41.66558029999999, longitude: 13.3785906),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 41.94705, longitude: 14.01009),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 41.6035248, longitude: 13.2967693)),
+          latitude: 41.30857, longitude: 12.99705)),
   translations: {
     'ar': 'مقاطعة فروزينوني',
     'be': 'правінцыя Фразінонэ',
@@ -4516,10 +4514,10 @@ const countrySubdivisionITAGE = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 44.4056499, longitude: 8.946256),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.514882, longitude: 9.065572999999999),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.3791252, longitude: 8.7160912)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.68477, longitude: 9.57152),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.21523, longitude: 8.56415)),
   translations: {
     'ar': 'مدينة ميتروبوليتان، جنوة',
     'bn': 'মেট্রোপলিটন',
@@ -4640,10 +4638,10 @@ const countrySubdivisionITAGR = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 42.7635254, longitude: 11.1123634),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 42.7959914, longitude: 11.1709899),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 43.19264, longitude: 11.8079),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 42.7397719, longitude: 11.0839812)),
+          latitude: 42.23777, longitude: 10.70505)),
   translations: {
     'ar': 'مقاطعة غروسيتو',
     'be': 'Грасета',
@@ -4710,10 +4708,10 @@ const countrySubdivisionITAIM = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 43.8905684, longitude: 8.0346654),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.9228184, longitude: 8.0630329),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.8643319, longitude: 7.9598644)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.14392, longitude: 8.13023),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 43.78449, longitude: 7.47786)),
   translations: {
     'ar': 'مقاطعة إمبيريا',
     'be': 'правінцыя Імперыя',
@@ -4788,10 +4786,10 @@ const countrySubdivisionITAIS = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 41.5960411, longitude: 14.2331612),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 41.6174432, longitude: 14.2538525),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 41.578224, longitude: 14.2135501)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 41.90624, longitude: 14.51904),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 41.38874, longitude: 13.9457)),
   translations: {
     'ar': 'محافظة إيسرنيا',
     'bg': 'Изерния',
@@ -4864,10 +4862,10 @@ const countrySubdivisionITAKR = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 39.0807932, longitude: 17.1271102),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 39.1192418, longitude: 17.15866),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 39.47923, longitude: 17.2064),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 39.0379212, longitude: 17.0724863)),
+          latitude: 38.89907, longitude: 16.61318)),
   translations: {
     'ar': 'مقاطعة كروتوني',
     'az': 'Krotone',
@@ -4945,10 +4943,10 @@ const countrySubdivisionITALC = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 45.8565698, longitude: 9.397670399999999),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.8870552, longitude: 9.424340899999999),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.8150829, longitude: 9.3781386)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 46.16206, longitude: 9.54012),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.65116, longitude: 9.24539)),
   translations: {
     'ar': 'مقاطعة ليكو',
     'bg': 'Леко',
@@ -5025,10 +5023,10 @@ const countrySubdivisionITALE = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 40.3515155, longitude: 18.1750161),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 40.3777911, longitude: 18.2285949),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 40.51794, longitude: 18.51743),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 40.3304703, longitude: 18.1199941)),
+          latitude: 39.79661, longitude: 17.76402)),
   translations: {
     'ar': 'مقاطعة ليتشي',
     'be': 'правінцыя Лечэ',
@@ -5104,10 +5102,10 @@ const countrySubdivisionITALI = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 43.548473, longitude: 10.3105674),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.5958939, longitude: 10.3601034),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.4832059, longitude: 10.2905905)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 43.63631, longitude: 10.79096),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 42.32391, longitude: 9.78459)),
   translations: {
     'ar': 'مقاطعة ليفورنو',
     'be': 'Ліворна',
@@ -5184,10 +5182,10 @@ const countrySubdivisionITALO = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 45.3097228, longitude: 9.503715999999999),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.3283109, longitude: 9.522065099999999),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.2947817, longitude: 9.4755178)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.4703, longitude: 9.89959),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.06825, longitude: 9.31199)),
   translations: {
     'ar': 'مقاطعة لودي',
     'be': 'правінцыя Лодзі',
@@ -5263,10 +5261,10 @@ const countrySubdivisionITALT = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 41.4675671, longitude: 12.9035965),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 41.4864651, longitude: 12.9582445),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 41.71272, longitude: 13.87258),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 41.4379936, longitude: 12.8445286)),
+          latitude: 40.78587, longitude: 12.56001)),
   translations: {
     'ar': 'مقاطعة لاتينا',
     'be': 'правінцыя Лаціна',
@@ -5341,10 +5339,10 @@ const countrySubdivisionITALU = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 43.8376211, longitude: 10.4950609),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.9307158, longitude: 10.5595241),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.28239, longitude: 10.7359),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.7687028, longitude: 10.385155)),
+          latitude: 43.75555, longitude: 10.14329)),
   translations: {
     'ar': 'مقاطعة لوكا',
     'be': 'правінцыя Лука',
@@ -5494,10 +5492,10 @@ const countrySubdivisionITAMC = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 43.2984268, longitude: 13.4534767),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.3133078, longitude: 13.4876283),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 43.47529, longitude: 13.745),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.2789768, longitude: 13.4161256)),
+          latitude: 42.82361, longitude: 12.83388)),
   translations: {
     'ar': 'مقاطعة ماشيراتا',
     'be': 'Правінцыя Мачэрата',
@@ -5571,10 +5569,10 @@ const countrySubdivisionITAME = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 38.1938137, longitude: 15.5540152),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 38.30146269999999, longitude: 15.6361362),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 38.81196, longitude: 15.65163),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 38.0546577, longitude: 15.4659197)),
+          latitude: 37.79948, longitude: 14.17958)),
   translations: {
     'ar': 'مقاطعة مسينة',
     'az': 'Messina',
@@ -5656,10 +5654,10 @@ const countrySubdivisionITAMI = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 45.4654219, longitude: 9.1859243),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.535689, longitude: 9.2903463),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.3897787, longitude: 9.065118199999999)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.6436, longitude: 9.55141),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.16142, longitude: 8.70592)),
   translations: {
     'ar': 'مقاطعة ميلانو',
     'be': 'правінцыя Мілан',
@@ -5737,10 +5735,10 @@ const countrySubdivisionITAMN = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 45.1564168, longitude: 10.7913751),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.1863062, longitude: 10.8060815),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.42385, longitude: 11.42151),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.1372793, longitude: 10.7404198)),
+          latitude: 44.91348, longitude: 10.31781)),
   translations: {
     'en': 'Mantua',
     'ar': 'مقاطعة مانتوفا',
@@ -5819,10 +5817,10 @@ const countrySubdivisionITAMO = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 44.6488366, longitude: 10.9200867),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.6941981, longitude: 10.990284),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.96191, longitude: 11.36864),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.60615620000001, longitude: 10.8531802)),
+          latitude: 44.11351, longitude: 10.47123)),
   translations: {
     'af': 'Modena',
     'ar': 'مقاطعة مودينا',
@@ -5896,10 +5894,10 @@ const countrySubdivisionITAMS = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 44.0793245, longitude: 10.097677),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.0927356, longitude: 10.108908),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.0354134, longitude: 10.0280523)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.48297, longitude: 10.25395),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 43.97509, longitude: 9.68698)),
   translations: {
     'en': 'Massa and Carrara',
     'ar': 'مقاطعة ماسا كرارا',
@@ -5974,10 +5972,10 @@ const countrySubdivisionITAMT = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 40.666379, longitude: 16.6043199),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 40.6907831, longitude: 16.6281972),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 40.6384299, longitude: 16.5720606)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 40.83755, longitude: 16.86328),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 40.05553, longitude: 15.9398)),
   translations: {
     'ar': 'مقاطعة ماتيرا',
     'be': 'правінцыя Матэра',
@@ -6045,10 +6043,10 @@ const countrySubdivisionITANA = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 40.8517746, longitude: 14.2681244),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 40.9159348, longitude: 14.3537148),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 41.01764, longitude: 14.66909),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 40.7920363, longitude: 14.1394899)),
+          latitude: 40.53794, longitude: 13.84913)),
   translations: {
     'ar': 'مقاطعة نابولي',
     'be': 'Неапаль',
@@ -6125,10 +6123,10 @@ const countrySubdivisionITANO = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 45.44692999999999, longitude: 8.622161199999999),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.4884906, longitude: 8.6576135),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.4191674, longitude: 8.573948399999999)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.86894, longitude: 8.83201),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.30408, longitude: 8.31052)),
   translations: {
     'ar': 'مقاطعة نوفارا',
     'bg': 'Новара',
@@ -6204,10 +6202,10 @@ const countrySubdivisionITANU = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 40.32024210000001, longitude: 9.3264377),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 40.3334335, longitude: 9.343346),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 40.3053262, longitude: 9.279806599999999)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 40.69866, longitude: 9.82668),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 39.54908, longitude: 8.61078)),
   translations: {
     'ar': 'محافظة نورو',
     'be': 'правінцыя Нуора',
@@ -6283,10 +6281,10 @@ const countrySubdivisionITAOR = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 39.906182, longitude: 8.5883863),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 39.9170048, longitude: 8.6094668),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 39.8821483, longitude: 8.5785921)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 40.42462, longitude: 9.15927),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 39.63233, longitude: 8.3772)),
   translations: {
     'ar': 'محافظة أوريستانو',
     'be': 'Арыстана',
@@ -6362,10 +6360,10 @@ const countrySubdivisionITAPA = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 38.1156879, longitude: 13.3612671),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 38.2194654, longitude: 13.4471566),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 38.71752, longitude: 14.29252),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 38.0615392, longitude: 13.2674205)),
+          latitude: 37.53925, longitude: 12.93509)),
   translations: {
     'ar': 'مقاطعة باليرمو',
     'bg': 'Палермо',
@@ -6431,10 +6429,10 @@ const countrySubdivisionITAPC = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 45.0526206, longitude: 9.6929845),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.0691256, longitude: 9.7612318),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.0154144, longitude: 9.635065599999999)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.13849, longitude: 10.07188),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.55104, longitude: 9.20143)),
   translations: {
     'ar': 'مقاطعة بياتشنزا',
     'bg': 'Пиаченца',
@@ -6499,10 +6497,10 @@ const countrySubdivisionITAPD = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 45.4064349, longitude: 11.8767611),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.4575002, longitude: 11.9728649),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.68711, longitude: 12.20187),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.3555073, longitude: 11.809626)),
+          latitude: 45.09869, longitude: 11.40073)),
   translations: {
     'ar': 'مقاطعة بادوفا',
     'be': 'Падуя',
@@ -6579,10 +6577,10 @@ const countrySubdivisionITAPE = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 42.4617902, longitude: 14.2160898),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 42.4938717, longitude: 14.2543544),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 42.54569, longitude: 14.25716),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 42.4171602, longitude: 14.1528712)),
+          latitude: 42.07511, longitude: 13.76541)),
   translations: {
     'ar': 'مقاطعة بسكارا',
     'be': 'правінцыя Пескара',
@@ -6658,10 +6656,10 @@ const countrySubdivisionITAPG = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 43.1107168, longitude: 12.3908279),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.1499405, longitude: 12.4521977),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 43.63147, longitude: 13.25638),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.0400963, longitude: 12.3084506)),
+          latitude: 42.59756, longitude: 11.91775)),
   translations: {
     'ar': 'مقاطعة بيرودجا',
     'be': 'правінцыя Перуджа',
@@ -6738,10 +6736,10 @@ const countrySubdivisionITAPI = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 43.7228386, longitude: 10.4016888),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.7394813, longitude: 10.4453807),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 43.82474, longitude: 11.00686),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.6740201, longitude: 10.3453756)),
+          latitude: 43.10847, longitude: 10.26177)),
   translations: {
     'ar': 'مقاطعة بيزا',
     'be': 'Піза',
@@ -6887,10 +6885,10 @@ const countrySubdivisionITAPO = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 43.8777049, longitude: 11.102228),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.9252112, longitude: 11.1474862),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.10504, longitude: 11.20723),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.8314126, longitude: 11.0202649)),
+          latitude: 43.75905, longitude: 10.96409)),
   translations: {
     'ar': 'مقاطعة براتو',
     'be': 'правінцыя Прата',
@@ -6964,10 +6962,10 @@ const countrySubdivisionITAPR = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 44.801485, longitude: 10.3279036),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.8395029, longitude: 10.3842979),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.7554041, longitude: 10.2727904)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.04656, longitude: 10.50152),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.34181, longitude: 9.43605)),
   translations: {
     'ar': 'مقاطعة بارما',
     'be': 'Правінцыя Парма',
@@ -7033,10 +7031,10 @@ const countrySubdivisionITAPT = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 43.9303475, longitude: 10.9078587),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.0101074, longitude: 10.9946041),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.16202, longitude: 11.06272),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.8804611, longitude: 10.8661614)),
+          latitude: 43.79602, longitude: 10.61053)),
   translations: {
     'ar': 'مقاطعة بستويا',
     'be': 'Правінцыя Пістоя',
@@ -7187,10 +7185,10 @@ const countrySubdivisionITAPV = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 45.1847248, longitude: 9.1582069),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.2099335, longitude: 9.207372099999999),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.1655946, longitude: 9.1044182)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.40819, longitude: 9.54608),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.67881, longitude: 8.49837)),
   translations: {
     'ar': 'مقاطعة بافيا',
     'be': 'Павія',
@@ -7265,10 +7263,10 @@ const countrySubdivisionITAPZ = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 40.6404067, longitude: 15.8056041),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 40.6652423, longitude: 15.8454938),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 41.13682, longitude: 16.39883),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 40.6172146, longitude: 15.7721653)),
+          latitude: 39.90079, longitude: 15.34426)),
   translations: {
     'ar': 'مقاطعة بوتنسا',
     'be': 'Патэнца',
@@ -7342,10 +7340,10 @@ const countrySubdivisionITARA = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 44.4183598, longitude: 12.2035294),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.4405473, longitude: 12.2342168),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.62976, longitude: 12.38562),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.3841368, longitude: 12.1668015)),
+          latitude: 44.11746, longitude: 11.52626)),
   translations: {
     'en': 'Ravenna',
     'af': 'Ravenna',
@@ -7422,10 +7420,10 @@ const countrySubdivisionITARC = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 38.1113006, longitude: 15.6472914),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 38.204364, longitude: 15.7133153),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 38.56803, longitude: 16.5735),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 37.9914216, longitude: 15.6302247)),
+          latitude: 37.91901, longitude: 15.62403)),
   translations: {
     'ar': 'مقاطعة ريدجو كالابريا',
     'be': 'Рэджа-Калабрыя',
@@ -7500,10 +7498,10 @@ const countrySubdivisionITARE = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 44.6989932, longitude: 10.6296859),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.7482256, longitude: 10.7245189),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.6550334, longitude: 10.5520175)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.99039, longitude: 10.88779),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.22459, longitude: 10.1357)),
   translations: {
     'ar': 'مقاطعة ريدجو إميليا',
     'be': 'Правінцыя Рэджа-Эмілія',
@@ -7576,10 +7574,10 @@ const countrySubdivisionITARG = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 36.9269273, longitude: 14.7255129),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 36.9387, longitude: 14.7500679),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 37.13502, longitude: 15.00031),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 36.8986672, longitude: 14.6705082)),
+          latitude: 36.68886, longitude: 14.33458)),
   translations: {
     'ar': 'مقاطعة راغوزا',
     'az': 'Raquza',
@@ -7654,10 +7652,10 @@ const countrySubdivisionITARI = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 42.404509, longitude: 12.8567281),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 42.4392607, longitude: 12.9040254),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 42.74463, longitude: 13.38677),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 42.3928519, longitude: 12.8270678)),
+          latitude: 42.09829, longitude: 12.45336)),
   translations: {
     'ar': 'مقاطعة رييتي',
     'bg': 'Риети',
@@ -7731,10 +7729,10 @@ const countrySubdivisionITARM = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 41.9027835, longitude: 12.4963655),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 42.0505462, longitude: 12.7302888),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 42.29578, longitude: 13.29786),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 41.769596, longitude: 12.341707)),
+          latitude: 41.42093, longitude: 11.73981)),
   translations: {
     'en': 'Rome',
     'ar': 'مقاطعة روما',
@@ -7806,10 +7804,10 @@ const countrySubdivisionITARN = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 44.0678288, longitude: 12.5695158),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.088576, longitude: 12.6322536),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.16641, longitude: 12.75384),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.0183507, longitude: 12.5171204)),
+          latitude: 43.74286, longitude: 12.10223)),
   translations: {
     'ar': 'مقاطعة ريميني',
     'be': 'Правінцыя Рыміні',
@@ -7883,10 +7881,10 @@ const countrySubdivisionITARO = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 45.0698118, longitude: 11.7902158),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.1055056, longitude: 11.8383162),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.16481, longitude: 12.53387),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.0334583, longitude: 11.7415282)),
+          latitude: 44.79345, longitude: 11.19092)),
   translations: {
     'ar': 'مقاطعة روفيغو',
     'bg': 'Ровиго',
@@ -7962,10 +7960,10 @@ const countrySubdivisionITASA = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 40.68244079999999, longitude: 14.7680961),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 40.7121639, longitude: 14.8513141),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 40.84894, longitude: 15.79055),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 40.6373235, longitude: 14.7339981)),
+          latitude: 39.99396, longitude: 14.47136)),
   translations: {
     'ar': 'مقاطعة ساليرنو',
     'be': 'правінцыя Салерна',
@@ -8040,10 +8038,10 @@ const countrySubdivisionITASI = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 43.31880899999999, longitude: 11.3307574),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.3515692, longitude: 11.3635397),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 43.54824, longitude: 11.97781),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 43.2804476, longitude: 11.2917587)),
+          latitude: 42.79546, longitude: 10.91165)),
   translations: {
     'ar': 'مقاطعة سيينا',
     'be': 'правінцыя Сіена',
@@ -8120,10 +8118,10 @@ const countrySubdivisionITASO = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 46.1698583, longitude: 9.8787674),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 46.1773996, longitude: 9.898327),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 46.1588347, longitude: 9.844438799999999)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 46.62698, longitude: 10.63928),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 46.01142, longitude: 9.22483)),
   translations: {
     'ar': 'مقاطعة سوندريو',
     'bg': 'Сондрио',
@@ -8199,10 +8197,10 @@ const countrySubdivisionITASP = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 44.1024504, longitude: 9.824082599999999),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.1367074, longitude: 9.8885803),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.0777423, longitude: 9.7850968)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.42918, longitude: 10.0569),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.04116, longitude: 9.47378)),
   translations: {
     'ar': 'مقاطعة لا سبيتسيا',
     'be': 'Спецыя',
@@ -8275,10 +8273,10 @@ const countrySubdivisionITASR = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 37.0754739, longitude: 15.2865861),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 37.1056629, longitude: 15.3012622),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 37.41184, longitude: 15.33237),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 37.0526518, longitude: 15.2405306)),
+          latitude: 36.65493, longitude: 14.77697)),
   translations: {
     'ar': 'مقاطعة سرقوسة',
     'az': 'Sirakuza',
@@ -8354,10 +8352,10 @@ const countrySubdivisionITASS = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 40.7259269, longitude: 8.5556826),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 40.7537418, longitude: 8.597026099999999),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 40.6985242, longitude: 8.4952695)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 41.30834, longitude: 9.74885),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 40.30532, longitude: 8.13379)),
   translations: {
     'ar': 'مقاطعة ساساري',
     'be': 'Правінцыя Сасары',
@@ -8475,10 +8473,10 @@ const countrySubdivisionITASV = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate:
           CountrySubdivisionCoordinate(latitude: 44.2975603, longitude: 8.4645),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.32934059999999, longitude: 8.5042904),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 44.2811266, longitude: 8.4347866)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.5346, longitude: 8.66827),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 43.94034, longitude: 7.98177)),
   translations: {
     'ar': 'مقاطعة سافونا',
     'be': 'правінцыя Савона',
@@ -8553,10 +8551,10 @@ const countrySubdivisionITATA = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 40.46436060000001, longitude: 17.2470303),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 40.4991197, longitude: 17.2990258),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 40.76495, longitude: 17.7985),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 40.3791815, longitude: 17.2017386)),
+          latitude: 40.29343, longitude: 16.69658)),
   translations: {
     'ar': 'مقاطعة تارانتو',
     'bg': 'Таранто',
@@ -8632,10 +8630,10 @@ const countrySubdivisionITATE = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 42.6611431, longitude: 13.6986639),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 42.6811718, longitude: 13.7452854),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 42.90157, longitude: 14.15127),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 42.6428053, longitude: 13.668671)),
+          latitude: 42.42008, longitude: 13.33523)),
   translations: {
     'ar': 'مقاطعة تيرامو',
     'bg': 'Терамо',
@@ -8711,10 +8709,10 @@ const countrySubdivisionITATN = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 46.0700915, longitude: 11.1197626),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 46.1327915, longitude: 11.1580189),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 46.53032, longitude: 11.97129),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 46.0281314, longitude: 11.0826925)),
+          latitude: 45.68165, longitude: 10.45914)),
   translations: {
     'af': 'Trentino',
     'ar': 'مقاطعة ترينتو',
@@ -8784,10 +8782,10 @@ const countrySubdivisionITATO = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 45.070312, longitude: 7.686856499999999),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.1335014, longitude: 7.7623282),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.00677659999999, longitude: 7.5778502)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.6027, longitude: 8.15191),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 44.71211, longitude: 6.60272)),
   translations: {
     'ar': 'مقاطعة تورينو',
     'be': 'правінцыя Турын',
@@ -8865,10 +8863,10 @@ const countrySubdivisionITATP = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 38.0176177, longitude: 12.537202),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 38.0342392, longitude: 12.5857631),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 38.19278, longitude: 13.09064),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 38.0001964, longitude: 12.4917452)),
+          latitude: 36.74135, longitude: 11.92221)),
   translations: {
     'ar': 'مقاطعة تراباني',
     'be': 'Трапані',
@@ -8942,10 +8940,10 @@ const countrySubdivisionITATR = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 42.5636168, longitude: 12.6426604),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 42.6010524, longitude: 12.6876014),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 42.93849, longitude: 12.90198),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 42.5230136, longitude: 12.5685648)),
+          latitude: 42.36847, longitude: 11.88901)),
   translations: {
     'ar': 'مقاطعة تيرني',
     'bg': 'Терни',
@@ -9093,10 +9091,10 @@ const countrySubdivisionITATV = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 45.6668893, longitude: 12.2430437),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.7030675, longitude: 12.2873065),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 46.08222, longitude: 12.67281),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.63740139999999, longitude: 12.1828564)),
+          latitude: 45.53302, longitude: 11.74153)),
   translations: {
     'ar': 'مقاطعة تريفيزو',
     'be': 'правінцыя Трэвіза',
@@ -9244,10 +9242,10 @@ const countrySubdivisionITAVA = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 45.82059890000001, longitude: 8.8250576),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.8645247, longitude: 8.863587299999999),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.7805121, longitude: 8.7759435)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 46.10824, longitude: 9.06367),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.55678, longitude: 8.56541)),
   translations: {
     'ar': 'مقاطعة فاريزي',
     'be': 'Правінцыя Варэзэ',
@@ -9401,10 +9399,10 @@ const countrySubdivisionITAVC = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 45.32022720000001, longitude: 8.418573499999999),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.3419825, longitude: 8.4576716),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.29851679999999, longitude: 8.3904657)),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.94767, longitude: 8.55904),
+      minCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.15951, longitude: 7.84771)),
   translations: {
     'ar': 'مقاطعة فرشيلي',
     'be': 'правінцыя Верчэлі',
@@ -9478,10 +9476,10 @@ const countrySubdivisionITAVE = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 45.4408474, longitude: 12.3155151),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.5779746, longitude: 12.5966574),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.85617, longitude: 13.09563),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.233455, longitude: 12.1668278)),
+          latitude: 45.05824, longitude: 11.96194)),
   translations: {
     'ar': 'مقاطعة فينيسيا',
     'be': 'Венецыя',
@@ -9558,10 +9556,10 @@ const countrySubdivisionITAVI = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 45.5454787, longitude: 11.5354214),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.6039311, longitude: 11.6108189),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 46.01598, longitude: 11.83079),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.4965127, longitude: 11.4910099)),
+          latitude: 45.24387, longitude: 11.13071)),
   translations: {
     'ar': 'مقاطعة فيشنزا',
     'be': 'правінцыя Вічэнца',
@@ -9638,10 +9636,10 @@ const countrySubdivisionITAVR = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 45.43838419999999, longitude: 10.9916215),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.4782665, longitude: 11.0703201),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 45.83406, longitude: 11.48716),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 45.3742342, longitude: 10.9147425)),
+          latitude: 45.05303, longitude: 10.64052)),
   translations: {
     'ar': 'مقاطعة فيرونا',
     'be': 'Верона',
@@ -9717,10 +9715,10 @@ const countrySubdivisionITAVT = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 42.4206766, longitude: 12.107669),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 42.4405429, longitude: 12.1411634),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 42.85039, longitude: 12.5204),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 42.4044656, longitude: 12.0796173)),
+          latitude: 42.14707, longitude: 11.45149)),
   translations: {
     'ar': 'مقاطعة فيتيربو',
     'be': 'правінцыя Вітэрба',
@@ -9795,10 +9793,10 @@ const countrySubdivisionITAVV = CountrySubdivision(
   geo: CountrySubdivisionGeoData(
       coordinate: CountrySubdivisionCoordinate(
           latitude: 38.6757774, longitude: 16.0983488),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 38.6929198, longitude: 16.1277849),
+      maxCoordinate:
+          CountrySubdivisionCoordinate(latitude: 38.82546, longitude: 16.43501),
       minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 38.6645713, longitude: 16.0756393)),
+          latitude: 38.43166, longitude: 15.83366)),
   translations: {
     'ar': 'مقاطعة فيبو فالينتيا',
     'bg': 'Вибо Валентия',

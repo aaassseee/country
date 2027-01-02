@@ -47,7 +47,7 @@ const countryJPN = Country(
   postalCode: true,
   postalCodeFormat: '\\d{3}-?\\d{4}',
   region: Region.asia,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'Eastern Asia',
   unLocode: 'JP',
   unMember: true,

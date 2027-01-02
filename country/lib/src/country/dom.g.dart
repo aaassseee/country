@@ -47,7 +47,7 @@ const countryDOM = Country(
   postalCode: true,
   postalCodeFormat: '\\d{5}',
   region: Region.americas,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'Caribbean',
   unLocode: 'DO',
   unMember: true,

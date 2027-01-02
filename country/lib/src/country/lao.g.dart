@@ -47,7 +47,7 @@ const countryLAO = Country(
   postalCode: true,
   postalCodeFormat: '\\d{5}',
   region: Region.asia,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'South-Eastern Asia',
   unLocode: 'LA',
   unMember: true,

@@ -1,3 +1,17 @@
+## 7.1.1
+
+### Data
+
+- Updated generated country data and bumped the `countries` submodule (`9da8d36` to `5898d82`).
+
+### Docs
+
+- Clarified package selection and usage in `README.md` and `example/README.md`.
+
+### Internal
+
+- Added tests covering integer and decimal `VatRates.fromJson` parsing and unique ISO alpha-2/alpha-3 codes across `Countries.values`.
+
 ## 7.1.0
 
 ### Added

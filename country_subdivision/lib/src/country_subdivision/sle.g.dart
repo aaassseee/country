@@ -130,12 +130,10 @@ const countrySubdivisionSLENW = CountrySubdivision(
   name: 'North Western',
   unofficialNames: [],
   geo: CountrySubdivisionGeoData(
-      coordinate: CountrySubdivisionCoordinate(
-          latitude: 8.460555, longitude: -11.779889),
-      maxCoordinate: CountrySubdivisionCoordinate(
-          latitude: 9.9999737, longitude: -10.2716829),
-      minCoordinate: CountrySubdivisionCoordinate(
-          latitude: 6.8446, longitude: -13.4032999)),
+      coordinate:
+          CountrySubdivisionCoordinate(latitude: 8.7667, longitude: -12.7833),
+      maxCoordinate: null,
+      minCoordinate: null),
   translations: {
     'en': 'North Western',
     'de': 'North West',

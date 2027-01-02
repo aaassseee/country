@@ -47,7 +47,7 @@ const countryPRY = Country(
   postalCode: true,
   postalCodeFormat: '\\d{6}',
   region: Region.americas,
-  startOfWeek: Week.monday,
+  startOfWeek: Week.sunday,
   subregion: 'South America',
   unLocode: 'PY',
   unMember: true,
